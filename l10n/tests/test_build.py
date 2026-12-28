@@ -70,6 +70,7 @@ class ForkTests(TestCase):
             build.write(base, original + "\n")
             build.write(root / "l10n/dateien/gfx/labels.asm", "Titel\n")
             build.write(root / ".github/README.md", "Anleitung\n")
+            build.write(root / ".github/workflows/de-patch.yml", "name: IPS\n")
             git("add", ".")
             git("commit", "-qm", "Übersetzung")
             with patch.multiple(build, ROOT=root, BASE=base):

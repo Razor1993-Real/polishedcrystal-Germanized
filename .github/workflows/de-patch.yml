@@ -1,0 +1,112 @@
+name: Deutscher IPS-Patch
+run-name: IPS für ${{ github.event.release.tag_name || inputs.tag }}
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag eines vorhandenen deutschen Releases
+        type: string
+        required: true
+
+permissions: {}
+concurrency:
+  group: ips-${{ github.event.release.tag_name || inputs.tag }}
+  cancel-in-progress: false
+
+env:
+  TAG: ${{ github.event.release.tag_name || inputs.tag }}
+
+jobs:
+  build:
+    if: github.repository == 'Razor1993-Real/polishedcrystal-Germanized'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Quellcode des Release-Tags auschecken
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ env.TAG }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Tag prüfen und beide Sprachfassungen bauen
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$(git rev-parse --verify "refs/tags/$TAG^{commit}")"
+          if [[ "$GITHUB_EVENT_NAME" == release ]]; then
+            test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          fi
+          (cd l10n && python3 -m unittest discover -s tests)
+          python3 l10n/build.py reference
+          python3 l10n/build.py build
+
+      - name: IPS aus der geprüften Referenz erzeugen und erneut anwenden
+        working-directory: l10n
+        shell: python
+        run: |
+          import hashlib
+          import sys
+          sys.path.insert(0, ".")
+          import build
+
+          base = (build.OUT / "referenz.gbc").read_bytes()
+          target, = build.OUT.glob("polishedcrystal-*.gbc")
+          rom = target.read_bytes()
+          if hashlib.sha256(base).hexdigest() != build.REFERENCE:
+              raise SystemExit("Falsche englische Ausgangs-ROM")
+          patch = build.ips(base, rom)
+          if build.patched(base, patch) != rom:
+              raise SystemExit("IPS ergibt nicht die gebaute deutsche ROM")
+          (build.OUT / "release.ips").write_bytes(patch)
+          for label, data in [("Basis", base), ("IPS", patch), ("Deutsch", rom)]:
+              print(label, hashlib.sha256(data).hexdigest())
+
+      - name: Ausschließlich den geprüften Patch weitergeben
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: german-ips
+          path: l10n/out/release.ips
+          if-no-files-found: error
+          retention-days: 1
+
+  upload:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: german-ips
+          path: verified
+
+      - name: IPS anhängen und Download mit dem Build vergleichen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          version=${TAG//[^a-zA-Z0-9._-]/-}
+          if [[ "$version" =~ ^de-v([0-9]+\.[0-9]+\.[0-9]+)(.*)$ ]]; then
+            version="${BASH_REMATCH[1]}-de${BASH_REMATCH[2]}"
+          fi
+          file="polishedcrystal-$version.ips"
+          cp verified/release.ips "$file"
+          assets=$(gh release view --json assets --jq '.assets[].name' -- "$TAG")
+          if ! grep -Fxq -- "$file" <<< "$assets"; then
+            gh release upload -- "$TAG" "$file"
+          fi
+          gh release download --pattern "$file" --dir downloaded -- "$TAG"
+          cmp -- "$file" "downloaded/$file" || {
+            echo "::error::Der vorhandene Patch weicht ab und wurde nicht überschrieben."
+            exit 1
+          }
+          sha256sum "downloaded/$file"

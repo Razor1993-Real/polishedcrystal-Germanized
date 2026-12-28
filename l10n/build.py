@@ -26,7 +26,12 @@ BASE = HERE / "basis.txt"
 REFERENCE = "6404f67c8130240264456de99519c806e375f7b10e7a54026a92109a182dd2b2"
 ROM = "polishedcrystal-3.3.0.gbc"
 MODEL = "data/text/huffman_model.inc"
-GAME_PATHS = (".", ":(exclude)l10n", ":(exclude).github/README.md")
+GAME_PATHS = (
+    ".",
+    ":(exclude)l10n",
+    ":(exclude).github/README.md",
+    ":(exclude).github/workflows/de-patch.yml",
+)
 
 
 def model_seed(text):

@@ -2,6 +2,16 @@
 
 **Version 3.3.0 · Deutsche Fassung RC3** · [Übersetzung bearbeiten](../l10n/README.md) · [Glossare](../l10n/glossary/) · [Spielprüfung](../l10n/docs/spielpruefung.md)
 
+## Auf Deutsch spielen
+
+1. Lade den [deutschen IPS-Patch für RC3](https://github.com/Razor1993-Real/polishedcrystal-Germanized/releases/download/de-v3.3.0-rc3/polishedcrystal-3.3.0-de-rc3.ips) herunter.
+2. Wende den Patch mit einem IPS-Patcher auf die reguläre englische `polishedcrystal-3.3.0.gbc` aus dem [Originalrelease](https://github.com/Rangi42/polishedcrystal/releases/tag/v3.3.0) an. Die Faithful-Variante und eine unveränderte Kristall-Edition sind als Grundlage ungeeignet.
+3. Speichere das Ergebnis als neue GBC-Datei und öffne sie im Emulator. Sichere vorhandene Spielstände vor dem Wechsel.
+
+[Prüfsummen und Hinweise zur RC3](https://github.com/Razor1993-Real/polishedcrystal-Germanized/releases/tag/de-v3.3.0-rc3) · [Alle Versionen](https://github.com/Razor1993-Real/polishedcrystal-Germanized/releases)
+
+## Über das Projekt
+
 Dieser Fork enthält den Spielquellcode von [Rangi42](https://github.com/Rangi42/polishedcrystal/tree/v3.3.0) und die deutsche Lokalisierung. Die Übersetzung umfasst Dialoge, Menüs, Pokédex, Attacken und Gegenstände. Die Schrift unterstützt Ä, Ö, Ü, ä, ö, ü und ß. Die Uhr zeigt die Zeit im 24-Stunden-Format.
 
 Die englischen Spieldateien bleiben unverändert. Beim Bauen setzt das Werkzeug die deutschen Texte und Grafiken aus [`l10n/`](../l10n/) in eine temporäre Kopie ein. Ein normales `make` baut die englische Fassung.
@@ -27,7 +37,13 @@ python l10n/build.py reference
 python l10n/build.py build
 ```
 
-`reference` baut und prüft die englische Version. Beim nächsten deutschen Build entsteht zusätzlich `l10n/out/polishedcrystal-3.3.0-de-rc3.ips`. Der Patch gilt für die reguläre **englische Polished Crystal 3.3.0**. Die Faithful-Variante und eine unveränderte Kristall-Edition sind als Grundlage ungeeignet.
+`reference` baut und prüft die englische Version. Beim nächsten deutschen Build entsteht zusätzlich `l10n/out/polishedcrystal-3.3.0-de-rc3.ips`.
+
+### Neue Version veröffentlichen
+
+Veröffentliche auf GitHub ein Release oder eine Vorabversion mit einem neuen Tag wie `de-v3.3.0-rc4` am gewünschten deutschen Commit. Der [Workflow „Deutscher IPS-Patch“](https://github.com/Razor1993-Real/polishedcrystal-Germanized/actions/workflows/de-patch.yml) baut beide Fassungen, prüft den Patch und hängt ihn nach einigen Minuten unter **Assets** an. Ein Push allein veröffentlicht keine Dateien.
+
+Für einen vorhandenen Release-Tag kannst du denselben Workflow unter **Actions → Deutscher IPS-Patch → Run workflow** auf `master` von Hand starten. Bei abweichendem Dateiinhalt bleibt der vorhandene Patch erhalten und der Lauf meldet einen Fehler.
 
 ## Texte pflegen
 
