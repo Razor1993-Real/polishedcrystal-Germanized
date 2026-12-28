@@ -119,6 +119,37 @@ class TileData:
         self.stamp(x + pad//2, y, rows, ink)
 
 
+def title_version(t):
+    # The last row of the logo uses palette 1 in columns 5..15 of the screen.
+    # Preserve the six-row face, pink highlights and one-pixel red outline.
+    face = {
+        "P": (30, 27, 27, 30, 24, 24), "O": (14, 27, 27, 27, 27, 14),
+        "L": (6, 6, 6, 6, 6, 7), "I": (3, 3, 3, 3, 3, 3),
+        "E": (15, 12, 12, 15, 12, 15), "R": (30, 27, 27, 30, 27, 27),
+        "T": (15, 6, 6, 6, 6, 6), "S": (7, 12, 14, 7, 3, 14),
+        "K": (27, 27, 30, 30, 27, 27), "A": (14, 27, 27, 31, 27, 27),
+    }
+    ink = {}
+    x = 33
+    for ch in "POLIERTES KRISTALL":
+        if ch == " ":
+            x += 3
+            continue
+        rows = face[ch]
+        width = max(rows).bit_length()
+        for y, row in enumerate(rows, 49):
+            for i in range(width):
+                if row & (1 << (width-1-i)):
+                    ink[x+i, y] = 1 if y in (50, 51) else 2
+        x += width + 1
+    assert x == 120
+    t.fill(32, 48, 88, 8, 0)
+    for x, y in ink:
+        t.fill(x-1, y-1, 3, 3, 3)
+    for (x, y), color in ink.items():
+        t.put(x, y, color)
+
+
 def status(t):
     # Status order from GetStatusConditionOrFaintIndex. Preserve each badge's
     # palette, both blank tiles, PAR and the special inverted toxic badge.
@@ -376,6 +407,8 @@ def translate(t):
         diploma(t)
     elif stem == "credits/theend":
         ending(t)
+    elif stem == "title/logo":
+        title_version(t)
     elif stem == "splash/logo1":
         t.label(56, 2, 48, "PRÄSENTIERT", 1, 0, small=True)
     elif stem.startswith("tilesets/"):

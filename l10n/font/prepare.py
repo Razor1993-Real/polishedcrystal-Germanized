@@ -5,6 +5,7 @@ from pathlib import Path
 
 
 FILES = {
+    "title/logo": (144, 56),
     "battle/hpexpbars": (128, 16),
     "battle/status": (16, 56),
     "battle/status-enemy": (16, 56),

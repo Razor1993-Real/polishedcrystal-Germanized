@@ -68,6 +68,7 @@ def allowed(stem, x, y):
         return (x < 16 or 32 <= x < 48) and 19 <= y <= 23
     # x, y, width, height in preprocessed coordinates
     boxes = {
+        "title/logo": ((32, 48, 88, 8),),
         "battle/hpexpbars": ((13, 3, 5, 4), (11, 11, 11, 3)),
         "battle/types": ((2, 8, 25, 136),),
         "stats/summary_sprites": ((0, 16, 32, 16), (0, 40, 32, 24)),

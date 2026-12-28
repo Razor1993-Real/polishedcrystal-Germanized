@@ -19,8 +19,8 @@ Lege für diese optionale Prüfung eine eigene Kopie der US-Version 1.0 neben da
 
 ```bash
 bash l10n/usa/release.sh --original "../Pokemon - Crystal Version (USA).gbc" --check-index \
-  l10n/out/referenz.gbc l10n/out/polishedcrystal-3.3.0-de-rc3.gbc \
-  l10n/out/polishedcrystal-3.3.0-de-rc3-usa.bps
+  l10n/out/referenz.gbc l10n/out/polishedcrystal-3.3.0-de-r2.gbc \
+  l10n/out/polishedcrystal-3.3.0-de-r2-usa.bps
 ```
 
 Der Befehl überprüft die Originaldatei, erzeugt die Blockliste erneut im Speicher und vergleicht sie mit dem gespeicherten Index. Anschließend wendet er den BPS-Patch auf die Originaldatei im Speicher an und vergleicht das Ergebnis mit der gebauten deutschen ROM.

@@ -1,7 +1,7 @@
 @echo off
 setlocal
 set "PYBOY=%~dp0..\..\.venv\Scripts\pyboy.exe"
-set "ROM=%~dp0out\polishedcrystal-3.3.0-de-rc3.gbc"
+set "ROM=%~dp0out\polishedcrystal-3.3.0-de-r2.gbc"
 if /i "%~1"=="RC2" set "ROM=%~dp0out\polishedcrystal-3.3.0-de-rc2.gbc"
 if /i "%~1"=="RC1" set "ROM=%~dp0out\polishedcrystal-3.3.0-de.gbc"
 if not exist "%PYBOY%" (

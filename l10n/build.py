@@ -514,7 +514,7 @@ def test_sources(ref, archive_path, emulate=False):
 
 
 def rom_name(ref):
-    return "polishedcrystal-" + ("3.3.0-de-rc3" if ref == rev("v3.3.0") else ref[:10] + "-de")
+    return "polishedcrystal-" + ("3.3.0-de-r2" if ref == rev("v3.3.0") else ref[:10] + "-de")
 
 
 def compile_rom(ref, reference=False, *, legacy_ips=False):

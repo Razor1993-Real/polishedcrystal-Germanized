@@ -1,4 +1,4 @@
-# Polished Crystal auf Deutsch
+# Pokémon Poliertes Kristall
 
 [Deutsche Version bauen](../.github/README.md) · [Prüfbericht RC3](docs/spielpruefung.md) · [Dateiprüfung](docs/dialogpruefung.tsv) · [Quellennachweis der Kartendialoge](docs/quellen-dialoge.tsv)
 
@@ -6,11 +6,11 @@ Die reguläre [Version 3.3.0](https://github.com/Rangi42/polishedcrystal/release
 
 ## Spielen
 
-Nach dem [Build](../.github/README.md) öffnest du `l10n/out/polishedcrystal-3.3.0-de-rc3.gbc` in einem Game-Boy-Color-Emulator. Unter Windows startet [Spielen-3.3.0.cmd](Spielen-3.3.0.cmd) die RC3 in PyBoy, wenn du die unten beschriebene Python-Umgebung eingerichtet hast. Die Pfeiltasten bewegen die Spielfigur. A und S entsprechen A und B, Eingabe ist Start und die Rücktaste ist Select.
+Nach dem [Build](../.github/README.md) öffnest du `l10n/out/polishedcrystal-3.3.0-de-r2.gbc` in einem Game-Boy-Color-Emulator. Unter Windows startet [Spielen-3.3.0.cmd](Spielen-3.3.0.cmd) die Revision 2 in PyBoy, wenn du die unten beschriebene Python-Umgebung eingerichtet hast. Die Pfeiltasten bewegen die Spielfigur. A und S entsprechen A und B, Eingabe ist Start und die Rücktaste ist Select.
 
 Lyra nennt ihr Endivie **Endi**, ihr Feurigel **Feuri** und ihr Karnimani **Karni**. Die drei Namen sind im [Weltglossar](glossary/world.tsv) mit `lyra_nickname` markiert. Zu den Namen gehören der Dialog in `maps/ElmsLab.asm`, die Daten in `engine/phone/scripts/lyra.asm` und alle 15 Teams in `data/trainers/parties.asm`. Die eigene freie Spitznameneingabe bleibt erhalten.
 
-Der [BPS-Direktpatch für Version 3.3.0](https://github.com/Razor1993-Real/polishedcrystal-Germanized/releases/tag/de-v3.3.0) wird in einem Schritt auf Pokémon Crystal USA 1.0 (CRC32 `EE6F5188`) angewendet. Er enthält das Spielupdate und die Übersetzung. Die fertige deutsche ROM hat dieselbe Prüfsumme wie die RC3.
+Der [BPS-Direktpatch für Version 3.3.0](https://github.com/Razor1993-Real/polishedcrystal-Germanized/releases/tag/de-v3.3.0-r2) wird in einem Schritt auf Pokémon Crystal USA 1.0 (CRC32 `EE6F5188`) angewendet. Er enthält das Spielupdate und die Übersetzung. Revision 2 trägt im Spiel den deutschen Titel „Poliertes Kristall“.
 
 Für die erste Runde empfiehlt sich ein neues Spiel. Alte Namen und Briefe mit englischen Apostroph-Ligaturen können an den entsprechenden Stellen deutsche Sonderzeichen zeigen. Einzeln geschriebene Apostrophe bleiben erhalten. Wer den Brief von Route 35 bereits in der englischen Version abgeholt hat, sollte ihn dort auf Route 31 abgeben. Das Spiel prüft den Wortlaut. PyBoy kann beim manuellen Spielen Dateien neben der ROM ablegen. Spielstände aus `out` gesondert sichern.
 
