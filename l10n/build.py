@@ -517,7 +517,7 @@ def rom_name(ref):
     return "polishedcrystal-" + ("3.3.0-de-rc3" if ref == rev("v3.3.0") else ref[:10] + "-de")
 
 
-def compile_rom(ref, reference=False):
+def compile_rom(ref, reference=False, *, legacy_ips=False):
     year = git("show", "-s", "--format=%cs", ref).decode()[:4]
     shell = r"""set -euo pipefail
 out="$PWD/out"
@@ -566,7 +566,9 @@ cp polishedcrystal-*.map "$out/neu.map"
     original = ROOT.parent / ROM
     if not original.is_file():
         original = OUT / "referenz.gbc"
-    if not reference and ref == rev("v3.3.0") and original.is_file():
+    if legacy_ips:
+        if ref != rev("v3.3.0") or not original.is_file():
+            raise ValueError("Der alte IPS-Patch benötigt die englische Referenz 3.3.0.")
         source = original.read_bytes()
         if hashlib.sha256(source).hexdigest() != REFERENCE:
             raise ValueError("Falsche englische Ausgangs-ROM")
@@ -576,6 +578,16 @@ cp polishedcrystal-*.map "$out/neu.map"
         (OUT / f"{prefix}.ips").write_bytes(patch)
         print(f"IPS von {ROM} geprüft.")
     print(OUT / f"{prefix}.gbc")
+
+
+def direct_patch(ref):
+    stem = rom_name(ref)
+    target = f"out/{stem}-usa.bps"
+    command = ["bash", "usa/release.sh", "out/referenz.gbc", f"out/{stem}.gbc", target]
+    if os.name == "nt":
+        command = ["wsl", "-e", *command]
+    sp.run(command, cwd=HERE, check=True)
+    print(HERE / target)
 
 
 def main():
@@ -590,6 +602,8 @@ def main():
             "source",
             "test",
             "build",
+            "bps",
+            "ips",
             "reference",
             "emulate",
             "ansicht",
@@ -612,7 +626,7 @@ def main():
     if args.action == "resolve":
         resolve(ref, args.original_behalten)
         return
-    if REVIEW.exists() and args.action in ("build", "source", "test", "emulate"):
+    if REVIEW.exists() and args.action in ("build", "bps", "ips", "source", "test", "emulate"):
         raise SystemExit("Offene Bearbeitung in pruefung/. Zuerst mit resolve abschließen.")
     files, issues = inspect(ref)
     if args.action == "ansicht":
@@ -629,6 +643,10 @@ def main():
         raise SystemExit("Offene Fälle in out/aenderungen.diff. Der Katalog bleibt unverändert.")
     if args.action == "check":
         return
+    if args.action in ("bps", "ips"):
+        english = rev("v3.3.0")
+        archive(english, {})
+        compile_rom(english, True)
     path = archive(ref, files)
     if args.action == "source":
         print(path)
@@ -636,7 +654,9 @@ def main():
     if args.action in ("test", "emulate"):
         test_sources(ref, path, args.action == "emulate")
         return
-    compile_rom(ref)
+    compile_rom(ref, legacy_ips=args.action == "ips")
+    if args.action == "bps":
+        direct_patch(ref)
 
 
 if __name__ == "__main__":

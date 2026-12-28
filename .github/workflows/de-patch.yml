@@ -1,5 +1,5 @@
-name: Deutscher IPS-Patch
-run-name: IPS für ${{ github.event.release.tag_name || inputs.tag }}
+name: Direktpatch für Crystal USA
+run-name: BPS für ${{ github.event.release.tag_name || inputs.tag }}
 
 on:
   release:
@@ -13,7 +13,7 @@ on:
 
 permissions: {}
 concurrency:
-  group: ips-${{ github.event.release.tag_name || inputs.tag }}
+  group: bps-${{ github.event.release.tag_name || inputs.tag }}
   cancel-in-progress: false
 
 env:
@@ -46,32 +46,23 @@ jobs:
           python3 l10n/build.py reference
           python3 l10n/build.py build
 
-      - name: IPS aus der geprüften Referenz erzeugen und erneut anwenden
-        working-directory: l10n
-        shell: python
+      - name: BPS für die originale US-Ausgabe erstellen und prüfen
+        shell: bash
         run: |
-          import hashlib
-          import sys
-          sys.path.insert(0, ".")
-          import build
-
-          base = (build.OUT / "referenz.gbc").read_bytes()
-          target, = build.OUT.glob("polishedcrystal-*.gbc")
-          rom = target.read_bytes()
-          if hashlib.sha256(base).hexdigest() != build.REFERENCE:
-              raise SystemExit("Falsche englische Ausgangs-ROM")
-          patch = build.ips(base, rom)
-          if build.patched(base, patch) != rom:
-              raise SystemExit("IPS ergibt nicht die gebaute deutsche ROM")
-          (build.OUT / "release.ips").write_bytes(patch)
-          for label, data in [("Basis", base), ("IPS", patch), ("Deutsch", rom)]:
-              print(label, hashlib.sha256(data).hexdigest())
+          set -euo pipefail
+          # Bei manuellen Läufen kann der Spiel-Tag älter als das Werkzeug sein.
+          tools=$(mktemp -d)
+          git archive "$GITHUB_SHA" l10n/usa | tar -xf - -C "$tools"
+          targets=(l10n/out/polishedcrystal-*.gbc)
+          test "${#targets[@]}" -eq 1
+          test -f "${targets[0]}"
+          bash "$tools/l10n/usa/release.sh" l10n/out/referenz.gbc "${targets[0]}" l10n/out/release.bps
 
       - name: Ausschließlich den geprüften Patch weitergeben
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: german-ips
-          path: l10n/out/release.ips
+          name: crystal-usa-bps
+          path: l10n/out/release.bps
           if-no-files-found: error
           retention-days: 1
 
@@ -84,10 +75,10 @@ jobs:
     steps:
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: german-ips
+          name: crystal-usa-bps
           path: verified
 
-      - name: IPS anhängen und Download mit dem Build vergleichen
+      - name: BPS anhängen und Download mit dem Build vergleichen
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -98,8 +89,8 @@ jobs:
           if [[ "$version" =~ ^de-v([0-9]+\.[0-9]+\.[0-9]+)(.*)$ ]]; then
             version="${BASH_REMATCH[1]}-de${BASH_REMATCH[2]}"
           fi
-          file="polishedcrystal-$version.ips"
-          cp verified/release.ips "$file"
+          file="polishedcrystal-$version-usa.bps"
+          cp verified/release.bps "$file"
           assets=$(gh release view --json assets --jq '.assets[].name' -- "$TAG")
           if ! grep -Fxq -- "$file" <<< "$assets"; then
             gh release upload -- "$TAG" "$file"
