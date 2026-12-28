@@ -1,0 +1,9 @@
+[
+  {"id": "NamingScreen.PlayerNameString", "line": 189, "en": ["\tdb \"Your name?@\""], "de": ["\tdb \"Dein Name?@\""]},
+  {"id": "NamingScreen.RivalNameString", "line": 192, "en": ["\tdb \"Rival's name?@\""], "de": ["\tdb \"Dein Rivale?@\""]},
+  {"id": "NamingScreen.TrendyPhraseString", "line": 195, "en": ["\tdb \"What's trendy?@\""], "de": ["\tdb \"Trendwort?@\""]},
+  {"id": "NamingScreen.BoxNameString", "line": 198, "en": ["\tdb \"Box name?@\""], "de": ["\tdb \"Boxname?@\""]},
+  {"id": "NamingScreen_AnimateCursor.CaseDelEnd", "line": 446, "en": ["\tdb $00, $00, $00, $30, $30, $30, $60, $60, $60"], "de": ["\t; Center the five-tile cursor around Lös. and Ende. The left edge", "\t; otherwise covers the first stroke of L and E in several fonts.", "\tdb $00, $00, $00, $2c, $2c, $2c, $5c, $5c, $5c"]},
+  {"id": "ComposeMail_AnimateCursor.CaseDelEnd", "line": 459, "en": ["\tdb $08, $08, $08, $38, $38, $38, $68, $68, $68, $68"], "de": ["\tdb $08, $08, $08, $34, $34, $34, $64, $64, $64, $64"]},
+  {"id": "NamingScreen_DrawBorders.ShiftDelEnd", "line": 1098, "en": ["\tdb \"Shift  Del   End@\""], "de": ["\tdb \" A/a  Lös.  Ende@\""]}
+]

@@ -1,0 +1,4 @@
+[
+  {"id": "Route15FuchsiaGateOfficerText", "line": 21, "en": ["\ttext \"You're working on\"", "\tline \"a #dex? That's\""], "de": ["\ttext \"Du füllst einen\"", "\tline \"#dex?\""]},
+  {"id": "Route15FuchsiaGateOfficerText", "line": 24, "en": ["\tpara \"really something.\"", "\tline \"Don't give up!\""], "de": ["\tpara \"Alle Achtung!\"", "\tline \"Bleib dran!\""]}
+]

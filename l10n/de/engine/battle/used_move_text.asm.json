@@ -1,0 +1,5 @@
+[
+  {"id": "DisplayUsedMoveText.charging", "line": 42, "en": ["\t; check obedience", "\tld hl, UsedMoveText"], "de": ["\t; Only player Pokémon can disobey. Choose a two-line announcement", "\t; that leaves space for a full 12-character move on the second line.", "\tld hl, UsedMoveInsteadText"]},
+  {"id": "DisplayUsedMoveText.charging", "line": 46, "en": ["\tjr z, .ok"], "de": ["\tjr nz, .ok", "\tld hl, UsedMoveText", "\tldh a, [hBattleTurn]", "\tand a", "\tjr z, .ok"]},
+  {"id": "DisplayUsedMoveText.charging", "line": 47, "en": ["\tld hl, UsedMoveInsteadText"], "de": ["", "\t; \"Gegner \" + nickname + \" setzt\" fits for up to five characters.", "\t; Test through the terminator, since nickname padding can vary.", "\tld de, wEnemyMonNickname", "\tld b, TEXTBOX_INNERW - STRLEN(\"Gegner \") - STRLEN(\" setzt\") + 1", ".name", "\tld a, [de]", "\tcp '@'", "\tjr z, .ok", "\tinc de", "\tdec b", "\tjr nz, .name", "\tld hl, UsedMoveLongNameText"]}
+]

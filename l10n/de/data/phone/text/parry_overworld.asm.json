@@ -1,0 +1,19 @@
+[
+  {"id": "ParryAskNumber1Text", "line": 2, "en": ["\ttext \"Sheesh, the way\"", "\tline \"you attacked! That\""], "de": ["\ttext \"Donnerwetter! Was\"", "\tline \"für ein Angriff!\""]},
+  {"id": "ParryAskNumber1Text", "line": 5, "en": ["\tpara \"was something! We\"", "\tline \"should meet again!\""], "de": ["\tpara \"Wir müssen uns\"", "\tline \"wiedersehen!\""]},
+  {"id": "ParryAskNumber1Text", "line": 8, "en": ["\tpara \"How about giving\"", "\tline \"me your number?\""], "de": ["\tpara \"Wie wär's,\"", "\tline \"gibst du mir\"", "\tcont \"deine Nummer?\""]},
+  {"id": "ParryAskNumber2Text", "line": 13, "en": ["\ttext \"So you want to\"", "\tline \"register my phone\"", "", "\tpara \"number for a re-\"", "\tline \"match, huh?\""], "de": ["\ttext \"Du willst also\"", "\tline \"meine Nummer für\"", "\tcont \"einen Rückkampf\"", "\tcont \"speichern, was?\""]},
+  {"id": "ParryNumberAcceptedText", "line": 21, "en": ["\ttext \"I'll call you\"", "\tline \"whenever I feel\"", "\tcont \"like battling!\""], "de": ["\ttext \"Ich rufe an, wenn\"", "\tline \"mir der Sinn nach\"", "\tcont \"einem Kampf steht!\""]},
+  {"id": "ParryNumberDeclinedText", "line": 27, "en": ["\ttext \"No? That's fine.\""], "de": ["\ttext \"Nein? Auch gut!\"", "\tline \"Mit einem klaren\""]},
+  {"id": "ParryNumberDeclinedText", "line": 29, "en": ["\tpara \"A definite no is\"", "\tline \"easy to take!\""], "de": ["\tpara \"Nein kann\"", "\tline \"ich leben!\""]},
+  {"id": "ParryNumberDeclinedText", "line": 32, "en": ["\tpara \"I'll be right here\"", "\tline \"when you're ready\"", "\tcont \"for a rematch.\""], "de": ["\tpara \"Wenn du wieder\"", "\tline \"kämpfen willst,\"", "", "\tpara \"findest du\"", "\tline \"mich hier.\""]},
+  {"id": "ParryPhoneFullText", "line": 38, "en": ["\ttext \"Oh? There's no\"", "\tline \"room to register\"", "\tcont \"my phone number.\""], "de": ["\ttext \"Du kannst keine\"", "\tline \"weitere Nummer\"", "\tcont \"mehr speichern.\""]},
+  {"id": "ParryRematchText", "line": 44, "en": ["\ttext \"Hey, here comes\"", "\tline \"the kid! Let's go!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Dann mal los!\""]},
+  {"id": "ParryRematchText", "line": 47, "en": ["\tpara \"Ready for my usual\"", "\tline \"no-brainer, all-\"", "\tcont \"out offense?\""], "de": ["\tpara \"Du kennst mich ja.\"", "\tline \"Kein Grübeln,\"", "\tcont \"einfach drauflos!\"", "", "\tpara \"Bereit?\""]},
+  {"id": "ParryPackFullText", "line": 53, "en": ["\ttext \"Your Bag looks\"", "\tline \"stuffed full!\""], "de": ["\ttext \"Dein Beutel ist ja\"", "\tline \"voll!\""]},
+  {"id": "ParryPackFullText", "line": 56, "en": ["\tpara \"You can't have\"", "\tline \"this now.\""], "de": ["\tpara \"Dann kann ich es\"", "\tline \"dir jetzt nicht\"", "\tcont \"geben.\""]},
+  {"id": "ParryRematchGiftText", "line": 61, "en": ["\ttext \"Well, you're\"", "\tline \"special all right.\""], "de": ["\ttext \"Du bist schon\"", "\tline \"was Besonderes!\""]},
+  {"id": "ParryRematchGiftText", "line": 64, "en": ["\tpara \"If only I'd begun\"", "\tline \"#mon when I was\"", "\tcont \"a tad younger…\""], "de": ["\tpara \"Wenn ich doch nur\"", "\tline \"früher mit dem\"", "\tcont \"#mon-Training\"", "\tcont \"angefangen hätte…\""]},
+  {"id": "ParryRematchGiftText", "line": 68, "en": ["\tpara \"I want you to work\"", "\tline \"and succeed for\""], "de": ["\tpara \"Gib für uns beide\"", "\tline \"dein Bestes!\""]},
+  {"id": "ParryRematchGiftText", "line": 71, "en": ["\tpara \"the both of us.\"", "\tline \"So take this, OK?\""], "de": ["\tpara \"Du wirst es noch\"", "\tline \"weit bringen!\"", "", "\tpara \"Hier, nimm das!\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "CeladonHomeDecorStore2FClerkScript.MenuData2", "line": 97, "en": ["\tdb \"Pink      ¥62000@\"", "\tdb \"PolkaDot  ¥94000@\"", "\tdb \"Pikachu  ¥126000@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Pink       ¥62000@\"", "\tdb \"Gepunktet  ¥94000@\"", "\tdb \"Pikachu   ¥126000@\"", "\tdb \"Zurück@\""]},
+  {"id": "CeladonHomeDecorStore2FClerkText", "line": 103, "en": ["\ttext \"Welcome! Are you\"", "\tline \"in the market for\"", "\tcont \"a new bed?\""], "de": ["\ttext \"Willkommen! Suchst\"", "\tline \"du ein neues Bett?\""]},
+  {"id": "BoughtPinkBedText", "line": 109, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Pink Bed.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"pinke Bett.\""]},
+  {"id": "PinkBedSentText", "line": 114, "en": ["\ttext \"Pink Bed\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das pinke Bett\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BoughtPolkaDotBedText", "line": 119, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"PolkaDot Bed.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"gepunktete Bett.\""]},
+  {"id": "PolkaDotBedSentText", "line": 124, "en": ["\ttext \"PolkaDot Bed\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das gepunktete\"", "\tline \"Bett wurde\"", "\tcont \"zu dir nach Hause\"", "\tcont \"geschickt.\""]},
+  {"id": "BoughtPikachuBedText", "line": 129, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Pikachu Bed.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"Pikachu-Bett.\""]},
+  {"id": "PikachuBedSentText", "line": 134, "en": ["\ttext \"Pikachu Bed\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Pikachu-Bett\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "CeladonHomeDecorStore2FNoMoneyText", "line": 139, "en": ["\ttext \"You can't afford\"", "\tline \"that!\""], "de": ["\ttext \"Dafür reicht dein\"", "\tline \"Geld leider nicht.\""]},
+  {"id": "CeladonHomeDecorStore2FAlreadyBoughtText", "line": 144, "en": ["\ttext \"You already have\"", "\tline \"that!\""], "de": ["\ttext \"Das hast du schon!\""]},
+  {"id": "CeladonHomeDecorStore2FPokefanfText", "line": 149, "en": ["\ttext \"Brand-name items\"", "\tline \"cost more than\"", "\tcont \"generic ones.\""], "de": ["\ttext \"Markenware kostet\"", "\tline \"immer mehr.\""]},
+  {"id": "CeladonHomeDecorStore2FPokefanfText", "line": 153, "en": ["\tpara \"But the Pikachu\"", "\tline \"Bed is so cute…\""], "de": ["\tpara \"Aber das\"", "\tline \"Pikachu-Bett\"", "\tcont \"ist so süß…\""]},
+  {"id": "CeladonHomeDecorStore2FDirectoryText", "line": 158, "en": ["\ttext \"Soft and Fluffy!\""], "de": ["\ttext \"Kuschelweich!\""]},
+  {"id": "CeladonHomeDecorStore2FDirectoryText", "line": 160, "en": ["\tpara \"2F: Beds\""], "de": ["\tpara \"1. OG Betten\""]}
+]

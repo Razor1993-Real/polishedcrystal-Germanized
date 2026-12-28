@@ -1,0 +1,18 @@
+[
+  {"id": "ProfOaksAide2Script.Explain", "line": 41, "en": ["\ttext \"That Linking Cord\"", "\tline \"gives certain\""], "de": ["\ttext \"Das Linkkabel gibt\"", "\tline \"manchen #mon\"", "\tcont \"ein Gefühl der\"", "\tcont \"Verbundenheit.\""]},
+  {"id": "ProfOaksAide2Script.Explain", "line": 44, "en": ["\tpara \"#mon a sense\"", "\tline \"of connection\""], "de": ["\tpara \"Dadurch können sie\"", "\tline \"sich entwickeln!\""]},
+  {"id": "ProfOaksAide2Script.Explain", "line": 47, "en": ["\tpara \"that may help\"", "\tline \"them evolve.\"", "", "\tpara \"Use it to com-\"", "\tline \"plete the #dex!\""], "de": ["\tpara \"Nutze es, um\"", "\tline \"deinen #dex zu\"", "\tcont \"vervollständigen!\""]},
+  {"id": "ProfOaksAide2Script.NoRoom", "line": 57, "en": ["\ttext \"Oh! I see you\"", "\tline \"don't have any\"", "\tcont \"room for this.\""], "de": ["\ttext \"Oh! Dafür hast du\"", "\tline \"ja gar keinen\"", "\tcont \"Platz mehr.\""]},
+  {"id": "Route38EcruteakGateOfficerText", "line": 63, "en": ["\ttext \"Where did you say\"", "\tline \"you're from?\""], "de": ["\ttext \"Woher kommst du\"", "\tline \"noch mal? Aus\"", "\tcont \"Neuborkia?\""]},
+  {"id": "Route38EcruteakGateOfficerText", "line": 66, "en": ["\tpara \"New Bark Town?\""], "de": ["\tpara \"Da wohnt doch\"", "\tline \"Prof. Lind, oder?\""]},
+  {"id": "Route38EcruteakGateOfficerText", "line": 68, "en": ["\tpara \"Prof.Elm lives\"", "\tline \"over there, right?\"", "", "\tpara \"You've come a long\"", "\tline \"way to get here.\""], "de": ["\tpara \"Dann hast du schon\"", "\tline \"einen weiten Weg\"", "\tcont \"hinter dir!\""]},
+  {"id": "ProfOaksAide2HiText", "line": 76, "en": ["\ttext \"Hello there! I'm\"", "\tline \"Prof.Oak's aide.\""], "de": ["\ttext \"Hallo! Ich bin ein\"", "\tline \"Assistent von\"", "\tcont \"Prof. Eich.\""]},
+  {"id": "ProfOaksAide2HiText", "line": 79, "en": ["\tpara \"If you caught 30\"", "\tline \"kinds of #mon,\""], "de": ["\tpara \"Sobald du\"", "\tline \"30 #mon-Arten\"", "\tcont \"gefangen hast,\"", "\tcont \"soll ich dir ein\"", "\tcont \"Item geben.\""]},
+  {"id": "ProfOaksAide2HiText", "line": 82, "en": ["\tpara \"I'm supposed to\"", "\tline \"give you an item.\"", "", "\tpara \"So, <PLAYER>,\"", "\tline \"have you caught\"", "", "\tpara \"at least 30 kinds\"", "\tline \"of #mon?\""], "de": ["\tpara \"Na, <PLAYER>? Hast\"", "\tline \"du schon\"", "\tcont \"mindestens\"", "\tcont \"30 Arten gefangen?\""]},
+  {"id": "ProfOaksAide2UhOhText", "line": 93, "en": ["\ttext \"Let's see…\"", "\tline \"Uh-oh! You've only\""], "de": ["\ttext \"Mal sehen… Oh, du\"", "\tline \"hast erst \"", "\ttext_decimal wTempDexOwn, 2, 3", "\ttext \" von\"", "\tcont \"30 #mon-Arten\"", "\tcont \"gefangen.\""]},
+  {"id": "ProfOaksAide2UhOhText", "line": 96, "en": ["\tpara \"caught \"", "\ttext_decimal wTempDexOwn, 2, 3", "\ttext \" kinds\"", "\tline \"of #mon.\"", "", "\tpara \"Come back and see\"", "\tline \"me when you catch\"", "\tcont \"30 kinds.\""], "de": ["\tpara \"Komm wieder, wenn\"", "\tline \"du 30 hast!\""]},
+  {"id": "ProfOaksAide2HereYouGoText", "line": 107, "en": ["\ttext \"Let's see…\"", "\tline \"Great job! You've\""], "de": ["\ttext \"Mal sehen… Super!\""]},
+  {"id": "ProfOaksAide2HereYouGoText", "line": 110, "en": ["\tpara \"caught \""], "de": ["\tpara \"Du hast schon\"", "\tline \"\""]},
+  {"id": "ProfOaksAide2HereYouGoText", "line": 112, "en": ["\ttext \" kinds\"", "\tline \"of #mon.\""], "de": ["\ttext \" #mon-Arten\"", "\tcont \"gefangen!\""]},
+  {"id": "ProfOaksAide2HereYouGoText", "line": 115, "en": ["\tpara \"Congratulations!\"", "\tline \"Here you go!\""], "de": ["\tpara \"Herzlichen\"", "\tline \"Glückwunsch! Hier,\"", "\tcont \"bitte!\""]}
+]

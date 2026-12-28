@@ -1,0 +1,4 @@
+[
+  {"id": "CeladonChiefHouseCooltrainerMText", "line": 19, "en": ["\ttext \"The Game Corner is\"", "\tline \"making us a lot\"", "\tcont \"of money!\""], "de": ["\ttext \"Die Spielhalle\"", "\tline \"bringt uns eine\"", "\tcont \"Menge Geld ein!\""]},
+  {"id": "CeladonChiefHouseCooltrainerMText", "line": 23, "en": ["\tpara \"It's all legal,\"", "\tline \"too. Honestly!\""], "de": ["\tpara \"Und alles ganz\"", "\tline \"legal. Ehrlich!\""]}
+]

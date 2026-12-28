@@ -1,0 +1,19 @@
+[
+  {"id": "CeladonHotel1FGrampsText", "line": 48, "en": ["\ttext \"#mon? No, this\"", "\tline \"is a hotel for\"", "\tcont \"people.\""], "de": ["\ttext \"#mon? Nein,\"", "\tline \"das ist ein Hotel\"", "\tcont \"für Menschen.\""]},
+  {"id": "CeladonHotel1FGrampsText", "line": 52, "en": ["\tpara \"We're full up.\""], "de": ["\tpara \"Und wir sind\"", "\tline \"ausgebucht.\""]},
+  {"id": "CeladonHotel1FLadyText", "line": 56, "en": ["\ttext \"This is my first\"", "\tline \"trip to Kanto.\""], "de": ["\ttext \"Ich bin zum ersten\"", "\tline \"Mal in Kanto.\""]},
+  {"id": "CeladonHotel1FLadyText", "line": 59, "en": ["\tpara \"There's so much to\"", "\tline \"see in Celadon!\""], "de": ["\tpara \"Allein in\"", "\tline \"Prismania City\"", "\tcont \"gibt es so viel\"", "\tcont \"zu sehen!\""]},
+  {"id": "CeladonHotel1FCooltrainerFText", "line": 64, "en": ["\ttext \"Ahh, I really\"", "\tline \"needed this\"", "\tcont \"vacation!\""], "de": ["\ttext \"Ach, diesen Urlaub\"", "\tline \"hatte ich wirklich\"", "\tcont \"nötig!\""]},
+  {"id": "RichBoyGeraldGreetingText", "line": 70, "en": ["\ttext \"My sister's enjoy-\"", "\tline \"ing our vacation,\""], "de": ["\ttext \"Meine Schwester\"", "\tline \"genießt den\"", "\tcont \"Urlaub, aber ich\"", "\tcont \"langweile mich.\""]},
+  {"id": "RichBoyGeraldGreetingText", "line": 73, "en": ["\tpara \"but I'm bored.\"", "\tline \"Care for a battle?\""], "de": ["\tpara \"Lust auf einen\"", "\tline \"Kampf?\""]},
+  {"id": "RichBoyGeraldSeenText", "line": 78, "en": ["\ttext \"Then prepare to\"", "\tline \"lose!\""], "de": ["\ttext \"Dann mach dich auf\"", "\tline \"eine Niederlage\"", "\tcont \"gefasst!\""]},
+  {"id": "RichBoyGeraldBeatenText", "line": 83, "en": ["\ttext \"At least you're\"", "\tline \"not boring.\""], "de": ["\ttext \"Du bist wenigstens\"", "\tline \"nicht langweilig.\""]},
+  {"id": "RichBoyGeraldAfterText", "line": 88, "en": ["\ttext \"Next time we ought\"", "\tline \"to vacation at\"", "\tcont \"Olivine City.\""], "de": ["\ttext \"Nächstes Mal\"", "\tline \"sollten wir\"", "\tcont \"in Oliviana City\"", "\tcont \"Urlaub machen.\""]},
+  {"id": "RichBoyGeraldAfterText", "line": 92, "en": ["\tpara \"I'd quite like to\"", "\tline \"challenge the\"", "\tcont \"Battle Tower.\""], "de": ["\tpara \"Ich würde gern\"", "\tline \"mal im Duellturm\"", "\tcont \"antreten.\""]},
+  {"id": "RichBoyGeraldNoBattleText", "line": 98, "en": ["\ttext \"Hmph! Fine.\""], "de": ["\ttext \"Hmpf! Na gut.\""]},
+  {"id": "CeladonHotel1FSignpost1Text", "line": 102, "en": ["\ttext \"Celadon Hotel\""], "de": ["\ttext \"Hotel Prismania\""]},
+  {"id": "CeladonHotel1FSignpost1Text", "line": 104, "en": ["\tpara \"Enjoy your stay!\""], "de": ["\tpara \"Wir wünschen einen\"", "\tline \"angenehmen\"", "\tcont \"Aufenthalt!\""]},
+  {"id": "CeladonHotel1FSignpost2Text", "line": 108, "en": ["\ttext \"Hotel Pool\""], "de": ["\ttext \"Hotelschwimmbad\""]},
+  {"id": "CeladonHotel1FSignpost2Text", "line": 110, "en": ["\tpara \"Please wear a swim\"", "\tline \"cap in the water.\""], "de": ["\tpara \"Im Wasser bitte\"", "\tline \"eine Badekappe\"", "\tcont \"tragen.\""]},
+  {"id": "CeladonHotel1FSignpost3Text", "line": 115, "en": ["\ttext \"Suites\"", "\tline \"Upstairs\""], "de": ["\ttext \"Suiten im\"", "\tline \"Obergeschoss\""]}
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "IndigoPlateauSignText", "line": 23, "en": ["\ttext \"Indigo Plateau\""], "de": ["\ttext \"Indigo-Plateau\""]},
+  {"id": "IndigoPlateauSignText", "line": 25, "en": ["\tpara \"The Ultimate Goal\"", "\tline \"for Trainers!\""], "de": ["\tpara \"Das große Ziel\"", "\tline \"aller Trainer!\""]},
+  {"id": "IndigoPlateauSignText", "line": 28, "en": ["\tpara \"#mon League HQ\""], "de": ["\tpara \"Hauptquartier der\"", "\tline \"#mon-Liga\""]}
+]

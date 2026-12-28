@@ -1,0 +1,15 @@
+[
+  {"id": "IrwinAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello? \""], "de": ["\ttext \"Hallo? Hier ist\"", "\tline \"\""]},
+  {"id": "IrwinAnswerPhoneText", "line": 4, "en": ["\tline \"here…\""], "de": ["\ttext \"…\""]},
+  {"id": "IrwinAnswerPhoneDayText", "line": 10, "en": ["\ttext \"Hello? \""], "de": ["\ttext \"Hallo? Hier ist\"", "\tline \"\""]},
+  {"id": "IrwinAnswerPhoneDayText", "line": 12, "en": ["\tline \"here…\""], "de": ["\ttext \"…\""]},
+  {"id": "IrwinAnswerPhoneNiteText", "line": 18, "en": ["\ttext \"Hello? \""], "de": ["\ttext \"Hallo? Hier ist\"", "\tline \"\""]},
+  {"id": "IrwinAnswerPhoneNiteText", "line": 20, "en": ["\tline \"here…\""], "de": ["\ttext \"…\""]},
+  {"id": "IrwinAnswerPhoneNiteText", "line": 22, "en": ["\tpara \"Yippee, <PLAYER>!\""], "de": ["\tpara \"Juhu, <PLAYER>!\""]},
+  {"id": "IrwinGreetText", "line": 26, "en": ["\ttext \"Uh, hello.\""], "de": ["\ttext \"Äh, hallo,\""]},
+  {"id": "IrwinGreetText", "line": 29, "en": ["\tpara \"It's your pal,\"", "\tline \"\""], "de": ["\tpara \"Hier ist dein\"", "\tline \"Freund \""]},
+  {"id": "IrwinGreetDayText", "line": 36, "en": ["\ttext \"Uh, hello,\""], "de": ["\ttext \"Äh, hallo,\""]},
+  {"id": "IrwinGreetDayText", "line": 39, "en": ["\tpara \"It's your buddy\"", "\tline \"\""], "de": ["\tpara \"Hier ist dein\"", "\tline \"Kumpel \""]},
+  {"id": "IrwinGreetNiteText", "line": 46, "en": ["\ttext \"Uh, hello,\""], "de": ["\ttext \"Äh, hallo,\""]},
+  {"id": "IrwinGreetNiteText", "line": 49, "en": ["\tpara \"It's your sidekick\"", "\tline \"\""], "de": ["\tpara \"Hier ist dein\"", "\tline \"Kamerad \""]}
+]

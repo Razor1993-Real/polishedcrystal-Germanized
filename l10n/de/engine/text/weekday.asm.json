@@ -1,0 +1,3 @@
+[
+  {"id": "_PrintDayOfWeek.Days", "line": 30, "en": [".Sun:    db \"Sun@\"", ".Mon:    db \"Mon@\"", ".Tues:   db \"Tues@\"", ".Wednes: db \"Wednes@\"", ".Thurs:  db \"Thurs@\"", ".Fri:    db \"Fri@\"", ".Satur:  db \"Satur@\"", ".Day:    db \"day@\""], "de": [".Sun:    db \"Sonntag@\"", ".Mon:    db \"Montag@\"", ".Tues:   db \"Dienstag@\"", ".Wednes: db \"Mittwoch@\"", ".Thurs:  db \"Donnerstag@\"", ".Fri:    db \"Freitag@\"", ".Satur:  db \"Samstag@\"", ".Day:    db \"@\""]}
+]

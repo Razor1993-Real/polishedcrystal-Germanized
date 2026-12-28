@@ -1,0 +1,6 @@
+[
+  {"id": "VioletMartGrannyText", "line": 20, "en": ["\ttext \"When you first\"", "\tline \"catch a #mon,\"", "\tcont \"it may be weak.\""], "de": ["\ttext \"Ein frisch\"", "\tline \"gefangenes #mon\"", "\tcont \"mag noch schwach\"", "\tcont \"sein. Mit der Zeit\"", "\tcont \"wird es stärker.\""]},
+  {"id": "VioletMartGrannyText", "line": 24, "en": ["\tpara \"But it will even-\"", "\tline \"tually grow to be\"", "\tcont \"strong.\"", "", "\tpara \"It's important to\"", "\tline \"treat #mon with\"", "\tcont \"love.\""], "de": ["\tpara \"Wichtig ist, dass\"", "\tline \"du es liebevoll\"", "\tcont \"behandelst.\""]},
+  {"id": "VioletMartCooltrainerMText", "line": 34, "en": ["\ttext \"#mon can hold\"", "\tline \"items like Potion\"", "\tcont \"and Antidote.\""], "de": ["\ttext \"#mon können\"", "\tline \"Items wie Tränke\"", "\tcont \"und Gegengifte\"", "\tcont \"tragen.\""]},
+  {"id": "VioletMartCooltrainerMText", "line": 38, "en": ["\tpara \"But they don't\"", "\tline \"appear to know how\"", "", "\tpara \"to use man-made\"", "\tline \"items.\""], "de": ["\tpara \"Aber solche\"", "\tline \"Mittel können\"", "\tcont \"sie wohl nicht\"", "\tcont \"selbst benutzen.\""]}
+]

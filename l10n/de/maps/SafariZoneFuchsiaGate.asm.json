@@ -1,0 +1,4 @@
+[
+  {"id": "SafariZoneFuchsiaGateOfficerText", "line": 20, "en": ["\ttext \"Hi there!\""], "de": ["\ttext \"Hallo! Der Wärter\"", "\tline \"ist weg. Darum\"", "\tcont \"findet zurzeit\"", "\tcont \"kein Safari-Spiel\"", "\tcont \"statt.\""]},
+  {"id": "SafariZoneFuchsiaGateOfficerText", "line": 22, "en": ["\tpara \"The Warden is\"", "\tline \"gone, so we're not\"", "", "\tpara \"running the Safari\"", "\tline \"Game right now.\"", "", "\tpara \"You'll have to\"", "\tline \"bring your own\"", "", "\tpara \"Balls if you want\"", "\tline \"to catch any\"", "\tcont \"#mon.\""], "de": ["\tpara \"Wenn du #mon\"", "\tline \"fangen willst,\"", "\tcont \"musst du deine\"", "\tcont \"eigenen Bälle\"", "\tcont \"mitbringen.\""]}
+]

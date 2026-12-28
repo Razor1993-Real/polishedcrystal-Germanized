@@ -1,0 +1,9 @@
+[
+  {"id": "CelebrityText1", "line": 30, "en": ["\ttext \"Oh, dear.\"", "\tline \"You've found me.\""], "de": ["\ttext \"Oje, du hast mich\"", "\tline \"gefunden!\""]},
+  {"id": "CelebrityText1", "line": 33, "en": ["\tpara \"Please don't tell\"", "\tline \"anyone about me.\""], "de": ["\tpara \"Bitte verrate\"", "\tline \"niemandem, dass\"", "\tcont \"ich hier bin.\""]},
+  {"id": "CelebrityText1", "line": 36, "en": ["\tpara \"I'll give you this\"", "\tline \"for keeping my\"", "\tcont \"secret. Please?\""], "de": ["\tpara \"Wenn du mein\"", "\tline \"Geheimnis\"", "\tcont \"bewahrst, schenke\"", "\tcont \"ich dir das hier.\"", "\tcont \"Abgemacht?\""]},
+  {"id": "CelebrityText2", "line": 42, "en": ["\ttext \"It's tough being a\"", "\tline \"top celebrity.\""], "de": ["\ttext \"Es ist schwer, so\"", "\tline \"berühmt zu sein.\""]},
+  {"id": "CelebrityText2", "line": 45, "en": ["\tpara \"Everywhere I go,\"", "\tline \"people chase me.\""], "de": ["\tpara \"Überall laufen mir\"", "\tline \"die Leute nach.\""]},
+  {"id": "CelebrityText2", "line": 48, "en": ["\tpara \"I just want to be\"", "\tline \"left alone…\""], "de": ["\tpara \"Ich will doch nur\"", "\tline \"meine Ruhe…\""]},
+  {"id": "CelebritysSkarmoryText", "line": 53, "en": ["\ttext \"Skarmory: Scree!\""], "de": ["\ttext \"Panzaeron:\"", "\tline \"Kriiieh!\""]}
+]

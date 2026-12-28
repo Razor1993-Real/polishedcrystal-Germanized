@@ -1,0 +1,18 @@
+[
+  {"id": "BeverlyAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "BeverlyAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh! Good morning,\""], "de": ["\tpara \"Oh, guten Morgen,\""]},
+  {"id": "BeverlyAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "BeverlyAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Oh! Good day,\""], "de": ["\tpara \"Oh, guten Tag,\""]},
+  {"id": "BeverlyAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "BeverlyAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"Oh! Good evening,\""], "de": ["\tpara \"Oh, guten Abend,\""]},
+  {"id": "BeverlyGreetText", "line": 32, "en": ["\ttext \"Hello, <PLAYER>.\"", "\tline \"Good morning.\""], "de": ["\ttext \"Guten Morgen,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "BeverlyGreetText", "line": 35, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "BeverlyGreetText", "line": 38, "en": ["\tline \"Were you asleep?\""], "de": ["\tline \"Gut geschlafen?\""]},
+  {"id": "BeverlyGreetDayText", "line": 42, "en": ["\ttext \"Hi, <PLAYER>.\"", "\tline \"This is \""], "de": ["\ttext \"Guten Tag,\"", "\tline \"<PLAYER>!\"", "", "\tpara \"Hier ist \""]},
+  {"id": "BeverlyGreetDayText", "line": 46, "en": ["", "\tpara \"How are you doing?\""], "de": ["\tline \"Wie geht es dir?\""]},
+  {"id": "BeverlyGreetNiteText", "line": 51, "en": ["\ttext \"Hi, <PLAYER>.\"", "\tline \"This is \""], "de": ["\ttext \"Guten Abend,\"", "\tline \"<PLAYER>!\"", "", "\tpara \"Hier ist \""]},
+  {"id": "BeverlyGreetNiteText", "line": 55, "en": ["", "\tpara \"Were you awake?\""], "de": ["\tline \"Bist du noch wach?\""]},
+  {"id": "BeverlyGenericText", "line": 60, "en": ["\ttext \"Keeping your\"", "\tline \"#mon happy?\""], "de": ["\ttext \"Sind deine #mon\"", "\tline \"glücklich?\""]},
+  {"id": "BeverlyGenericText", "line": 63, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "BeverlyGenericText", "line": 65, "en": ["\ttext \" is\"", "\tline \"healthy. It eats a\"", "\tcont \"lot every day.\""], "de": ["\tline \"ist kerngesund.\"", "", "\tpara \"Es frisst jeden\"", "\tline \"Tag eine Menge!\""]}
+]

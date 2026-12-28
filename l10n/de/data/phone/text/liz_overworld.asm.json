@@ -1,0 +1,11 @@
+[
+  {"id": "LizAskNumber1Text", "line": 2, "en": ["\ttext \"Oh? You're on a\"", "\tline \"big journey to see\"", "\tcont \"the sights? Neat!\""], "de": ["\ttext \"Oh, du reist herum\"", "\tline \"und siehst dir die\"", "\tcont \"Welt an? Toll!\""]},
+  {"id": "LizAskNumber1Text", "line": 6, "en": ["\tpara \"Let's be friends!\"", "\tline \"Can I have your\"", "\tcont \"phone number?\""], "de": ["\tpara \"Lass uns Freunde\"", "\tline \"sein! Gibst du mir\"", "\tcont \"deine Nummer?\""]},
+  {"id": "LizAskNumber1Text", "line": 10, "en": ["\tpara \"I want to hear\"", "\tline \"about everything\"", "\tcont \"you've seen!\""], "de": ["\tpara \"Erzähl mir alles,\"", "\tline \"was du erlebst!\""]},
+  {"id": "LizAskNumber2Text", "line": 16, "en": ["\ttext \"Let's be friends!\"", "\tline \"Can I have your\"", "\tcont \"phone number?\""], "de": ["\ttext \"Lass uns Freunde\"", "\tline \"sein! Gibst du mir\"", "\tcont \"deine Nummer?\""]},
+  {"id": "LizAskNumber2Text", "line": 20, "en": ["\tpara \"I want to hear\"", "\tline \"about everything\"", "\tcont \"you've seen!\""], "de": ["\tpara \"Erzähl mir alles,\"", "\tline \"was du erlebst!\""]},
+  {"id": "LizNumberAcceptedText", "line": 26, "en": ["\ttext \"I'll telephone you\"", "\tline \"if I hear anything\"", "\tcont \"interesting.\""], "de": ["\ttext \"Ich rufe dich an,\"", "\tline \"wenn ich etwas\"", "\tcont \"Spannendes höre.\""]},
+  {"id": "LizNumberDeclinedText", "line": 32, "en": ["\ttext \"Aww… You won't be\"", "\tline \"my friend?\""], "de": ["\ttext \"Och… Du willst\"", "\tline \"nicht mit mir\"", "\tcont \"befreundet sein?\""]},
+  {"id": "LizPhoneFullText", "line": 37, "en": ["\ttext \"Wait! Your phone\"", "\tline \"list is filled up!\""], "de": ["\ttext \"Oh, dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll!\""]},
+  {"id": "LizRematchText", "line": 42, "en": ["\ttext \"You're late! Let's\"", "\tline \"get started now!\""], "de": ["\ttext \"Du bist spät dran!\"", "\tline \"Los geht's!\""]}
+]

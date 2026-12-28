@@ -1,0 +1,15 @@
+[
+  {"id": "GenericTrainerCooltrainermNick", "line": 54, "en": ["\ttext \"Your #mon style\"", "\tline \"is stunning and\"", "\tcont \"colorful, I admit.\""], "de": ["\ttext \"Ich muss zugeben,\"", "\tline \"dein Kampfstil\"", "\tcont \"ist beeindruckend\"", "\tcont \"und vielseitig.\""]},
+  {"id": "GenericTrainerCooltrainermNick", "line": 58, "en": ["\tpara \"You'll just keep\"", "\tline \"getting better!\""], "de": ["\tpara \"Du wirst bestimmt\"", "\tline \"noch besser!\""]},
+  {"id": "GenericTrainerCooltrainerfGwen", "line": 65, "en": ["\ttext \"I'm going to train\"", "\tline \"by myself until I\"", "\tcont \"improve.\""], "de": ["\ttext \"Ich trainiere\"", "\tline \"jetzt erst mal für\"", "\tcont \"mich allein, bis\"", "\tcont \"ich besser bin.\""]},
+  {"id": "GenericTrainerCooltrainerfEmma", "line": 73, "en": ["\ttext \"Just once a week,\"", "\tline \"a #mon comes to\"", "\tcont \"the water's edge.\""], "de": ["\ttext \"Nur einmal in der\"", "\tline \"Woche kommt ein\"", "\tcont \"#mon ans Ufer.\""]},
+  {"id": "GenericTrainerCooltrainerfEmma", "line": 77, "en": ["\tpara \"I wanted to see\"", "\tline \"that #mon…\""], "de": ["\tpara \"Ich wollte es so\"", "\tline \"gern sehen…\""]},
+  {"id": "CooltrainermNickSeenText", "line": 82, "en": ["\ttext \"There are two\"", "\tline \"kinds of people.\""], "de": ["\ttext \"Es gibt Menschen\"", "\tline \"mit Stil\"", "\tcont \"und Menschen\"", "\tcont \"ohne Stil.\""]},
+  {"id": "CooltrainermNickSeenText", "line": 85, "en": ["\tpara \"Those who have\"", "\tline \"style, and those\"", "\tcont \"who don't.\"", "", "\tpara \"What kind of\"", "\tline \"person are you?\""], "de": ["\tpara \"Zu welchen\"", "\tline \"gehörst du?\""]},
+  {"id": "CooltrainermNickBeatenText", "line": 94, "en": ["\ttext \"You've got\"", "\tline \"dazzling style!\""], "de": ["\ttext \"Dein Stil ist\"", "\tline \"beeindruckend!\""]},
+  {"id": "CooltrainerfGwenSeenText", "line": 99, "en": ["\ttext \"I'm in training.\"", "\tline \"Care for a round?\""], "de": ["\ttext \"Ich bin gerade\"", "\tline \"beim Training.\"", "", "\tpara \"Lust auf eine\"", "\tline \"Runde?\""]},
+  {"id": "CooltrainerfGwenBeatenText", "line": 104, "en": ["\ttext \"Aww, no! You're\"", "\tline \"too good for me.\""], "de": ["\ttext \"Oh nein! Du bist\"", "\tline \"zu gut für mich.\""]},
+  {"id": "CooltrainerfEmmaSeenText", "line": 109, "en": ["\ttext \"If the #mon I\"", "\tline \"liked were there,\"", "\tcont \"I'd go anywhere.\""], "de": ["\ttext \"Für meine\"", "\tline \"Lieblings-#mon\"", "\tcont \"gehe ich bis ans\"", "\tcont \"Ende der Welt.\""]},
+  {"id": "CooltrainerfEmmaSeenText", "line": 113, "en": ["\tpara \"That's what a real\"", "\tline \"trainer does.\""], "de": ["\tpara \"So macht es ein\"", "\tline \"echter Trainer!\""]},
+  {"id": "CooltrainerfEmmaBeatenText", "line": 118, "en": ["\ttext \"I'd rather pet my\"", "\tline \"babies than this!\""], "de": ["\ttext \"Da streichle ich\"", "\tline \"doch lieber meine\"", "\tcont \"Lieblinge!\""]}
+]

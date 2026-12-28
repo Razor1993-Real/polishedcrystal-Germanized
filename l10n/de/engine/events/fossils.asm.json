@@ -1,0 +1,14 @@
+[
+  {"id": "AskResurrectFossilScript", "line": 10, "en": ["\ttext \"Hey! You don't\"", "\tline \"have any fossils.\""], "de": ["\ttext \"Du hast ja gar\"", "\tline \"keine Fossilien!\""]},
+  {"id": "AskResurrectFossilScript.maybe_later", "line": 74, "en": ["\ttext \"Just talk to me\"", "\tline \"if you change\"", "\tcont \"your mind.\""], "de": ["\ttext \"Sag Bescheid,\"", "\tline \"falls du es dir\"", "\tcont \"anders überlegst.\""]},
+  {"id": "HelixDomeMenuDataHeader.MenuData2", "line": 88, "en": ["\tdb \"Helix Fossil@\"", "\tdb \"Dome Fossil@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Helixfossil@\"", "\tdb \"Domfossil@\"", "\tdb \"Zurück@\""]},
+  {"id": "HelixAmberMenuDataHeader.MenuData2", "line": 101, "en": ["\tdb \"Helix Fossil@\"", "\tdb \"Old Amber@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Helixfossil@\"", "\tdb \"Altbernstein@\"", "\tdb \"Zurück@\""]},
+  {"id": "DomeAmberMenuDataHeader.MenuData2", "line": 114, "en": ["\tdb \"Dome Fossil@\"", "\tdb \"Old Amber@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Domfossil@\"", "\tdb \"Altbernstein@\"", "\tdb \"Zurück@\""]},
+  {"id": "HelixDomeAmberMenuDataHeader.MenuData2", "line": 127, "en": ["\tdb \"Helix Fossil@\"", "\tdb \"Dome Fossil@\"", "\tdb \"Old Amber@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Helixfossil@\"", "\tdb \"Domfossil@\"", "\tdb \"Altbernstein@\"", "\tdb \"Zurück@\""]},
+  {"id": "FinishResurrect", "line": 154, "en": ["\ttext \"Take good care\"", "\tline \"of it!\""], "de": ["\ttext \"Pass gut darauf\"", "\tline \"auf!\""]},
+  {"id": "AskHelixFossilText", "line": 180, "en": ["\ttext \"Do you want to\"", "\tline \"resurrect the\"", "\tcont \"Helix Fossil?\""], "de": ["\ttext \"Das Helixfossil\"", "\tline \"wiederbeleben?\""]},
+  {"id": "AskDomeFossilText", "line": 186, "en": ["\ttext \"Do you want to\"", "\tline \"resurrect the\"", "\tcont \"Dome Fossil?\""], "de": ["\ttext \"Das Domfossil\"", "\tline \"wiederbeleben?\""]},
+  {"id": "AskOldAmberText", "line": 192, "en": ["\ttext \"Do you want to\"", "\tline \"resurrect the\"", "\tcont \"Old Amber?\""], "de": ["\ttext \"Den Altbernstein\"", "\tline \"wiederbeleben?\""]},
+  {"id": "ResurrectingPokemonText", "line": 198, "en": ["\ttext \"OK! I'll resurrect\"", "\tline \"the #mon!\""], "de": ["\ttext \"Alles klar! Ich\"", "\tline \"erwecke das\"", "\tcont \"#mon wieder zum\"", "\tcont \"Leben!\""]},
+  {"id": "NoRoomForFossilPokemonText", "line": 203, "en": ["\ttext \"Hey! You can't\"", "\tline \"carry another\"", "\tcont \"#mon, and your\"", "\tcont \"Box is full, too!\""], "de": ["\ttext \"Du hast gerade\"", "\tline \"keinen Platz für\"", "\tcont \"das #mon!\""]}
+]

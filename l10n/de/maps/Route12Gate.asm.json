@@ -1,0 +1,4 @@
+[
+  {"id": "Route12GateOfficerText", "line": 21, "en": ["\ttext \"Silence Bridge got\"", "\tline \"its name from all\""], "de": ["\ttext \"Die Schweigebrücke\"", "\tline \"heißt so,\""]},
+  {"id": "Route12GateOfficerText", "line": 24, "en": ["\tpara \"the people quietly\"", "\tline \"fishing on it.\""], "de": ["\tpara \"weil hier so viele\"", "\tline \"Leute in aller\"", "\tcont \"Stille angeln.\""]}
+]

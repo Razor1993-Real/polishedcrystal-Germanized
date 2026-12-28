@@ -1,0 +1,7 @@
+[
+  {"id": "NonTrainerCallerNames.mom", "line": 14, "en": ["\ttext  \"Mom:\""], "de": ["\ttext  \"Mama:\""]},
+  {"id": "NonTrainerCallerNames.elm", "line": 21, "en": ["\ttext  \"Prof.Elm:\"", "\tnext1 \"   #mon Prof.\""], "de": ["\ttext  \"Prof. Lind:\"", "\tnext1 \"   #mon-Prof.\""]},
+  {"id": "NonTrainerCallerNames.bikeshop", "line": 25, "en": ["\ttext  \"Miracle Cycle:\""], "de": ["\ttext  \"Radladen:\""]},
+  {"id": "NonTrainerCallerNames.lyra", "line": 29, "en": ["\tnext1 \"   <PK><MN> Trainer\""], "de": ["\tnext1 \"   <PK><MN>-Trainer\""]},
+  {"id": "NonTrainerCallerNames.buena", "line": 33, "en": ["\tnext1 \"   Disc Jockey\""], "de": ["\tnext1 \"   Radio-DJ\""]}
+]

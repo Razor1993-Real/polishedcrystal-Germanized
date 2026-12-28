@@ -1,0 +1,14 @@
+[
+  {"id": "ShamoutiHotelRestaurantChallengeScript.GreetingText", "line": 64, "en": ["\ttext \"Welcome to the\"", "\tline \"Oasis Restaurant.\""], "de": ["\ttext \"Willkommen im\"", "\tline \"Restaurant Oase!\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.GreetingText", "line": 67, "en": ["\tpara \"Here you can par-\"", "\tline \"take, not just in\""], "de": ["\tpara \"Der Eintritt\"", "\tline \"kostet 5000 ¥.\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.GreetingText", "line": 70, "en": ["\tpara \"food, but in #-\"", "\tline \"mon battles.\""], "de": ["\tpara \"Sie können uns\"", "\tline \"einmal am Tag\"", "\tcont \"besuchen.\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.GreetingText", "line": 73, "en": ["\tpara \"Every day we have\"", "\tline \"a new menu.\"", "", "\tpara \"The fee is ¥5000.\"", "\tline \"Would you like to\"", "\tcont \"enter?\""], "de": ["\tpara \"Möchten Sie\"", "\tline \"eintreten?\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.AlreadyAteText", "line": 82, "en": ["\ttext \"I'm so sorry, but\"", "\tline \"you already came\"", "\tcont \"here today.\""], "de": ["\ttext \"Sie waren heute\"", "\tline \"schon bei uns.\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.AlreadyAteText", "line": 86, "en": ["\tpara \"Please do visit\"", "\tline \"again tomorrow.\""], "de": ["\tpara \"Morgen heißen wir\"", "\tline \"Sie gern wieder\"", "\tcont \"willkommen!\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.NeverMindText", "line": 91, "en": ["\ttext \"I understand.\"", "\tline \"Have a nice day!\""], "de": ["\ttext \"Verstehe. Noch\"", "\tline \"einen schönen Tag!\""]},
+  {"id": "ShamoutiHotelRestaurantChallengeScript.NotEnoughMoneyText", "line": 96, "en": ["\ttext \"I'm so sorry, but\"", "\tline \"you don't have\"", "\tcont \"enough money.\""], "de": ["\ttext \"Es tut mir leid,\"", "\tline \"Ihr Geld reicht\"", "\tcont \"leider nicht.\""]},
+  {"id": "ShamoutiHotelRestaurantLeavingTrigger1.LeavingText", "line": 121, "en": ["\ttext \"Are you ready to\"", "\tline \"leave?\""], "de": ["\ttext \"Wenn Sie jetzt\"", "\tline \"gehen, können\"", "\tcont \"Sie erst morgen\"", "\tcont \"wiederkommen.\"", "", "\tpara \"Möchten Sie\"", "\tline \"das Restaurant\"", "\tcont \"verlassen?\""]},
+  {"id": "ShamoutiHotelRestaurantLeavingTrigger1.GoodbyeText", "line": 126, "en": ["\ttext \"Thank you for\"", "\tline \"coming.\""], "de": ["\ttext \"Vielen Dank für\"", "\tline \"Ihren Besuch.\""]},
+  {"id": "ShamoutiHotelRestaurantLeavingTrigger1.GoodbyeText", "line": 129, "en": ["\tpara \"Please do visit\"", "\tline \"again tomorrow.\""], "de": ["\tpara \"Kommen Sie morgen\"", "\tline \"gern wieder!\""]},
+  {"id": "ShamoutiHotelRestaurantReceptionistText", "line": 144, "en": ["\ttext \"Please enjoy a\"", "\tline \"meal and a battle.\""], "de": ["\ttext \"Genießen Sie Ihren\"", "\tline \"Aufenthalt im\"", "\tcont \"Restaurant Oase!\""]}
+]

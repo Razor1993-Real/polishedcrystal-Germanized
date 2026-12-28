@@ -1,0 +1,12 @@
+[
+  {"id": "AnthonyAskNumber1Text", "line": 2, "en": ["\ttext \"By the way, I'm a\"", "\tline \"Hiker, so I often\""], "de": ["\ttext \"Als Wanderer bin\"", "\tline \"ich oft im Gebirge\"", "\tcont \"und in Höhlen\"", "\tcont \"unterwegs.\""]},
+  {"id": "AnthonyAskNumber1Text", "line": 5, "en": ["\tpara \"go to mountains\"", "\tline \"and caves.\""], "de": ["\tpara \"Manchmal\"", "\tline \"sehe ich dort\"", "\tcont \"seltene #mon.\""]},
+  {"id": "AnthonyAskNumber1Text", "line": 8, "en": ["\tpara \"I occasionally see\"", "\tline \"rare #mon.\""], "de": ["\tpara \"Wenn ich wieder\"", "\tline \"eins sehe,\""]},
+  {"id": "AnthonyAskNumber1Text", "line": 11, "en": ["\tpara \"I could call you\"", "\tline \"the next time I\"", "\tcont \"see one.\"", "", "\tpara \"Feel like swapping\"", "\tline \"phone numbers?\""], "de": ["\tpara \"ruf ich dich an.\"", "\tline \"Tauschen wir\"", "\tcont \"unsere Nummern?\""]},
+  {"id": "AnthonyAskNumber2Text", "line": 20, "en": ["\ttext \"I could call you\"", "\tline \"when I see some\"", "\tcont \"rare #mon.\""], "de": ["\ttext \"Ich könnte dich\"", "\tline \"anrufen, wenn ich\"", "\tcont \"ein seltenes\"", "\tcont \"#mon sehe.\""]},
+  {"id": "AnthonyAskNumber2Text", "line": 24, "en": ["\tpara \"Feel like swapping\"", "\tline \"phone numbers?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "AnthonyNumberAcceptedText", "line": 29, "en": ["\ttext \"Be patient. I'll\"", "\tline \"find some rare\"", "\tcont \"#mon for you!\""], "de": ["\ttext \"Geduld! Ich finde\"", "\tline \"seltene #mon\"", "\tcont \"für dich!\""]},
+  {"id": "AnthonyNumberDeclinedText", "line": 35, "en": ["\ttext \"You're cold. I may\"", "\tline \"as well head to\"", "\tcont \"the mountains…\""], "de": ["\ttext \"Ganz schön kühl.\"", "\tline \"Da kann ich ja\"", "\tcont \"gleich wieder in\"", "\tcont \"die Berge gehen…\""]},
+  {"id": "AnthonyPhoneFullText", "line": 41, "en": ["\ttext \"Your phone's full.\"", "", "\tpara \"It can't register\"", "\tline \"my phone number.\""], "de": ["\ttext \"Dein Handy ist\"", "\tline \"voll. Für meine\"", "\tcont \"Nummer ist kein\"", "\tcont \"Platz mehr.\""]},
+  {"id": "AnthonyRematchText", "line": 48, "en": ["\ttext \"All righty, then!\"", "", "\tpara \"My #mon and I\"", "\tline \"are raring to go!\""], "de": ["\ttext \"In Ordnung! Meine\"", "\tline \"#mon und ich\"", "\tcont \"sind bereit!\""]}
+]

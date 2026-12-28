@@ -1,0 +1,7 @@
+[
+  {"id": "DarkCaveBlackthornEntrancePharmacistScript.PharmacistText2", "line": 31, "en": ["\ttext \"BlackGlasses ups\"", "\tline \"the power of Dark-\"", "\tcont \"type moves.\""], "de": ["\ttext \"Schattenglas\"", "\tline \"verstärkt\"", "\tcont \"Unlicht-Attacken.\""]},
+  {"id": "DarkCaveBlackthornEntrancePharmacistScript.PharmacistText1", "line": 37, "en": ["\ttext \"Whoa! You startled\"", "\tline \"me there!\""], "de": ["\ttext \"Huch, hast du\"", "\tline \"mich erschreckt!\""]},
+  {"id": "DarkCaveBlackthornEntrancePharmacistScript.PharmacistText1", "line": 40, "en": ["\tpara \"I had my Black-\"", "\tline \"Glasses on, so I\""], "de": ["\tpara \"Mit dem\"", "\tline \"Schattenglas\"", "\tcont \"vor den Augen\"", "\tcont \"hab ich dich gar\"", "\tcont \"nicht bemerkt.\""]},
+  {"id": "DarkCaveBlackthornEntrancePharmacistScript.PharmacistText1", "line": 43, "en": ["\tpara \"didn't notice you\"", "\tline \"at all.\""], "de": ["\tpara \"Was ich hier\"", "\tline \"mache? Ach,\"", "\tcont \"zerbrich dir\"", "\tcont \"darüber nicht\"", "\tcont \"den Kopf.\""]},
+  {"id": "DarkCaveBlackthornEntrancePharmacistScript.PharmacistText1", "line": 46, "en": ["\tpara \"What am I doing\"", "\tline \"here?\"", "", "\tpara \"Hey, don't you\"", "\tline \"worry about it.\"", "", "\tpara \"I'll give you a\"", "\tline \"pair of Black-\"", "\tcont \"Glasses, so forget\"", "\tcont \"you saw me, OK?\""], "de": ["\tpara \"Ich geb dir\"", "\tline \"ein Schattenglas\"", "\tcont \"und du vergisst,\"", "\tcont \"dass du mich\"", "\tcont \"gesehen hast, ja?\""]}
+]

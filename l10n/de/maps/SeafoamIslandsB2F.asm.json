@@ -1,0 +1,11 @@
+[
+  {"id": "GenericTrainerSkierCady", "line": 31, "en": ["\ttext \"That was a hot\"", "\tline \"battle!\""], "de": ["\ttext \"Das war ein heißer\"", "\tline \"Kampf!\""]},
+  {"id": "GenericTrainerBoarderShaun", "line": 38, "en": ["\ttext \"All right, please\"", "\tline \"pass through!\""], "de": ["\ttext \"Alles klar! Geh\"", "\tline \"ruhig durch!\""]},
+  {"id": "GenericTrainerBoarderBryce", "line": 45, "en": ["\ttext \"Trainers are\"", "\tline \"everywhere.\""], "de": ["\ttext \"Überall trifft man\"", "\tline \"auf Trainer.\""]},
+  {"id": "SkierCadySeenText", "line": 50, "en": ["\ttext \"To beat the cold,\"", "\tline \"try warm clothes\"", "\tcont \"and a hot drink!\""], "de": ["\ttext \"Gegen die Kälte\"", "\tline \"helfen warme\"", "\tcont \"Kleidung und ein\"", "\tcont \"heißes Getränk!\""]},
+  {"id": "SkierCadyBeatenText", "line": 56, "en": ["\ttext \"Argh, all the way\"", "\tline \"out here!\""], "de": ["\ttext \"Ach, und dafür bin\"", "\tline \"ich so weit\"", "\tcont \"gekommen!\""]},
+  {"id": "BoarderShaunSeenText", "line": 61, "en": ["\ttext \"Hey, hey, you're\"", "\tline \"in my way! Right!\""], "de": ["\ttext \"He! Du stehst mir\"", "\tline \"im Weg! Na los!\""]},
+  {"id": "BoarderShaunBeatenText", "line": 66, "en": ["\ttext \"I got kicked\"", "\tline \"around…\""], "de": ["\ttext \"Mich hat's ganz\"", "\tline \"schön hin und her\"", "\tcont \"geschleudert…\""]},
+  {"id": "BoarderBryceSeenText", "line": 71, "en": ["\ttext \"What did you\"", "\tline \"come all the way\"", "\tcont \"out here for,\"", "\tcont \"I wonder.\""], "de": ["\ttext \"Was hat dich denn\"", "\tline \"so weit hierher\"", "\tcont \"verschlagen?\""]},
+  {"id": "BoarderBryceBeatenText", "line": 78, "en": ["\ttext \"I lost all the\"", "\tline \"way out here…\""], "de": ["\ttext \"So weit gereist,\"", "\tline \"nur um zu\"", "\tcont \"verlieren…\""]}
+]

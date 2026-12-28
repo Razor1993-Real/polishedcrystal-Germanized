@@ -1,0 +1,9 @@
+[
+  {"id": "FishingGuruText", "line": 19, "en": ["\ttext \"I am the Fishing\"", "\tline \"Guru, the middle\""], "de": ["\ttext \"Ich bin der\"", "\tline \"Profi-Angler, der\"", "\tcont \"mittlere der drei\"", "\tcont \"Anglerbrüder.\""]},
+  {"id": "FishingGuruText", "line": 22, "en": ["\tpara \"child of the three\"", "\tline \"Fishing Bros.\""], "de": ["\tpara \"Kennst du schon\"", "\tline \"meinen Freund,\"", "\tcont \"den Angler am See\"", "\tcont \"des Zorns?\""]},
+  {"id": "FishingGuruText", "line": 25, "en": ["\tpara \"Have you met my\"", "\tline \"friend the\""], "de": ["\tpara \"Er träumt davon,\"", "\tline \"das größte\"", "\tcont \"Karpador der Welt\"", "\tcont \"zu sehen.\""]},
+  {"id": "FishingGuruText", "line": 28, "en": ["\tpara \"Fishing Dude at\"", "\tline \"Lake of Rage?\""], "de": ["\tpara \"Wenn du ein\"", "\tline \"Karpador fängst,\"", "\tcont \"zeigst du es\"", "\tcont \"ihm dann?\""]},
+  {"id": "FishingGuruText", "line": 31, "en": ["\tpara \"He dreams about\"", "\tline \"seeing the world's\"", "\tcont \"greatest Magikarp.\"", "", "\tpara \"If you don't mind,\"", "\tline \"could you show him\"", "", "\tpara \"any Magikarp you\"", "\tline \"catch?\"", "", "\tpara \"Who knows, you may\"", "\tline \"catch the Magikarp\"", "\tcont \"of his dreams.\""], "de": ["\tpara \"Wer weiß,\"", "\tline \"vielleicht\"", "\tcont \"geht dir ja\"", "\tcont \"das Karpador\"", "\tcont \"seiner Träume\"", "\tcont \"an den Haken!\""]},
+  {"id": "FishingGurusHousePhotoText", "line": 47, "en": ["\ttext \"It's a photo of\"", "\tline \"people fishing…\""], "de": ["\ttext \"Ein Foto von\"", "\tline \"Leuten beim\"", "\tcont \"Angeln…\""]},
+  {"id": "FishingGurusHousePhotoText", "line": 50, "en": ["\tpara \"They're having a\"", "\tline \"great time…\""], "de": ["\tpara \"Sie haben offenbar\"", "\tline \"jede Menge Spaß…\""]}
+]

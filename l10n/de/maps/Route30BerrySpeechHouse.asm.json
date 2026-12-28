@@ -1,0 +1,7 @@
+[
+  {"id": "Route30BerryHousePokefanMScript.GotMulch", "line": 29, "en": ["\ttext \"I buy top-quality\"", "\tline \"Mulch in Goldenrod\"", "\tcont \"City.\""], "de": ["\ttext \"Den besten Mulch\"", "\tline \"kaufe ich in\"", "\tcont \"Dukatia City.\""]},
+  {"id": "Route30BerrySpeechHouseMonEatBerriesText", "line": 35, "en": ["\ttext \"You know, #mon\"", "\tline \"eat Berries.\""], "de": ["\ttext \"Weißt du, #mon\"", "\tline \"fressen Beeren.\""]},
+  {"id": "Route30BerrySpeechHouseMonEatBerriesText", "line": 38, "en": ["\tpara \"They take time to\"", "\tline \"grow back when\"", "\tcont \"they're picked,\""], "de": ["\tpara \"Nach der Ernte\"", "\tline \"dauert es eine\"", "\tcont \"Weile, bis neue\"", "\tcont \"Beeren wachsen.\""]},
+  {"id": "Route30BerrySpeechHouseMonEatBerriesText", "line": 42, "en": ["\tpara \"but using Mulch\"", "\tline \"on the soil really\"", "\tcont \"speeds that up!\""], "de": ["\tpara \"Streust du Mulch\"", "\tline \"unter den Baum,\"", "\tcont \"geht es viel\"", "\tcont \"schneller!\""]},
+  {"id": "Route30BerrySpeechHouseMonEatBerriesText", "line": 46, "en": ["\tpara \"Here. I'll share\"", "\tline \"some with you!\""], "de": ["\tpara \"Hier, ich gebe dir\"", "\tline \"etwas davon ab!\""]}
+]

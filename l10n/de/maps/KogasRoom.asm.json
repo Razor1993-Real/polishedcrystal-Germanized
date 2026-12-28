@@ -1,0 +1,18 @@
+[
+  {"id": "KogaScript.SeenText", "line": 84, "en": ["\tpara \"I am Koga of the\"", "\tline \"Elite Four.\""], "de": ["\tpara \"Ich bin Koga von\"", "\tline \"den Top Vier.\""]},
+  {"id": "KogaScript.SeenText", "line": 87, "en": ["\tpara \"I live in shadows,\"", "\tline \"a ninja!\""], "de": ["\tpara \"Als Ninja lebe ich\"", "\tline \"im Schatten!\""]},
+  {"id": "KogaScript.SeenText", "line": 90, "en": ["\tpara \"My intricate style\"", "\tline \"will confound and\"", "\tcont \"destroy you!\""], "de": ["\tpara \"Meine raffinierten\"", "\tline \"Tricks werden dich\"", "\tcont \"verwirren und\"", "\tcont \"vernichten!\""]},
+  {"id": "KogaScript.SeenText", "line": 94, "en": ["\tpara \"Confusion, sleep,\"", "\tline \"poison…\""], "de": ["\tpara \"Verwirrung,\"", "\tline \"Schlaf, Gift…\""]},
+  {"id": "KogaScript.SeenText", "line": 97, "en": ["\tpara \"Prepare to be the\"", "\tline \"victim of my sin-\"", "\tcont \"ister technique!\""], "de": ["\tpara \"Auch du wirst\"", "\tline \"meinen finsteren\"", "\tcont \"Künsten erliegen!\""]},
+  {"id": "KogaScript.SeenText", "line": 103, "en": ["\tpara \"#mon is not\"", "\tline \"merely about brute\""], "de": ["\tpara \"Im #mon-Kampf\"", "\tline \"zählt mehr als\"", "\tcont \"bloße Kraft.\""]},
+  {"id": "KogaScript.SeenText", "line": 106, "en": ["\tpara \"force--you shall\"", "\tline \"see soon enough!\""], "de": ["\tpara \"Das wirst du\"", "\tline \"gleich sehen!\""]},
+  {"id": "KogaScript.BeatenText", "line": 111, "en": ["\ttext \"Ah!\"", "\tline \"You have proven\"", "\tcont \"your worth!\""], "de": ["\ttext \"Ah! Du hast dich\"", "\tline \"als würdig\"", "\tcont \"erwiesen!\""]},
+  {"id": "KogaScript.AfterText", "line": 117, "en": ["\ttext \"I subjected you to\"", "\tline \"everything I could\"", "\tcont \"muster.\""], "de": ["\ttext \"Ich habe alle\"", "\tline \"Register gezogen.\""]},
+  {"id": "KogaScript.AfterText", "line": 121, "en": ["\tpara \"But my efforts\"", "\tline \"failed. I must\"", "\tcont \"hone my skills.\""], "de": ["\tpara \"Vergebens! Ich\"", "\tline \"muss meine Kunst\"", "\tcont \"noch verfeinern.\""]},
+  {"id": "KogaScript.AfterText", "line": 125, "en": ["\tpara \"Go on to the next\"", "\tline \"room, and put your\"", "\tcont \"abilities to test!\""], "de": ["\tpara \"Beweise dein\"", "\tline \"Können nun im\"", "\tcont \"nächsten Raum!\""]},
+  {"id": "KogaScript.SeenRematchText", "line": 131, "en": ["\ttext \"Your arrival is\"", "\tline \"indeed impressive,\"", "\tcont \"as is your look of\"", "\tcont \"resolve.\""], "de": ["\ttext \"Allein, dass du es\"", "\tline \"bis hierher\"", "\tcont \"geschafft hast,\"", "\tcont \"beeindruckt mich.\"", "", "\tpara \"Und dieser\"", "\tline \"entschlossene\"", "\tcont \"Blick!\""]},
+  {"id": "KogaScript.SeenRematchText", "line": 138, "en": ["\tpara \"My skill will be\"", "\tline \"hard to overcome!\""], "de": ["\tpara \"Meine Künste\"", "\tline \"überwindest du\"", "\tcont \"nicht so leicht!\""]},
+  {"id": "KogaScript.SeenRematchText", "line": 141, "en": ["\tpara \"Let me show you\"", "\tline \"what I mean!\""], "de": ["\tpara \"Sieh selbst!\""]},
+  {"id": "KogaScript.AfterRematchText", "line": 146, "en": ["\ttext \"Never have I met\"", "\tline \"the likes of you.\""], "de": ["\ttext \"Jemandem wie dir\"", "\tline \"bin ich noch nie\"", "\tcont \"begegnet.\""]},
+  {"id": "KogaScript.AfterRematchText", "line": 149, "en": ["\tpara \"I must devote\"", "\tline \"myself to my\"", "\tcont \"training.\""], "de": ["\tpara \"Ich muss mich ganz\"", "\tline \"meinem Training\"", "\tcont \"widmen.\""]}
+]

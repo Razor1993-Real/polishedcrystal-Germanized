@@ -1,0 +1,15 @@
+[
+  {"id": "PokemonJournalAgathaScript", "line": 26, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalAgathaScript", "line": 28, "en": ["\tpara \"Special Feature:\"", "\tline \"Ex-Elite Agatha!\""], "de": ["\tpara \"Agathe, einst\"", "\tline \"bei den Top Vier,\"", "\tcont \"im Porträt!\""]},
+  {"id": "PokemonJournalAgathaScript", "line": 31, "en": ["\tpara \"In their youth,\"", "\tline \"Agatha and Prof.\"", "\tcont \"Oak were rivals\""], "de": ["\tpara \"In ihrer Jugend\"", "\tline \"wetteiferten\"", "\tcont \"Agathe und\"", "\tcont \"Prof. Eich darum,\""]},
+  {"id": "PokemonJournalAgathaScript", "line": 35, "en": ["\tpara \"who vied for supr-\"", "\tline \"emacy as trainers.\""], "de": ["\tpara \"wer von beiden\"", "\tline \"besser mit #mon\"", "\tcont \"kämpfen konnte.\""]},
+  {"id": "Route10PokeCenter1FGymGuyScript", "line": 44, "en": ["\ttext \"The Power Plant's\"", "\tline \"Manager is looking\""], "de": ["\ttext \"Der Direktor des\"", "\tline \"Kraftwerks sucht\"", "\tcont \"einen starken\"", "\tcont \"#mon-Trainer.\""]},
+  {"id": "Route10PokeCenter1FGymGuyScript", "line": 47, "en": ["\tpara \"for a strong #-\"", "\tline \"mon trainer.\"", "", "\tpara \"He needs help\"", "\tline \"getting back\"", "", "\tpara \"something that\"", "\tline \"was stolen.\""], "de": ["\tpara \"Er braucht Hilfe\"", "\tline \"bei der Suche nach\"", "\tcont \"einem gestohlenen\"", "\tcont \"Gegenstand.\""]},
+  {"id": "Route10PokeCenter1FGymGuyScript.Text2", "line": 58, "en": ["\ttext \"I hear Team Rocket\"", "\tline \"got back together\""], "de": ["\ttext \"In Johto soll sich\"", "\tline \"Team Rocket wieder\"", "\tcont \"zusammengetan\"", "\tcont \"haben.\""]},
+  {"id": "Route10PokeCenter1FGymGuyScript.Text2", "line": 61, "en": ["\tpara \"in Johto but fell\"", "\tline \"apart right away.\""], "de": ["\tpara \"Und gleich darauf\"", "\tline \"wieder aufgelöst!\""]},
+  {"id": "Route10PokeCenter1FGymGuyScript.Text2", "line": 64, "en": ["\tpara \"I didn't know any-\"", "\tline \"thing about that.\""], "de": ["\tpara \"Davon habe\"", "\tline \"ich gar nichts\"", "\tcont \"mitbekommen.\""]},
+  {"id": "Route10PokeCenter1FGentlemanText", "line": 69, "en": ["\ttext \"A #mon Center\"", "\tline \"near a cave?\""], "de": ["\ttext \"Ein #mon-Center\"", "\tline \"gleich neben\"", "\tcont \"einer Höhle?\""]},
+  {"id": "Route10PokeCenter1FGentlemanText", "line": 72, "en": ["\tpara \"That's mighty\"", "\tline \"convenient.\""], "de": ["\tpara \"Wie praktisch!\""]},
+  {"id": "Route10PokeCenter1FCooltrainerfText", "line": 77, "en": ["\ttext \"When you go out-\"", "\tline \"side, you can see\""], "de": ["\ttext \"Draußen siehst\"", "\tline \"du das Dach eines\"", "\tcont \"großen Gebäudes.\""]},
+  {"id": "Route10PokeCenter1FCooltrainerfText", "line": 80, "en": ["\tpara \"the roof of a big\"", "\tline \"building.\"", "", "\tpara \"That's the Power\"", "\tline \"Plant.\""], "de": ["\tpara \"Das ist\"", "\tline \"das Kraftwerk.\""]}
+]

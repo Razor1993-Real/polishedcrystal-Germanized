@@ -1,0 +1,20 @@
+[
+  {"id": "ProfOaksAide1Script.Explain", "line": 42, "en": ["\ttext \"That Exp.Share\"", "\tline \"helps a #mon\""], "de": ["\ttext \"Mit dem EP-Teiler\"", "\tline \"sammelt ein\"", "\tcont \"#mon Erfahrung,\"", "\tcont \"ohne zu kämpfen.\""]},
+  {"id": "ProfOaksAide1Script.Explain", "line": 45, "en": ["\tpara \"gain experience\"", "\tline \"without even\"", "\tcont \"battling.\"", "", "\tpara \"Use it to com-\"", "\tline \"plete the #dex!\""], "de": ["\tpara \"So kannst du den\"", "\tline \"#dex leichter\"", "\tcont \"vervollständigen!\""]},
+  {"id": "ProfOaksAide1Script.NoRoom", "line": 56, "en": ["\ttext \"Oh! I see you\"", "\tline \"don't have any\"", "\tcont \"room for this.\""], "de": ["\ttext \"Oh! Dafür hast du\"", "\tline \"wohl keinen Platz.\""]},
+  {"id": "IlexForestAzaleaGateOfficerText", "line": 62, "en": ["\ttext \"Ilex Forest is\"", "\tline \"big. Be careful!\"", "\tcont \"Don't get lost.\""], "de": ["\ttext \"Im riesigen\"", "\tline \"Steineichenwald\"", "\tcont \"kannst du dich\"", "\tcont \"leicht verlaufen.\"", "", "\tpara \"Pass gut auf!\""]},
+  {"id": "IlexForestAzaleaGateGrannyText", "line": 68, "en": ["\ttext \"The Forest is\"", "\tline \"watched over by\"", "\tcont \"its protector.\""], "de": ["\ttext \"Der Waldpatron\"", "\tline \"wacht hier über\"", "\tcont \"alles.\""]},
+  {"id": "IlexForestAzaleaGateGrannyText", "line": 72, "en": ["\tpara \"Stay out of\"", "\tline \"mischief!\""], "de": ["\tpara \"Stell also nichts\"", "\tline \"an!\""]},
+  {"id": "ProfOaksAide1HiText", "line": 77, "en": ["\ttext \"Hello there! I'm\"", "\tline \"Prof.Oak's aide.\""], "de": ["\ttext \"Hallo! Ich bin\"", "\tline \"ein Assistent von\"", "\tcont \"Prof. Eich.\""]},
+  {"id": "ProfOaksAide1HiText", "line": 80, "en": ["\tpara \"If you caught 15\"", "\tline \"kinds of #mon,\""], "de": ["\tpara \"Sobald du 15\"", "\tline \"#mon-Arten\"", "\tcont \"gefangen hast,\""]},
+  {"id": "ProfOaksAide1HiText", "line": 83, "en": ["\tpara \"I'm supposed to\"", "\tline \"give you an item.\""], "de": ["\tpara \"soll ich dir\"", "\tline \"ein Item geben.\""]},
+  {"id": "ProfOaksAide1HiText", "line": 86, "en": ["\tpara \"So, <PLAYER>,\"", "\tline \"have you caught\"", "", "\tpara \"at least 15 kinds\"", "\tline \"of #mon?\""], "de": ["\tpara \"Na, <PLAYER>?\"", "\tline \"Hast du schon\"", "\tcont \"mindestens 15\"", "\tcont \"Arten gefangen?\""]},
+  {"id": "ProfOaksAide1UhOhText", "line": 94, "en": ["\ttext \"Let's see…\"", "\tline \"Uh-oh! You've only\""], "de": ["\ttext \"Mal sehen…\""]},
+  {"id": "ProfOaksAide1UhOhText", "line": 97, "en": ["\tpara \"caught \""], "de": ["\tpara \"Oh! Du hast erst\"", "\tline \"\""]},
+  {"id": "ProfOaksAide1UhOhText", "line": 99, "en": ["\ttext \" kinds\"", "\tline \"of #mon.\""], "de": ["\ttext \" von 15 Arten\"", "\tcont \"gefangen.\""]},
+  {"id": "ProfOaksAide1UhOhText", "line": 102, "en": ["\tpara \"Come back and see\"", "\tline \"me when you catch\"", "\tcont \"15 kinds.\""], "de": ["\tpara \"Komm wieder, wenn\"", "\tline \"du 15 Arten hast!\""]},
+  {"id": "ProfOaksAide1HereYouGoText", "line": 108, "en": ["\ttext \"Let's see…\"", "\tline \"Great job! You've\""], "de": ["\ttext \"Mal sehen…\""]},
+  {"id": "ProfOaksAide1HereYouGoText", "line": 111, "en": ["\tpara \"caught \""], "de": ["\tpara \"Du hast schon\"", "\tline \"\""]},
+  {"id": "ProfOaksAide1HereYouGoText", "line": 113, "en": ["\ttext \" kinds\"", "\tline \"of #mon.\""], "de": ["\ttext \" verschiedene\"", "\tcont \"Arten gefangen!\""]},
+  {"id": "ProfOaksAide1HereYouGoText", "line": 116, "en": ["\tpara \"Congratulations!\"", "\tline \"Here you go!\""], "de": ["\tpara \"Glückwunsch! Hier,\"", "\tline \"das ist für dich!\""]}
+]

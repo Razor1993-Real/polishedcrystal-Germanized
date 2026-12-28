@@ -1,0 +1,5 @@
+[
+  {"id": "PewterSnoozeSpeechHouseGrampsText", "line": 20, "en": ["\ttext \"I like snoozing\"", "\tline \"with the radio on…\"", "\tcont \"…Zzzz…\""], "de": ["\ttext \"Am liebsten döse\"", "\tline \"ich bei laufendem\"", "\tcont \"Radio ein…\"", "", "\tpara \"…Zzzz…\""]},
+  {"id": "PewterSnoozeSpeechHouseGrannyText", "line": 26, "en": ["\ttext \"Brock is the old-\"", "\tline \"est of ten kids.\""], "de": ["\ttext \"Rocko ist\"", "\tline \"das älteste\"", "\tcont \"von zehn Kindern.\""]},
+  {"id": "PewterSnoozeSpeechHouseGrannyText", "line": 29, "en": ["\tpara \"I don't know how\"", "\tline \"his parents coped!\""], "de": ["\tpara \"Wie seine\"", "\tline \"Eltern das bloß\"", "\tcont \"geschafft haben!\""]}
+]

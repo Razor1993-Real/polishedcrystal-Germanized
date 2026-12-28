@@ -1,0 +1,8 @@
+[
+  {"id": "Route1617GateOfficerText", "line": 70, "en": ["\ttext \"Cycling Road\"", "\tline \"starts here.\""], "de": ["\ttext \"Hier beginnt der\"", "\tline \"Radweg.\""]},
+  {"id": "Route1617GateOfficerText", "line": 73, "en": ["\tpara \"It's all downhill,\"", "\tline \"so it's totally\"", "\tcont \"exhilarating.\""], "de": ["\tpara \"Ab jetzt geht es\"", "\tline \"nur noch bergab!\""]},
+  {"id": "Route1617GateOfficerText", "line": 77, "en": ["\tpara \"It's a great sort\"", "\tline \"of feeling that\""], "de": ["\tpara \"Was für ein\"", "\tline \"Gefühl!\""]},
+  {"id": "Route1617GateOfficerText", "line": 80, "en": ["\tpara \"you can't get from\"", "\tline \"a ship or train.\""], "de": ["\tpara \"Das hast du weder\"", "\tline \"auf dem Schiff\"", "\tcont \"noch im Zug.\""]},
+  {"id": "Route16GateCannotPassText", "line": 85, "en": ["\ttext \"Hey! Whoa! Stop!\""], "de": ["\ttext \"He, halt!\""]},
+  {"id": "Route16GateCannotPassText", "line": 87, "en": ["\tpara \"You can't go out\"", "\tline \"on the Cycling\"", "", "\tpara \"Road without a\"", "\tline \"Bicycle.\""], "de": ["\tpara \"Ohne Fahrrad\"", "\tline \"darfst du nicht\"", "\tcont \"auf den Radweg!\""]}
+]

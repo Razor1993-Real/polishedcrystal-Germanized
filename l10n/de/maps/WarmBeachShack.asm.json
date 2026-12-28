@@ -1,0 +1,14 @@
+[
+  {"id": "WarmBeachShackTutorBodySlamScript.TeachMove", "line": 47, "en": ["\ttext \"Come again!\""], "de": ["\ttext \"Komm wieder!\""]},
+  {"id": "WarmBeachShackBodySlamFisherText", "line": 52, "en": ["\ttext \"Ready?\"", "\tline \"Boing!\""], "de": ["\ttext \"Bereit? Boing!\""]},
+  {"id": "WarmBeachShackBodySlamFisherText", "line": 55, "en": ["\tpara \"We're having a\"", "\tline \"sumo match to see\""], "de": ["\tpara \"Wir messen uns\"", "\tline \"im Sumo. Mal\"", "\tcont \"sehen, wer zuerst\"", "\tcont \"schlappmacht!\""]},
+  {"id": "WarmBeachShackBodySlamFisherText", "line": 58, "en": ["\tpara \"who wimps out\"", "\tline \"first.\"", "", "\tpara \"I use Body Slam,\"", "\tline \"and he Endures it!\""], "de": ["\tpara \"Ich setze Bodyslam\"", "\tline \"ein und er hält\"", "\tcont \"mit Ausdauer\"", "\tcont \"dagegen!\""]},
+  {"id": "Text_WarmBeachShackBodySlamTutorBodySlamQuestion", "line": 66, "en": ["\ttext \"How about I teach\"", "\tline \"Body Slam to a\"", "", "\tpara \"#mon of yours\"", "\tline \"for a Silver Leaf?\""], "de": ["\ttext \"Soll ich einem\"", "\tline \"deiner #mon für\"", "\tcont \"ein Silberblatt\"", "\tcont \"Bodyslam\"", "\tcont \"beibringen?\""]},
+  {"id": "WarmBeachShackTutorEndureScript.TeachMove", "line": 103, "en": ["\ttext \"Come again!\"", "\tline \"Nnnh!\""], "de": ["\ttext \"Komm wieder! Nnnh!\""]},
+  {"id": "WarmBeachShackEndureFisherText", "line": 108, "en": ["\ttext \"Ready?\"", "\tline \"Nnnh!\""], "de": ["\ttext \"Bereit? Nnnh!\""]},
+  {"id": "WarmBeachShackEndureFisherText", "line": 111, "en": ["\tpara \"We're having a\"", "\tline \"sumo match to see\""], "de": ["\tpara \"Wir messen\"", "\tline \"uns im Sumo.\"", "\tcont \"Mal sehen, wer\"", "\tcont \"zuerst aufgibt!\""]},
+  {"id": "WarmBeachShackEndureFisherText", "line": 114, "en": ["\tpara \"who gives up\"", "\tline \"first.\"", "", "\tpara \"He uses Body Slam,\"", "\tline \"and I Endure it!\""], "de": ["\tpara \"Er setzt Bodyslam\"", "\tline \"ein und ich halte\"", "\tcont \"mit Ausdauer\"", "\tcont \"dagegen!\""]},
+  {"id": "Text_WarmBeachShackEndureTutorEndureQuestion", "line": 122, "en": ["\ttext \"How about I teach\"", "\tline \"Endure to one of\"", "", "\tpara \"your #mon for\"", "\tline \"a Silver Leaf?\""], "de": ["\ttext \"Soll ich einem\"", "\tline \"deiner #mon für\"", "\tcont \"ein Silberblatt\"", "\tcont \"Ausdauer\"", "\tcont \"beibringen?\""]},
+  {"id": "Text_WarmBeachShackTutorsNoSilverLeaf", "line": 131, "en": ["\ttext \"Huh? You don't\"", "\tline \"have any!\""], "de": ["\ttext \"Nanu? Du hast ja\"", "\tline \"gar kein\"", "\tcont \"Silberblatt!\""]},
+  {"id": "Text_WarmBeachShackTutorsRefused", "line": 136, "en": ["\ttext \"Alright then.\""], "de": ["\ttext \"Na gut.\""]}
+]

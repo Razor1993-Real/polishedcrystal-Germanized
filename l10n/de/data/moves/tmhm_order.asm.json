@@ -1,0 +1,19 @@
+[
+  {"id": "TMHMListAlpha", "line": 3, "en": ["\tdb TM_ACROBATICS"], "de": ["\tdb TM_DRAIN_PUNCH", "\tdb TM_AERIAL_ACE", "\tdb TM_ACROBATICS"]},
+  {"id": "TMHMListAlpha", "line": 4, "en": ["\tdb TM_AERIAL_ACE"], "de": []},
+  {"id": "TMHMListAlpha", "line": 6, "en": ["\tdb TM_AVALANCHE"], "de": ["\tdb TM_WATER_PULSE", "\tdb TM_FLASH"]},
+  {"id": "TMHMListAlpha", "line": 8, "en": ["if !DEF(FAITHFUL)"], "de": ["\tdb TM_LEECH_LIFE", "\tdb TM_SAFEGUARD", "\tdb TM_ROAR", "\tdb TM_BULLDOZE", "\tdb TM_SUBSTITUTE", "\tdb TM_THUNDER", "\tdb TM_THUNDERBOLT", "\tdb TM_THUNDER_WAVE", "\tdb TM_DOUBLE_TEAM", "\tdb TM_DRAGON_CLAW", "\tdb TM_DRAGON_PULSE", "\tdb TM_SHADOW_CLAW", "if !DEF(FAITHFUL)"]},
+  {"id": "TMHMListAlpha", "line": 11, "en": ["\tdb TM_BULK_UP", "\tdb TM_BULLDOZE", "\tdb TM_CALM_MIND", "\tdb TM_CURSE", "\tdb HM_CUT", "\tdb TM_DARK_PULSE", "\tdb TM_DAZZLINGLEAM", "\tdb TM_DIG", "\tdb TM_DOUBLE_TEAM", "\tdb TM_DRAGON_CLAW", "\tdb TM_DRAGON_PULSE", "\tdb TM_DRAIN_PUNCH", "\tdb TM_DYNAMICPUNCH"], "de": ["\tdb TM_IRON_TAIL", "\tdb TM_ICE_BEAM", "\tdb TM_ENERGY_BALL"]},
+  {"id": "TMHMListAlpha", "line": 25, "en": ["\tdb TM_ENERGY_BALL"], "de": ["\tdb TM_REST"]},
+  {"id": "TMHMListAlpha", "line": 28, "en": ["\tdb TM_FALSE_SWIPE"], "de": []},
+  {"id": "TMHMListAlpha", "line": 30, "en": ["\tdb TM_FLAME_CHARGE"], "de": ["\tdb TM_DARK_PULSE"]},
+  {"id": "TMHMListAlpha", "line": 32, "en": ["\tdb TM_FLASH", "\tdb TM_FLASH_CANNON"], "de": []},
+  {"id": "TMHMListAlpha", "line": 35, "en": ["\tdb TM_FOCUS_BLAST"], "de": ["\tdb TM_CURSE", "\tdb TM_FOCUS_BLAST"]},
+  {"id": "TMHMListAlpha", "line": 36, "en": ["\tdb TM_GIGA_DRAIN"], "de": ["\tdb TM_CALM_MIND", "\tdb TM_POISON_JAB", "\tdb TM_VENOSHOCK", "\tdb TM_GIGA_DRAIN"]},
+  {"id": "TMHMListAlpha", "line": 40, "en": ["\tdb TM_HIDDEN_POWER"], "de": ["\tdb TM_HYPER_BEAM", "\tdb TM_WILL_O_WISP", "\tdb HM_WATERFALL", "\tdb TM_U_TURN", "\tdb TM_HONE_CLAWS", "\tdb TM_HIDDEN_POWER"]},
+  {"id": "TMHMListAlpha", "line": 41, "en": ["\tdb TM_HONE_CLAWS", "\tdb TM_HYPER_BEAM", "\tdb TM_ICE_BEAM", "\tdb TM_IRON_TAIL", "\tdb TM_LEECH_LIFE"], "de": ["\tdb TM_X_SCISSOR", "\tdb TM_AVALANCHE", "\tdb TM_FLASH_CANNON"]},
+  {"id": "TMHMListAlpha", "line": 47, "en": ["\tdb TM_POISON_JAB"], "de": ["\tdb TM_SLUDGE_BOMB", "\tdb TM_FLAME_CHARGE", "\tdb TM_BULK_UP", "\tdb TM_PSYCHIC", "\tdb TM_THIEF", "\tdb TM_REFLECT", "\tdb TM_RAIN_DANCE", "\tdb TM_RETURN", "\tdb TM_ROOST", "\tdb TM_SANDSTORM", "\tdb TM_DIG"]},
+  {"id": "TMHMListAlpha", "line": 49, "en": ["\tdb TM_PSYCHIC", "\tdb TM_RAIN_DANCE", "\tdb TM_REFLECT", "\tdb TM_REST", "\tdb TM_RETURN", "\tdb TM_ROAR"], "de": ["\tdb TM_SWORDS_DANCE", "\tdb TM_SCALD", "\tdb TM_SOLAR_BEAM", "\tdb TM_SUNNY_DAY", "\tdb TM_SHADOW_BALL", "\tdb TM_STEEL_WING", "\tdb HM_STRENGTH"]},
+  {"id": "TMHMListAlpha", "line": 56, "en": ["if DEF(FAITHFUL)"], "de": ["\tdb TM_STONE_EDGE", "\tdb TM_SWIFT", "\tdb TM_WILD_CHARGE", "\tdb HM_SURF", "\tdb TM_TOXIC", "\tdb TM_FALSE_SWIPE", "\tdb TM_VOLT_SWITCH", "\tdb HM_WHIRLPOOL", "\tdb TM_DYNAMICPUNCH", "\tdb TM_DAZZLINGLEAM", "\tdb HM_CUT", "if DEF(FAITHFUL)"]},
+  {"id": "TMHMListAlpha", "line": 59, "en": ["\tdb TM_ROOST", "\tdb TM_SAFEGUARD", "\tdb TM_SANDSTORM", "\tdb TM_SCALD", "\tdb TM_SHADOW_BALL", "\tdb TM_SHADOW_CLAW", "\tdb TM_SLUDGE_BOMB", "\tdb TM_SOLAR_BEAM", "\tdb TM_STEEL_WING", "\tdb TM_STONE_EDGE", "\tdb HM_STRENGTH", "\tdb TM_SUBSTITUTE", "\tdb TM_SUNNY_DAY", "\tdb HM_SURF", "\tdb TM_SWIFT", "\tdb TM_SWORDS_DANCE", "\tdb TM_THIEF", "\tdb TM_THUNDER", "\tdb TM_THUNDERBOLT", "\tdb TM_THUNDER_WAVE", "\tdb TM_TOXIC", "\tdb TM_U_TURN", "\tdb TM_VENOSHOCK", "\tdb TM_VOLT_SWITCH", "\tdb HM_WATERFALL", "\tdb TM_WATER_PULSE", "\tdb HM_WHIRLPOOL", "\tdb TM_WILD_CHARGE", "\tdb TM_WILL_O_WISP", "\tdb TM_X_SCISSOR"], "de": []}
+]

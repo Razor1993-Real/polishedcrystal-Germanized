@@ -1,0 +1,16 @@
+[
+  {"id": "Route1617Gate2FTutorTrickRoomScript.TutorRefused", "line": 41, "en": ["\ttext \"What a pity.\""], "de": ["\ttext \"Wie schade.\""]},
+  {"id": "Route1617Gate2FTutorTrickRoomScript.NoSilverLeaf", "line": 47, "en": ["\ttext \"But I'll need a\"", "\tline \"Silver Leaf first,\""], "de": ["\ttext \"Dafür brauche ich\"", "\tline \"ein Silberblatt.\""]},
+  {"id": "Route1617Gate2FTutorTrickRoomScript.NoSilverLeaf", "line": 50, "en": ["\tpara \"so come back when\"", "\tline \"you get one.\""], "de": ["\tpara \"Komm wieder, wenn\"", "\tline \"du eins hast.\""]},
+  {"id": "Route1617Gate2FTutorTrickRoomScript.TeachMove", "line": 58, "en": ["\ttext \"My technique is\"", "\tline \"pretty clever,\"", "\tcont \"don't you think?\""], "de": ["\ttext \"Raffiniert, meine\"", "\tline \"Technik, oder?\""]},
+  {"id": "Route1617Gate2FBinoculars1", "line": 66, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route1617Gate2FBinoculars1", "line": 69, "en": ["\tpara \"It's Celadon Dept.\"", "\tline \"Store!\""], "de": ["\tpara \"Da ist das\"", "\tline \"Kaufhaus von\"", "\tcont \"Prismania City!\""]},
+  {"id": "Route1617Gate2FBinoculars2", "line": 76, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route1617Gate2FBinoculars2", "line": 79, "en": ["\tpara \"There's a long\"", "\tline \"path over water!\""], "de": ["\tpara \"Ein langer Weg\"", "\tline \"führt übers\"", "\tcont \"Wasser!\""]},
+  {"id": "Route1617Gate2FPsychicText", "line": 84, "en": ["\ttext \"There's a Psychic\"", "\tline \"not far from here\""], "de": ["\ttext \"Hier in der Nähe\"", "\tline \"wohnt ein Trainer\"", "\tcont \"mit\"", "\tcont \"Psycho-Kräften.\""]},
+  {"id": "Route1617Gate2FPsychicText", "line": 87, "en": ["\tpara \"who has the power\"", "\tline \"to change his\""], "de": ["\tpara \"Im Kampf kann er\"", "\tline \"seine Umgebung\"", "\tcont \"verändern.\""]},
+  {"id": "Route1617Gate2FPsychicText", "line": 90, "en": ["\tpara \"surroundings in a\"", "\tline \"#mon battle.\"", "", "\tpara \"He's an inspiration\"", "\tline \"of mine, so I've\"", "", "\tpara \"worked on my own\"", "\tline \"technique.\""], "de": ["\tpara \"Das brachte mich\"", "\tline \"auf die Idee, eine\"", "\tcont \"eigene Technik zu\"", "\tcont \"entwickeln.\""]},
+  {"id": "Text_Route1617Gate2FTutorTrickRoom", "line": 101, "en": ["\ttext \"I can teach your\"", "\tline \"#mon the move\"", "\tcont \"Trick Room.\""], "de": ["\ttext \"Ich kann deinem\"", "\tline \"#mon\"", "\tcont \"Bizarroraum\"", "\tcont \"beibringen.\""]},
+  {"id": "Text_Route1617Gate2FTutorTrickRoom", "line": 105, "en": ["\tpara \"This will let\"", "\tline \"slower #mon\"", "", "\tpara \"outspeed faster\"", "\tline \"ones for a time.\""], "de": ["\tpara \"Damit kommen\"", "\tline \"langsame #mon\"", "\tcont \"eine Zeit lang vor\"", "\tcont \"den schnellen zum\"", "\tcont \"Zug.\""]},
+  {"id": "Text_Route1617Gate2FTutorQuestion", "line": 113, "en": ["\ttext \"Is a Silver Leaf\"", "\tline \"a fair price?\""], "de": ["\ttext \"Ist ein\"", "\tline \"Silberblatt ein\"", "\tcont \"fairer Preis?\""]}
+]

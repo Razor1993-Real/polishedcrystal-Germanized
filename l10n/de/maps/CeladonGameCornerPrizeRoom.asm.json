@@ -1,0 +1,20 @@
+[
+  {"id": "CeladonPrizeRoom_notenoughcoins", "line": 106, "en": ["\ttext \"You don't have\"", "\tline \"enough coins.\""], "de": ["\ttext \"Du hast nicht\"", "\tline \"genug Münzen.\""]},
+  {"id": "CeladonPrizeRoom_TMMenuDataHeader.MenuData2", "line": 122, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "CeladonGameCornerPokemonVendor.MenuData2", "line": 202, "en": ["\tdb \"Mr.Mime    {d:CELADONGAMECORNERPRIZEROOM_MR__MIME_COINS}@\"", "\tdb \"Eevee      {d:CELADONGAMECORNERPRIZEROOM_EEVEE_COINS}@\""], "de": ["\tdb \"Pantimos   {d:CELADONGAMECORNERPRIZEROOM_MR__MIME_COINS}@\"", "\tdb \"Evoli      {d:CELADONGAMECORNERPRIZEROOM_EEVEE_COINS}@\""]},
+  {"id": "CeladonGameCornerPokemonVendor.MenuData2", "line": 205, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "CeladonGameCornerPrizeRoomGentlemanText", "line": 208, "en": ["\ttext \"I wanted Porygon,\"", "\tline \"but I was short by\"", "\tcont \"100 coins…\""], "de": ["\ttext \"Ich wollte\"", "\tline \"ein Porygon,\"", "\tcont \"aber mir fehlten\"", "\tcont \"100 Münzen…\""]},
+  {"id": "CeladonGameCornerPrizeRoomPharmacistText", "line": 214, "en": ["\ttext \"Whew…\""], "de": ["\ttext \"Puh… Bloß die Ruhe\"", "\tline \"bewahren…\""]},
+  {"id": "CeladonGameCornerPrizeRoomPharmacistText", "line": 216, "en": ["\tpara \"I've got to stay\"", "\tline \"calm and cool…\"", "", "\tpara \"I can't lose my\"", "\tline \"cool, or I'll lose\"", "\tcont \"all my money…\""], "de": ["\tpara \"Wenn ich jetzt die\"", "\tline \"Nerven verliere,\"", "\tcont \"ist mein ganzes\"", "\tcont \"Geld weg…\""]},
+  {"id": "CeladonPrizeRoom_PrizeVendorIntroText", "line": 225, "en": ["\ttext \"Welcome!\""], "de": ["\ttext \"Willkommen!\""]},
+  {"id": "CeladonPrizeRoom_PrizeVendorIntroText", "line": 227, "en": ["\tpara \"We exchange your\"", "\tline \"coins for fabulous\"", "\tcont \"prizes!\""], "de": ["\tpara \"Hier kannst du\"", "\tline \"Münzen gegen\"", "\tcont \"tolle Preise\"", "\tcont \"eintauschen!\""]},
+  {"id": "CeladonPrizeRoom_AskWhichPrizeText", "line": 233, "en": ["\ttext \"Which prize would\"", "\tline \"you like?\""], "de": ["\ttext \"Welchen Preis\"", "\tline \"hättest du gerne?\""]},
+  {"id": "CeladonPrizeRoom_ConfirmPurchaseText", "line": 238, "en": ["\ttext \"OK, so you wanted\"", "\tline \"a \""], "de": ["\ttext \"Du möchtest also\"", "\tline \"ein \""]},
+  {"id": "CeladonPrizeRoom_ConfirmTMPurchaseText", "line": 245, "en": ["\ttext \"OK, so you wanted\""], "de": ["\ttext \"Du möchtest also\""]},
+  {"id": "CeladonPrizeRoom_HereYouGoText", "line": 252, "en": ["\ttext \"Here you go!\""], "de": ["\ttext \"Hier, bitte sehr!\""]},
+  {"id": "CeladonPrizeRoom_AlreadyHaveTMText", "line": 256, "en": ["\ttext \"You already have\"", "\tline \"that TM.\""], "de": ["\ttext \"Diese TM hast du\"", "\tline \"schon.\""]},
+  {"id": "CeladonPrizeRoom_NotEnoughRoomText", "line": 262, "en": ["\ttext \"Wait, no, you have\"", "\tline \"no room for it.\""], "de": ["\ttext \"Halt! Du hast\"", "\tline \"ja gar keinen\"", "\tcont \"Platz dafür.\""]},
+  {"id": "CeladonPrizeRoom_NotEnoughRoomText", "line": 265, "en": ["\tpara \"I'll return your\"", "\tline \"coins back to you.\""], "de": ["\tpara \"Deine Münzen\"", "\tline \"behältst du\"", "\tcont \"natürlich.\""]},
+  {"id": "CeladonPrizeRoom_ComeAgainText", "line": 270, "en": ["\ttext \"Oh. Please come\"", "\tline \"back with coins!\""], "de": ["\ttext \"Na gut. Schau\"", "\tline \"bald wieder\"", "\tcont \"bei uns vorbei!\""]},
+  {"id": "CeladonPrizeRoom_NoCoinCaseText", "line": 275, "en": ["\ttext \"Oh? You don't have\"", "\tline \"a Coin Case.\""], "de": ["\ttext \"Oh, du hast ja gar\"", "\tline \"keinen Münzkorb.\""]}
+]

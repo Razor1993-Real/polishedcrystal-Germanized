@@ -1,0 +1,8 @@
+[
+  {"id": "GenericTrainerLassRose", "line": 26, "en": ["\ttext \"You hurt my poor\"", "\tline \"worldly #mon!\""], "de": ["\ttext \"Du hast meine\"", "\tline \"armen, weit\"", "\tcont \"gereisten #mon\"", "\tcont \"verletzt!\""]},
+  {"id": "GenericTrainerLassRose", "line": 29, "en": ["\tpara \"I demand that you\"", "\tline \"heal them at a\"", "\tcont \"#mon Center!\""], "de": ["\tpara \"Ich verlange, dass\"", "\tline \"du sie im\"", "\tcont \"#mon-Center\"", "\tcont \"heilen lässt!\""]},
+  {"id": "LassRoseSeenText", "line": 35, "en": ["\ttext \"I collected these\"", "\tline \"#mon from all\"", "\tcont \"around the world!\""], "de": ["\ttext \"Ich habe diese\"", "\tline \"#mon aus aller\"", "\tcont \"Welt\"", "\tcont \"zusammengetragen!\""]},
+  {"id": "LassRoseBeatenText", "line": 41, "en": ["\ttext \"Oh no!\"", "\tline \"I went around the\"", "\tcont \"world for these!\""], "de": ["\ttext \"Oh nein! Für diese\"", "\tline \"#mon bin ich um\"", "\tcont \"die ganze Welt\"", "\tcont \"gereist!\""]},
+  {"id": "Route35CoastNorthAdvancedTipsSignText", "line": 47, "en": ["\ttext \"Advanced Tips!\""], "de": ["\ttext \"Tipps für Profis!\""]},
+  {"id": "Route35CoastNorthAdvancedTipsSignText", "line": 49, "en": ["\tpara \"You can cast a\"", "\tline \"fishing line even\"", "", "\tpara \"from a Surfing\"", "\tline \"#mon's back!\""], "de": ["\tpara \"Du kannst sogar\"", "\tline \"vom Rücken eines\"", "\tcont \"surfenden #mon\"", "\tcont \"aus angeln!\""]}
+]

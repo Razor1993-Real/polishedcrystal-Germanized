@@ -1,0 +1,15 @@
+[
+  {"id": "BattleFactoryHallwayEnterScene.WonBattle", "line": 50, "en": ["\t\ttext \"<PLAYER> earned\""], "de": ["\t\ttext \"<PLAYER> erhält\""]},
+  {"id": "BattleFactoryHallwayEnterScene.WonBattle", "line": 53, "en": ["\t\ttext \" BP!\""], "de": ["\t\ttext \" GP!\""]},
+  {"id": "BattleFactoryHallwayEnterScene.AskNextBattle", "line": 63, "en": ["\t\ttext \"Next up, opponent\"", "\t\tline \"No. \""], "de": ["\t\ttext \"Gegner Nr. \""]},
+  {"id": "BattleFactoryHallwayEnterScene.AskNextBattle", "line": 66, "en": ["\t\ttext \". Ready?\""], "de": ["\t\tline \"Bist du bereit?\""]},
+  {"id": "BattleFactoryHallwayEnterScene.WarnAboutHead", "line": 71, "en": ["\t\ttext \"Congratulations\"", "\t\tline \"on your winning\"", "\t\tcont \"streak, trainer!\""], "de": ["\t\ttext \"Glückwunsch zur\"", "\t\tline \"Siegesserie!\""]},
+  {"id": "BattleFactoryHallwayEnterScene.WarnAboutHead", "line": 75, "en": ["\t\tpara \"The Factory Head\"", "\t\tline \"has sent word that\""], "de": ["\t\tpara \"Der Fabrikleiter\"", "\t\tline \"verlangt ein Duell\"", "\t\tcont \"mit dir.\""]},
+  {"id": "BattleFactoryHallwayEnterScene.WarnAboutHead", "line": 78, "en": ["\t\tpara \"he is demanding\"", "\t\tline \"a match with you.\"", "", "\t\tpara \"Are you ready to\"", "\t\tline \"battle the\"", "\t\tcont \"Factory Head?\""], "de": ["\t\tpara \"Bist du bereit,\"", "\t\tline \"gegen ihn\"", "\t\tcont \"anzutreten?\""]},
+  {"id": "BattleFactoryHallwayEnterScene.DontBattleNextOpponent", "line": 94, "en": ["\t\ttext \"Save and end the\"", "\t\tline \"session?\""], "de": ["\t\ttext \"Speichern und\"", "\t\tline \"pausieren?\""]},
+  {"id": "BattleFactoryHallwayEnterScene.DontSaveAndEndTheSession", "line": 108, "en": ["\t\ttext \"Cancel your Battle\"", "\t\tline \"Floor challenge?\""], "de": ["\t\ttext \"Willst du wirklich\"", "\t\tline \"aufgeben?\""]},
+  {"id": "BattleFactoryHallwayEnterScene.DontSaveAndEndTheSession", "line": 111, "en": ["\t\tpara \"Beware, it counts\"", "\t\tline \"as a loss.\""], "de": ["\t\tpara \"Das zählt als\"", "\t\tline \"Niederlage.\""]},
+  {"id": "BattleFactoryHallwayEnterScene.NextRentalBattle_AfterOpenText", "line": 133, "en": ["\t\ttext \"I've researched the\"", "\t\tline \"next opponent.\""], "de": ["\t\ttext \"Ich habe mich über\"", "\t\tline \"deinen nächsten\"", "\t\tcont \"Gegner informiert.\""]},
+  {"id": "BattleFactoryHallwayEnterScene.NextRentalBattle_AfterOpenText", "line": 141, "en": ["\t\ttext \"Cancel your run?\"", "\t\tline \"This counts as a\"", "\t\tcont \"streak loss.\""], "de": ["\t\ttext \"Aufgeben?\"", "", "\t\tpara \"Damit endet deine\"", "\t\tline \"Siegesserie.\""]},
+  {"id": "BattleFactoryHallwayEnterScene.PleaseStepThisWayText", "line": 177, "en": ["\ttext \"Please step this\"", "\tline \"way.\""], "de": ["\ttext \"Hier entlang,\"", "\tline \"bitte.\""]}
+]

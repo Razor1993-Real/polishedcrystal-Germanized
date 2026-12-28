@@ -1,0 +1,4 @@
+[
+  {"id": "Route16GateOfficerText", "line": 22, "en": ["\ttext \"Route 16 is a bit\"", "\tline \"untamed.\""], "de": ["\ttext \"Route 16 ist\"", "\tline \"ziemlich wild.\""]},
+  {"id": "Route16GateOfficerText", "line": 25, "en": ["\tpara \"You'll need HM\"", "\tline \"moves to get\"", "\tcont \"through.\""], "de": ["\tpara \"Ohne VM-Attacken\"", "\tline \"kommst du da nicht\"", "\tcont \"durch.\""]}
+]

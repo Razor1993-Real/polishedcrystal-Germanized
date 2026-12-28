@@ -1,0 +1,10 @@
+[
+  {"id": "PokemonJournalProfOakScript", "line": 23, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalProfOakScript", "line": 25, "en": ["\tpara \"Special Feature:\"", "\tline \"#mon Prof.Oak!\""], "de": ["\tpara \"Prof. Eich\"", "\tline \"im Porträt!\""]},
+  {"id": "PokemonJournalProfOakScript", "line": 28, "en": ["\tpara \"Samuel Oak's grand-\"", "\tline \"children, Blue and\""], "de": ["\tpara \"Blau und Sarah\"", "\tline \"sind die Enkel\"", "\tcont \"von Samuel Eich.\""]},
+  {"id": "PokemonJournalProfOakScript", "line": 31, "en": ["\tpara \"Daisy, live near\"", "\tline \"his lab in Pallet\"", "\tcont \"Town.\""], "de": ["\tpara \"Sie wohnen\"", "\tline \"in Alabastia\"", "\tcont \"ganz in der Nähe\"", "\tcont \"seines Labors.\""]},
+  {"id": "PokemonJournalProfOakScript", "line": 35, "en": ["\tpara \"His cousin Samson\"", "\tline \"is rumored to live\"", "", "\tpara \"in the far-off\"", "\tline \"Alola region.\""], "de": ["\tpara \"Sein Cousin\"", "\tline \"Heinrich soll\"", "\tcont \"in der fernen\"", "\tcont \"Alola-Region\"", "\tcont \"leben.\""]},
+  {"id": "RedsHouse2FPCText", "line": 43, "en": ["\ttext \"It looks like it\"", "\tline \"hasn't been used\"", "\tcont \"in a long time…\""], "de": ["\ttext \"Der PC wurde wohl\"", "\tline \"schon lange nicht\"", "\tcont \"mehr benutzt…\""]},
+  {"id": "RedsHouse2FSNESText", "line": 49, "en": ["\ttext \"<PLAYER> played the\"", "\tline \"SNES.\""], "de": ["\ttext \"<PLAYER> spielt auf\"", "\tline \"dem SNES.\""]},
+  {"id": "RedsHouse2FSNESText", "line": 52, "en": ["\tpara \"Better get going--\"", "\tline \"no time to lose!\""], "de": ["\tpara \"Jetzt aber los!\"", "\tline \"Keine Zeit zu\"", "\tcont \"verlieren!\""]}
+]

@@ -1,0 +1,14 @@
+[
+  {"id": "ValenciaIslandCooltrainermText", "line": 30, "en": ["\ttext \"A couple of strong\"", "\tline \"trainers live in\"", "\tcont \"that house.\""], "de": ["\ttext \"In dem Haus\"", "\tline \"wohnen zwei\"", "\tcont \"starke Trainer.\""]},
+  {"id": "ValenciaIslandCooltrainermText", "line": 34, "en": ["\tpara \"They're a mother\"", "\tline \"and her daughter…\"", "\tcont \"Or maybe her son?\""], "de": ["\tpara \"Eine Mutter und\"", "\tline \"ihre Tochter… Oder\"", "\tcont \"war es ihr Sohn?\""]},
+  {"id": "ValenciaIslandCooltrainermText", "line": 38, "en": ["\tpara \"Anyway, they're on\"", "\tline \"vacation now.\""], "de": ["\tpara \"Jedenfalls\"", "\tline \"sind sie gerade\"", "\tcont \"im Urlaub.\""]},
+  {"id": "ValenciaIslandYoungsterScript", "line": 47, "en": ["\ttext \"Prof.Ivy is\"", "\tline \"smokin' hot,\"", "\tcont \"don't you think?\""], "de": ["\ttext \"Prof. Ivy ist ganz\"", "\tline \"schön heiß,\"", "\tcont \"findest du nicht?\""]},
+  {"id": "ValenciaIslandYoungsterScript.Text2", "line": 53, "en": ["\ttext \"You may be cute,\"", "\tline \"but Prof.Ivy is\"", "\tcont \"smokin' hot!\""], "de": ["\ttext \"Du bist zwar süß,\"", "\tline \"aber Prof. Ivy ist\"", "\tcont \"richtig heiß!\""]},
+  {"id": "ValenciaIslandSignText", "line": 59, "en": ["\ttext \"Valencia Island\""], "de": ["\ttext \"Valencia Insel\""]},
+  {"id": "ValenciaIslandSignText", "line": 61, "en": ["\tpara \"Bitter Oranges\"", "\tline \"and Sweet Breezes\""], "de": ["\tpara \"Bittere Orangen\"", "\tline \"und süße Brisen\""]},
+  {"id": "ValenciaIslandGoneFishingSignText", "line": 66, "en": ["\ttext \"Gone Fishing\""], "de": ["\ttext \"Bin angeln!\""]},
+  {"id": "ValenciaIslandGoneFishingSignText", "line": 68, "en": ["\tpara \"(On vacation\"", "\tline \"in Alola!)\""], "de": ["\tpara \"(Im Urlaub in\"", "\tline \"Alola!)\""]},
+  {"id": "ValenciaIslandLockedDoorText", "line": 73, "en": ["\ttext \"It's locked…\""], "de": ["\ttext \"Abgeschlossen…\""]},
+  {"id": "IvysLabSignText", "line": 77, "en": ["\ttext \"Ivy Research\"", "\tline \"№.2 Bayview\""], "de": ["\ttext \"Ivys Labor\"", "", "\tpara \"Buchtblick 2\""]},
+  {"id": "IvysHouseSignText", "line": 82, "en": ["\ttext \"Ivy's House\""], "de": ["\ttext \"Ivys Haus\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanPoliceStationFishingGuruText", "line": 20, "en": ["\ttext \"I heard that some\"", "\tline \"shady character is\"", "\tcont \"skulking about.\""], "de": ["\ttext \"Hier soll sich\"", "\tline \"ein verdächtiger\"", "\tcont \"Kerl herumtreiben.\""]},
+  {"id": "CeruleanPoliceStationFishingGuruText", "line": 24, "en": ["\tpara \"I won't stand for\"", "\tline \"it if he turns out\"", "\tcont \"to be a thief.\""], "de": ["\tpara \"Wenn das ein Dieb\"", "\tline \"ist, bekommt er es\"", "\tcont \"mit mir zu tun!\""]},
+  {"id": "CeruleanPoliceStationPokefanFText", "line": 30, "en": ["\ttext \"We were held up by\"", "\tline \"robbers before.\""], "de": ["\ttext \"Wir sind schon\"", "\tline \"einmal ausgeraubt\"", "\tcont \"worden.\""]},
+  {"id": "CeruleanDiglettText", "line": 35, "en": ["\ttext \"Diglett: Dug dug.\""], "de": ["\ttext \"Digda: Dig, dig.\""]}
+]

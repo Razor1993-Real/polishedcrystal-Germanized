@@ -1,0 +1,7 @@
+[
+  {"id": "PewterMartYoungsterText", "line": 20, "en": ["\ttext \"Hi! Check out my\"", "\tline \"Gyarados!\""], "de": ["\ttext \"Hi! Sieh dir\"", "\tline \"mein Garados an!\""]},
+  {"id": "PewterMartYoungsterText", "line": 23, "en": ["\tpara \"I raised it from a\"", "\tline \"Magikarp. I can't\""], "de": ["\tpara \"Ich hab\"", "\tline \"es großgezogen,\""]},
+  {"id": "PewterMartYoungsterText", "line": 26, "en": ["\tpara \"believe how strong\"", "\tline \"it has become.\""], "de": ["\tpara \"seit es ein\"", "\tline \"Karpador war.\"", "", "\tpara \"Kaum zu glauben,\"", "\tline \"wie stark\"", "\tcont \"es geworden ist!\""]},
+  {"id": "PewterMartSuperNerdText", "line": 31, "en": ["\ttext \"There once was a\"", "\tline \"weird old man who\"", "\tcont \"sold Magikarp.\""], "de": ["\ttext \"Früher verkaufte\"", "\tline \"ein seltsamer\"", "\tcont \"alter Mann\"", "\tcont \"hier Karpador.\""]},
+  {"id": "PewterMartSuperNerdText", "line": 35, "en": ["\tpara \"He was saying the\"", "\tline \"Magikarp from the\"", "", "\tpara \"Lake of Rage were\"", "\tline \"excellent.\""], "de": ["\tpara \"Er sagte immer,\"", "\tline \"die Karpador\"", "\tcont \"aus dem See\"", "\tcont \"des Zorns seien\"", "\tcont \"besonders gut.\""]}
+]

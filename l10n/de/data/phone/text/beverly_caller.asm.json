@@ -1,0 +1,22 @@
+[
+  {"id": "BeverlyMadeMonEvenCuterText", "line": 2, "en": ["\ttext \"I fancied up my\"", "\tline \"\""], "de": ["\ttext \"Ich hab\"", "\tline \"mein \""]},
+  {"id": "BeverlyMadeMonEvenCuterText", "line": 5, "en": ["\ttext \" and\""], "de": []},
+  {"id": "BeverlyMadeMonEvenCuterText", "line": 7, "en": ["\tpara \"made it even cuter\"", "\tline \"than before!\""], "de": ["\tpara \"herausgeputzt.\"", "\tline \"Jetzt ist es noch\"", "\tcont \"süßer als vorher!\""]},
+  {"id": "BeverlyDefeatedMonText", "line": 12, "en": ["\ttext \"I happened to come\"", "\tline \"across a wild\"", "\tcont \"Snubbull recently.\""], "de": ["\ttext \"Neulich ist\"", "\tline \"mir ein wildes\"", "\tcont \"Snubbull begegnet.\""]},
+  {"id": "BeverlyDefeatedMonText", "line": 16, "en": ["\tpara \"My Snubbull, I\"", "\tline \"assure you, was\""], "de": ["\tpara \"Aber mein Snubbull\"", "\tline \"ist viel süßer,\""]},
+  {"id": "BeverlyDefeatedMonText", "line": 19, "en": ["\tpara \"far cuter than the\"", "\tline \"wild one.\""], "de": ["\tpara \"das versichere\"", "\tline \"ich dir!\""]},
+  {"id": "BeverlyLostAMonText", "line": 24, "en": ["\ttext \"I happened to see\"", "\tline \"a wild Marill the\""], "de": ["\ttext \"Neulich habe ich\"", "\tline \"ein wildes Marill\"", "\tcont \"gesehen.\""]},
+  {"id": "BeverlyLostAMonText", "line": 27, "en": ["\tpara \"other day.\"", "\tline \"Or so I thought.\""], "de": ["\tpara \"Das dachte ich\"", "\tline \"zumindest…\""]},
+  {"id": "BeverlyLostAMonText", "line": 30, "en": ["\tpara \"A closer look\"", "\tline \"showed it was\""], "de": ["\tpara \"Als ich genauer\"", "\tline \"hinsah, war es ein\"", "\tcont \"\"", "\ttext_ram wStringBuffer4", "\ttext \".\""]},
+  {"id": "BeverlyLostAMonText", "line": 33, "en": ["\tpara \"\"", "\ttext_ram wStringBuffer4", "\ttext \". I was\"", "\tline \"quite miffed.\""], "de": ["\tpara \"So ein Ärger!\""]},
+  {"id": "BeverlyHangUpText", "line": 40, "en": ["\ttext \"You can expect a\"", "\tline \"call from me.\""], "de": ["\ttext \"Ich melde mich,\"", "\tline \"versprochen.\""]},
+  {"id": "BeverlyFoundItemText", "line": 45, "en": ["\ttext \"My husband got\"", "\tline \"some Nuggets.\""], "de": ["\ttext \"Mein Mann hat\"", "\tline \"ein paar Nuggets\"", "\tcont \"bekommen.\""]},
+  {"id": "BeverlyFoundItemText", "line": 48, "en": ["\tpara \"If you'd like, you\"", "\tline \"could have one as\""], "de": ["\tpara \"Zum Dank für deine\"", "\tline \"Hilfe schenke ich\"", "\tcont \"dir gern eins.\""]},
+  {"id": "BeverlyFoundItemText", "line": 51, "en": ["\tpara \"thanks for helping\"", "\tline \"me out.\"", "", "\tpara \"I'll be at\"", "\tline \"\""], "de": ["\tpara \"Ich bin\"", "\tline \"im \""]},
+  {"id": "BeverlyFoundItemText", "line": 59, "en": ["\tpara \"Please come see me\"", "\tline \"when you can.\""], "de": ["\tpara \"Komm vorbei,\"", "\tline \"wenn du Zeit hast.\""]},
+  {"id": "BeverlyLetsChatAboutMonAgainText", "line": 64, "en": ["\ttext \"Are your #mon\"", "\tline \"in prime form?\""], "de": ["\ttext \"Sind deine #mon\"", "\tline \"in Bestform?\""]},
+  {"id": "BeverlyLetsChatAboutMonAgainText", "line": 67, "en": ["\tpara \"Let's chat about\"", "\tline \"#mon again.\""], "de": ["\tpara \"Lass uns bald\"", "\tline \"mal wieder über\"", "\tcont \"#mon plaudern.\""]},
+  {"id": "BeverlyComePickUpText", "line": 72, "en": ["\ttext \"Pardon?\"", "\tline \"Oh, the Nugget?\""], "de": ["\ttext \"Wie bitte?\"", "\tline \"Ach, das Nugget!\"", "\tcont \"Nur keine Eile.\""]},
+  {"id": "BeverlyComePickUpText", "line": 75, "en": ["\tpara \"There's no need to\"", "\tline \"hurry. Come see me\"", "", "\tpara \"in \""], "de": ["\tpara \"Komm einfach in\"", "\tline \"den \""]},
+  {"id": "BeverlyComePickUpText", "line": 80, "en": ["\tline \"when you can.\""], "de": ["\ttext \",\"", "\tcont \"wenn du Zeit hast.\""]}
+]

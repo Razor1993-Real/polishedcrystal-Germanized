@@ -1,0 +1,8 @@
+[
+  {"id": "CeladonUniversityNursesOfficeNurseScript", "line": 29, "en": ["\ttext \"Stay safe, dear!\""], "de": ["\ttext \"Pass gut auf dich\"", "\tline \"auf, mein Schatz!\""]},
+  {"id": "CeladonUniversityNursesOfficeNurseText", "line": 33, "en": ["\ttext \"Come in, dear.\"", "\tline \"Are you feeling\"", "\tcont \"well?\""], "de": ["\ttext \"Komm rein,\"", "\tline \"mein Schatz.\"", "\tcont \"Geht es dir gut?\""]},
+  {"id": "CeladonUniversityNursesOfficeNurseText", "line": 37, "en": ["\tpara \"Or are your #-\"", "\tline \"mon tuckered out?\""], "de": ["\tpara \"Oder sind deine\"", "\tline \"#mon erschöpft?\""]},
+  {"id": "CeladonUniversityNursesOfficeNurseText", "line": 40, "en": ["\tpara \"Please rest here\"", "\tline \"for a while!\""], "de": ["\tpara \"Ruht euch hier\"", "\tline \"ein bisschen aus!\""]},
+  {"id": "CeladonUniversityNursesOfficeSignText", "line": 45, "en": ["\ttext \"A healthy #mon\"", "\tline \"is a happy #-\"", "\tcont \"mon!\""], "de": ["\ttext \"Ein gesundes\"", "\tline \"#mon ist\"", "\tcont \"ein glückliches\"", "\tcont \"#mon!\""]},
+  {"id": "CeladonUniversityNursesOfficeSignText", "line": 49, "en": ["\tpara \"Don't let your\"", "\tline \"friends faint\"", "\tcont \"during battle!\""], "de": ["\tpara \"Lass die KP\"", "\tline \"deiner Freunde\"", "\tcont \"im Kampf nie\"", "\tcont \"auf null sinken!\""]}
+]

@@ -1,0 +1,4 @@
+[
+  {"id": "GetAbilityNameAndPkmn.got_pkmn_name", "line": 208, "en": ["\t; Append 's"], "de": ["\t; Separate the nickname from the ability on the line below."]},
+  {"id": "GetAbilityNameAndPkmn.name_loop", "line": 215, "en": ["\tld [hl], '\\'s'"], "de": ["\tld [hl], ':'"]}
+]

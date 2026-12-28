@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanGymBadgeSpeechHouseGentlemanScript.Text2", "line": 28, "en": ["\ttext \"You're collecting\"", "\tline \"Kanto Gym Badges?\"", "\tcont \"Good luck!\""], "de": ["\ttext \"Du sammelst die\"", "\tline \"Orden von Kanto?\"", "\tcont \"Viel Glück!\""]},
+  {"id": "CeruleanGymBadgeSpeechHouseGentlemanScript.Text1", "line": 34, "en": ["\ttext \"We had a spate of\"", "\tline \"burglaries a few\""], "de": ["\ttext \"Vor ein paar\"", "\tline \"Jahren gab es hier\"", "\tcont \"eine ganze Serie\"", "\tcont \"von Einbrüchen.\""]},
+  {"id": "CeruleanGymBadgeSpeechHouseGentlemanScript.Text1", "line": 37, "en": ["\tpara \"years back, so now\"", "\tline \"everyone's super\"", "\tcont \"cautious.\""], "de": ["\tpara \"Seither sind\"", "\tline \"alle besonders\"", "\tcont \"vorsichtig.\""]},
+  {"id": "CeruleanGymBadgeSpeechHouseGentlemanScript.Text1", "line": 41, "en": ["\tpara \"Who are you?\""], "de": ["\tpara \"Wer bist du\"", "\tline \"überhaupt?\""]}
+]

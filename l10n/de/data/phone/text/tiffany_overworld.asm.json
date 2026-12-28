@@ -1,0 +1,15 @@
+[
+  {"id": "TiffanyAskNumber1Text", "line": 2, "en": ["\ttext \"Hey! You like\"", "\tline \"Clefairy too?\""], "de": ["\ttext \"Hey, du magst auch\"", "\tline \"Piepi? Sind sie\"", "\tcont \"nicht süß?\""]},
+  {"id": "TiffanyAskNumber1Text", "line": 5, "en": ["\tpara \"They're so very\"", "\tline \"cute, aren't they?\""], "de": ["\tpara \"Wir könnten gute\"", "\tline \"Freunde werden!\""]},
+  {"id": "TiffanyAskNumber1Text", "line": 8, "en": ["\tpara \"I think we can be\"", "\tline \"good friends!\"", "", "\tpara \"I want to know\"", "\tline \"your phone number!\"", "", "\tpara \"Let's talk about\"", "\tline \"Clefairy!\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Nummer? Lass uns\"", "\tcont \"über Piepi reden!\""]},
+  {"id": "TiffanyAskNumber2Text", "line": 19, "en": ["\ttext \"I want to know\"", "\tline \"your phone number!\""], "de": ["\ttext \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "TiffanyAskNumber2Text", "line": 22, "en": ["\tpara \"Let's talk about\"", "\tline \"Clefairy!\""], "de": ["\tpara \"Dann können wir\"", "\tline \"über Piepi reden!\""]},
+  {"id": "TiffanyNumberAcceptedText", "line": 27, "en": ["\ttext \"Isn't my Clefairy\"", "\tline \"super adorable?\""], "de": ["\ttext \"Ist mein Piepi\"", "\tline \"nicht wunderbar?\""]},
+  {"id": "TiffanyNumberDeclinedText", "line": 32, "en": ["\ttext \"Aww… Oh well.\"", "\tline \"Look for me if you\""], "de": ["\ttext \"Och… Na gut.\"", "\tline \"Komm zu mir,\""]},
+  {"id": "TiffanyNumberDeclinedText", "line": 35, "en": ["\tpara \"want to talk about\"", "\tline \"Clefairy.\""], "de": ["\tpara \"wenn du über Piepi\"", "\tline \"reden möchtest.\""]},
+  {"id": "TiffanyPhoneFullText", "line": 40, "en": ["\ttext \"Oh? Your phone\"", "\tline \"registry is full.\""], "de": ["\ttext \"Oh? Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll.\""]},
+  {"id": "TiffanyRematchText", "line": 45, "en": ["\ttext \"There you are!\"", "", "\tpara \"Clefairy, I want\"", "\tline \"you to try hard!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Piepi, gib\"", "\tcont \"dein Bestes!\""]},
+  {"id": "TiffanyGiftText", "line": 52, "en": ["\ttext \"You took a long\"", "\tline \"time. See this?\""], "de": ["\ttext \"Da bist du ja\"", "\tline \"endlich!\""]},
+  {"id": "TiffanyGiftText", "line": 55, "en": ["\tpara \"Isn't it cute?\"", "\tline \"It's my Clefairy's\"", "\tcont \"FairyFeather.\""], "de": ["\tpara \"Schau mal, ist sie\"", "\tline \"nicht süß?\"", "", "\tpara \"Das ist die\"", "\tline \"Feendaune von\"", "\tcont \"meinem Piepi.\""]},
+  {"id": "TiffanyPackFullText", "line": 61, "en": ["\ttext \"Uh-oh. Your Bag\"", "\tline \"is crammed full.\""], "de": ["\ttext \"Oh, dein Beutel\"", "\tline \"ist voll!\""]}
+]

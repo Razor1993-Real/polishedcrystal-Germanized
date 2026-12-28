@@ -1,0 +1,12 @@
+[
+  {"id": "BethAskNumber1Text", "line": 2, "en": ["\ttext \"It's been a while\"", "\tline \"since I lost…\""], "de": ["\ttext \"So lange habe\"", "\tline \"ich nicht\"", "\tcont \"mehr verloren…\"", "\tcont \"Du kämpfst\"", "\tcont \"wirklich gut!\""]},
+  {"id": "BethAskNumber1Text", "line": 5, "en": ["\tpara \"You're very good\"", "\tline \"at battling.\""], "de": ["\tpara \"Wir sollten bald\"", "\tline \"wieder kämpfen.\""]},
+  {"id": "BethAskNumber1Text", "line": 8, "en": ["\tpara \"We should battle\"", "\tline \"again sometime.\""], "de": ["\tpara \"Gegen jemanden\"", "\tline \"wie dich kann\"", "\tcont \"ich mich bestimmt\"", "\tcont \"noch verbessern.\""]},
+  {"id": "BethAskNumber1Text", "line": 11, "en": ["\tpara \"By challenging a\"", "\tline \"tough trainer like\"", "", "\tpara \"you, I think I can\"", "\tline \"get better too.\"", "", "\tpara \"So how about it?\"", "", "\tpara \"Would you give me\"", "\tline \"your phone number?\""], "de": ["\tpara \"Wie wär's?\"", "\tline \"Gibst du mir deine\"", "\tcont \"Telefonnummer?\""]},
+  {"id": "BethAskNumber2Text", "line": 24, "en": ["\ttext \"By challenging a\"", "\tline \"tough trainer like\""], "de": ["\ttext \"Gegen jemanden\"", "\tline \"wie dich kann\"", "\tcont \"ich mich bestimmt\"", "\tcont \"noch verbessern.\""]},
+  {"id": "BethAskNumber2Text", "line": 27, "en": ["\tpara \"you, I think I can\"", "\tline \"get better too.\"", "", "\tpara \"So how about it?\"", "", "\tpara \"Would you give me\"", "\tline \"your phone number?\""], "de": ["\tpara \"Wie wär's?\"", "\tline \"Gibst du mir deine\"", "\tcont \"Telefonnummer?\""]},
+  {"id": "BethNumberAcceptedText", "line": 37, "en": ["\ttext \"Let's battle again\"", "\tline \"sometime!\""], "de": ["\ttext \"Lass uns wieder\"", "\tline \"kämpfen!\""]},
+  {"id": "BethNumberDeclinedText", "line": 42, "en": ["\ttext \"That's too bad…\"", "", "\tpara \"Let me know if you\"", "\tline \"change your mind.\""], "de": ["\ttext \"Wie schade… Gib\"", "\tline \"mir Bescheid, wenn\"", "\tcont \"du deine Meinung\"", "\tcont \"änderst.\""]},
+  {"id": "BethPhoneFullText", "line": 49, "en": ["\ttext \"Oh no. Your phone\"", "\tline \"is out of memory.\""], "de": ["\ttext \"Oh nein! Dein\"", "\tline \"Handy ist voll.\""]},
+  {"id": "BethRematchText", "line": 54, "en": ["\ttext \"You sure kept me\"", "\tline \"waiting! Let's go!\""], "de": ["\ttext \"Du hast mich\"", "\tline \"warten lassen!\"", "\tcont \"Los!\""]}
+]

@@ -1,0 +1,20 @@
+[
+  {"id": "DimCave3FSetUpStoneTable.Boulder", "line": 60, "en": ["\ttext \"The boulder fell\"", "\tline \"through.\""], "de": ["\ttext \"Der Felsen ist\"", "\tline \"durch das Loch\"", "\tcont \"gefallen!\""]},
+  {"id": "GenericTrainerEngineerHugo", "line": 67, "en": ["\ttext \"The noise of that\"", "\tline \"mine cart gave me\"", "\tcont \"a scare.\""], "de": ["\ttext \"Das Rumpeln\"", "\tline \"der Lore hat mich\"", "\tcont \"erschreckt.\""]},
+  {"id": "GenericTrainerEngineerHugo", "line": 71, "en": ["\tpara \"You always have to\"", "\tline \"stay alert for a\"", "\tcont \"cave-in here.\""], "de": ["\tpara \"Hier muss man\"", "\tline \"immer aufpassen,\"", "\tcont \"dass die Höhle\"", "\tcont \"nicht einstürzt.\""]},
+  {"id": "GenericTrainerEngineerHugo.SeenText", "line": 77, "en": ["\ttext \"Cave-in!\""], "de": ["\ttext \"Die Höhle stürzt\"", "\tline \"ein!\""]},
+  {"id": "GenericTrainerEngineerHugo.BeatenText", "line": 81, "en": ["\ttext \"Oh, you just\"", "\tline \"pushed a boulder!\""], "de": ["\ttext \"Ach, du hast nur\"", "\tline \"einen Felsen\"", "\tcont \"verschoben!\""]},
+  {"id": "GenericTrainerBlackbeltTakeo", "line": 88, "en": ["\ttext \"All I want is to\"", "\tline \"train in peace.\""], "de": ["\ttext \"Ich will doch nur\"", "\tline \"in Ruhe\"", "\tcont \"trainieren.\""]},
+  {"id": "GenericTrainerBlackbeltTakeo.SeenText", "line": 93, "en": ["\ttext \"I'm training here\"", "\tline \"alone with my\"", "\tcont \"#mon.\""], "de": ["\ttext \"Ich trainiere\"", "\tline \"hier allein mit\"", "\tcont \"meinen #mon.\""]},
+  {"id": "GenericTrainerBlackbeltTakeo.SeenText", "line": 97, "en": ["\tpara \"Leave at once!\""], "de": ["\tpara \"Verschwinde!\""]},
+  {"id": "GenericTrainerBlackbeltTakeo.BeatenText", "line": 101, "en": ["\ttext \"Clearly I need\"", "\tline \"more training…\""], "de": ["\ttext \"Ich muss wohl noch\"", "\tline \"mehr trainieren…\""]},
+  {"id": "GenericTrainerHikerFloyd", "line": 108, "en": ["\ttext \"I am SO lost in\"", "\tline \"here!\""], "de": ["\ttext \"Ich hab mich hier\"", "\tline \"TOTAL verlaufen!\""]},
+  {"id": "GenericTrainerHikerFloyd", "line": 111, "en": ["\tpara \"I should stick to\"", "\tline \"hiking outdoors.\""], "de": ["\tpara \"Ich sollte lieber\"", "\tline \"im Freien wandern.\""]},
+  {"id": "GenericTrainerHikerFloyd.SeenText", "line": 116, "en": ["\ttext \"This cave makes me\"", "\tline \"so ANGRY!\""], "de": ["\ttext \"Diese Höhle macht\"", "\tline \"mich so WÜTEND!\""]},
+  {"id": "GenericTrainerHikerFloyd.SeenText", "line": 119, "en": ["\tpara \"I'll battle to let\"", "\tline \"off some steam!\""], "de": ["\tpara \"Bei einem Kampf\"", "\tline \"kann ich Dampf\"", "\tcont \"ablassen!\""]},
+  {"id": "GenericTrainerHikerFloyd.BeatenText", "line": 124, "en": ["\ttext \"I got beat down by\"", "\tline \"a kid!\""], "de": ["\ttext \"Mich hat ein Kind\"", "\tline \"fertiggemacht!\""]},
+  {"id": "DimCave3FPokefanmScript", "line": 136, "en": ["\ttext \"What?! Do you\"", "\tline \"have a map?\""], "de": ["\ttext \"Was?! Hast du eine\"", "\tline \"Karte?\""]},
+  {"id": "DimCave3FPokefanmScript.QuestionText", "line": 141, "en": ["\ttext \"Are you lost?\""], "de": ["\ttext \"Hast du dich\"", "\tline \"verlaufen?\""]},
+  {"id": "DimCave3FPokefanmScript.YesText", "line": 145, "en": ["\ttext \"Me too!\""], "de": ["\ttext \"Ich auch! Mein\"", "\tline \"Kompass spielt\"", "\tcont \"beim Kraftwerk\"", "\tcont \"verrückt.\""]},
+  {"id": "DimCave3FPokefanmScript.YesText", "line": 147, "en": ["\tpara \"The Power Plant\"", "\tline \"messes with my\"", "", "\tpara \"compass, and I\"", "\tline \"don't have a map.\""], "de": ["\tpara \"Und ich hab\"", "\tline \"keine Karte.\""]}
+]

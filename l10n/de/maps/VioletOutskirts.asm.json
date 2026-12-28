@@ -1,0 +1,4 @@
+[
+  {"id": "VioletOutskirtsCemeterySignText", "line": 53, "en": ["\ttext \"Violet Cemetery\"", "\tline \"Caretaker's House\""], "de": ["\ttext \"Friedhof von\"", "\tline \"Viola City\"", "", "\tpara \"Haus der\"", "\tline \"Friedhofswärterin\""]},
+  {"id": "VioletOutskirtsHeadstoneText", "line": 58, "en": ["\ttext \"It's too faded\"", "\tline \"to read…\""], "de": ["\ttext \"Die Schrift ist zu\"", "\tline \"verblasst, um sie\"", "\tcont \"zu lesen…\""]}
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "Route26HealHouseTeacherScript", "line": 29, "en": ["\ttext \"There!\"", "", "\tpara \"Your #mon are\"", "\tline \"looking good!\"", "", "\tpara \"Keep at it!\""], "de": ["\ttext \"So! Deine #mon\"", "\tline \"sind wieder fit!\"", "\tcont \"Weiter so!\""]},
+  {"id": "Route26HealHouseRestAWhileText", "line": 38, "en": ["\ttext \"Your #mon look\"", "\tline \"a little tired.\""], "de": ["\ttext \"Deine #mon\"", "\tline \"sehen müde aus.\""]},
+  {"id": "Route26HealHouseRestAWhileText", "line": 41, "en": ["\tpara \"You should rest\"", "\tline \"them a while.\""], "de": ["\tpara \"Gönne ihnen eine\"", "\tline \"kleine Pause.\""]}
+]

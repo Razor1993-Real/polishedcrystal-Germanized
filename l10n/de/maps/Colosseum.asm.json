@@ -1,0 +1,3 @@
+[
+  {"id": "CableClubFriendScript", "line": 61, "en": ["\ttext \"Your friend is\"", "\tline \"ready.\""], "de": ["\ttext \"Dein Gegenüber ist\"", "\tline \"bereit.\""]}
+]

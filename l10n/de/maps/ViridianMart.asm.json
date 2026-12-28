@@ -1,0 +1,7 @@
+[
+  {"id": "ViridianMartLassText", "line": 20, "en": ["\ttext \"The Gym Leader\"", "\tline \"here is totally\"", "\tcont \"cool.\""], "de": ["\ttext \"Unser Arenaleiter\"", "\tline \"ist echt cool!\""]},
+  {"id": "ViridianMartLassText", "line": 24, "en": ["\tpara \"He's the only one\"", "\tline \"without a type\"", "\tcont \"specialty.\""], "de": ["\tpara \"Als Einziger hat\"", "\tline \"er sich auf keinen\"", "\tcont \"bestimmten Typ\"", "\tcont \"spezialisiert.\""]},
+  {"id": "ViridianMartLassText", "line": 28, "en": ["\tpara \"He likes to keep\"", "\tline \"people guessing.\""], "de": ["\tpara \"Er lässt seine\"", "\tline \"Gegner gern\"", "\tcont \"im Ungewissen.\""]},
+  {"id": "ViridianMartCooltrainerMText", "line": 33, "en": ["\ttext \"Have you been to\"", "\tline \"Cinnabar?\""], "de": ["\ttext \"Warst du schon auf\"", "\tline \"der Zinnoberinsel?\""]},
+  {"id": "ViridianMartCooltrainerMText", "line": 36, "en": ["\tpara \"It's an island way\"", "\tline \"south of here.\""], "de": ["\tpara \"Sie liegt weit\"", "\tline \"südlich von hier.\""]}
+]

@@ -1,0 +1,17 @@
+[
+  {"id": "BethAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\"", "\tline \"\"", "\ttext_ram wStringBuffer3", "\ttext \".\"", "\tpara \"Oh, <PLAYER>.\"", "\tline \"Good morning.\"", "\tpara \"\"", "\tdone", "", "BethAnswerPhoneDayText:", "\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "BethAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Oh. Hi, <PLAYER>.\""], "de": ["\tpara \"Oh, <PLAYER>!\"", "\tline \"Guten Morgen!\""]},
+  {"id": "BethAnswerPhoneDayText", "line": 20, "en": ["BethAnswerPhoneNiteText:", "\ttext \"Hello, this is\""], "de": ["BethAnswerPhoneDayText:", "\ttext \"Hallo, hier ist\""]},
+  {"id": "BethAnswerPhoneNiteText", "line": 26, "en": ["\tpara \"Oh, <PLAYER>.\"", "\tline \"Good evening.\""], "de": ["\tpara \"Oh, <PLAYER>!\"", "\tline \"Hi!\"", "\tdone", "", "BethAnswerPhoneNiteText:", "\ttext \"Hallo, hier ist\"", "\tline \"\"", "\ttext_ram wStringBuffer3", "\ttext \".\"", "", "\tpara \"Oh, <PLAYER>!\"", "\tline \"Guten Abend!\""]},
+  {"id": "BethGreetText", "line": 31, "en": ["\ttext \"Good morning,\""], "de": ["\ttext \"Guten Morgen,\""]},
+  {"id": "BethGreetText", "line": 34, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "BethGreetText", "line": 36, "en": ["\ttext \".\"", "\tline \"Were you sleeping?\""], "de": ["\ttext \". Hab\"", "\tline \"ich dich geweckt?\""]},
+  {"id": "BethGreetDayText", "line": 41, "en": ["\ttext \"<PLAYER>, hi!\"", "\tline \"This is \""], "de": ["\ttext \"Guten Tag,\"", "\tline \"<PLAYER>!\"", "", "\tpara \"Hier ist \""]},
+  {"id": "BethGreetDayText", "line": 45, "en": ["", "\tpara \"Do you have some\"", "\tline \"time?\""], "de": ["\tline \"Zeit zum Reden?\""]},
+  {"id": "BethGreetNiteText", "line": 51, "en": ["\ttext \"Hi, <PLAYER>.\"", "\tline \"Good evening.\""], "de": ["\ttext \"Guten Abend,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "BethGreetNiteText", "line": 54, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "BethGreetNiteText", "line": 57, "en": ["", "\tpara \"I hope you were\"", "\tline \"awake.\""], "de": ["\tline \"Ich hoffe, du\"", "\tcont \"warst noch wach.\""]},
+  {"id": "BethGenericText", "line": 63, "en": ["\ttext \"Are you the kind\"", "\tline \"of person who goes\""], "de": ["\ttext \"Gehst du oft ins\"", "\tline \"#mon-Center?\""]},
+  {"id": "BethGenericText", "line": 66, "en": ["\tpara \"to #mon Centers\"", "\tline \"often?\""], "de": ["\tpara \"Ich gehe\"", "\tline \"jeden Tag hin.\""]},
+  {"id": "BethGenericText", "line": 69, "en": ["\tpara \"I go every day.\"", "\tline \"Watching out for\"", "", "\tpara \"the health of your\"", "\tline \"#mon is a basic\"", "", "\tpara \"part of being a\"", "\tline \"#mon trainer.\""], "de": ["\tpara \"Als Trainer muss\"", "\tline \"man doch auf die\"", "\tcont \"Gesundheit seiner\"", "\tcont \"#mon achten!\""]}
+]

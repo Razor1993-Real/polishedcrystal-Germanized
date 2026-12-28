@@ -1,0 +1,3 @@
+[
+  {"id": "DefaultOptions", "line": 17, "index": 2, "count": 3, "en": ["\tdb 0"], "de": ["\tdb (1 << CLOCK_FORMAT) | (1 << POKEDEX_UNITS)"]}
+]

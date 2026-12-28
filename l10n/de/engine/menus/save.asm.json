@@ -1,0 +1,6 @@
+[
+  {"id": "VerifyGameVersion.SaveUpgradeScreen", "line": 700, "en": ["\ttext  \"Your save file does\"", "\tnext1 \"not match the game\"", "\tnext1 \"version of this ROM.\""], "de": ["\ttext  \"Dein Spielstand\"", "\tnext1 \"passt nicht zu\"", "\tnext1 \"dieser Version.\""]},
+  {"id": "VerifyGameVersion.SaveUpgradeScreen", "line": 704, "en": ["\tnext1 \"If your save is old,\"", "\tnext1 \"please consult the\"", "\tnext1 \"documentation for\"", "\tnext1 \"this game release\"", "\tnext1 \"for instructions to\"", "\tnext1 \"upgrade your save.\""], "de": ["\tnext1 \"Bei einem alten\"", "\tnext1 \"Spielstand findest\"", "\tnext1 \"du Hinweise zur\"", "\tnext1 \"Aktualisierung in\"", "\tnext1 \"der Anleitung zu\"", "\tnext1 \"dieser Version.\""]},
+  {"id": "VerifyGameVersion.SaveUpgradeScreen", "line": 711, "en": ["\tnext1 \"Game version:\""], "de": ["\tnext1 \"Spielversion:\""]},
+  {"id": "VerifyGameVersion.SaveUpgradeScreen", "line": 713, "en": ["\tnext1 \"Save version:\""], "de": ["\tnext1 \"Speicherdaten:\""]}
+]

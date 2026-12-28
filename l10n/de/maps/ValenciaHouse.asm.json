@@ -1,0 +1,4 @@
+[
+  {"id": "ValenciaHouseLassText", "line": 18, "en": ["\ttext \"Prof.Ivy is really\"", "\tline \"cool!\""], "de": ["\ttext \"Prof. Ivy ist\"", "\tline \"echt toll!\""]},
+  {"id": "ValenciaHouseLassText", "line": 21, "en": ["\tpara \"She helped my\"", "\tline \"#mon when they\"", "\tcont \"were sick!\""], "de": ["\tpara \"Sie hat\"", "\tline \"meinen #mon\"", "\tcont \"geholfen, als sie\"", "\tcont \"krank waren!\""]}
+]

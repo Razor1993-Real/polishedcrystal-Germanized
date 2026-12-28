@@ -1,0 +1,10 @@
+[
+  {"id": "MrFujisHouseSuperNerdText", "line": 22, "en": ["\ttext \"Mr.Fuji does live\"", "\tline \"here, but he's not\"", "\tcont \"home now.\""], "de": ["\ttext \"Mr. Fuji\"", "\tline \"wohnt hier,\""]},
+  {"id": "MrFujisHouseSuperNerdText", "line": 26, "en": ["\tpara \"He might be at the\"", "\tline \"House of Souls.\""], "de": ["\tpara \"ist aber gerade\"", "\tline \"nicht zu Hause.\"", "", "\tpara \"Vielleicht\"", "\tline \"ist er im Haus\"", "\tcont \"der Erinnerungen.\""]},
+  {"id": "MrFujisHouseLassText", "line": 31, "en": ["\ttext \"Some cold-hearted\"", "\tline \"people stop caring\"", "\tcont \"for their #mon.\""], "de": ["\ttext \"Manche Menschen\"", "\tline \"sind so herzlos,\""]},
+  {"id": "MrFujisHouseLassText", "line": 35, "en": ["\tpara \"Grandpa takes in\"", "\tline \"the poor homeless\""], "de": ["\tpara \"dass sie ihre\"", "\tline \"#mon einfach\"", "\tcont \"im Stich lassen.\""]},
+  {"id": "MrFujisHouseLassText", "line": 38, "en": ["\tpara \"#mon and takes\"", "\tline \"care of them.\""], "de": ["\tpara \"Opa nimmt die\"", "\tline \"armen, heimatlosen\"", "\tcont \"#mon auf und\"", "\tcont \"sorgt für sie.\""]},
+  {"id": "MrFujisPsyduckText", "line": 43, "en": ["\ttext \"Psyduck: Gu-guwa?\""], "de": ["\ttext \"Enton: Qua-qua?\""]},
+  {"id": "MrFujisNidorinoText", "line": 47, "en": ["\ttext \"Nidorino: Gyun!\""], "de": ["\ttext \"Nidorino: Nido!\""]},
+  {"id": "MrFujisPidgeyText", "line": 51, "en": ["\ttext \"Pidgey: Pijji!\""], "de": ["\ttext \"Taubsi: Gru gru!\""]}
+]

@@ -1,0 +1,15 @@
+[
+  {"id": "ToddAskNumber1Text", "line": 2, "en": ["\ttext \"From here, I can\"", "\tline \"see Goldenrod's\""], "de": ["\ttext \"Von hier aus sehe\"", "\tline \"ich das Kaufhaus\"", "\tcont \"von Dukatia City.\""]},
+  {"id": "ToddAskNumber1Text", "line": 5, "en": ["\tpara \"Dept.Store. They\"", "\tline \"have bargain sales\""], "de": ["\tpara \"Ab und zu gibt es\"", "\tline \"auf dem Dach einen\"", "\tcont \"Sonderverkauf.\""]},
+  {"id": "ToddAskNumber1Text", "line": 8, "en": ["\tpara \"up on the rooftop\"", "\tline \"every so often.\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "ToddAskNumber1Text", "line": 11, "en": ["\tpara \"Could I get your\"", "\tline \"phone number?\"", "", "\tpara \"I'll call you when\"", "\tline \"they have a sale.\""], "de": ["\tpara \"Ich melde mich,\"", "\tline \"sobald es wieder\"", "\tcont \"so weit ist.\""]},
+  {"id": "ToddAskNumber2Text", "line": 19, "en": ["\ttext \"If you give me\"", "\tline \"your number, I'll\""], "de": ["\ttext \"Gibst du mir\"", "\tline \"deine Nummer?\""]},
+  {"id": "ToddAskNumber2Text", "line": 22, "en": ["\tpara \"call you when they\"", "\tline \"have a sale.\""], "de": ["\tpara \"Dann rufe ich\"", "\tline \"dich beim nächsten\"", "\tcont \"Sonderverkauf an.\""]},
+  {"id": "ToddNumberAcceptedText", "line": 27, "en": ["\ttext \"I check Goldenrod\"", "\tline \"Dept.Store every\""], "de": ["\ttext \"Ich schaue jeden\"", "\tline \"Tag im Kaufhaus\"", "\tcont \"von Dukatia City\"", "\tcont \"vorbei.\""]},
+  {"id": "ToddNumberAcceptedText", "line": 30, "en": ["\tpara \"day, so I know\"", "\tline \"when there's a\"", "\tcont \"sale.\""], "de": ["\tpara \"So weiß ich immer,\"", "\tline \"wann dort ein\"", "\tcont \"Sonderverkauf ist.\""]},
+  {"id": "ToddNumberDeclinedText", "line": 36, "en": ["\ttext \"Anyway…\""], "de": ["\ttext \"Na ja… Falls du\"", "\tline \"knapp bei Kasse\"", "\tcont \"bist, schreib dir\"", "\tcont \"meine Nummer auf.\""]},
+  {"id": "ToddNumberDeclinedText", "line": 38, "en": ["\tpara \"If you're short on\"", "\tline \"money, take down\"", "\tcont \"my number.\"", "", "\tpara \"I'll call you when\"", "\tline \"there's a sale.\""], "de": ["\tpara \"Ich rufe dich\"", "\tline \"beim nächsten\"", "\tcont \"Sonderverkauf an.\""]},
+  {"id": "ToddPhoneFullText", "line": 47, "en": ["\ttext \"Your phone doesn't\"", "\tline \"have enough memory\"", "\tcont \"for more numbers.\""], "de": ["\ttext \"Dein Telefon hat\"", "\tline \"keinen freien\"", "", "\tpara \"Speicherplatz\"", "\tline \"mehr.\""]},
+  {"id": "ToddRematchText", "line": 53, "en": ["\ttext \"I waited for you!\"", "\tline \"I even cut back my\""], "de": ["\ttext \"Da bist du ja!\""]},
+  {"id": "ToddRematchText", "line": 56, "en": ["\tpara \"shopping to raise\"", "\tline \"my #mon better!\""], "de": ["\tpara \"Ich war sogar\"", "\tline \"seltener\"", "\tcont \"einkaufen,\"", "\tcont \"um meine #mon\"", "\tcont \"besser\"", "\tcont \"zu trainieren!\""]}
+]

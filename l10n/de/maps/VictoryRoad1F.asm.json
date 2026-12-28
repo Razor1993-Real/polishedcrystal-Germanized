@@ -1,0 +1,5 @@
+[
+  {"id": "GenericTrainerVeteranmMatt", "line": 23, "en": ["\ttext \"I concede, you're\"", "\tline \"better than me!\""], "de": ["\ttext \"Ich gebe zu, du\"", "\tline \"bist besser als\"", "\tcont \"ich!\""]},
+  {"id": "VeteranmMattSeenText", "line": 28, "en": ["\ttext \"I can see you're\"", "\tline \"good! Let me see\"", "\tcont \"exactly how good!\""], "de": ["\ttext \"Dass du gut bist,\"", "\tline \"sehe ich. Jetzt\"", "\tcont \"zeig mir, wie gut!\""]},
+  {"id": "VeteranmMattBeatenText", "line": 34, "en": ["\ttext \"I had a chance…\""], "de": ["\ttext \"Ich hatte doch\"", "\tline \"eine Chance…\""]}
+]

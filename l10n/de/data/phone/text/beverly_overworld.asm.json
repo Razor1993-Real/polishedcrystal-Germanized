@@ -1,0 +1,15 @@
+[
+  {"id": "BeverlyAskNumber1Text", "line": 2, "en": ["\ttext \"Your Marill is so\"", "\tline \"cute and adorable!\""], "de": ["\ttext \"Dein Marill ist\"", "\tline \"ja zuckersüß!\""]},
+  {"id": "BeverlyAskNumber1Text", "line": 5, "en": ["\tpara \"You love #mon\"", "\tline \"just like I do!\""], "de": ["\tpara \"Du liebst #mon\"", "\tline \"genauso wie ich!\""]},
+  {"id": "BeverlyAskNumber1Text", "line": 8, "en": ["\tpara \"Want to trade\"", "\tline \"phone numbers?\""], "de": ["\tpara \"Tauschen wir\"", "\tline \"unsere Nummern?\""]},
+  {"id": "BeverlyAskNumber1Text", "line": 11, "en": ["\tpara \"Let's chat! It'll\"", "\tline \"be so much fun!\""], "de": ["\tpara \"Dann können wir\"", "\tline \"öfter plaudern.\"", "\tcont \"Das wird ein Spaß!\""]},
+  {"id": "BeverlyAskNumber2Text", "line": 16, "en": ["\ttext \"Your Marill is so\"", "\tline \"cute and adorable!\""], "de": ["\ttext \"Dein Marill ist\"", "\tline \"ja zuckersüß!\""]},
+  {"id": "BeverlyAskNumber2Text", "line": 19, "en": ["\tpara \"We should chat, it\"", "\tline \"will be fun.\""], "de": ["\tpara \"Wir sollten\"", "\tline \"öfter plaudern.\""]},
+  {"id": "BeverlyAskNumber2Text", "line": 22, "en": ["\tpara \"Can I have your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "BeverlyNumberAcceptedText", "line": 27, "en": ["\ttext \"To be honest, I\"", "\tline \"want a Marill.\"", "", "\tpara \"But I make do with\"", "\tline \"my cute Snubbull.\""], "de": ["\ttext \"Eigentlich\"", "\tline \"hätte ich gern\"", "\tcont \"ein Marill.\"", "\tcont \"Aber ich gebe\"", "\tcont \"mich mit meinem\"", "\tcont \"süßen Snubbull\"", "\tcont \"zufrieden.\""]},
+  {"id": "BeverlyNumberDeclinedText", "line": 35, "en": ["\ttext \"Oh… That's\"", "\tline \"disappointing…\"", "", "\tpara \"Goodbye, Marill…\""], "de": ["\ttext \"Oh… Das ist\"", "\tline \"enttäuschend… Leb\"", "\tcont \"wohl, Marill…\""]},
+  {"id": "BeverlyPhoneFullText", "line": 42, "en": ["\ttext \"Oh? Your phone's\"", "\tline \"memory is full.\""], "de": ["\ttext \"Oh? Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll.\""]},
+  {"id": "BeverlyGiftText", "line": 47, "en": ["\ttext \"Oh? <PLAYER>?\"", "\tline \"I waited here for\""], "de": ["\ttext \"Oh, <PLAYER>!\"", "\tline \"Ich hab hier auf\"", "\tcont \"dich gewartet.\""]},
+  {"id": "BeverlyGiftText", "line": 50, "en": ["\tpara \"you. I brought you\"", "\tline \"a little gift.\""], "de": ["\tpara \"Ich hab dir\"", "\tline \"eine Kleinigkeit\"", "\tcont \"mitgebracht.\""]},
+  {"id": "BeverlyPackFullText", "line": 55, "en": ["\ttext \"Oh?\"", "\tline \"You have no room.\"", "", "\tpara \"Please come back\"", "\tline \"for it later.\""], "de": ["\ttext \"Oh? Du hast keinen\"", "\tline \"Platz. Komm später\"", "\tcont \"wieder.\""]}
+]

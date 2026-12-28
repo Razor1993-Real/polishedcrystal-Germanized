@@ -1,0 +1,23 @@
+[
+  {"id": "OptionsDescriptions.TextSpeed", "line": 19, "en": ["\ttext \"How fast text is\"", "\tline \"displayed.\""], "de": ["\ttext \"Wie schnell der\"", "\tline \"Text erscheint.\""]},
+  {"id": "OptionsDescriptions.TextAutoscroll", "line": 24, "en": ["\ttext \"Auto-advance text\"", "\tline \"by holding down\"", "\tcont \"some button(s).\""], "de": ["\ttext \"Halte die gewählte\"", "\tline \"Taste gedrückt.\"", "", "\tpara \"Der Text\"", "\tline \"läuft dann von\"", "\tcont \"selbst weiter.\""]},
+  {"id": "OptionsDescriptions.Frame", "line": 30, "en": ["\ttext \"The frame around\"", "\tline \"most text boxes.\""], "de": ["\ttext \"Rahmen für die\"", "\tline \"meisten Textboxen.\""]},
+  {"id": "OptionsDescriptions.Typeface", "line": 35, "en": ["\ttext \"The font used for\"", "\tline \"ordinary text.\""], "de": ["\ttext \"Schrift für\"", "\tline \"normale Texte.\""]},
+  {"id": "OptionsDescriptions.Keyboard", "line": 40, "en": ["\ttext \"The keyboard lay-\"", "\tline \"out for entering\"", "\tcont \"names and mail.\""], "de": ["\ttext \"Tastenanordnung\"", "\tline \"für Namen und\"", "\tcont \"Briefe.\""]},
+  {"id": "OptionsDescriptions.Sound", "line": 46, "en": ["\ttext \"Audio output:\"", "\tline \"mono (one channel)\""], "de": ["\ttext \"Mono nutzt\"", "\tline \"einen Tonkanal.\""]},
+  {"id": "OptionsDescriptions.Sound", "line": 49, "en": ["\tpara \"or stereo (two,\"", "\tline \"left and right).\""], "de": ["\tpara \"Stereo hat je\"", "\tline \"einen für links\"", "\tcont \"und rechts.\""]},
+  {"id": "OptionsDescriptions.BattleEffects", "line": 54, "en": ["\ttext \"Move and status\"", "\tline \"animations.\""], "de": ["\ttext \"Animationen für\"", "\tline \"Attacken und\"", "\tcont \"Statusprobleme.\""]},
+  {"id": "OptionsDescriptions.BattleStyle", "line": 59, "en": ["\ttext \"After you KO an\"", "\tline \"opponent:\""], "de": ["\ttext \"Nach einem Sieg\"", "\tline \"über ein #mon:\""]},
+  {"id": "OptionsDescriptions.BattleStyle", "line": 62, "en": ["\tpara \"Set: just sends\"", "\tline \"out the next foe.\""], "de": ["\tpara \"Fest: Du kämpfst\"", "\tline \"direkt weiter.\""]},
+  {"id": "OptionsDescriptions.BattleStyle", "line": 65, "en": ["\tpara \"Switch: lets you\"", "\tline \"switch first.\""], "de": ["\tpara \"Wechsel: Du kennst\"", "\tline \"den nächsten\"", "\tcont \"Gegner und\"", "\tcont \"darfst wechseln.\""]},
+  {"id": "OptionsDescriptions.BattleStyle", "line": 68, "en": ["\tpara \"Predict: tells\"", "\tline \"you the next foe.\""], "de": ["\tpara \"Blind: Du darfst\"", "\tline \"wechseln, ohne den\"", "\tcont \"Gegner zu kennen.\""]},
+  {"id": "OptionsDescriptions.Nicknames", "line": 73, "en": ["\ttext \"Whether to give\"", "\tline \"nicknames to new\"", "\tcont \"#mon.\""], "de": ["\ttext \"Sollen neue\"", "\tline \"#mon einen\"", "\tcont \"Spitznamen\"", "\tcont \"bekommen?\""]},
+  {"id": "OptionsDescriptions.RunningShoes", "line": 79, "en": ["\ttext \"Hold B to run if\"", "\tline \"Running Shoes are\""], "de": ["\ttext \"Aus: Zum Rennen B\"", "\tline \"gedrückt halten.\""]},
+  {"id": "OptionsDescriptions.RunningShoes", "line": 82, "en": ["\tpara \"Off, or to walk\"", "\tline \"if they are On.\""], "de": ["\tpara \"Ein: Zum Gehen B\"", "\tline \"gedrückt halten.\""]},
+  {"id": "OptionsDescriptions.TurningSpeed", "line": 87, "en": ["\ttext \"How fast you can\"", "\tline \"change direction\"", "\tcont \"in the overworld.\""], "de": ["\ttext \"So schnell änderst\"", "\tline \"du unterwegs die\"", "\tcont \"Richtung.\""]},
+  {"id": "OptionsDescriptions.ClockFormat", "line": 93, "en": ["\ttext \"The clock display\"", "\tline \"format:\"", "\tcont \"12-hour has AM/PM.\""], "de": ["\ttext \"Im 12-Std.-Format\"", "\tline \"zeigt die Uhr AM\"", "\tcont \"oder PM an.\""]},
+  {"id": "OptionsDescriptions.PokedexUnits", "line": 99, "en": ["\ttext \"#dex height\"", "\tline \"and weight units:\""], "de": ["\ttext \"Größe und Gewicht\"", "\tline \"im #dex.\""]},
+  {"id": "OptionsDescriptions.PokedexUnits", "line": 102, "en": ["\tpara \"Imperial: feet,\"", "\tline \"inches and pounds.\""], "de": ["\tpara \"US-Maße: Fuß,\"", "\tline \"Zoll und Pfund.\""]},
+  {"id": "OptionsDescriptions.PokedexUnits", "line": 105, "en": ["\tpara \"Metric: meters\"", "\tline \"and kilograms.\""], "de": ["\tpara \"Metrisch: Meter\"", "\tline \"und Kilogramm.\""]},
+  {"id": "OptionsDoneDescription", "line": 110, "en": ["\ttext \"Save options and\"", "\tline \"exit the menu.\""], "de": ["\ttext \"Speichern und Menü\"", "\tline \"verlassen.\""]}
+]

@@ -1,0 +1,18 @@
+[
+  {"id": "ArnieAnswerPhoneText", "line": 2, "en": ["\ttext \"Yeah, hello.\"", "\tline \"This is \""], "de": ["\ttext \"Ja, hallo? Hier\"", "\tline \"ist \""]},
+  {"id": "ArnieAnswerPhoneText", "line": 7, "en": ["\tpara \"…Huh, <PLAYER>? Yo!\""], "de": ["\tpara \"Ach, <PLAYER>!\"", "\tline \"Hi!\""]},
+  {"id": "ArnieAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Yeah, hello, you\"", "\tline \"got \""], "de": ["\ttext \"Ja, hallo? Hier\"", "\tline \"ist \""]},
+  {"id": "ArnieAnswerPhoneDayText", "line": 16, "en": ["\tpara \"…Huh, <PLAYER>? Yo!\""], "de": ["\tpara \"Ach, <PLAYER>!\"", "\tline \"Hi!\""]},
+  {"id": "ArnieAnswerPhoneNiteText", "line": 20, "en": ["\ttext \"Yeah, hello, you\"", "\tline \"got \""], "de": ["\ttext \"Ja, hallo? Hier\"", "\tline \"ist \""]},
+  {"id": "ArnieAnswerPhoneNiteText", "line": 25, "en": ["\tpara \"…Huh, <PLAYER>? Yo!\""], "de": ["\tpara \"Ach, <PLAYER>!\"", "\tline \"Hi!\""]},
+  {"id": "ArnieGreetText", "line": 29, "en": ["\ttext \"Yeah, hello?\"", "\tline \"\""], "de": ["\ttext \"Hey, hier ist \""]},
+  {"id": "ArnieGreetText", "line": 32, "en": ["\ttext \" calling.\""], "de": ["\ttext \"!\""]},
+  {"id": "ArnieGreetText", "line": 34, "en": ["\tpara \"What are you up\"", "\tline \"to, <PLAYER>?\""], "de": ["\tpara \"Was läuft bei dir,\"", "\tline \"<PLAYER>?\""]},
+  {"id": "ArnieGreetDayText", "line": 39, "en": ["\ttext \"Yeah, hello?\"", "\tline \"\""], "de": ["\ttext \"Hey, hier ist \""]},
+  {"id": "ArnieGreetDayText", "line": 42, "en": ["\ttext \" calling.\""], "de": ["\ttext \"!\""]},
+  {"id": "ArnieGreetDayText", "line": 44, "en": ["\tpara \"Where are you now,\""], "de": ["\tpara \"Wo bist du gerade,\""]},
+  {"id": "ArnieGreetNiteText", "line": 49, "en": ["\ttext \"Yeah, hello?\"", "\tline \"\""], "de": ["\ttext \"Hey, hier ist \""]},
+  {"id": "ArnieGreetNiteText", "line": 52, "en": ["\ttext \" calling.\""], "de": ["\ttext \"!\""]},
+  {"id": "ArnieGreetNiteText", "line": 54, "en": ["\tpara \"Are you awake now,\""], "de": ["\tpara \"Bist du noch wach,\""]},
+  {"id": "ArnieGenericText", "line": 59, "en": ["\ttext \"I bet your #mon\"", "\tline \"are a lot stronger\"", "\tcont \"than before.\""], "de": ["\ttext \"Ich wette, deine\"", "\tline \"#mon sind viel\"", "\tcont \"stärker als zuvor.\""]}
+]

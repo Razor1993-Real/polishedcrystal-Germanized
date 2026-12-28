@@ -1,0 +1,20 @@
+[
+  {"id": "CeladonHomeDecorStore1FBulbasaurDollScript", "line": 27, "en": ["\ttext \"It's a cute\"", "\tline \"Bulbasaur doll!\""], "de": ["\ttext \"Eine niedliche\"", "\tline \"Bisasam-Puppe!\""]},
+  {"id": "CeladonHomeDecorStore1FCharmanderDollScript", "line": 34, "en": ["\ttext \"It's a tough\"", "\tline \"Charmander doll!\""], "de": ["\ttext \"Eine kampfbereite\"", "\tline \"Glumanda-Puppe!\""]},
+  {"id": "CeladonHomeDecorStore1FSquirtleDollScript", "line": 41, "en": ["\ttext \"It's a cool\"", "\tline \"Squirtle doll!\""], "de": ["\ttext \"Eine coole\"", "\tline \"Schiggy-Puppe!\""]},
+  {"id": "CeladonHomeDecorStore1FClerkScript.MenuData2", "line": 123, "en": ["\tdb \"Bulbasaur  ¥16000@\"", "\tdb \"Charmander ¥16000@\"", "\tdb \"Squirtle   ¥16000@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Bisasam    ¥16000@\"", "\tdb \"Glumanda   ¥16000@\"", "\tdb \"Schiggy    ¥16000@\"", "\tdb \"Zurück@\""]},
+  {"id": "CeladonHomeDecorStore1FReceptionistText", "line": 129, "en": ["\ttext \"Hello! Welcome to\"", "\tline \"Celadon Dept.\"", "\tcont \"Store Home Decor!\""], "de": ["\ttext \"Willkommen in\"", "\tline \"der Dekoabteilung\"", "\tcont \"des Kaufhauses von\"", "\tcont \"Prismania City!\""]},
+  {"id": "CeladonHomeDecorStore1FReceptionistText", "line": 133, "en": ["\tpara \"The directory is\"", "\tline \"on the wall.\""], "de": ["\tpara \"Die Übersicht\"", "\tline \"hängt an der Wand.\""]},
+  {"id": "CeladonHomeDecorStore1FClerkText", "line": 138, "en": ["\ttext \"Welcome! Would you\"", "\tline \"like a doll as a\"", "\tcont \"Celadon souvenir?\""], "de": ["\ttext \"Willkommen!\"", "", "\tpara \"Eine Puppe\"", "\tline \"als Andenken\"", "\tcont \"an Prismania City\"", "\tcont \"gefällig?\""]},
+  {"id": "BoughtBulbasaurDollText", "line": 144, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Bulbasaur Doll.\""], "de": ["\ttext \"<PLAYER> kauft die\"", "\tline \"Bisasam-Puppe.\""]},
+  {"id": "BulbasaurDollSentText", "line": 149, "en": ["\ttext \"Bulbasaur Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Die Bisasam-Puppe\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BoughtCharmanderDollText", "line": 154, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Charmander Doll.\""], "de": ["\ttext \"<PLAYER> kauft die\"", "\tline \"Glumanda-Puppe.\""]},
+  {"id": "CharmanderDollSentText", "line": 159, "en": ["\ttext \"Charmander Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Die Glumanda-Puppe\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BoughtSquirtleDollText", "line": 164, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Squirtle Doll.\""], "de": ["\ttext \"<PLAYER> kauft die\"", "\tline \"Schiggy-Puppe.\""]},
+  {"id": "SquirtleDollSentText", "line": 169, "en": ["\ttext \"Squirtle Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Die Schiggy-Puppe\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "CeladonHomeDecorStore1FNoMoneyText", "line": 174, "en": ["\ttext \"You can't afford\"", "\tline \"that!\""], "de": ["\ttext \"Dafür reicht dein\"", "\tline \"Geld leider nicht.\""]},
+  {"id": "CeladonHomeDecorStore1FAlreadyBoughtText", "line": 179, "en": ["\ttext \"You already have\"", "\tline \"that!\""], "de": ["\ttext \"Die hast du schon!\""]},
+  {"id": "CeladonHomeDecorStore1FCooltrainerfText", "line": 184, "en": ["\ttext \"This new wing\"", "\tline \"feels more upscale\"", "", "\tpara \"than the main\"", "\tline \"Dept.Store.\""], "de": ["\ttext \"Der neue Anbau\"", "\tline \"wirkt viel edler\"", "\tcont \"als das Kaufhaus\"", "\tcont \"nebenan.\""]},
+  {"id": "CeladonHomeDecorStore1FDirectoryText", "line": 192, "en": ["\ttext \"1F: Lobby\""], "de": ["\ttext \"EG    Empfang\"", "\tline \"1. OG Betten\""]},
+  {"id": "CeladonHomeDecorStore1FDirectoryText", "line": 194, "en": ["\tpara \"2F: Beds\"", "", "\tpara \"3F: Carpets\"", "", "\tpara \"4F: Jumbo Dolls\""], "de": ["\tpara \"2. OG Teppiche\"", "\tline \"3. OG Riesenpuppen\""]}
+]

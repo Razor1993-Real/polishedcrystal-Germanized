@@ -1,0 +1,19 @@
+[
+  {"id": "BugCatchingContestant1AScript", "line": 37, "en": ["\ttext \"Don: I'm going to\"", "\tline \"win! Don't bother\"", "\tcont \"me.\""], "de": ["\ttext \"Uli: Ich gewinne!\"", "\tline \"Stör mich nicht!\""]},
+  {"id": "BugCatchingContestant2AScript", "line": 45, "en": ["\ttext \"Lou: My Parasect\"", "\tline \"puts #mon to\"", "\tcont \"sleep with Spore.\""], "de": ["\ttext \"Lou: Mein Parasek\"", "\tline \"schläfert #mon\"", "\tcont \"mit Pilzspore ein.\""]},
+  {"id": "BugCatchingContestant3AScript", "line": 53, "en": ["\ttext \"Nick: I'm raising\"", "\tline \"fast #mon for\"", "\tcont \"battles.\""], "de": ["\ttext \"Nick: Für Kämpfe\"", "\tline \"trainiere ich\"", "\tcont \"besonders schnelle\"", "\tcont \"#mon.\""]},
+  {"id": "BugCatchingContestant4AScript", "line": 61, "en": ["\ttext \"William: I'm not\"", "\tline \"concerned about\"", "\tcont \"winning.\""], "de": ["\ttext \"Wilhelm: Ob ich\"", "\tline \"gewinne, ist mir\"", "\tcont \"egal.\""]},
+  {"id": "BugCatchingContestant4AScript", "line": 65, "en": ["\tpara \"I'm just looking\"", "\tline \"for rare #mon.\""], "de": ["\tpara \"Ich suche bloß\"", "\tline \"seltene #mon.\""]},
+  {"id": "BugCatchingContestant5AScript", "line": 72, "en": ["\ttext \"Benny: Ssh! You'll\"", "\tline \"scare off Scyther.\""], "de": ["\ttext \"Axel: Pst! Du\"", "\tline \"verscheuchst noch\"", "\tcont \"Sichlor!\""]},
+  {"id": "BugCatchingContestant5AScript", "line": 75, "en": ["\tpara \"I'll talk to you\"", "\tline \"later.\""], "de": ["\tpara \"Reden wir später.\""]},
+  {"id": "BugCatchingContestant6AScript", "line": 82, "en": ["\ttext \"Barry: You should\"", "\tline \"weaken Bug #mon\""], "de": ["\ttext \"Barry: Schwäche\"", "\tline \"das Käfer-#mon,\""]},
+  {"id": "BugCatchingContestant6AScript", "line": 85, "en": ["\tpara \"first, then throw\"", "\tline \"a Ball.\""], "de": ["\tpara \"bevor du einen\"", "\tline \"Ball wirfst.\""]},
+  {"id": "BugCatchingContestant7AScript", "line": 92, "en": ["\ttext \"Cindy: I love Bug\"", "\tline \"#mon.\""], "de": ["\ttext \"Cindy: Ich liebe\"", "\tline \"Käfer-#mon.\""]},
+  {"id": "BugCatchingContestant7AScript", "line": 95, "en": ["\tpara \"I guess you must\"", "\tline \"like them too.\""], "de": ["\tpara \"Du magst sie doch\"", "\tline \"sicher auch, oder?\""]},
+  {"id": "BugCatchingContestant8AScript", "line": 102, "en": ["\ttext \"Josh: I've been\"", "\tline \"collecting Bug\""], "de": ["\ttext \"Enno: Schon als\"", "\tline \"Baby habe ich\"", "\tcont \"Käfer-#mon\"", "\tcont \"gesammelt!\""]},
+  {"id": "BugCatchingContestant8AScript", "line": 105, "en": ["\tpara \"#mon since I\"", "\tline \"was just a baby.\"", "", "\tpara \"There's no way I'm\"", "\tline \"going to lose!\""], "de": ["\tpara \"Ich verliere ganz\"", "\tline \"bestimmt nicht!\""]},
+  {"id": "BugCatchingContestant9AScript", "line": 115, "en": ["\ttext \"Johnny: If you've\"", "\tline \"got the time to\""], "de": ["\ttext \"Johnny: Du hast\"", "\tline \"Zeit zum Plaudern?\""]},
+  {"id": "BugCatchingContestant9AScript", "line": 118, "en": ["\tpara \"chat, go find some\"", "\tline \"Bug #mon.\""], "de": ["\tpara \"Such dir lieber\"", "\tline \"ein Käfer-#mon!\""]},
+  {"id": "BugCatchingContestant10AScript", "line": 125, "en": ["\ttext \"Kipp: I've studied\"", "\tline \"about Bug #mon\"", "\tcont \"a lot.\""], "de": ["\ttext \"Kipp: Ich habe\"", "\tline \"viel über\"", "\tcont \"Käfer-#mon\"", "\tcont \"gelernt.\""]},
+  {"id": "BugCatchingContestant10AScript", "line": 129, "en": ["\tpara \"I'm going to win\"", "\tline \"for sure.\""], "de": ["\tpara \"Ich gewinne\"", "\tline \"ganz bestimmt!\""]}
+]

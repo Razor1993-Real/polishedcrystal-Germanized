@@ -1,0 +1,5 @@
+[
+  {"id": "_PlayerDecorationMenu.category_pointers", "line": 63, "en": [".bed:      db \"Bed@\"", ".carpet:   db \"Carpet@\"", ".plant:    db \"Plant@\""], "de": [".bed:      db \"Bett@\"", ".carpet:   db \"Teppich@\"", ".plant:    db \"Pflanze@\""]},
+  {"id": "_PlayerDecorationMenu.poster", "line": 67, "en": [".game:     db \"Game Console@\"", ".ornament: db \"Ornament@\"", ".big_doll: db \"Big Doll@\"", ".exit:     db \"Exit@\""], "de": [".game:     db \"Spielkonsole@\"", ".ornament: db \"Figuren@\"", ".big_doll: db \"Riesenpuppe@\"", ".exit:     db \"Zurück@\""]},
+  {"id": "WhichSideMenuData", "line": 888, "en": ["\tdb \"Right side@\"", "\tdb \"Left side@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Rechts@\"", "\tdb \"Links@\"", "\tdb \"Zurück@\""]}
+]

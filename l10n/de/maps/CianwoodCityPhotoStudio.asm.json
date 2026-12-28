@@ -1,0 +1,16 @@
+[
+  {"id": "CianwoodPhotoStudioFishingGuruScript", "line": 53, "en": ["\ttext \"Come again, OK?\""], "de": ["\ttext \"Komm bald\"", "\tline \"wieder, ja?\""]},
+  {"id": "CianwoodPhotoStudioFishingGuruScript.NoPicture", "line": 59, "en": ["\ttext \"Oh, no picture?\"", "\tline \"Come again, OK?\""], "de": ["\ttext \"Kein Foto? Schau\"", "\tline \"mal wieder vorbei!\""]},
+  {"id": "CianwoodPhotoStudioFishingGuruScript.EggPicture", "line": 66, "en": ["\ttext \"An Egg? My talent\"", "\tline \"is worth more…\""], "de": ["\ttext \"Ein Ei? Dafür ist\"", "\tline \"mein Talent doch\"", "\tcont \"zu schade…\""]},
+  {"id": "PhotoStudioGreetingText", "line": 71, "en": ["\ttext \"I am Cameron\"", "\tline \"the Photographer.\""], "de": ["\ttext \"Ich bin Wikbert,\"", "\tline \"der Fotograf.\""]},
+  {"id": "PhotoStudioGreetingText", "line": 74, "en": ["\tpara \"You have magnifi-\"", "\tline \"cent #mon with\"", "\tcont \"you.\""], "de": ["\tpara \"Du hast ja\"", "\tline \"prächtige #mon\"", "\tcont \"dabei!\""]},
+  {"id": "PhotoStudioGreetingText", "line": 78, "en": ["\tpara \"How about a photo\"", "\tline \"for a souvenir?\""], "de": ["\tpara \"Wie wär's\"", "\tline \"mit einem\"", "\tcont \"Erinnerungsfoto?\""]},
+  {"id": "PhotoStudioWhichMonText", "line": 83, "en": ["\ttext \"OK! Big smile now!\""], "de": ["\ttext \"Gut! Und immer\"", "\tline \"schön lächeln!\""]},
+  {"id": "PhotoStudioWhichMonText", "line": 85, "en": ["\tpara \"Which #mon\"", "\tline \"should I photo-\"", "\tcont \"graph?\""], "de": ["\tpara \"Welches #mon\"", "\tline \"soll ich\"", "\tcont \"fotografieren?\""]},
+  {"id": "PhotoStudioHoldStillText", "line": 91, "en": ["\ttext \"All righty. Hold\"", "\tline \"still for a bit.\""], "de": ["\ttext \"Alles klar. Jetzt\"", "\tline \"kurz stillhalten…\""]},
+  {"id": "PhotoStudioPrestoText", "line": 96, "en": ["\ttext \"Presto! All done.\"", "", "\tpara \"Your \""], "de": ["\ttext \"Und fertig!\"", "\tline \"Dein \""]},
+  {"id": "PhotoStudioPrestoText", "line": 100, "en": ["\tline \"looks happier!\""], "de": ["\tcont \"sieht gleich viel\"", "\tcont \"glücklicher aus!\""]},
+  {"id": "PhotoStudioAlreadyDoneText", "line": 104, "en": ["\ttext \"I've already taken\"", "\tline \"a photo for you\"", "\tcont \"today.\""], "de": ["\ttext \"Heute habe ich\"", "\tline \"schon ein Foto\"", "\tcont \"für dich gemacht.\""]},
+  {"id": "PhotoStudioAlreadyDoneText", "line": 108, "en": ["\tpara \"Come back again\"", "\tline \"tomorrow.\""], "de": ["\tpara \"Komm morgen\"", "\tline \"wieder!\""]},
+  {"id": "PhotoStudioRefusedText", "line": 113, "en": ["\ttext \"Oh, that's too\"", "\tline \"bad. I thought it\"", "", "\tpara \"would be a great\"", "\tline \"memento…\""], "de": ["\ttext \"Oh, schade. Ich\"", "\tline \"dachte, das wäre\"", "\tcont \"ein schönes\"", "\tcont \"Andenken…\""]}
+]

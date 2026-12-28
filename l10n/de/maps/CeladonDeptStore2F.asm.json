@@ -1,0 +1,8 @@
+[
+  {"id": "CeladonDeptStore2FPokefanMText", "line": 23, "en": ["\ttext \"I just recently\"", "\tline \"became a trainer.\""], "de": ["\ttext \"Mein Sohn hat mich\"", "\tline \"überredet, auch\"", "\tcont \"Trainer zu werden.\""]},
+  {"id": "CeladonDeptStore2FPokefanMText", "line": 26, "en": ["\tpara \"My son encouraged\"", "\tline \"me to do it.\""], "de": ["\tpara \"Bin noch ganz neu!\""]},
+  {"id": "CeladonDeptStore2FPokefanMText", "line": 29, "en": ["\tpara \"I'm impressed by\"", "\tline \"the selection of\"", "\tcont \"convenient items.\""], "de": ["\tpara \"Was es hier alles\"", "\tline \"für praktische\"", "\tcont \"Items gibt! Ich\"", "\tcont \"bin beeindruckt.\""]},
+  {"id": "CeladonDeptStore2FYoungsterText", "line": 35, "en": ["\ttext \"My dad's having a\"", "\tline \"hard time learning\"", "", "\tpara \"the names of items\"", "\tline \"and how they are\"", "", "\tpara \"supposed to be\"", "\tline \"used…\""], "de": ["\ttext \"Mein Papa kann\"", "\tline \"sich kaum merken,\"", "\tcont \"wie all die Items\"", "\tcont \"heißen und wozu\"", "\tcont \"man sie überhaupt\"", "\tcont \"braucht…\""]},
+  {"id": "CeladonDeptStore2FDirectoryText", "line": 46, "en": ["\ttext \"Top Grade Items\"", "\tline \"for Trainers!\""], "de": ["\ttext \"Nur das Beste\"", "\tline \"für Trainer!\""]},
+  {"id": "CeladonDeptStore2FDirectoryText", "line": 49, "en": ["\tpara \"2F: Trainer's\"", "\tline \"    Market\""], "de": ["\tpara \"1. OG Trainermarkt\""]}
+]

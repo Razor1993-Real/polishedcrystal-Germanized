@@ -1,0 +1,18 @@
+[
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text2", "line": 34, "en": ["\ttext \"I'll just buy some\"", "\tline \"ramen in the cafe-\"", "\tcont \"teria.\""], "de": ["\ttext \"Dann hol ich\"", "\tline \"mir eben Ramen\"", "\tcont \"in der Mensa.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 40, "en": ["\ttext \"I was told there\"", "\tline \"would be free\"", "\tcont \"pizza here!\""], "de": ["\ttext \"Mir wurde gesagt,\"", "\tline \"hier gäbe es\"", "\tcont \"Pizza umsonst!\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 44, "en": ["\tpara \"Where is it?\""], "de": ["\tpara \"Wo ist sie denn?\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 46, "en": ["\tpara \"I'm so ANGRY!\""], "de": ["\tpara \"Ich bin so WÜTEND!\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 48, "en": ["\tpara \"…Maybe I should\"", "\tline \"quit snacking on\""], "de": ["\tpara \"…Vielleicht esse\"", "\tline \"ich zu viele\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 51, "en": ["\tcont \"RageCandyBars.\""], "de": ["\tcont \"Wutkekse.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 53, "en": ["\tcont \"Cakes of Rage.\""], "de": ["\tcont \"Wutkuchen.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeChildScript.Text1", "line": 56, "en": ["\tpara \"You can have this\"", "\tline \"one.\""], "de": ["\tpara \"Hier, den kannst\"", "\tline \"du haben.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookText", "line": 61, "en": ["\ttext \"Dear Diary,\""], "de": ["\ttext \"Liebes Tagebuch,\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookText", "line": 63, "en": ["\tpara \"My work compiling\"", "\tline \"entries for the\""], "de": ["\tpara \"meine Einträge\"", "\tline \"im #dex kommen\"", "\tcont \"nach wie vor\"", "\tcont \"sehr gut an.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookText", "line": 66, "en": ["\tpara \"#dex continues\"", "\tline \"to be well-recei-\"", "\tcont \"ved.\""], "de": ["\tpara \"Das beweist,\"", "\tline \"dass man für\"", "\tcont \"den Erfolg nicht\"", "\tcont \"einmal sein Büro\"", "\tcont \"verlassen muss!\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookText", "line": 70, "en": ["\tpara \"Proof that one\"", "\tline \"does not always\"", "", "\tpara \"need to leave the\"", "\tline \"office to succeed!\"", "", "\tpara \"Using reports sub-\"", "\tline \"mitted by others\"", "", "\tpara \"gets the job done\"", "\tline \"just fine.\""], "de": ["\tpara \"Es reicht völlig,\"", "\tline \"die Berichte\"", "\tcont \"der anderen\"", "\tcont \"zu verwerten.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeSignpost1Text", "line": 84, "en": ["\ttext \"It's a portrait of\"", "\tline \"Westwood I.\""], "de": ["\ttext \"Ein Porträt\"", "\tline \"von Westwood I.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeSignpost2Text", "line": 89, "en": ["\ttext \"It's a portrait of\""], "de": ["\ttext \"Ein Porträt von\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookshelfText", "line": 94, "en": ["\ttext \"The Complete Works\"", "\tline \"of Prof.Westwood.\""], "de": ["\ttext \"Die gesammelten\"", "\tline \"Werke von\"", "\tcont \"Prof. Westwood.\""]},
+  {"id": "CeladonUniversityWestwoodsOfficeBookshelfText", "line": 97, "en": ["\tpara \"…Might give that\"", "\tline \"one a miss.\""], "de": ["\tpara \"…Heute\"", "\tline \"lieber nicht.\""]}
+]

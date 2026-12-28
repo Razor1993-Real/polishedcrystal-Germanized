@@ -1,0 +1,4 @@
+[
+  {"id": "AllStatNames", "line": 123, "en": ["\tdb   \"Health<NEXT>\""], "de": ["\tdb   \"KP<NEXT>\""]},
+  {"id": "MostStatNames", "line": 125, "en": ["\tdb   \"Attack\"", "\tnext \"Defense\"", "\tnext \"Sp.Atk\"", "\tnext \"Sp.Def\"", "\tnext \"Speed\""], "de": ["\tdb   \"Angriff\"", "\tnext \"Vert.\"", "\tnext \"Sp.-Ang.\"", "\tnext \"Sp.-Ver.\"", "\tnext \"Init.\""]}
+]

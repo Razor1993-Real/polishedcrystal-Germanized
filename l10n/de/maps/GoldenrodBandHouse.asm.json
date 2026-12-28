@@ -1,0 +1,7 @@
+[
+  {"id": "GoldenrodBandHouseRocker1Text", "line": 20, "en": ["\ttext \"I play guitar in\"", "\tline \"our cover band.\""], "de": ["\ttext \"Ich spiele Gitarre\"", "\tline \"in der Coverband.\""]},
+  {"id": "GoldenrodBandHouseRocker1Text", "line": 23, "en": ["\tpara \"Give us a listen\"", "\tline \"on the Variety\"", "\tcont \"Channel!\""], "de": ["\tpara \"Hör mal in den\"", "\tline \"Varietékanal rein!\""]},
+  {"id": "GoldenrodBandHouseRocker2Text", "line": 29, "en": ["\ttext \"Music and passion\"", "\tline \"are always in\"", "", "\tpara \"fashion. Don't\"", "\tline \"you forget it!\""], "de": ["\ttext \"Musik und\"", "\tline \"Leidenschaft\"", "\tcont \"bleiben immer in\"", "\tcont \"Mode. Merk dir's!\""]},
+  {"id": "GoldenrodBandHouseCooltrainerFText", "line": 37, "en": ["\ttext \"People like diff-\"", "\tline \"erent types of\"", "\tcont \"music, but every-\""], "de": ["\ttext \"Jeder hat seinen\"", "\tline \"Musikgeschmack.\""]},
+  {"id": "GoldenrodBandHouseCooltrainerFText", "line": 41, "en": ["\tpara \"one's entitled to\"", "\tline \"their own opinion.\"", "", "\tpara \"Don't be a hater!\""], "de": ["\tpara \"Mach anderen ihre\"", "\tline \"Lieblingsmusik\"", "\tcont \"nicht madig!\""]}
+]

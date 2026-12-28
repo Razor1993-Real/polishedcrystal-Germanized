@@ -1,0 +1,6 @@
+[
+  {"id": "ViridianNicknameSpeechHousePokefanMText", "line": 21, "en": ["\ttext \"Do you put a lot\"", "\tline \"of thought into\""], "de": ["\ttext \"Überlegst du\"", "\tline \"dir die Namen\"", "\tcont \"deiner #mon\"", "\tcont \"ganz genau?\""]},
+  {"id": "ViridianNicknameSpeechHousePokefanMText", "line": 24, "en": ["\tpara \"naming your\"", "\tline \"#mon?\"", "", "\tpara \"Giving them good\"", "\tline \"nicknames adds to\"", "", "\tpara \"the fun of trading\"", "\tline \"with others.\""], "de": ["\tpara \"Mit guten\"", "\tline \"Spitznamen macht\"", "\tcont \"das Tauschen noch\"", "\tcont \"mehr Spaß.\""]},
+  {"id": "ViridianNicknameSpeechHouseLassText", "line": 35, "en": ["\ttext \"They're Hooty--\"", "\tline \"a Hoothoot--and\"", "\tcont \"Rattey--a Rattata.\""], "de": ["\ttext \"Das sind Hooty,\"", "\tline \"mein Hoothoot,\"", "\tcont \"und Fratzi, mein\"", "\tcont \"Rattfratz.\""]},
+  {"id": "RatteyText", "line": 45, "en": ["\ttext \"Rattey: Kikiii!\""], "de": ["\ttext \"Fratzi: Kikiii!\""]}
+]

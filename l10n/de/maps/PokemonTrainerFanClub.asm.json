@@ -1,0 +1,6 @@
+[
+  {"id": "PokemonJournalBrunoScript", "line": 22, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalBrunoScript", "line": 24, "en": ["\tpara \"Special Feature:\"", "\tline \"Elite Four Bruno!\""], "de": ["\tpara \"Bruno von den\"", "\tline \"Top Vier\"", "\tcont \"im Porträt!\""]},
+  {"id": "PokemonJournalBrunoScript", "line": 27, "en": ["\tpara \"Bruno apparently\"", "\tline \"joined the Elite\""], "de": ["\tpara \"Angeblich\"", "\tline \"trat Bruno\"", "\tcont \"den Top Vier bei,\""]},
+  {"id": "PokemonJournalBrunoScript", "line": 30, "en": ["\tpara \"Four out of his\"", "\tline \"burning ambition\"", "", "\tpara \"to battle the\"", "\tline \"best trainers.\""], "de": ["\tpara \"weil er unbedingt\"", "\tline \"gegen die besten\"", "\tcont \"Trainer\"", "\tcont \"kämpfen wollte.\""]}
+]

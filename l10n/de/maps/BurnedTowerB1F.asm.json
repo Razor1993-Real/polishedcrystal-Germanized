@@ -1,0 +1,12 @@
+[
+  {"id": "BurnedTowerB1FEusineText", "line": 185, "en": ["\ttext \"Eusine: I dug a\"", "\tline \"hole here, too…\""], "de": ["\ttext \"Eusin: Ich hab\"", "\tline \"mich auch hierher\"", "\tcont \"durchgegraben…\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 188, "en": ["\tpara \"I was shocked!\""], "de": ["\tpara \"Und dann\"", "\tline \"der Schreck!\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 190, "en": ["\tpara \"Suicune raced by\"", "\tline \"like a blur, right\""], "de": ["\tpara \"Suicune schoss wie\"", "\tline \"ein Blitz an mir\"", "\tcont \"vorbei, direkt vor\"", "\tcont \"meinen Augen!\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 193, "en": ["\tpara \"in front of my\"", "\tline \"eyes!\""], "de": ["\tpara \"Zehn Jahre lang\"", "\tline \"war ich Suicune\"", "\tcont \"auf der Spur.\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 196, "en": ["\tpara \"For ten years I\"", "\tline \"chased Suicune,\""], "de": ["\tpara \"Jetzt hab ich es\"", "\tline \"endlich gesehen!\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 199, "en": ["\tpara \"and I finally got\"", "\tline \"to see it.\""], "de": ["\tpara \"Mir fehlen\"", "\tline \"die Worte!\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 202, "en": ["\tpara \"I'm all choked up!\""], "de": ["\tpara \"<PLAYER>,\"", "\tline \"das verdanke ich\"", "\tcont \"alles dir! Danke!\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 204, "en": ["\tpara \"<PLAYER>, I owe\"", "\tline \"this all to you!\""], "de": ["\tpara \"Ich habe gehört,\"", "\tline \"die Legendären\"", "\tcont \"#mon von\"", "\tcont \"Teak City lassen\"", "\tcont \"nur Auserwählte\"", "\tcont \"an sich heran,\"", "\tcont \"um sie zu prüfen.\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 207, "en": ["\tpara \"Thank you!\""], "de": ["\tpara \"Ich werde Suicunes\"", "\tline \"Spur folgen.\""]},
+  {"id": "BurnedTowerB1FEusineText", "line": 209, "en": ["\tpara \"I heard that the\"", "\tline \"legendary #mon\"", "", "\tpara \"of Ecruteak test\"", "\tline \"chosen humans by\"", "", "\tpara \"allowing them to\"", "\tline \"get close.\"", "", "\tpara \"I'm going to track\"", "\tline \"Suicune.\"", "", "\tpara \"<PLAYER>, let's\"", "\tline \"meet again!\"", "", "\tpara \"Farewell!\""], "de": ["\tpara \"<PLAYER>, wir\"", "\tline \"sehen uns bestimmt\"", "\tcont \"wieder! Leb wohl!\""]}
+]

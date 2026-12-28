@@ -1,0 +1,13 @@
+[
+  {"id": "NewsMachineOffText", "line": 45, "en": ["\ttext \"It's the #mon\"", "\tline \"Judge Machine!\""], "de": ["\ttext \"Der Werteprüfer!\""]},
+  {"id": "NewsMachineOffText", "line": 48, "en": ["\tpara \"It's not in\"", "\tline \"operation yet…\""], "de": ["\tpara \"Er ist noch nicht\"", "\tline \"in Betrieb…\""]},
+  {"id": "NewsMachineIntroText", "line": 53, "en": ["\ttext \"It's the #mon\"", "\tline \"Judge Machine!\""], "de": ["\ttext \"Der Werteprüfer!\""]},
+  {"id": "NewsMachineIntroText", "line": 56, "en": ["\tpara \"Would you like to\"", "\tline \"judge a #mon's\"", "\tcont \"overall power?\""], "de": ["\tpara \"Möchtest du die\"", "\tline \"Stärke eines\"", "\tcont \"#mon prüfen?\""]},
+  {"id": "NewsMachineWhichMonText", "line": 62, "en": ["\ttext \"Please select\"", "\tline \"a #mon.\""], "de": ["\ttext \"Wähle ein #mon.\""]},
+  {"id": "NewsMachinePrepText", "line": 67, "en": ["\ttext \"Visualizing your\"", "\tline \"#mon's power…\""], "de": ["\ttext \"Werte werden\"", "\tline \"angezeigt…\""]},
+  {"id": "NewsMachineContinueText", "line": 72, "en": ["\ttext \"Would you like\"", "\tline \"to judge another\"", "\tcont \"#mon?\""], "de": ["\ttext \"Noch ein #mon\"", "\tline \"bewerten?\""]},
+  {"id": "NewsMachineCancelText", "line": 78, "en": ["\ttext \"Goodbye!\""], "de": ["\ttext \"Auf Wiedersehen!\""]},
+  {"id": "NewsMachineEggText", "line": 82, "en": ["\ttext \"An Egg doesn't\"", "\tline \"have any power\"", "\tcont \"yet to judge!\""], "de": ["\ttext \"Ein Ei kann noch\"", "\tline \"nicht bewertet\"", "\tcont \"werden!\""]},
+  {"id": "JudgeSystem.EVHeading", "line": 327, "en": ["\tdb \"Effort   @\""], "de": ["\tdb \"Training @\""]},
+  {"id": "JudgeSystem.IVHeading", "line": 330, "en": ["\tdb \"Potential@\""], "de": ["\tdb \"Potenzial@\""]}
+]

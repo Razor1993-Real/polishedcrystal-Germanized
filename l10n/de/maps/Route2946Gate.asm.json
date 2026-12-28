@@ -1,0 +1,6 @@
+[
+  {"id": "Route29Route46GateOfficerText", "line": 21, "en": ["\ttext \"You can't climb\"", "\tline \"ledges.\""], "de": ["\ttext \"An Absätzen kommst\"", "\tline \"du nicht hoch.\""]},
+  {"id": "Route29Route46GateOfficerText", "line": 24, "en": ["\tpara \"But you can jump\"", "\tline \"down from them to\"", "\tcont \"take a shortcut.\""], "de": ["\tpara \"Springst du hinab,\"", "\tline \"kürzt du aber den\"", "\tcont \"Weg ab.\""]},
+  {"id": "Route29Route46GateYoungsterText", "line": 30, "en": ["\ttext \"Different kinds of\"", "\tline \"#mon appear\"", "\tcont \"past here.\""], "de": ["\ttext \"Dahinter triffst\"", "\tline \"du auf andere\"", "\tcont \"#mon.\""]},
+  {"id": "Route29Route46GateYoungsterText", "line": 34, "en": ["\tpara \"If you want to\"", "\tline \"catch them all,\"", "", "\tpara \"you have to look\"", "\tline \"everywhere.\""], "de": ["\tpara \"Willst du alle\"", "\tline \"fangen, musst du\"", "\tcont \"überall suchen!\""]}
+]

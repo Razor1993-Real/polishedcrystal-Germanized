@@ -1,0 +1,16 @@
+[
+  {"id": "AlanAskNumber1Text", "line": 2, "en": ["\ttext \"Reading textbooks\"", "\tline \"is worthwhile\"", "\tcont \"every so often.\""], "de": ["\ttext \"Ab und zu ein\"", "\tline \"Schulbuch zu lesen\"", "\tcont \"lohnt sich!\""]},
+  {"id": "AlanAskNumber1Text", "line": 6, "en": ["\tpara \"When I'm reading\"", "\tline \"and walking, I\"", "\tcont \"have to look down.\""], "de": ["\tpara \"Wenn ich im Gehen\"", "\tline \"lese, schaue\"", "\tcont \"ich nach unten.\""]},
+  {"id": "AlanAskNumber1Text", "line": 10, "en": ["\tpara \"So I notice items\"", "\tline \"on the ground.\""], "de": ["\tpara \"So fallen\"", "\tline \"mir die Items\"", "\tcont \"am Boden auf!\""]},
+  {"id": "AlanAskNumber1Text", "line": 13, "en": ["\tpara \"Next time I find\"", "\tline \"something, I'll\"", "\tcont \"give it to you.\""], "de": ["\tpara \"Das nächste Item,\"", "\tline \"das ich finde,\"", "\tcont \"gehört dir.\""]},
+  {"id": "AlanAskNumber1Text", "line": 17, "en": ["\tpara \"May I have your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "AlanAskNumber2Text", "line": 22, "en": ["\ttext \"If I find some-\"", "\tline \"thing, it's yours.\""], "de": ["\ttext \"Finde ich etwas,\"", "\tline \"gehört es dir.\""]},
+  {"id": "AlanAskNumber2Text", "line": 25, "en": ["\tpara \"So may I have your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "AlanNumberAcceptedText", "line": 30, "en": ["\ttext \"I'll call you as\"", "\tline \"soon as I find\"", "", "\tpara \"something. You can\"", "\tline \"count on it!\""], "de": ["\ttext \"Ich rufe an, wenn\"", "\tline \"ich etwas für dich\"", "\tcont \"habe. Du kannst\"", "\tcont \"auf mich zählen!\""]},
+  {"id": "AlanNumberDeclinedText", "line": 38, "en": ["\ttext \"Oh… I thought it\"", "\tline \"would be a good\"", "", "\tpara \"break to call you\"", "\tline \"when I'm studying…\""], "de": ["\ttext \"Oh… Ich dachte,\"", "\tline \"ein Anruf bei dir\"", "\tcont \"wäre eine nette\"", "\tcont \"Lernpause…\""]},
+  {"id": "AlanPhoneFullText", "line": 46, "en": ["\ttext \"There's no room\"", "\tline \"for my number.\""], "de": ["\ttext \"Für meine Nummer\"", "\tline \"ist kein\"", "\tcont \"Platz mehr.\""]},
+  {"id": "AlanRematchText", "line": 51, "en": ["\ttext \"I waited around\"", "\tline \"for you!\"", "", "\tpara \"I'm thoroughly\"", "\tline \"prepared today!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Heute bin\"", "\tcont \"ich bestens\"", "\tcont \"vorbereitet!\""]},
+  {"id": "AlanGiftText", "line": 59, "en": ["\ttext \"This, this! This\"", "\tline \"is yours! Ta-da!\""], "de": ["\ttext \"Tada! Das hier\"", "\tline \"ist für dich!\""]},
+  {"id": "AlanPackFullText", "line": 64, "en": ["\ttext \"Whoops!\""], "de": ["\ttext \"Ups! Dein Beutel\"", "\tline \"ist voll!\""]},
+  {"id": "AlanPackFullText", "line": 66, "en": ["\tpara \"You can't carry\"", "\tline \"any more items!\"", "", "\tpara \"I'll hold it until\"", "\tline \"next time.\""], "de": ["\tpara \"Ich heb's\"", "\tline \"für dich auf.\""]}
+]

@@ -1,0 +1,13 @@
+[
+  {"id": "ReenaAskNumber1Text", "line": 2, "en": ["\ttext \"Not bad…\"", "\tline \"It's something to\""], "de": ["\ttext \"Nicht übel…\"", "\tline \"Mich zu schlagen,\""]},
+  {"id": "ReenaAskNumber1Text", "line": 5, "en": ["\tpara \"beat me, even by\"", "\tline \"an unlikely fluke…\""], "de": ["\tpara \"das muss man erst\"", "\tline \"mal schaffen.\""]},
+  {"id": "ReenaAskNumber1Text", "line": 8, "en": ["\tpara \"I like you! Give\"", "\tline \"me your number!\""], "de": ["\tpara \"Auch wenn es\"", "\tline \"reines Glück war…\""]},
+  {"id": "ReenaAskNumber1Text", "line": 11, "en": ["\tpara \"You can be my\"", "\tline \"practice partner!\""], "de": ["\tpara \"Ich mag dich! Gib\"", "\tline \"mir deine Nummer!\"", "", "\tpara \"Mit dir will\"", "\tline \"ich trainieren!\""]},
+  {"id": "ReenaAskNumber2Text", "line": 16, "en": ["\ttext \"Give me your phone\"", "\tline \"number!\""], "de": ["\ttext \"Gib mir deine\"", "\tline \"Telefonnummer!\""]},
+  {"id": "ReenaAskNumber2Text", "line": 19, "en": ["\tpara \"You are going to\"", "\tline \"be my practice\"", "\tcont \"partner!\""], "de": ["\tpara \"Ab jetzt\"", "\tline \"trainierst\"", "\tcont \"du mit mir!\""]},
+  {"id": "ReenaNumberAcceptedText", "line": 25, "en": ["\ttext \"Don't be too proud\"", "\tline \"about beating me!\""], "de": ["\ttext \"Bilde dir bloß\"", "\tline \"nichts auf\"", "\tcont \"deinen Sieg ein!\""]},
+  {"id": "ReenaNumberAcceptedText", "line": 28, "en": ["\tpara \"It was a fluke!\""], "de": ["\tpara \"Das war\"", "\tline \"reines Glück!\""]},
+  {"id": "ReenaNumberDeclinedText", "line": 32, "en": ["\ttext \"I don't believe\"", "\tline \"it! You're going\"", "\tcont \"to regret this!\""], "de": ["\ttext \"Das kann nicht\"", "\tline \"sein! Das wirst du\"", "\tcont \"noch bereuen!\""]},
+  {"id": "ReenaPhoneFullText", "line": 38, "en": ["\ttext \"What? Your phone\"", "\tline \"list has no room!\""], "de": ["\ttext \"Was? Deine\"", "\tline \"Telefonliste\"", "\tcont \"ist voll?\""]},
+  {"id": "ReenaRematchText", "line": 43, "en": ["\ttext \"What took you?\"", "\tline \"Start right away!\""], "de": ["\ttext \"Was hat dich\"", "\tline \"aufgehalten? Los!\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "GenericTrainerFisherKyle", "line": 21, "en": ["\ttext \"The tug you feel\"", "\tline \"on the Rod when\"", "", "\tpara \"you hook a #-\"", "\tline \"mon…\""], "de": ["\ttext \"Dieser Ruck an der\"", "\tline \"Angel, wenn ein\"", "\tcont \"#mon anbeißt…\""]},
+  {"id": "FisherKyleSeenText", "line": 29, "en": ["\ttext \"Do you remember?\""], "de": ["\ttext \"Erinnerst du dich?\""]},
+  {"id": "FisherKyleBeatenText", "line": 33, "en": ["\ttext \"You do remember?\""], "de": ["\ttext \"Du erinnerst dich?\""]},
+  {"id": "FishingSpotSignText", "line": 37, "en": ["\ttext \"Fishing Spot\""], "de": ["\ttext \"Angelplatz\""]}
+]

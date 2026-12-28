@@ -1,0 +1,8 @@
+[
+  {"id": "SaffronOrreSpeechHouseSilphEmployeeText", "line": 19, "en": ["\ttext \"I heard about a\"", "\tline \"method to seal off\"", "\tcont \"a #mon's heart\""], "de": ["\ttext \"Ich hörte, man\"", "\tline \"könne das Herz\"", "\tcont \"eines #mon\"", "\tcont \"verschließen.\""]},
+  {"id": "SaffronOrreSpeechHouseSilphEmployeeText", "line": 23, "en": ["\tpara \"and force them to\"", "\tline \"attack people.\""], "de": ["\tpara \"So lässt es sich\"", "\tline \"zwingen, Menschen\"", "\tcont \"anzugreifen.\""]},
+  {"id": "SaffronOrreSpeechHouseSilphEmployeeText", "line": 26, "en": ["\tpara \"How could anyone\"", "\tline \"do such a horrible\"", "\tcont \"thing to #mon?!\""], "de": ["\tpara \"Wie kann man einem\"", "\tline \"#mon so etwas\"", "\tcont \"Schreckliches\"", "\tcont \"antun?!\""]},
+  {"id": "SaffronOrreSpeechHouseCooltrainerMText", "line": 32, "en": ["\ttext \"We just got back\"", "\tline \"from seeing a\""], "de": ["\ttext \"Wir haben einen\"", "\tline \"Freund in einer\"", "\tcont \"anderen Region\"", "\tcont \"besucht.\""]},
+  {"id": "SaffronOrreSpeechHouseCooltrainerMText", "line": 35, "en": ["\tpara \"friend in another\"", "\tline \"region.\""], "de": ["\tpara \"Dort haben zwei\"", "\tline \"Banden mächtig\"", "\tcont \"Ärger gemacht.\""]},
+  {"id": "SaffronOrreSpeechHouseCooltrainerMText", "line": 38, "en": ["\tpara \"They had a lot of\"", "\tline \"trouble from two\"", "\tcont \"criminal gangs,\"", "", "\tpara \"but a talented\"", "\tline \"trainer stepped up\"", "\tcont \"to save them.\""], "de": ["\tpara \"Zum Glück kam\"", "\tline \"den Leuten ein\"", "\tcont \"begabter Trainer\"", "\tcont \"zu Hilfe.\""]}
+]

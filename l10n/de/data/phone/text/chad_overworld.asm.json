@@ -1,0 +1,12 @@
+[
+  {"id": "ChadAskNumber1Text", "line": 2, "en": ["\ttext \"Huh? Is that thing\"", "\tline \"a #dex? Have\"", "\tcont \"you met Prof.Oak?\""], "de": ["\ttext \"Oh! Ist das ein\"", "\tline \"#dex?\""]},
+  {"id": "ChadAskNumber1Text", "line": 6, "en": ["\tpara \"Huh? You have?\"", "\tline \"That's way cool!\""], "de": ["\tpara \"Kennst du etwa\"", "\tline \"Prof. Eich\"", "\tcont \"persönlich?\""]},
+  {"id": "ChadAskNumber1Text", "line": 9, "en": ["\tpara \"I have a dream of\"", "\tline \"becoming a #mon\""], "de": ["\tpara \"Was? Wirklich?\"", "\tline \"Wie cool!\""]},
+  {"id": "ChadAskNumber1Text", "line": 12, "en": ["\tpara \"researcher like\"", "\tline \"Prof.Oak.\""], "de": ["\tpara \"Ich träume davon,\"", "\tline \"einmal ein\"", "\tcont \"#mon-Forscher\"", "\tcont \"wie er zu werden.\""]},
+  {"id": "ChadAskNumber1Text", "line": 15, "en": ["\tpara \"May I please have\"", "\tline \"your phone number?\"", "", "\tpara \"We should chat\"", "\tline \"about Prof.Oak.\"", "", "\tpara \"I'm sure it will\"", "\tline \"be loads of fun!\""], "de": ["\tpara \"Gibst du mir\"", "\tline \"deine Nummer? Dann\"", "\tcont \"können wir über\"", "\tcont \"Prof. Eich reden.\"", "\tcont \"Das wird ein Spaß!\""]},
+  {"id": "ChadAskNumber2Text", "line": 26, "en": ["\ttext \"May I please have\"", "\tline \"your phone number?\"", "", "\tpara \"We should chat\"", "\tline \"about Prof.Oak.\"", "", "\tpara \"I'm sure it will\"", "\tline \"be loads of fun!\""], "de": ["\ttext \"Gibst du mir bitte\"", "\tline \"deine Nummer? Wir\"", "\tcont \"können über Prof.\"", "\tcont \"Eich reden. Das\"", "\tcont \"macht sicher eine\"", "\tcont \"Menge Spaß!\""]},
+  {"id": "ChadNumberAcceptedText", "line": 37, "en": ["\ttext \"You must listen to\"", "\tline \"Prof.Oak's #mon\"", "\tcont \"Talk, right?\""], "de": ["\ttext \"Du hörst doch\"", "\tline \"bestimmt “Eichs\"", "", "\tpara \"#mon-Talk”,\"", "\tline \"oder?\""]},
+  {"id": "ChadNumberDeclinedText", "line": 43, "en": ["\ttext \"Oh… I wish I had a\"", "\tline \"chance to meet\"", "\tcont \"Prof.Oak…\""], "de": ["\ttext \"Ach… Wenn ich\"", "\tline \"Prof. Eich\"", "\tcont \"doch nur mal\"", "\tcont \"treffen könnte…\""]},
+  {"id": "ChadPhoneFullText", "line": 49, "en": ["\ttext \"Your phone list is\"", "\tline \"completely full!\""], "de": ["\ttext \"Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll!\""]},
+  {"id": "ChadRematchText", "line": 54, "en": ["\ttext \"I've been waiting!\"", "\tline \"Let's battle now!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Los, kämpfen wir!\""]}
+]

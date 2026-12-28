@@ -1,0 +1,6 @@
+[
+  {"id": "Route6SaffronGuardScript", "line": 24, "en": ["\ttext \"Welcome to Saffron\"", "\tline \"City, home of the\"", "\tcont \"Magnet Train!\""], "de": ["\ttext \"Willkommen in\"", "\tline \"Saffronia City,\"", "\tcont \"der Heimat des\"", "\tcont \"Magnetzugs!\""]},
+  {"id": "Route6SaffronGuardScript", "line": 28, "en": ["\tpara \"…That's what I'd\"", "\tline \"normally say, but\""], "de": ["\tpara \"…Das sage ich\"", "\tline \"sonst immer, aber\"", "\tcont \"der Magnetzug\"", "\tcont \"fährt momentan\"", "\tcont \"nicht.\""]},
+  {"id": "Route6SaffronGuardScript", "line": 31, "en": ["\tpara \"the Magnet Train\"", "\tline \"isn't running now.\"", "", "\tpara \"It's not getting\"", "\tline \"any electricity\"", "", "\tpara \"because there's\"", "\tline \"something wrong\"", "", "\tpara \"with the Power\"", "\tline \"Plant.\""], "de": ["\tpara \"Wegen eines\"", "\tline \"Problems im\"", "\tcont \"Kraftwerk bekommt\"", "\tcont \"er keinen Strom.\""]},
+  {"id": "Route6SaffronGuardMagnetTrainText", "line": 45, "en": ["\ttext \"The Magnet Train\"", "\tline \"is the most famous\"", "", "\tpara \"thing about Saf-\"", "\tline \"fron.\""], "de": ["\ttext \"Der Magnetzug ist\"", "\tline \"das Aushängeschild\"", "\tcont \"von\"", "\tcont \"Saffronia City.\""]}
+]

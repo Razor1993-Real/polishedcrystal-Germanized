@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerBurglarPierce", "line": 24, "en": ["\ttext \"There's nothing\"", "\tline \"worth stealing\"", "\tcont \"here anyway.\""], "de": ["\ttext \"Hier gibt's ja eh\"", "\tline \"nichts, was sich\"", "\tcont \"zu stehlen lohnt.\""]},
+  {"id": "GenericTrainerBurglarPierce.SeenText", "line": 30, "en": ["\ttext \"Hey!\"", "\tline \"Get outta here!\"", "\tcont \"This is my turf!\""], "de": ["\ttext \"Hey! Verschwinde!\"", "\tline \"Das ist mein\"", "\tcont \"Revier!\""]},
+  {"id": "GenericTrainerBurglarPierce.BeatenText", "line": 36, "en": ["\ttext \"I'm sorry!\""], "de": ["\ttext \"Tut mir leid!\""]},
+  {"id": "PokemonJournalKogaScript", "line": 43, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalKogaScript", "line": 45, "en": ["\tpara \"Special Feature:\"", "\tline \"Elite Four Koga!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Koga von den\"", "\tcont \"Top Vier!\""]},
+  {"id": "PokemonJournalKogaScript", "line": 48, "en": ["\tpara \"Koga is said to\"", "\tline \"have a thorough\""], "de": ["\tpara \"Koga soll sich\"", "\tline \"bestens mit\"", "\tcont \"Medizin auskennen.\""]},
+  {"id": "PokemonJournalKogaScript", "line": 51, "en": ["\tpara \"knowledge of\"", "\tline \"medicine.\"", "", "\tpara \"He even concocts\"", "\tline \"medicine to nurse\"", "", "\tpara \"his #mon to\"", "\tline \"health.\""], "de": ["\tpara \"Er stellt sogar\"", "\tline \"selbst Heilmittel\"", "\tcont \"für seine\"", "\tcont \"#mon her.\""]}
+]

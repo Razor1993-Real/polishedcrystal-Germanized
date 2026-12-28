@@ -1,0 +1,13 @@
+[
+  {"id": "AlanAnswerPhoneText", "line": 2, "en": ["\ttext \"Yup, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "AlanAnswerPhoneText", "line": 6, "en": ["\tpara \"Is this <PLAYER>?\"", "\tline \"Good morning!\""], "de": ["\tpara \"<PLAYER>, oder?\"", "\tline \"Guten Morgen!\""]},
+  {"id": "AlanAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Yup, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "AlanAnswerPhoneDayText", "line": 15, "en": ["\tpara \"Is that <PLAYER>?\""], "de": ["\tpara \"<PLAYER>, oder?\""]},
+  {"id": "AlanAnswerPhoneNiteText", "line": 19, "en": ["\ttext \"Yup, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "AlanAnswerPhoneNiteText", "line": 23, "en": ["\tpara \"Is that <PLAYER>?\"", "\tline \"Good evening!\""], "de": ["\tpara \"<PLAYER>, oder?\"", "\tline \"Guten Abend!\""]},
+  {"id": "AlanGreetText", "line": 28, "en": ["\ttext \"Hello! It's me,\""], "de": ["\ttext \"Hallo! Ich bin's,\""]},
+  {"id": "AlanGreetDayText", "line": 35, "en": ["\ttext \"Hello! It's me,\""], "de": ["\ttext \"Hallo! Ich bin's,\""]},
+  {"id": "AlanGreetNiteText", "line": 42, "en": ["\ttext \"Hello! It's me,\""], "de": ["\ttext \"Hallo! Ich bin's,\""]},
+  {"id": "AlanGenericText", "line": 49, "en": ["\ttext \"<PLAYER>, are you\"", "\tline \"raising your\"", "\tcont \"#mon properly?\""], "de": ["\ttext \"<PLAYER>, kümmerst\"", "\tline \"du dich gut um\"", "\tcont \"deine #mon?\""]},
+  {"id": "AlanGenericText", "line": 53, "en": ["\tpara \"I read in a book\"", "\tline \"that you should\"", "", "\tpara \"raise any #mon\"", "\tline \"you catch with\"", "\tcont \"love and care.\""], "de": ["\tpara \"In einem Buch\"", "\tline \"steht, dass sie\"", "\tcont \"viel Liebe und\"", "\tcont \"Pflege brauchen.\""]}
+]

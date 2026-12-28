@@ -1,0 +1,13 @@
+[
+  {"id": "RalphAnswerPhoneText", "line": 2, "en": ["\ttext \"Yes? Ah, <PLAYER>.\"", "", "\tpara \"You're courteous\"", "\tline \"enough to state\"", "", "\tpara \"your name when you\"", "\tline \"call on the phone.\""], "de": ["\ttext \"Ja? Ah, <PLAYER>.\"", "\tline \"Du bist wenigstens\"", "\tcont \"so höflich und\"", "\tcont \"meldest dich mit\"", "\tcont \"deinem Namen.\""]},
+  {"id": "RalphAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Yes? Ah, <PLAYER>.\"", "", "\tpara \"You're courteous\"", "\tline \"enough to state\"", "", "\tpara \"your name when you\"", "\tline \"call on the phone.\""], "de": ["\ttext \"Ja? Ah, <PLAYER>.\"", "\tline \"Du bist wenigstens\"", "\tcont \"so höflich und\"", "\tcont \"meldest dich mit\"", "\tcont \"deinem Namen.\""]},
+  {"id": "RalphAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Yes? Ah, <PLAYER>.\"", "", "\tpara \"You're courteous\"", "\tline \"enough to state\"", "", "\tpara \"your name when you\"", "\tline \"call on the phone.\""], "de": ["\ttext \"Ja? Ah, <PLAYER>.\"", "\tline \"Du bist wenigstens\"", "\tcont \"so höflich und\"", "\tcont \"meldest dich mit\"", "\tcont \"deinem Namen.\""]},
+  {"id": "RalphGreetText", "line": 32, "en": ["\ttext \"Hiya, it's Uncle\""], "de": ["\ttext \"Hier ist Onkel\""]},
+  {"id": "RalphGreetText", "line": 35, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "RalphGreetDayText", "line": 39, "en": ["\ttext \"Hiya, it's Uncle\""], "de": ["\ttext \"Hier ist Onkel\""]},
+  {"id": "RalphGreetDayText", "line": 42, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "RalphGreetNiteText", "line": 46, "en": ["\ttext \"Hiya, it's Uncle\""], "de": ["\ttext \"Hier ist Onkel\""]},
+  {"id": "RalphGreetNiteText", "line": 49, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "RalphGenericText", "line": 53, "en": ["\ttext \"Are you taking\"", "\tline \"good care of your\""], "de": ["\ttext \"Kümmerst du\"", "\tline \"dich auch gut um\"", "\tcont \"deine #mon?\""]},
+  {"id": "RalphGenericText", "line": 56, "en": ["\tpara \"#mon? You have\"", "\tline \"to be good to your\"", "\tcont \"partners!\""], "de": ["\tpara \"Es sind\"", "\tline \"schließlich\"", "\tcont \"deine Partner!\""]}
+]

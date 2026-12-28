@@ -1,0 +1,20 @@
+[
+  {"id": "WillScript.SeenText", "line": 81, "en": ["\ttext \"Welcome to the\"", "\tline \"#mon League,\""], "de": ["\ttext \"Willkommen in der\"", "\tline \"#mon-Liga,\""]},
+  {"id": "WillScript.SeenText", "line": 85, "en": ["\tpara \"Allow me to intro-\"", "\tline \"duce myself. I am\"", "\tcont \"Will.\""], "de": ["\tpara \"Darf ich mich\"", "\tline \"vorstellen?\""]},
+  {"id": "WillScript.SeenText", "line": 89, "en": ["\tpara \"I have trained all\"", "\tline \"around the world,\""], "de": ["\tpara \"Mein Name ist\"", "\tline \"Willi.\""]},
+  {"id": "WillScript.SeenText", "line": 92, "en": ["\tpara \"making my Psychic\"", "\tline \"#mon powerful.\""], "de": ["\tpara \"Ich habe in aller\"", "\tline \"Welt trainiert.\""]},
+  {"id": "WillScript.SeenText", "line": 95, "en": ["\tpara \"And, at last, I've\"", "\tline \"been accepted into\"", "\tcont \"the Elite Four.\""], "de": ["\tpara \"So wurden meine\"", "\tline \"Psycho-#mon\"", "\tcont \"immer stärker.\""]},
+  {"id": "WillScript.SeenText", "line": 99, "en": ["\tpara \"I can only keep\"", "\tline \"getting better!\""], "de": ["\tpara \"Endlich gehöre ich\"", "\tline \"zu den Top Vier!\""]},
+  {"id": "WillScript.SeenText", "line": 102, "en": ["\tpara \"Losing is not an\"", "\tline \"option!\""], "de": ["\tpara \"Jetzt geht es nur\"", "\tline \"noch aufwärts!\"", "", "\tpara \"Eine Niederlage\"", "\tline \"kommt für mich\"", "\tcont \"nicht infrage!\""]},
+  {"id": "WillScript.BeatenText", "line": 107, "en": ["\ttext \"I… I can't…\"", "\tline \"believe it…\""], "de": ["\ttext \"Ich… Ich fasse\"", "\tline \"es nicht…\""]},
+  {"id": "WillScript.AfterText", "line": 112, "en": ["\ttext \"Even though I was\"", "\tline \"defeated, I won't\"", "\tcont \"change my course.\""], "de": ["\ttext \"Auch wenn ich\"", "\tline \"verloren habe,\"", "\tcont \"bleibe ich meinem\"", "\tcont \"Weg treu.\""]},
+  {"id": "WillScript.AfterText", "line": 116, "en": ["\tpara \"I will continue\"", "\tline \"battling until I\""], "de": ["\tpara \"Ich kämpfe weiter,\"", "\tline \"bis ich der Beste\"", "\tcont \"aller Trainer bin!\""]},
+  {"id": "WillScript.AfterText", "line": 119, "en": ["\tpara \"stand above all\"", "\tline \"trainers!\""], "de": ["\tpara \"Geh nun weiter,\"", "\tline \"<PLAYER>.\""]},
+  {"id": "WillScript.AfterText", "line": 122, "en": ["\tpara \"Now, <PLAYER>, move\"", "\tline \"on and experience\"", "", "\tpara \"the true ferocity\"", "\tline \"of the Elite Four.\""], "de": ["\tpara \"Du wirst erleben,\"", "\tline \"wie erbittert die\"", "\tcont \"Top Vier kämpfen!\""]},
+  {"id": "WillScript.SeenRematchText", "line": 130, "en": ["\ttext \"So, you have\"", "\tline \"finally appeared.\""], "de": ["\ttext \"Da bist du ja\"", "\tline \"endlich.\""]},
+  {"id": "WillScript.SeenRematchText", "line": 133, "en": ["\tpara \"I have observed\"", "\tline \"your battle\"", "\tcont \"techniques.\""], "de": ["\tpara \"Ich habe genau\"", "\tline \"beobachtet, wie\"", "\tcont \"du kämpfst.\""]},
+  {"id": "WillScript.SeenRematchText", "line": 137, "en": ["\tpara \"I'm ready for you!\""], "de": ["\tpara \"Ich bin auf dich\"", "\tline \"vorbereitet!\""]},
+  {"id": "WillScript.SeenRematchText", "line": 139, "en": ["\tpara \"All right.\"", "", "\tpara \"Prepare for\"", "\tline \"battle!\""], "de": ["\tpara \"Also dann…\"", "\tline \"Mach dich bereit!\""]},
+  {"id": "WillScript.AfterRematchText", "line": 146, "en": ["\ttext \"I've expended all\"", "\tline \"my power.\""], "de": ["\ttext \"Ich habe alles\"", "\tline \"gegeben.\""]},
+  {"id": "WillScript.AfterRematchText", "line": 149, "en": ["\tpara \"I have no regrets\"", "\tline \"about losing\"", "\tcont \"this way.\""], "de": ["\tpara \"Nach so einem\"", "\tline \"Kampf bereue\"", "\tcont \"ich nichts.\""]}
+]

@@ -1,0 +1,14 @@
+[
+  {"id": "Route34IlexForestGateTeacher_GotSweetScent", "line": 70, "en": ["\ttext \"It's False Swipe.\""], "de": ["\ttext \"Das ist\"", "\tline \"Trugschlag.\""]},
+  {"id": "Route34IlexForestGateTeacher_GotSweetScent", "line": 72, "en": ["\tpara \"It won't knock\"", "\tline \"out wild #mon,\""], "de": ["\tpara \"Die Attacke lässt\"", "\tline \"wilden #mon\"", "\tcont \"mindestens 1 KP.\""]},
+  {"id": "Route34IlexForestGateTeacher_GotSweetScent", "line": 75, "en": ["\tpara \"so they'll be\"", "\tline \"easier to catch.\""], "de": ["\tpara \"So kannst du sie\"", "\tline \"leichter fangen!\""]},
+  {"id": "Route34IlexForestGateTeacherText", "line": 90, "en": ["\ttext \"Oh, hello. You're\"", "\tline \"making a #dex?\""], "de": ["\ttext \"Oh, hallo! Du\"", "\tline \"füllst deinen\"", "\tcont \"#dex?\""]},
+  {"id": "Route34IlexForestGateTeacherText", "line": 93, "en": ["\tpara \"It must be hard to\"", "\tline \"catch all those\"", "\tcont \"#mon.\""], "de": ["\tpara \"Es ist bestimmt\"", "\tline \"schwer, all die\"", "\tcont \"#mon zu fangen.\""]},
+  {"id": "Route34IlexForestGateTeacherText", "line": 97, "en": ["\tpara \"Here, take this\"", "\tline \"TM.\""], "de": ["\tpara \"Hier, nimm diese\"", "\tline \"TM!\""]},
+  {"id": "Route34IlexForestGateTeacher_ForestIsRestless", "line": 102, "en": ["\ttext \"Something's wrong\"", "\tline \"in Ilex Forest…\""], "de": ["\ttext \"Im Steineichenwald\"", "\tline \"stimmt etwas\"", "\tcont \"nicht…\""]},
+  {"id": "Route34IlexForestGateTeacher_ForestIsRestless", "line": 105, "en": ["\tpara \"You should stay\"", "\tline \"away right now.\""], "de": ["\tpara \"Geh da vorerst\"", "\tline \"lieber nicht rein!\""]},
+  {"id": "Route34IlexForestGateHeracrossText", "line": 110, "en": ["\ttext \"Heracross: Cross!\""], "de": ["\ttext \"Skaraborn: Born!\""]},
+  {"id": "Route34IlexForestGateLassText", "line": 114, "en": ["\ttext \"Did you see the\"", "\tline \"shrine honoring\"", "\tcont \"the protector?\""], "de": ["\ttext \"Hast du den\"", "\tline \"Schrein zu Ehren\"", "\tcont \"des Schutzpatrons\"", "\tcont \"gesehen?\""]},
+  {"id": "Route34IlexForestGateLassText", "line": 118, "en": ["\tpara \"It watches over\"", "\tline \"the Forest from\"", "\tcont \"across time.\""], "de": ["\tpara \"Der Schutzpatron\"", "\tline \"wacht sogar aus\"", "\tcont \"einer anderen Zeit\"", "\tcont \"über den Wald.\""]},
+  {"id": "Route34IlexForestGateLassText", "line": 122, "en": ["\tpara \"I think that it\"", "\tline \"must be a Grass-\"", "\tcont \"type #mon.\""], "de": ["\tpara \"Ich glaube, er ist\"", "\tline \"ein\"", "\tcont \"Pflanzen-#mon.\""]}
+]

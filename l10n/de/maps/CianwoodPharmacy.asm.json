@@ -1,0 +1,8 @@
+[
+  {"id": "PharmacistGiveSecretpotionText", "line": 46, "en": ["\ttext \"Your #mon\"", "\tline \"appear to be fine.\""], "de": ["\ttext \"Deine #mon\"", "\tline \"sehen gesund aus.\""]},
+  {"id": "PharmacistGiveSecretpotionText", "line": 49, "en": ["\tpara \"Is something\"", "\tline \"worrying you?\""], "de": ["\tpara \"Was bereitet\"", "\tline \"dir Sorgen?\""]},
+  {"id": "PharmacistGiveSecretpotionText", "line": 52, "en": ["\tpara \"…\""], "de": ["\tpara \"…Dem #mon\"", "\tline \"im Leuchtturm geht\"", "\tcont \"es schlecht?\""]},
+  {"id": "PharmacistGiveSecretpotionText", "line": 54, "en": ["\tpara \"The Lighthouse\"", "\tline \"#mon is in\"", "\tcont \"trouble?\"", "", "\tpara \"I got it!\"", "", "\tpara \"This ought to do\"", "\tline \"the trick.\""], "de": ["\tpara \"Ich weiß schon!\"", "\tline \"Das hier müsste\"", "\tcont \"helfen.\""]},
+  {"id": "PharmacistDescribeSecretpotionText", "line": 65, "en": ["\ttext \"My SecretPotion is\"", "\tline \"a tad too strong.\""], "de": ["\ttext \"Mein Geheimtrank\"", "\tline \"ist sehr stark.\""]},
+  {"id": "PharmacistDescribeSecretpotionText", "line": 68, "en": ["\tpara \"I only offer it in\"", "\tline \"an emergency.\""], "de": ["\tpara \"Ich biete ihn nur\"", "\tline \"in Notfällen an.\""]}
+]

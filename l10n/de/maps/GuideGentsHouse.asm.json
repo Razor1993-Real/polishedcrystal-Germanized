@@ -1,0 +1,5 @@
+[
+  {"id": "GuideGentsHouseGuideGentText", "line": 18, "en": ["\ttext \"When I was a wee\"", "\tline \"lad, I was a hot-\"", "\tcont \"shot trainer!\""], "de": ["\ttext \"Als Knirps\"", "\tline \"war ich ein\"", "\tcont \"Spitzentrainer!\""]},
+  {"id": "GuideGentsHouseGuideGentText", "line": 22, "en": ["\tpara \"Here's a word of\"", "\tline \"advice: Catch lots\"", "\tcont \"of #mon!\""], "de": ["\tpara \"Ein guter Rat\"", "\tline \"von mir…\""]},
+  {"id": "GuideGentsHouseGuideGentText", "line": 26, "en": ["\tpara \"Treat them all\"", "\tline \"with kindness!\""], "de": ["\tpara \"Fang viele #mon\"", "\tline \"und sei gut\"", "\tcont \"zu ihnen allen!\""]}
+]

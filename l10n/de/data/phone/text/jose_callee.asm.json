@@ -1,0 +1,21 @@
+[
+  {"id": "JoseAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "JoseAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "JoseAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh, <PLAYER>?\"", "\tline \"Good morning!\""], "de": ["\tpara \"Oh, <PLAYER>!\"", "\tline \"Guten Morgen!\""]},
+  {"id": "JoseAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "JoseAnswerPhoneDayText", "line": 15, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "JoseAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Oh, <PLAYER>? Hi!\""], "de": ["\tpara \"Oh, <PLAYER>!\"", "\tline \"Hi!\""]},
+  {"id": "JoseAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "JoseAnswerPhoneNiteText", "line": 24, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "JoseAnswerPhoneNiteText", "line": 26, "en": ["\tpara \"Oh, <PLAYER>?\"", "\tline \"Good evening!\""], "de": ["\tpara \"Oh, <PLAYER>!\"", "\tline \"Guten Abend!\""]},
+  {"id": "JoseGreetText", "line": 31, "en": ["\ttext \"Oh, <PLAYER>?\""], "de": ["\ttext \"Oh, <PLAYER>? Piep!\""]},
+  {"id": "JoseGreetText", "line": 33, "en": ["\tpara \"Tweet! Yeah, it's\"", "\tline \"me, \""], "de": ["\tpara \"Ja, ich\"", "\tline \"bin's, \""]},
+  {"id": "JoseGreetDayText", "line": 40, "en": ["\ttext \"Oh, <PLAYER>?\""], "de": ["\ttext \"Oh, <PLAYER>? Piep!\""]},
+  {"id": "JoseGreetDayText", "line": 42, "en": ["\tpara \"Tweet! Yeah, it's\"", "\tline \"me, \""], "de": ["\tpara \"Ja, ich\"", "\tline \"bin's, \""]},
+  {"id": "JoseGreetNiteText", "line": 49, "en": ["\ttext \"Oh, <PLAYER>?\""], "de": ["\ttext \"Oh, <PLAYER>? Piep!\""]},
+  {"id": "JoseGreetNiteText", "line": 51, "en": ["\tpara \"Tweet! Yeah, it's\"", "\tline \"me, \""], "de": ["\tpara \"Ja, ich\"", "\tline \"bin's, \""]},
+  {"id": "JoseGenericText", "line": 58, "en": ["\ttext \"Are your #mon\"", "\tline \"still cooking?\""], "de": ["\ttext \"Geht es deinen\"", "\tline \"#mon gut?\""]},
+  {"id": "JoseGenericText", "line": 61, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "JoseGenericText", "line": 63, "en": ["\ttext \" has\"", "\tline \"too much energy.\""], "de": ["\tline \"hat viel\"", "\tcont \"zu viel Energie.\""]},
+  {"id": "JoseGenericText", "line": 66, "en": ["\tpara \"Once it takes off,\"", "\tline \"it won't come back\"", "\tcont \"for a while.\""], "de": ["\tpara \"Wenn es erst mal\"", "\tline \"abhebt, kommt\"", "\tcont \"es so schnell\"", "\tcont \"nicht zurück.\""]}
+]

@@ -1,0 +1,480 @@
+en	de	category	reference_en	reference_de	pokeapi_id
+Acrobatics	Akrobatik	move	Acrobatics	Akrobatik	512
+Karate Chop	Karateschlag	move	Karate Chop	Karateschlag	2
+DoubleSlap	Duplexhieb	move	Double Slap	Duplexhieb	3
+Aerial Ace	Aero-Ass	move	Aerial Ace	Aero-Ass	332
+Dragon Claw	Drachenklaue	move	Dragon Claw	Drachenklaue	337
+Pay Day	Zahltag	move	Pay Day	Zahltag	6
+Fire Punch	Feuerschlag	move	Fire Punch	Feuerschlag	7
+Ice Punch	Eishieb	move	Ice Punch	Eishieb	8
+ThunderPunch	Donnerschlag	move	Thunder Punch	Donnerschlag	9
+Scratch	Kratzer	move	Scratch	Kratzer	10
+X-Scissor	Kreuzschere	move	X-Scissor	Kreuzschere	404
+Night Slash	Nachthieb	move	Night Slash	Nachthieb	400
+Air Slash	Luftschnitt	move	Air Slash	Luftschnitt	403
+Swords Dance	Schwerttanz	move	Swords Dance	Schwerttanz	14
+Cut	Zerschneider	move	Cut	Zerschneider	15
+Gust	Windstoß	move	Gust	Windstoß	16
+Wing Attack	Flügelschlag	move	Wing Attack	Flügelschlag	17
+Sucker Punch	Tiefschlag	move	Sucker Punch	Tiefschlag	389
+Fly	Fliegen	move	Fly	Fliegen	19
+DazzlinGleam	Zauberschein	move	Dazzling Gleam	Zauberschein	605
+Volt Switch	Voltwechsel	move	Volt Switch	Voltwechsel	521
+Vine Whip	Rankenhieb	move	Vine Whip	Rankenhieb	22
+Stomp	Stampfer	move	Stomp	Stampfer	23
+Double Kick	Doppelkick	move	Double Kick	Doppelkick	24
+Flare Blitz	Flammenblitz	move	Flare Blitz	Flammenblitz	394
+Stone Edge	Steinkante	move	Stone Edge	Steinkante	444
+Focus Blast	Fokusstoß	move	Focus Blast	Fokusstoß	411
+Toxic Spikes	Giftspitzen	move	Toxic Spikes	Giftspitzen	390
+Headbutt	Kopfnuss	move	Headbutt	Kopfnuss	29
+Horn Attack	Hornattacke	move	Horn Attack	Hornattacke	30
+Trick	Trickbetrug	move	Trick	Trickbetrug	271
+Hex	Bürde	move	Hex	Bürde	506
+Tackle	Tackle	move	Tackle	Tackle	33
+Body Slam	Bodyslam	move	Body Slam	Bodyslam	34
+Wrap	Wickel	move	Wrap	Wickel	35
+Take Down	Bodycheck	move	Take Down	Bodycheck	36
+Thrash	Fuchtler	move	Thrash	Fuchtler	37
+Double-Edge	Risikotackle	move	Double-Edge	Risikotackle	38
+Hail	Hagelsturm	move	Hail	Hagelsturm	258
+Poison Sting	Giftstachel	move	Poison Sting	Giftstachel	40
+U-turn	Kehrtwende	move	U-turn	Kehrtwende	369
+Pin Missile	Nadelrakete	move	Pin Missile	Nadelrakete	42
+Leer	Silberblick	move	Leer	Silberblick	43
+Bite	Biss	move	Bite	Biss	44
+Growl	Heuler	move	Growl	Heuler	45
+Roar	Brüller	move	Roar	Brüller	46
+Sing	Gesang	move	Sing	Gesang	47
+Supersonic	Superschall	move	Supersonic	Superschall	48
+Sonic Boom	Ultraschall	move	Sonic Boom	Ultraschall	49
+Disable	Aussetzer	move	Disable	Aussetzer	50
+Acid	Säure	move	Acid	Säure	51
+Ember	Glut	move	Ember	Glut	52
+Flamethrower	Flammenwurf	move	Flamethrower	Flammenwurf	53
+Calm Mind	Gedankengut	move	Calm Mind	Gedankengut	347
+Water Gun	Aquaknarre	move	Water Gun	Aquaknarre	55
+Hydro Pump	Hydropumpe	move	Hydro Pump	Hydropumpe	56
+Surf	Surfer	move	Surf	Surfer	57
+Ice Beam	Eisstrahl	move	Ice Beam	Eisstrahl	58
+Blizzard	Blizzard	move	Blizzard	Blizzard	59
+Psybeam	Psystrahl	move	Psybeam	Psystrahl	60
+Bubble Beam	Blubbstrahl	move	Bubble Beam	Blubbstrahl	61
+Aurora Beam	Aurorastrahl	move	Aurora Beam	Aurorastrahl	62
+Hyper Beam	Hyperstrahl	move	Hyper Beam	Hyperstrahl	63
+Peck	Pikser	move	Peck	Pikser	64
+Drill Peck	Bohrschnabel	move	Drill Peck	Bohrschnabel	65
+Close Combat	Nahkampf	move	Close Combat	Nahkampf	370
+Low Kick	Fußkick	move	Low Kick	Fußkick	67
+Counter	Konter	move	Counter	Konter	68
+Seismic Toss	Geowurf	move	Seismic Toss	Geowurf	69
+Strength	Stärke	move	Strength	Stärke	70
+Absorb	Absorber	move	Absorb	Absorber	71
+Mega Drain	Megasauger	move	Mega Drain	Megasauger	72
+Leech Seed	Egelsamen	move	Leech Seed	Egelsamen	73
+Growth	Wachstum	move	Growth	Wachstum	74
+Razor Leaf	Rasierblatt	move	Razor Leaf	Rasierblatt	75
+Solar Beam	Solarstrahl	move	Solar Beam	Solarstrahl	76
+PoisonPowder	Giftpuder	move	Poison Powder	Giftpuder	77
+Stun Spore	Stachelspore	move	Stun Spore	Stachelspore	78
+Sleep Powder	Schlafpuder	move	Sleep Powder	Schlafpuder	79
+Petal Dance	Blättertanz	move	Petal Dance	Blättertanz	80
+String Shot	Fadenschuss	move	String Shot	Fadenschuss	81
+Dragon Rage	Drachenwut	move	Dragon Rage	Drachenwut	82
+Fire Spin	Feuerwirbel	move	Fire Spin	Feuerwirbel	83
+ThunderShock	Donnerschock	move	Thunder Shock	Donnerschock	84
+Thunderbolt	Donnerblitz	move	Thunderbolt	Donnerblitz	85
+Thunder Wave	Donnerwelle	move	Thunder Wave	Donnerwelle	86
+Thunder	Donner	move	Thunder	Donner	87
+Rock Throw	Steinwurf	move	Rock Throw	Steinwurf	88
+Earthquake	Erdbeben	move	Earthquake	Erdbeben	89
+Avalanche	Lawine	move	Avalanche	Lawine	419
+Dig	Schaufler	move	Dig	Schaufler	91
+Toxic	Toxin	move	Toxic	Toxin	92
+Confusion	Konfusion	move	Confusion	Konfusion	93
+Psychic	Psychokinese	move	Psychic	Psychokinese	94
+Hypnosis	Hypnose	move	Hypnosis	Hypnose	95
+Hone Claws	Klauenwetzer	move	Hone Claws	Klauenwetzer	468
+Agility	Agilität	move	Agility	Agilität	97
+Quick Attack	Ruckzuckhieb	move	Quick Attack	Ruckzuckhieb	98
+Rage	Raserei	move	Rage	Raserei	99
+Teleport	Teleport	move	Teleport	Teleport	100
+Night Shade	Nachtnebel	move	Night Shade	Nachtnebel	101
+Dragon Pulse	Drachenpuls	move	Dragon Pulse	Drachenpuls	406
+Screech	Kreideschrei	move	Screech	Kreideschrei	103
+Double Team	Doppelteam	move	Double Team	Doppelteam	104
+Recover	Genesung	move	Recover	Genesung	105
+Rock Blast	Felswurf	move	Rock Blast	Felswurf	350
+Minimize	Komprimator	move	Minimize	Komprimator	107
+Smokescreen	Rauchwolke	move	Smokescreen	Rauchwolke	108
+Confuse Ray	Konfusstrahl	move	Confuse Ray	Konfusstrahl	109
+Aqua Tail	Nassschweif	move	Aqua Tail	Nassschweif	401
+Defense Curl	Einigler	move	Defense Curl	Einigler	111
+Barrier	Barriere	move	Barrier	Barriere	112
+Light Screen	Lichtschild	move	Light Screen	Lichtschild	113
+Haze	Dunkelnebel	move	Haze	Dunkelnebel	114
+Reflect	Reflektor	move	Reflect	Reflektor	115
+Focus Energy	Energiefokus	move	Focus Energy	Energiefokus	116
+Flash Cannon	Lichtkanone	move	Flash Cannon	Lichtkanone	430
+Metronome	Metronom	move	Metronome	Metronom	118
+Scald	Siedewasser	move	Scald	Siedewasser	503
+Trick Room	Bizarroraum	move	Trick Room	Bizarroraum	433
+Skill Swap	Wertewechsel	move	Skill Swap	Fähigkeitstausch	285
+Lick	Schlecker	move	Lick	Schlecker	122
+Gunk Shot	Mülltreffer	move	Gunk Shot	Mülltreffer	441
+Venoshock	Giftschock	move	Venoshock	Giftschock	474
+Earth Power	Erdkräfte	move	Earth Power	Erdkräfte	414
+Fire Blast	Feuersturm	move	Fire Blast	Feuersturm	126
+Waterfall	Kaskade	move	Waterfall	Kaskade	127
+Icicle Crash	Eiszapfhagel	move	Icicle Crash	Eiszapfhagel	556
+Swift	Sternschauer	move	Swift	Sternschauer	129
+Iron Head	Eisenschädel	move	Iron Head	Eisenschädel	442
+Icicle Spear	Eisspeer	move	Icicle Spear	Eisspeer	333
+Bulldoze	Dampfwalze	move	Bulldoze	Dampfwalze	523
+Amnesia	Amnesie	move	Amnesia	Amnesie	133
+Roost	Ruheort	move	Roost	Ruheort	355
+Fresh Snack	Kraftsnack	move	Fresh Snack	Kraftsnack	
+Hi Jump Kick	Turmkick	move	High Jump Kick	Turmkick	136
+Glare	Giftblick	move	Glare	Schlangenblick	137
+Dream Eater	Traumfresser	move	Dream Eater	Traumfresser	138
+Poison Jab	Gifthieb	move	Poison Jab	Gifthieb	398
+Bullet Punch	Patronenhieb	move	Bullet Punch	Patronenhieb	418
+Leech Life	Blutsauger	move	Leech Life	Blutsauger	141
+DrainingKiss	Diebeskuss	move	Draining Kiss	Diebeskuss	577
+Brave Bird	Sturzflug	move	Brave Bird	Sturzflug	413
+Transform	Wandler	move	Transform	Wandler	144
+Water Pulse	Aquawelle	move	Water Pulse	Aquawelle	352
+Dizzy Punch	Irrschlag	move	Dizzy Punch	Irrschlag	146
+Spore	Pilzspore	move	Spore	Pilzspore	147
+Flash	Blitz	move	Flash	Blitz	148
+Extrasensory	Sondersensor	move	Extrasensory	Sondersensor	326
+Splash	Platscher	move	Splash	Platscher	150
+Dragon Dance	Drachentanz	move	Dragon Dance	Drachentanz	349
+Crabhammer	Krabbhammer	move	Crabhammer	Krabbhammer	152
+Explosion	Explosion	move	Explosion	Explosion	153
+Fury Strikes	Furienschlag	move	Fury Strikes	Furienschlag	
+Bonemerang	Knochmerang	move	Bonemerang	Knochmerang	155
+Rest	Erholung	move	Rest	Erholung	156
+Rock Slide	Steinhagel	move	Rock Slide	Steinhagel	157
+Hyper Fang	Hyperzahn	move	Hyper Fang	Hyperzahn	158
+Bulk Up	Protzer	move	Bulk Up	Protzer	339
+Conversion	Umwandlung	move	Conversion	Umwandlung	160
+Tri Attack	Triplette	move	Tri Attack	Triplette	161
+Super Fang	Superzahn	move	Super Fang	Superzahn	162
+Slash	Schlitzer	move	Slash	Schlitzer	163
+Substitute	Delegator	move	Substitute	Delegator	164
+Giga Impact	Gigastoß	move	Giga Impact	Gigastoß	416
+Sketch	Nachahmer	move	Sketch	Nachahmer	166
+Drain Punch	Ableithieb	move	Drain Punch	Ableithieb	409
+Thief	Raub	move	Thief	Raub	168
+Will-O-Wisp	Irrlicht	move	Will-O-Wisp	Irrlicht	261
+Zen Headbutt	Zen-Kopfstoß	move	Zen Headbutt	Zen-Kopfstoß	428
+Facade	Fassade	move	Facade	Fassade	263
+Flame Charge	Nitroladung	move	Flame Charge	Nitroladung	488
+Hyper Voice	Schallwelle	move	Hyper Voice	Schallwelle	304
+Curse	Fluch	move	Curse	Fluch	174
+Gyro Ball	Gyroball	move	Gyro Ball	Gyroball	360
+Energy Ball	Energieball	move	Energy Ball	Energieball	412
+Aeroblast	Luftstoß	move	Aeroblast	Luftstoß	177
+Seed Bomb	Samenbomben	move	Seed Bomb	Samenbomben	402
+Reversal	Gegenschlag	move	Reversal	Gegenschlag	179
+Astonish	Erstauner	move	Astonish	Erstauner	310
+Ice Shard	Eissplitter	move	Ice Shard	Eissplitter	420
+Protect	Schutzschild	move	Protect	Schutzschild	182
+Mach Punch	Tempohieb	move	Mach Punch	Tempohieb	183
+Scary Face	Grimasse	move	Scary Face	Grimasse	184
+Feint Attack	Finte	move	Feint Attack	Finte	185
+Sweet Kiss	Bitterkuss	move	Sweet Kiss	Bitterkuss	186
+Belly Drum	Bauchtrommel	move	Belly Drum	Bauchtrommel	187
+Sludge Bomb	Matschbombe	move	Sludge Bomb	Matschbombe	188
+Mud-Slap	Lehmschelle	move	Mud-Slap	Lehmschelle	189
+Octazooka	Octazooka	move	Octazooka	Octazooka	190
+Spikes	Stachler	move	Spikes	Stachler	191
+Zap Cannon	Blitzkanone	move	Zap Cannon	Blitzkanone	192
+Foresight	Scharfblick	move	Foresight	Scharfblick	193
+Destiny Bond	Abgangsbund	move	Destiny Bond	Abgangsbund	194
+Perish Song	Abgesang	move	Perish Song	Abgesang	195
+Icy Wind	Eissturm	move	Icy Wind	Eissturm	196
+Power Gem	Juwelenkraft	move	Power Gem	Juwelenkraft	408
+Wild Charge	Stromstoß	move	Wild Charge	Stromstoß	528
+Power Whip	Blattgeißel	move	Power Whip	Blattgeißel	438
+Outrage	Wutanfall	move	Outrage	Wutanfall	200
+Sandstorm	Sandsturm	move	Sandstorm	Sandsturm	201
+Giga Drain	Gigasauger	move	Giga Drain	Gigasauger	202
+Endure	Ausdauer	move	Endure	Ausdauer	203
+Charm	Charme	move	Charm	Charme	204
+Rollout	Walzer	move	Rollout	Walzer	205
+False Swipe	Trugschlag	move	False Swipe	Trugschlag	206
+Swagger	Angeberei	move	Swagger	Angeberei	207
+Shell Smash	Hausbruch	move	Shell Smash	Hausbruch	504
+Spark	Funkensprung	move	Spark	Funkensprung	209
+Bug Bite	Käferbiss	move	Bug Bite	Käferbiss	450
+Steel Wing	Stahlflügel	move	Steel Wing	Stahlflügel	211
+Mean Look	Horrorblick	move	Mean Look	Horrorblick	212
+Attract	Anziehung	move	Attract	Anziehung	213
+Sleep Talk	Schlafrede	move	Sleep Talk	Schlafrede	214
+Heal Bell	Vitalglocke	move	Heal Bell	Vitalglocke	215
+Return	Rückkehr	move	Return	Rückkehr	216
+Psystrike	Psychostoß	move	Psystrike	Psychostoß	540
+Bug Buzz	Käfergebrumm	move	Bug Buzz	Käfergebrumm	405
+Safeguard	Bodyguard	move	Safeguard	Bodyguard	219
+Pain Split	Leidteiler	move	Pain Split	Leidteiler	220
+Sacred Fire	Läuterfeuer	move	Sacred Fire	Läuterfeuer	221
+Magnitude	Intensität	move	Magnitude	Intensität	222
+DynamicPunch	Wuchtschlag	move	Dynamic Punch	Wuchtschlag	223
+Megahorn	Vielender	move	Megahorn	Vielender	224
+DragonBreath	Feuerodem	move	Dragon Breath	Feuerodem	225
+Baton Pass	Stafette	move	Baton Pass	Stafette	226
+Encore	Zugabe	move	Encore	Zugabe	227
+Pursuit	Verfolgung	move	Pursuit	Verfolgung	228
+Rapid Spin	Turbodreher	move	Rapid Spin	Turbodreher	229
+Shadow Claw	Dunkelklaue	move	Shadow Claw	Dunkelklaue	421
+Iron Tail	Eisenschweif	move	Iron Tail	Eisenschweif	231
+Metal Claw	Metallklaue	move	Metal Claw	Metallklaue	232
+Aura Sphere	Aurasphäre	move	Aura Sphere	Aurasphäre	396
+HealingLight	Heillicht	move	HealingLight	Heillicht	
+Hurricane	Orkan	move	Hurricane	Orkan	542
+Knock Off	Abschlag	move	Knock Off	Abschlag	282
+Hidden Power	Kraftreserve	move	Hidden Power	Kraftreserve	237
+Cross Chop	Kreuzhieb	move	Cross Chop	Kreuzhieb	238
+Aqua Jet	Wasserdüse	move	Aqua Jet	Wasserdüse	453
+Rain Dance	Regentanz	move	Rain Dance	Regentanz	240
+Sunny Day	Sonnentag	move	Sunny Day	Sonnentag	241
+Crunch	Knirscher	move	Crunch	Knirscher	242
+Mirror Coat	Spiegelcape	move	Mirror Coat	Spiegelcape	243
+Nasty Plot	Ränkeschmied	move	Nasty Plot	Ränkeschmied	417
+ExtremeSpeed	Turbotempo	move	Extreme Speed	Turbotempo	245
+AncientPower	Antik-Kraft	move	Ancient Power	Antik-Kraft	246
+Shadow Ball	Spukball	move	Shadow Ball	Spukball	247
+Future Sight	Seher	move	Future Sight	Seher	248
+Rock Smash	Zertrümmerer	move	Rock Smash	Zertrümmerer	249
+Brick Break	Durchbruch	move	Brick Break	Durchbruch	280
+Whirlpool	Whirlpool	move	Whirlpool	Whirlpool	250
+Dark Pulse	Finsteraura	move	Dark Pulse	Finsteraura	399
+Moonblast	Mondgewalt	move	Moonblast	Mondgewalt	585
+Play Rough	Knuddler	move	Play Rough	Knuddler	583
+Disarm Voice	Säuselstimme	move	Disarming Voice	Säuselstimme	574
+Struggle	Verzweifler	move	Struggle	Verzweifler	165
+Stench	Duftnote	ability	Stench	Duftnote	1
+Drizzle	Niesel	ability	Drizzle	Niesel	2
+Speed Boost	Temposchub	ability	Speed Boost	Temposchub	3
+Battle Armor	Kampfpanzer	ability	Battle Armor	Kampfpanzer	4
+Sturdy	Robustheit	ability	Sturdy	Robustheit	5
+Damp	Feuchtigkeit	ability	Damp	Feuchtigkeit	6
+Limber	Flexibilität	ability	Limber	Flexibilität	7
+Sand Veil	Sandschleier	ability	Sand Veil	Sandschleier	8
+Static	Statik	ability	Static	Statik	9
+Volt Absorb	Voltabsorber	ability	Volt Absorb	Voltabsorber	10
+Water Absorb	H2O-Absorber	ability	Water Absorb	H2O-Absorber	11
+Oblivious	Dösigkeit	ability	Oblivious	Dösigkeit	12
+Cloud Nine	Wolke Sieben	ability	Cloud Nine	Wolke Sieben	13
+Compound Eyes	Facettenauge	ability	Compound Eyes	Facettenauge	14
+Insomnia	Insomnia	ability	Insomnia	Insomnia	15
+Immunity	Immunität	ability	Immunity	Immunität	17
+Flash Fire	Feuerfänger	ability	Flash Fire	Feuerfänger	18
+Shield Dust	Puderabwehr	ability	Shield Dust	Puderabwehr	19
+Own Tempo	Tempomacher	ability	Own Tempo	Tempomacher	20
+Suction Cups	Saugnapf	ability	Suction Cups	Saugnapf	21
+Intimidate	Bedroher	ability	Intimidate	Bedroher	22
+Shadow Tag	Wegsperre	ability	Shadow Tag	Wegsperre	23
+Levitate	Schwebe	ability	Levitate	Schwebe	26
+Effect Spore	Sporenwirt	ability	Effect Spore	Sporenwirt	27
+Synchronize	Synchro	ability	Synchronize	Synchro	28
+Clear Body	Neutraltorso	ability	Clear Body	Neutraltorso	29
+Natural Cure	Innere Kraft	ability	Natural Cure	Innere Kraft	30
+Lightning Rod	Blitzfänger	ability	Lightning Rod	Blitzfänger	31
+Serene Grace	Edelmut	ability	Serene Grace	Edelmut	32
+Swift Swim	Wassertempo	ability	Swift Swim	Wassertempo	33
+Chlorophyll	Chlorophyll	ability	Chlorophyll	Chlorophyll	34
+Illuminate	Erleuchtung	ability	Illuminate	Erleuchtung	35
+Trace	Erfassen	ability	Trace	Erfassen	36
+Huge Power	Kraftkoloss	ability	Huge Power	Kraftkoloss	37
+Poison Point	Giftdorn	ability	Poison Point	Giftdorn	38
+Inner Focus	Konzentrator	ability	Inner Focus	Konzentrator	39
+Magma Armor	Magmapanzer	ability	Magma Armor	Magmapanzer	40
+Water Veil	Aquahülle	ability	Water Veil	Aquahülle	41
+Magnet Pull	Magnetfalle	ability	Magnet Pull	Magnetfalle	42
+Soundproof	Lärmschutz	ability	Soundproof	Lärmschutz	43
+Rain Dish	Regengenuss	ability	Rain Dish	Regengenuss	44
+Sand Stream	Sandsturm	ability	Sand Stream	Sandsturm	45
+Pressure	Erzwinger	ability	Pressure	Erzwinger	46
+Thick Fat	Speckschicht	ability	Thick Fat	Speckschicht	47
+Early Bird	Frühwecker	ability	Early Bird	Frühwecker	48
+Flame Body	Flammkörper	ability	Flame Body	Flammkörper	49
+Run Away	Angsthase	ability	Run Away	Angsthase	50
+Keen Eye	Adlerauge	ability	Keen Eye	Adlerauge	51
+Hyper Cutter	Scherenmacht	ability	Hyper Cutter	Scherenmacht	52
+Pickup	Mitnahme	ability	Pickup	Mitnahme	53
+Hustle	Übereifer	ability	Hustle	Übereifer	55
+Cute Charm	Charmebolzen	ability	Cute Charm	Charmebolzen	56
+Sticky Hold	Klebekörper	ability	Sticky Hold	Klebekörper	60
+Shed Skin	Expidermis	ability	Shed Skin	Expidermis	61
+Guts	Adrenalin	ability	Guts	Adrenalin	62
+Marvel Scale	Notschutz	ability	Marvel Scale	Notschutz	63
+Liquid Ooze	Kloakensoße	ability	Liquid Ooze	Kloakensoße	64
+Overgrow	Notdünger	ability	Overgrow	Notdünger	65
+Blaze	Großbrand	ability	Blaze	Großbrand	66
+Torrent	Sturzbach	ability	Torrent	Sturzbach	67
+Swarm	Hexaplaga	ability	Swarm	Hexaplaga	68
+Rock Head	Steinhaupt	ability	Rock Head	Steinhaupt	69
+Drought	Dürre	ability	Drought	Dürre	70
+Arena Trap	Ausweglos	ability	Arena Trap	Ausweglos	71
+Vital Spirit	Munterkeit	ability	Vital Spirit	Munterkeit	72
+White Smoke	Pulverrauch	ability	White Smoke	Pulverrauch	73
+Shell Armor	Panzerhaut	ability	Shell Armor	Panzerhaut	75
+Tangled Feet	Fußangel	ability	Tangled Feet	Fußangel	77
+Motor Drive	Starthilfe	ability	Motor Drive	Starthilfe	78
+Rivalry	Rivalität	ability	Rivalry	Rivalität	79
+Steadfast	Felsenfest	ability	Steadfast	Felsenfest	80
+Snow Cloak	Schneemantel	ability	Snow Cloak	Schneemantel	81
+Gluttony	Völlerei	ability	Gluttony	Völlerei	82
+Anger Point	Kurzschluss	ability	Anger Point	Kurzschluss	83
+Unburden	Entlastung	ability	Unburden	Entlastung	84
+Dry Skin	Trockenheit	ability	Dry Skin	Trockenheit	87
+Download	Download	ability	Download	Download	88
+Iron Fist	Eisenfaust	ability	Iron Fist	Eisenfaust	89
+Poison Heal	Aufheber	ability	Poison Heal	Aufheber	90
+Adaptability	Anpassung	ability	Adaptability	Anpassung	91
+Skill Link	Wertelink	ability	Skill Link	Wertelink	92
+Hydration	Hydration	ability	Hydration	Hydration	93
+Solar Power	Solarkraft	ability	Solar Power	Solarkraft	94
+Quick Feet	Rasanz	ability	Quick Feet	Rasanz	95
+Sniper	Superschütze	ability	Sniper	Superschütze	97
+Magic Guard	Magieschild	ability	Magic Guard	Magieschild	98
+No Guard	Schildlos	ability	No Guard	Schildlos	99
+Technician	Techniker	ability	Technician	Techniker	101
+Leaf Guard	Floraschild	ability	Leaf Guard	Floraschild	102
+Mold Breaker	Überbrückung	ability	Mold Breaker	Überbrückung	104
+Super Luck	Glückspilz	ability	Super Luck	Glückspilz	105
+Aftermath	Finalschlag	ability	Aftermath	Finalschlag	106
+Anticipation	Vorahnung	ability	Anticipation	Vorahnung	107
+Forewarn	Vorwarnung	ability	Forewarn	Vorwarnung	108
+Unaware	Unkenntnis	ability	Unaware	Unkenntnis	109
+Tinted Lens	Aufwertung	ability	Tinted Lens	Aufwertung	110
+Filter	Filter	ability	Filter	Filter	111
+Scrappy	Rauflust	ability	Scrappy	Rauflust	113
+Ice Body	Eishaut	ability	Ice Body	Eishaut	115
+Solid Rock	Felskern	ability	Solid Rock	Felskern	116
+Snow Warning	Hagelalarm	ability	Snow Warning	Hagelalarm	117
+Honey Gather	Honigmaul	ability	Honey Gather	Honigmaul	118
+Frisk	Schnüffler	ability	Frisk	Schnüffler	119
+Reckless	Achtlos	ability	Reckless	Achtlos	120
+Bad Dreams	Alptraum	ability	Bad Dreams	Alptraum	123
+Pickpocket	Langfinger	ability	Pickpocket	Langfinger	124
+Sheer Force	Rohe Gewalt	ability	Sheer Force	Rohe Gewalt	125
+Contrary	Umkehrung	ability	Contrary	Umkehrung	126
+Unnerve	Anspannung	ability	Unnerve	Anspannung	127
+Defiant	Siegeswille	ability	Defiant	Siegeswille	128
+Cursed Body	Tastfluch	ability	Cursed Body	Tastfluch	130
+Weak Armor	Bruchrüstung	ability	Weak Armor	Bruchrüstung	133
+Light Metal	Leichtmetall	ability	Light Metal	Leichtmetall	135
+Multiscale	Multischuppe	ability	Multiscale	Multischuppe	136
+Harvest	Reiche Ernte	ability	Harvest	Reiche Ernte	139
+Moody	Gefühlswippe	ability	Moody	Gefühlswippe	141
+Overcoat	Partikelschutz	ability	Overcoat	Partikelschutz	142
+Poison Touch	Giftgriff	ability	Poison Touch	Giftgriff	143
+Regenerator	Belebekraft	ability	Regenerator	Belebekraft	144
+Big Pecks	Brustbieter	ability	Big Pecks	Brustbieter	145
+Sand Rush	Sandscharrer	ability	Sand Rush	Sandscharrer	146
+Wonder Skin	Wunderhaut	ability	Wonder Skin	Wunderhaut	147
+Analytic	Analyse	ability	Analytic	Analyse	148
+Imposter	Doppelgänger	ability	Imposter	Doppelgänger	150
+Infiltrator	Schwebedurch	ability	Infiltrator	Schwebedurch	151
+Moxie	Hochmut	ability	Moxie	Hochmut	153
+Justified	Redlichkeit	ability	Justified	Redlichkeit	154
+Rattled	Hasenfuß	ability	Rattled	Hasenfuß	155
+Magic Bounce	Magiespiegel	ability	Magic Bounce	Magiespiegel	156
+Sap Sipper	Vegetarier	ability	Sap Sipper	Vegetarier	157
+Prankster	Strolch	ability	Prankster	Strolch	158
+Sand Force	Sandgewalt	ability	Sand Force	Sandgewalt	159
+Iron Barbs	Eisenstachel	ability	Iron Barbs	Eisenstachel	160
+Fur Coat	Fellkleid	ability	Fur Coat	Fellkleid	169
+Bulletproof	Kugelsicher	ability	Bulletproof	Kugelsicher	171
+Competitive	Unbeugsamkeit	ability	Competitive	Unbeugsamkeit	172
+Mega Launcher	Megawumme	ability	Mega Launcher	Megawumme	178
+Tough Claws	Krallenwucht	ability	Tough Claws	Krallenwucht	181
+Pixilate	Feenschicht	ability	Pixilate	Feenschicht	182
+Parental Bond	Familienbande	ability	Parental Bond	Familienbande	185
+Berserk	Wutausbruch	ability	Berserk	Wutausbruch	201
+Slush Rush	Schneescharrer	ability	Slush Rush	Schneescharrer	202
+Galvanize	Elektrohaut	ability	Galvanize	Elektrohaut	206
+Corrosion	Korrosion	ability	Corrosion	Korrosion	212
+Fluffy	Flauschigkeit	ability	Fluffy	Flauschigkeit	218
+Tangling Hair	Lockenkopf	ability	Tangling Hair	Lockenkopf	221
+Screen Cleaner	Hemmungslos	ability	Screen Cleaner	Hemmungslos	251
+Steely Spirit	Stählerner Wille	ability	Steely Spirit	Stählerner Wille	252
+Perish Body	Unheilskörper	ability	Perish Body	Unheilskörper	253
+Gorilla Tactics	Affenfokus	ability	Gorilla Tactics	Affenfokus	255
+Neutralizing Gas	Reaktionsgas	ability	Neutralizing Gas	Reaktionsgas	256
+Pastel Veil	Pastellhülle	ability	Pastel Veil	Pastellhülle	257
+Quick Draw	Schnellschuss	ability	Quick Draw	Schnellschuss	259
+Wind Rider	Windreiter	ability	Wind Rider	Windreiter	274
+Cud Chew	Wiederkäuer	ability	Cud Chew	Wiederkäuer	291
+Sharpness	Scharfkantig	ability	Sharpness	Scharfkantig	292
+Armor Tail	Schweifrüstung	ability	Armor Tail	Schweifrüstung	296
+Mind's Eye	Geistiges Auge	ability	Mind’s Eye	Geistiges Auge	299
+Mega Sol	Mega-Solarladung	ability	Mega Sol	Mega-Solarladung	310
+Hardy	Robust	nature	Hardy	Robust	1
+Lonely	Solo	nature	Lonely	Solo	6
+Brave	Mutig	nature	Brave	Mutig	21
+Adamant	Hart	nature	Adamant	Hart	11
+Naughty	Frech	nature	Naughty	Frech	17
+Bold	Kühn	nature	Bold	Kühn	2
+Docile	Sanft	nature	Docile	Sanft	7
+Relaxed	Locker	nature	Relaxed	Locker	22
+Impish	Pfiffig	nature	Impish	Pfiffig	12
+Lax	Lasch	nature	Lax	Lasch	18
+Timid	Scheu	nature	Timid	Scheu	5
+Hasty	Hastig	nature	Hasty	Hastig	10
+Serious	Ernst	nature	Serious	Ernst	25
+Jolly	Froh	nature	Jolly	Froh	16
+Naive	Naiv	nature	Naive	Naiv	20
+Modest	Mäßig	nature	Modest	Mäßig	3
+Mild	Mild	nature	Mild	Mild	8
+Quiet	Ruhig	nature	Quiet	Ruhig	23
+Bashful	Zaghaft	nature	Bashful	Zaghaft	13
+Rash	Hitzig	nature	Rash	Hitzig	15
+Calm	Still	nature	Calm	Still	4
+Gentle	Zart	nature	Gentle	Zart	9
+Sassy	Forsch	nature	Sassy	Forsch	24
+Careful	Sacht	nature	Careful	Sacht	14
+Quirky	Kauzig	nature	Quirky	Kauzig	19
+Normal	Normal	type	Normal	Normal	1
+Fighting	Kampf	type	Fighting	Kampf	2
+Flying	Flug	type	Flying	Flug	3
+Poison	Gift	type	Poison	Gift	4
+Ground	Boden	type	Ground	Boden	5
+Rock	Gestein	type	Rock	Gestein	6
+Bug	Käfer	type	Bug	Käfer	7
+Ghost	Geist	type	Ghost	Geist	8
+Steel	Stahl	type	Steel	Stahl	9
+Fire	Feuer	type	Fire	Feuer	10
+Water	Wasser	type	Water	Wasser	11
+Grass	Pflanze	type	Grass	Pflanze	12
+Electric	Elektro	type	Electric	Elektro	13
+Psychic	Psycho	type	Psychic	Psycho	14
+Ice	Eis	type	Ice	Eis	15
+Dragon	Drache	type	Dragon	Drache	16
+Dark	Unlicht	type	Dark	Unlicht	17
+Fairy	Fee	type	Fairy	Fee	18
+Monster	Monster	egg_group	Monster	Monster	1
+Field	Feld	egg_group	Field	Feld	5
+Human-Like	Humanotyp	egg_group	Human-Like	Humanotyp	8
+Mineral	Mineral	egg_group	Mineral	Mineral	10
+Amorphous	Amorph	egg_group	Amorphous	Amorph	11
+Ditto	Ditto	egg_group	Ditto	Ditto	13
+Undiscovered	Unbekannt	egg_group	Undiscovered	Unbekannt	15
+Amphibian	Amphibien	egg_group	Amphibian	Amphibien	
+Fish	Fische	egg_group	Fish	Fische	
+Invertebrate	Wirbellose	egg_group	Invertebrate	Wirbellose	
+Water 1	Wasser 1	egg_group	Water 1	Wasser 1	2
+Water 2	Wasser 2	egg_group	Water 2	Wasser 2	12
+Water 3	Wasser 3	egg_group	Water 3	Wasser 3	9
+Attack	Angriff	stat	Attack	Angriff	2
+Defense	Vert.	stat	Defense	Verteidigung	3
+Speed	Init.	stat	Speed	Initiative	6
+Sp.Atk	Sp.-Ang.	stat	Special Attack	Spezialangriff	4
+Sp.Def	Sp.-Vert.	stat	Special Defense	Spezialverteidigung	5
+Accuracy	Genauigkeit	stat	accuracy	Genauigkeit	7
+Evasion	Fluchtwert	stat	evasion	Fluchtwert	8
+stats	Werte	stat	stats	Werte	

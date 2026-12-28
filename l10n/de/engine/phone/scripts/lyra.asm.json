@@ -1,0 +1,4 @@
+[
+  {"id": "LyraPhoneScript.done", "line": 48, "en": [".CeladonUniversity: db \"Celadon U@\"", ".PokemonLeague:     db \"#mon League@\""], "de": [".CeladonUniversity: db \"Uni Prismania@\"", ".PokemonLeague:     db \"#mon-Liga@\""]},
+  {"id": "LyraPhoneScript2.lyrasegg_end", "line": 262, "en": [".Chicory: db \"Chicory@\"", ".Cinder:  db \"Cinder@\"", ".Toto:    db \"Toto@\""], "de": [".Chicory: db \"Endi@\"", ".Cinder:  db \"Feuri@\"", ".Toto:    db \"Karni@\""]}
+]

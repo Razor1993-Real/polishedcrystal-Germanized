@@ -1,0 +1,11 @@
+[
+  {"id": "RocketText_TollFee", "line": 186, "en": ["\ttext \"Hold it there,\"", "\tline \"kiddo!\"", "", "\tpara \"The toll is ¥{d:ROUTE43GATE_TOLL}\"", "\tline \"to go through.\""], "de": ["\ttext \"Halt, du da! Wer\"", "\tline \"hier durchwill,\"", "\tcont \"zahlt ¥{d:ROUTE43GATE_TOLL}!\""]},
+  {"id": "RocketText_ThankYou", "line": 194, "en": ["\ttext \"Thank you very\"", "\tline \"much!\""], "de": ["\ttext \"Vielen Dank!\""]},
+  {"id": "RocketText_AllYouGot", "line": 199, "en": ["\ttext \"Then pay what you\"", "\tline \"have, please.\""], "de": ["\ttext \"Dann zahl bitte so\"", "\tline \"viel, wie du hast.\""]},
+  {"id": "RocketText_MakingABundle", "line": 204, "en": ["\ttext \"He-he-he. We're\"", "\tline \"making a bundle.\""], "de": ["\ttext \"Hehehe! Wir\"", "\tline \"verdienen uns eine\"", "\tcont \"goldene Nase.\""]},
+  {"id": "RocketText_MakingABundle", "line": 207, "en": ["\tpara \"Everyone wants to\"", "\tline \"see what's going\"", "", "\tpara \"on up at Lake of\"", "\tline \"Rage.\""], "de": ["\tpara \"Alle wollen sehen,\"", "\tline \"was am\"", "\tcont \"See des Zorns los\"", "\tcont \"ist.\""]},
+  {"id": "OfficerText_FoundTM", "line": 215, "en": ["\ttext \"I got chased from\"", "\tline \"my post by these\"", "\tcont \"thugs in black.\""], "de": ["\ttext \"Diese Kerle in\"", "\tline \"Schwarz haben mich\"", "\tcont \"von meinem Posten\"", "\tcont \"verjagt und das\"", "\tcont \"hier\"", "\tcont \"zurückgelassen.\""]},
+  {"id": "OfficerText_FoundTM", "line": 219, "en": ["\tpara \"They left this\"", "\tline \"behind.\""], "de": ["\tpara \"Mir ist das Ding\"", "\tline \"unheimlich.\""]},
+  {"id": "OfficerText_FoundTM", "line": 222, "en": ["\tpara \"It makes me uncom-\"", "\tline \"fortable. Could\"", "\tcont \"you take it away?\""], "de": ["\tpara \"Könntest du es\"", "\tline \"mitnehmen?\""]},
+  {"id": "OfficerText_AvoidGrass", "line": 228, "en": ["\ttext \"Use this gate to\"", "\tline \"avoid walking in\"", "\tcont \"the grass.\""], "de": ["\ttext \"Wenn du durch\"", "\tline \"dieses Tor gehst,\"", "\tcont \"musst du nicht\"", "\tcont \"durchs Gras.\""]}
+]

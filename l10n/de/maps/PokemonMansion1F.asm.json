@@ -1,0 +1,10 @@
+[
+  {"id": "GenericTrainerBurglarPete", "line": 35, "en": ["\ttext \"Some valuable\"", "\tline \"items probably\"", "", "\tpara \"survived the\"", "\tline \"eruption.\""], "de": ["\ttext \"Ein paar wertvolle\"", "\tline \"Dinge haben\"", "\tcont \"den Vulkanausbruch\"", "\tcont \"bestimmt\"", "\tcont \"überstanden.\""]},
+  {"id": "GenericTrainerBurglarLouis", "line": 45, "en": ["\ttext \"I just want to\"", "\tline \"find some loot\"", "\tcont \"and get out.\""], "de": ["\ttext \"Ich will nur etwas\"", "\tline \"abstauben.\"", "", "\tpara \"Und dann nichts\"", "\tline \"wie raus hier!\""]},
+  {"id": "BurglarPeteSeenText", "line": 51, "en": ["\ttext \"Who are you? There\"", "\tline \"shouldn't be\"", "\tcont \"anyone here.\""], "de": ["\ttext \"Wer bist du? Hier\"", "\tline \"dürfte doch gar\"", "\tcont \"niemand sein!\""]},
+  {"id": "BurglarPeteBeatenText", "line": 57, "en": ["\ttext \"Ouch!\""], "de": ["\ttext \"Aua!\""]},
+  {"id": "BurglarLouisSeenText", "line": 61, "en": ["\ttext \"This place is\"", "\tline \"creepy!\""], "de": ["\ttext \"Hier ist es ja\"", "\tline \"unheimlich!\""]},
+  {"id": "PokemonMansion1FMewtwoStatueText", "line": 70, "en": ["\ttext \"A #mon statue…\""], "de": ["\ttext \"Eine\"", "\tline \"#mon-Statue…\""]},
+  {"id": "PokemonMansion1FMewtwoStatueText", "line": 72, "en": ["\tpara \"It looks very\"", "\tline \"threatening.\""], "de": ["\tpara \"Sie sieht sehr\"", "\tline \"bedrohlich aus.\""]},
+  {"id": "PokemonMansion1FFlowerPotText", "line": 77, "en": ["\ttext \"It's filled with\"", "\tline \"soil and ashes…\""], "de": ["\ttext \"Alles voller Erde\"", "\tline \"und Asche…\""]}
+]

@@ -1,0 +1,13 @@
+[
+  {"id": "BattleMenuDataHeader", "line": 40, "en": ["\tmenu_coords 8, 12, 19, 17"], "de": ["\tmenu_coords 4, 12, 19, 17"]},
+  {"id": "BattleMenuDataHeader.MenuData2", "line": 47, "en": ["\tdb 6 ; spacing"], "de": ["\tdb 7 ; spacing"]},
+  {"id": "BattleMenuDataHeader.Strings", "line": 52, "en": ["\tdb \"Fight@\""], "de": ["\tdb \"Kampf@\""]},
+  {"id": "BattleMenuDataHeader.Strings", "line": 54, "en": ["\tdb \"Bag@\"", "\tdb \"Run@\""], "de": ["\tdb \"Beutel@\"", "\tdb \"Flucht@\""]},
+  {"id": "ContestBattleMenuDataHeader", "line": 59, "en": ["\tmenu_coords 5, 12, 19, 17"], "de": ["\tmenu_coords 3, 12, 19, 17"]},
+  {"id": "ContestBattleMenuDataHeader.Strings", "line": 71, "en": ["\tdb \"Fight@\""], "de": ["\tdb \"Kampf@\""]},
+  {"id": "ContestBattleMenuDataHeader.Strings", "line": 74, "en": ["\tdb \"Run@\""], "de": ["\tdb \"Flucht@\""]},
+  {"id": "ShowParkBallsRemaining", "line": 77, "en": ["\thlcoord 12, 16"], "de": ["\thlcoord 10, 16"]},
+  {"id": "SafariBattleMenuDataHeader", "line": 84, "en": ["\tmenu_coords 4, 12, 19, 17"], "de": ["\tmenu_coords 3, 12, 19, 17"]},
+  {"id": "SafariBattleMenuDataHeader.Strings", "line": 97, "en": ["\tdb \"Bait@\"", "\tdb \"Rock@\"", "\tdb \"Run@\""], "de": ["\tdb \"Köder@\"", "\tdb \"Stein@\"", "\tdb \"Flucht@\""]},
+  {"id": "ShowSafariBallsRemaining", "line": 102, "en": ["\thlcoord 11, 14"], "de": ["\thlcoord 10, 14"]}
+]

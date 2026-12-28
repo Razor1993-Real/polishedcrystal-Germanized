@@ -1,0 +1,20 @@
+[
+  {"id": "GenericTrainerLassGina", "line": 29, "en": ["\ttext \"My strappy sandals\"", "\tline \"look sooo cute,\"", "\tcont \"though! ♥\""], "de": ["\ttext \"Aber meine\"", "\tline \"Riemchensandalen\"", "\tcont \"sind doch sooo\"", "\tcont \"süß! ♥\""]},
+  {"id": "GenericTrainerLassGina.SeenText", "line": 35, "en": ["\ttext \"Check out my new\"", "\tline \"outfit!\""], "de": ["\ttext \"Schau dir mein\"", "\tline \"neues Outfit an!\""]},
+  {"id": "GenericTrainerLassGina.BeatenText", "line": 40, "en": ["\ttext \"If I'd spent money\"", "\tline \"on Potions instead\"", "\tcont \"of clothes…\""], "de": ["\ttext \"Hätte ich mein\"", "\tline \"Geld doch für\"", "\tcont \"Tränke statt für\"", "\tcont \"Klamotten\"", "\tcont \"ausgegeben…\""]},
+  {"id": "GenericTrainerLassAlice", "line": 48, "en": ["\ttext \"I'm really a guy…\"", "\tline \"Don't tell anyone!\""], "de": ["\ttext \"Eigentlich bin ich\"", "\tline \"ein Junge…\"", "\tcont \"Verrat's keinem!\""]},
+  {"id": "GenericTrainerLassAlice.SeenText", "line": 53, "en": ["\ttext \"Our eyes met!\""], "de": ["\ttext \"Unsere Blicke\"", "\tline \"haben sich\"", "\tcont \"getroffen!\""]},
+  {"id": "GenericTrainerLassAlice.SeenText", "line": 55, "en": ["\tpara \"Now you must date\"", "\tline \"me! ♥\""], "de": ["\tpara \"Jetzt musst du mit\"", "\tline \"mir ausgehen! ♥\""]},
+  {"id": "GenericTrainerLassAlice.SeenText", "line": 58, "en": ["\tpara \"No wait, I mean,\"", "\tline \"we must battle!\""], "de": ["\tpara \"Nein, halt! Ich\"", "\tline \"meine, wir müssen\"", "\tcont \"kämpfen!\""]},
+  {"id": "GenericTrainerLassAlice.BeatenText", "line": 63, "en": ["\ttext \"How could you be\"", "\tline \"so cruel?\""], "de": ["\ttext \"Wie kannst du so\"", "\tline \"grausam sein?\""]},
+  {"id": "GenericTrainerCosplayerKuroko", "line": 70, "en": ["\ttext \"One time a trainer\"", "\tline \"threw a # Ball\"", "\tcont \"at me!\""], "de": ["\ttext \"Ein Trainer hat\"", "\tline \"mal einen #ball\"", "\tcont \"nach mir geworfen!\""]},
+  {"id": "GenericTrainerCosplayerKuroko.SeenText", "line": 76, "en": ["\ttext \"See how lifelike\"", "\tline \"my cosplay is?\""], "de": ["\ttext \"Siehst du, wie\"", "\tline \"echt mein Cosplay\"", "\tcont \"wirkt?\""]},
+  {"id": "GenericTrainerCosplayerKuroko.BeatenText", "line": 81, "en": ["\ttext \"You just don't\"", "\tline \"appreciate art!\""], "de": ["\ttext \"Du hast einfach\"", "\tline \"kein Auge für\"", "\tcont \"Kunst!\""]},
+  {"id": "GenericTrainerCooltrainerfSera", "line": 88, "en": ["\ttext \"I've gone out as\"", "\tline \"a Cosplayer, but\""], "de": ["\ttext \"Als Cosplayerin\"", "\tline \"war ich auch schon\"", "\tcont \"unterwegs.\""]},
+  {"id": "GenericTrainerCooltrainerfSera", "line": 91, "en": ["\tpara \"an Ace Trainer's\"", "\tline \"outfit is more\"", "\tcont \"intimidating.\""], "de": ["\tpara \"Aber im Outfit\"", "\tline \"einer\"", "\tcont \"Ass-Trainerin\"", "\tcont \"flöße ich den\"", "\tcont \"Leuten mehr\"", "\tcont \"Respekt ein.\""]},
+  {"id": "GenericTrainerCooltrainerfSera.SeenText", "line": 97, "en": ["\ttext \"Do you think you\"", "\tline \"can handle me?\""], "de": ["\ttext \"Glaubst du, du\"", "\tline \"kannst es mit mir\"", "\tcont \"aufnehmen?\""]},
+  {"id": "GenericTrainerCooltrainerfSera.BeatenText", "line": 102, "en": ["\ttext \"Congrats! ♥\""], "de": ["\ttext \"Herzlichen\"", "\tline \"Glückwunsch! ♥\""]},
+  {"id": "GenericTrainerBeautyNicole", "line": 108, "en": ["\ttext \"Cute #mon can\"", "\tline \"be strong too,\"", "\tcont \"you know!\""], "de": ["\ttext \"Auch niedliche\"", "\tline \"#mon können\"", "\tcont \"stark sein!\""]},
+  {"id": "GenericTrainerBeautyNicole.SeenText", "line": 114, "en": ["\ttext \"Aren't my #mon\"", "\tline \"the cutest?\""], "de": ["\ttext \"Sind meine #mon\"", "\tline \"nicht die\"", "\tcont \"süßesten?\""]},
+  {"id": "GenericTrainerBeautyNicole.BeatenText", "line": 119, "en": ["\ttext \"They're even cute\"", "\tline \"while fainted…\""], "de": ["\ttext \"Sogar wenn sie\"", "\tline \"kampfunfähig sind,\"", "\tcont \"sehen sie süß aus…\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "", "line": 1, "en": ["; see engine/naming_screen.asm"], "de": ["; see engine/menus/naming_screen.asm", "; The QWERTY option selects the German QWERTZ layout."]},
+  {"id": "NameInputLower", "line": 8, "en": ["\trawchar \"é'd'l'm'r's't'v0\""], "de": ["\trawchar \"äöüßé/()0\""]},
+  {"id": "NameInputUpper", "line": 17, "en": ["\trawchar \"/()¥<PK><MN>★♥♪\""], "de": ["\trawchar \"ÄÖÜ¥<PK><MN>★♥♪\""]},
+  {"id": "MailEntry_Uppercase", "line": 27, "en": ["\trawchar \"<PK><MN><PO><KE>&♂♀¥×/\""], "de": ["\trawchar \"ÄÖÜ<PK><MN><PO><KE>&♂♀\""]},
+  {"id": "MailEntry_Lowercase", "line": 35, "en": ["\trawchar \"é'd'l'm'r's't'v()\""], "de": ["\trawchar \"äöüßé¥×/()\""]},
+  {"id": "NameInputLowerQwerty", "line": 41, "en": ["\trawchar \"qwertyuio\""], "de": ["\trawchar \"qwertzuio\""]},
+  {"id": "NameInputLowerQwerty", "line": 43, "en": ["\trawchar \"zxcvbnmp-\"", "\trawchar \"é'r't's'd'l'v'm0\""], "de": ["\trawchar \"yxcvbnmp-\"", "\trawchar \"äöüßé/()0\""]},
+  {"id": "NameInputUpperQwerty", "line": 50, "en": ["\trawchar \"QWERTYUIO\""], "de": ["\trawchar \"QWERTZUIO\""]},
+  {"id": "NameInputUpperQwerty", "line": 52, "en": ["\trawchar \"ZXCVBNMP \"", "\trawchar \"/()¥<PK><MN>★♥♪\""], "de": ["\trawchar \"YXCVBNMP \"", "\trawchar \"ÄÖÜ¥<PK><MN>★♥♪\""]},
+  {"id": "MailEntryQwerty_Uppercase", "line": 59, "en": ["\trawchar \"QWERTYUIOP\""], "de": ["\trawchar \"QWERTZUIOP\""]},
+  {"id": "MailEntryQwerty_Uppercase", "line": 61, "en": ["\trawchar \"ZXCVBNM?!…\""], "de": ["\trawchar \"YXCVBNM?!…\""]},
+  {"id": "MailEntryQwerty_Uppercase", "line": 63, "en": ["\trawchar \"<PK><MN><PO><KE>&♂♀¥×/\""], "de": ["\trawchar \"ÄÖÜ<PK><MN><PO><KE>&♂♀\""]},
+  {"id": "MailEntryQwerty_Lowercase", "line": 68, "en": ["\trawchar \"qwertyuiop\""], "de": ["\trawchar \"qwertzuiop\""]},
+  {"id": "MailEntryQwerty_Lowercase", "line": 70, "en": ["\trawchar \"zxcvbnm,. \"", "\trawchar \"é'r't's'd'l'v'm()\""], "de": ["\trawchar \"yxcvbnm,. \"", "\trawchar \"äöüßé¥×/()\""]}
+]

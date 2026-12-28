@@ -1,0 +1,12 @@
+[
+  {"id": "GenericTrainerHikerJim", "line": 35, "en": ["\ttext \"Hay fever is\"", "\tline \"making me sneeze!\"", "\tcont \"Ahahah-CHOO!\""], "de": ["\ttext \"Ich habe\"", "\tline \"Heuschnupfen!\"", "\tcont \"Haha-hatschi!\""]},
+  {"id": "GenericTrainerPokefanmRobert", "line": 43, "en": ["\ttext \"Look what you did\"", "\tline \"to my #mon…\""], "de": ["\ttext \"Sieh nur, was\"", "\tline \"du meinen #mon\"", "\tcont \"angetan hast…\""]},
+  {"id": "GenericTrainerPokefanmRobert", "line": 46, "en": ["\tpara \"I won't forget\"", "\tline \"this…\""], "de": ["\tpara \"Das vergesse\"", "\tline \"ich dir nicht…\""]},
+  {"id": "GenericTrainerHexManiacAmy", "line": 53, "en": ["\ttext \"A Hex Maniac is\"", "\tline \"at peace among\"", "\tcont \"the spirits…\""], "de": ["\ttext \"Unter Geistern\"", "\tline \"findet eine Hexe\"", "\tcont \"ihren Frieden…\""]},
+  {"id": "HikerJimBeatenText", "line": 63, "en": ["\ttext \"Hahaha-hachoo!\""], "de": ["\ttext \"Hahaha-hatschi!\""]},
+  {"id": "PokefanmRobertSeenText", "line": 67, "en": ["\ttext \"You like #mon,\"", "\tline \"don't you?\"", "", "\tpara \"Me too!\""], "de": ["\ttext \"Du magst #mon,\"", "\tline \"nicht wahr? Ich\"", "\tcont \"auch!\""]},
+  {"id": "PokefanmRobertBeatenText", "line": 74, "en": ["\ttext \"I'd have to say\"", "\tline \"that's my loss.\""], "de": ["\ttext \"Ich gebe zu, ich\"", "\tline \"habe verloren.\""]},
+  {"id": "HexManiacAmySeenText", "line": 79, "en": ["\ttext \"Lavender Town…\"", "", "\tpara \"Where the spirits\"", "\tline \"of #mon sleep…\""], "de": ["\ttext \"Lavandia… Dort\"", "\tline \"ruhen die Seelen\"", "\tcont \"der #mon…\""]},
+  {"id": "HexManiacAmyBeatenText", "line": 86, "en": ["\ttext \"Your #mon are\"", "\tline \"overflowing with\"", "\tcont \"vitality…\""], "de": ["\ttext \"Deine #mon\"", "\tline \"strotzen vor\"", "\tcont \"Lebenskraft…\""]},
+  {"id": "Route10SignText", "line": 94, "en": ["\tpara \"Cerulean City -\"", "\tline \"Lavender Town\""], "de": ["\tpara \"Azuria City -\"", "\tline \"Lavandia\""]}
+]

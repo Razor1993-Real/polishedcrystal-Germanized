@@ -1,0 +1,8 @@
+[
+  {"id": "EcruteakCherishBallHouseGrampsScript.Text2", "line": 31, "en": ["\ttext \"I will always\"", "\tline \"cherish the time\"", "", "\tpara \"I spent with\"", "\tline \"#mon.\""], "de": ["\ttext \"Die Zeit mit\"", "\tline \"meinen #mon\"", "\tcont \"werde ich nie\"", "\tcont \"vergessen.\""]},
+  {"id": "EcruteakCherishBallHouseGrampsScript.Text1", "line": 39, "en": ["\ttext \"I've lived a long\"", "\tline \"life, and I have\""], "de": ["\ttext \"Ich habe ein\"", "\tline \"langes Leben\"", "\tcont \"hinter mir.\""]},
+  {"id": "EcruteakCherishBallHouseGrampsScript.Text1", "line": 42, "en": ["\tpara \"memories that I\"", "\tline \"will cherish for-\"", "\tcont \"ever.\""], "de": ["\tpara \"So viele schöne\"", "\tline \"Erinnerungen trage\"", "\tcont \"ich im Herzen!\""]},
+  {"id": "EcruteakCherishBallHouseGrampsScript.Text1", "line": 46, "en": ["\tpara \"Take this and make\"", "\tline \"a new memory to\"", "\tcont \"cherish.\""], "de": ["\tpara \"Hier, nimm das.\"", "\tline \"Vielleicht erlebst\"", "\tcont \"du damit etwas\"", "\tcont \"Unvergessliches.\""]},
+  {"id": "EcruteakCherishBallHouseGrannyText", "line": 52, "en": ["\ttext \"Fashions change\"", "\tline \"over the years,\""], "de": ["\ttext \"Moden kommen\"", "\tline \"und gehen.\""]},
+  {"id": "EcruteakCherishBallHouseGrannyText", "line": 55, "en": ["\tpara \"but Ecruteak re-\"", "\tline \"mains as trad-\"", "\tcont \"itional as ever.\""], "de": ["\tpara \"In Teak City hält\"", "\tline \"man an den alten\"", "\tcont \"Bräuchen fest.\""]}
+]

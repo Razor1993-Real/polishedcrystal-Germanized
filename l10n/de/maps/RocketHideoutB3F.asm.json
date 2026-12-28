@@ -1,0 +1,11 @@
+[
+  {"id": "RocketHideoutB3FCosplayerLyric", "line": 24, "en": ["\ttext \"Leader Spark's\"", "\tline \"energy is high!\""], "de": ["\ttext \"Unser Teamleiter\"", "\tline \"Spark sprüht\"", "\tcont \"vor Energie!\""]},
+  {"id": "RocketHideoutB3FCosplayerLyric", "line": 27, "en": ["\tpara \"Hope you're ready\"", "\tline \"for a jolt!\""], "de": ["\tpara \"Bist du bereit für\"", "\tline \"einen Stromstoß?\""]},
+  {"id": "RocketHideoutB3FCosplayerLyric.SeenText", "line": 32, "en": ["\ttext \"Instinct doesn't\"", "\tline \"need calculations.\""], "de": ["\ttext \"Wer seinem\"", "\tline \"Instinkt folgt,\"", "\tcont \"braucht nichts\"", "\tcont \"zu berechnen.\""]},
+  {"id": "RocketHideoutB3FCosplayerLyric.SeenText", "line": 35, "en": ["\tpara \"We just strike\"", "\tline \"fast and hard.\""], "de": ["\tpara \"Wir schlagen\"", "\tline \"schnell\"", "\tcont \"und hart zu!\""]},
+  {"id": "RocketHideoutB3FCosplayerLyric.BeatenText", "line": 40, "en": ["\ttext \"Can't keep up!\""], "de": ["\ttext \"Ich komme nicht\"", "\tline \"mit!\""]},
+  {"id": "RocketHideoutB3FCoolDudeDaric", "line": 46, "en": ["\ttext \"Leader Blanche ex-\"", "\tline \"pects no less than\"", "\tcont \"maximum effort!\""], "de": ["\ttext \"Blanche leitet\"", "\tline \"unser Team und\"", "\tcont \"erwartet vollen\"", "\tcont \"Einsatz von uns!\""]},
+  {"id": "RocketHideoutB3FCoolDudeDaric.SeenText", "line": 52, "en": ["\ttext \"Emotion clouds\"", "\tline \"judgement.\""], "de": ["\ttext \"Gefühle trüben das\"", "\tline \"Urteilsvermögen.\""]},
+  {"id": "RocketHideoutB3FCoolDudeDaric.SeenText", "line": 55, "en": ["\tpara \"Let's see if your\"", "\tline \"focus is good.\""], "de": ["\tpara \"Mal sehen,\"", "\tline \"wie gut du dich\"", "\tcont \"konzentrieren\"", "\tcont \"kannst.\""]},
+  {"id": "RocketHideoutB3FCoolDudeDaric.BeatenText", "line": 61, "en": ["\ttext \"My judgement was\"", "\tline \"flawed…\""], "de": ["\ttext \"Da habe ich mich\"", "\tline \"wohl verschätzt…\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "PokemonJournalProfWillowScript", "line": 31, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalProfWillowScript", "line": 33, "en": ["\tpara \"Special Feature:\"", "\tline \"Prof.Willow!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Prof. Willow!\""]},
+  {"id": "PokemonJournalProfWillowScript", "line": 36, "en": ["\tpara \"It's been said that\"", "\tline \"Prof.Willow's dream\""], "de": ["\tpara \"Prof. Willow\"", "\tline \"träumt davon,\"", "\tcont \"unerforschte\"", "\tcont \"Gebiete zu\"", "\tcont \"erkunden.\""]},
+  {"id": "PokemonJournalProfWillowScript", "line": 39, "en": ["\tpara \"is to explore un-\"", "\tline \"charted lands and\"", "", "\tpara \"document undis-\"", "\tline \"covered #mon\"", "", "\tpara \"species in their\"", "\tline \"natural habitat.\""], "de": ["\tpara \"Er möchte neue\"", "\tline \"#mon-Arten in\"", "\tcont \"ihrem natürlichen\"", "\tcont \"Lebensraum\"", "\tcont \"beobachten und\"", "\tcont \"beschreiben.\""]}
+]

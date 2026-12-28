@@ -1,0 +1,4 @@
+[
+  {"id": "Route31VioletGateOfficerText", "line": 21, "en": ["\ttext \"Hi there!\"", "\tline \"Did you visit\"", "\tcont \"Sprout Tower?\""], "de": ["\ttext \"Tach auch! Warst\"", "\tline \"du im\"", "\tcont \"Knofensa-Turm?\""]},
+  {"id": "Route31VioletGateCooltrainerFText", "line": 27, "en": ["\ttext \"I came too far\"", "\tline \"out. I'd better\"", "\tcont \"phone home!\""], "de": ["\ttext \"Ich bin zu weit\"", "\tline \"gelaufen.\"", "", "\tpara \"Ich rufe besser zu\"", "\tline \"Hause an!\""]}
+]

@@ -1,0 +1,10 @@
+[
+  {"id": "PlaceBlueCardPointsTopRight.PointsString", "line": 160, "en": ["\tdb \" Pts@\""], "de": ["\tdb \" Pkt@\""]},
+  {"id": "PlaceBattlePointsTopRight.BPString", "line": 175, "en": ["\tdb \" BP@\""], "de": ["\tdb \" GP@\""]},
+  {"id": "MoneyString", "line": 210, "en": ["\tdb \"Money@\""], "de": ["\tdb \"Geld@\""]},
+  {"id": "CoinString", "line": 212, "en": ["\tdb \"Coin@\""], "de": ["\tdb \"Münzen@\""]},
+  {"id": "StartMenu_PrintBugContestStatus.Caught", "line": 266, "en": ["\tdb \"Caught@\""], "de": ["\tdb \"Fang:@\""]},
+  {"id": "StartMenu_PrintBugContestStatus.Balls", "line": 268, "en": ["\tdb \"Balls:@\""], "de": ["\tdb \"Bälle:@\""]},
+  {"id": "StartMenu_PrintBugContestStatus.None", "line": 270, "en": ["\tdb \"None@\""], "de": ["\tdb \"Keiner@\""]},
+  {"id": "StartMenu_PrintBugContestStatus.Level", "line": 272, "en": ["\tdb \"Level@\""], "de": ["\tdb \"Level:@\""]}
+]

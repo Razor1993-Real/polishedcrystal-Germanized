@@ -1,0 +1,4 @@
+[
+  {"id": "SaffronRichSpeechHouseRichBoyText", "line": 18, "en": ["\ttext \"Houses are expen-\"", "\tline \"sive in Saffron.\""], "de": ["\ttext \"In Saffronia City\"", "\tline \"sind Häuser teuer.\""]},
+  {"id": "SaffronRichSpeechHouseRichBoyText", "line": 21, "en": ["\tpara \"If you want to\"", "\tline \"live here, you've\"", "", "\tpara \"got to have a lot\"", "\tline \"of money, or find\"", "\tcont \"a roommate.\""], "de": ["\tpara \"Wer hier wohnen\"", "\tline \"will, braucht\"", "\tcont \"viel Geld oder\"", "\tcont \"einen Mitbewohner.\""]}
+]

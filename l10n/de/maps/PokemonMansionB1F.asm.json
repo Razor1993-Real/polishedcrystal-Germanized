@@ -1,0 +1,14 @@
+[
+  {"id": "GenericTrainerScientistBraydon", "line": 35, "en": ["\ttext \"This place was\"", "\tline \"once the site of\"", "", "\tpara \"serious #mon\"", "\tline \"research.\""], "de": ["\ttext \"Früher wurde hier\"", "\tline \"intensiv an\"", "\tcont \"#mon geforscht.\""]},
+  {"id": "ScientistBraydonSeenText", "line": 43, "en": ["\ttext \"I miss the old\"", "\tline \"Cinnabar Lab…\""], "de": ["\ttext \"Ich vermisse das\"", "\tline \"alte Labor auf der\"", "\tcont \"Zinnoberinsel…\""]},
+  {"id": "ScientistBraydonBeatenText", "line": 48, "en": ["\ttext \"Whew!\"", "\tline \"Overwhelming!\""], "de": ["\ttext \"Puh! Du bist ja\"", "\tline \"überwältigend!\""]},
+  {"id": "PokemonMansionDiaryText", "line": 53, "en": ["\ttext \"Diary: July 5\""], "de": ["\ttext \"Tagebuch, 5. Juli\""]},
+  {"id": "PokemonMansionDiaryText", "line": 55, "en": ["\tpara \"A new #mon was\"", "\tline \"discovered deep in\"", "\tcont \"the jungle.\""], "de": ["\tpara \"Tief im Dschungel\"", "\tline \"wurde ein neues\"", "\tcont \"#mon entdeckt.\""]},
+  {"id": "PokemonMansionDiaryText", "line": 59, "en": ["\tpara \"Diary: July 10\""], "de": ["\tpara \"Tagebuch, 10. Juli\""]},
+  {"id": "PokemonMansionDiaryText", "line": 61, "en": ["\tpara \"We christened the\"", "\tline \"newly discovered\"", "\tcont \"#mon, Mew.\""], "de": ["\tpara \"Wir gaben dem neu\"", "\tline \"entdeckten #mon\"", "\tcont \"den Namen Mew.\""]},
+  {"id": "PokemonMansionDiaryText", "line": 65, "en": ["\tpara \"Diary: Feb. 6\""], "de": ["\tpara \"Tagebuch,\"", "\tline \"6. Februar\""]},
+  {"id": "PokemonMansionDiaryText", "line": 67, "en": ["\tpara \"Mew gave birth.\"", "\tline \"We named the\"", "\tcont \"newborn Mewtwo.\""], "de": ["\tpara \"Mew hat ein Junges\"", "\tline \"zur Welt gebracht.\""]},
+  {"id": "PokemonMansionDiaryText", "line": 71, "en": ["\tpara \"Diary: Sept. 1\""], "de": ["\tpara \"Wir nannten\"", "\tline \"es Mewtu.\""]},
+  {"id": "PokemonMansionDiaryText", "line": 73, "en": ["\tpara \"Mewtwo is far\"", "\tline \"too powerful.\""], "de": ["\tpara \"Tagebuch,\"", "\tline \"1. September\""]},
+  {"id": "PokemonMansionDiaryText", "line": 76, "en": ["\tpara \"We have failed to\"", "\tline \"curb its vicious\"", "\tcont \"tendencies…\""], "de": ["\tpara \"Mewtu ist viel\"", "\tline \"zu mächtig.\"", "", "\tpara \"Es ist uns\"", "\tline \"nicht gelungen,\"", "\tcont \"seine Angriffslust\"", "\tcont \"zu zügeln…\""]}
+]

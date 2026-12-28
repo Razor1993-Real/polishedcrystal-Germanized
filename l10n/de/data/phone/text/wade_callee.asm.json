@@ -1,0 +1,23 @@
+[
+  {"id": "WadeAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "WadeAnswerPhoneText", "line": 5, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "WadeAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh. Hi, <PLAYER>!\"", "\tline \"Good morning!\""], "de": ["\tpara \"Oh, hi, <PLAYER>!\"", "\tline \"Guten Morgen!\""]},
+  {"id": "WadeAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "WadeAnswerPhoneDayText", "line": 15, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "WadeAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "WadeAnswerPhoneNiteText", "line": 24, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "WadeAnswerPhoneNiteText", "line": 27, "en": ["\tline \"Good evening!\""], "de": ["\tline \"Guten Abend!\""]},
+  {"id": "WadeGreetText", "line": 31, "en": ["\ttext \"<PLAYER>, good\"", "\tline \"morning!\""], "de": ["\ttext \"Guten Morgen,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "WadeGreetText", "line": 34, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "WadeGreetText", "line": 37, "en": ["\tline \"Isn't it nice out?\""], "de": ["\tline \"Schön heute, oder?\""]},
+  {"id": "WadeGreetDayText", "line": 41, "en": ["\ttext \"<PLAYER>, howdy!\""], "de": ["\ttext \"Guten Tag,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "WadeGreetDayText", "line": 43, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "WadeGreetDayText", "line": 46, "en": ["\tline \"Isn't it nice out?\""], "de": ["\tline \"Schön heute, oder?\""]},
+  {"id": "WadeGreetNiteText", "line": 50, "en": ["\ttext \"Good evening,\""], "de": ["\ttext \"Guten Abend,\""]},
+  {"id": "WadeGreetNiteText", "line": 53, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "WadeGreetNiteText", "line": 56, "en": ["\tline \"Were you awake?\""], "de": ["\tline \"Bist du noch wach?\""]},
+  {"id": "WadeGenericText", "line": 60, "en": ["\ttext \"How are your\"", "\tline \"#mon doing?\""], "de": ["\ttext \"Wie geht es\"", "\tline \"deinen #mon?\""]},
+  {"id": "WadeGenericText", "line": 63, "en": ["\tpara \"My #mon have\"", "\tline \"too much energy to\""], "de": ["\tpara \"Meine haben so\"", "\tline \"viel Energie, dass\"", "\tcont \"ich kaum mit ihnen\"", "\tcont \"fertigwerde.\""]},
+  {"id": "WadeGenericText", "line": 66, "en": ["\tpara \"burn. It gets to\"", "\tline \"be a problem.\""], "de": ["\tpara \"Besonders\"", "\tline \"mit \"", "\ttext_ram wStringBuffer4", "\ttext \".\""]},
+  {"id": "WadeGenericText", "line": 69, "en": ["\tpara \"Of all my #mon,\"", "\tline \"\"", "\ttext_ram wStringBuffer4", "\ttext \" is the\"", "\tcont \"hardest to handle.\"", "", "\tpara \"Working with it is\"", "\tline \"exhausting.\""], "de": ["\tpara \"Das Training\"", "\tline \"mit ihm ist echt\"", "\tcont \"anstrengend!\""]}
+]

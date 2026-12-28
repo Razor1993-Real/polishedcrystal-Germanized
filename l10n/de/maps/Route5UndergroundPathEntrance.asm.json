@@ -1,0 +1,4 @@
+[
+  {"id": "Route5UndergroundPathEntranceTeacherText", "line": 19, "en": ["\ttext \"Many cities in\"", "\tline \"Johto have long\""], "de": ["\ttext \"Viele Städte in\"", "\tline \"Johto haben eine\"", "\tcont \"lange Geschichte.\""]},
+  {"id": "Route5UndergroundPathEntranceTeacherText", "line": 22, "en": ["\tpara \"histories. I'd\"", "\tline \"love to visit!\""], "de": ["\tpara \"Ich würde sie zu\"", "\tline \"gern besuchen!\""]}
+]

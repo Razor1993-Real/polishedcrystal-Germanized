@@ -1,0 +1,23 @@
+[
+  {"id": "GavenAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GavenAnswerPhoneText", "line": 5, "en": ["\ttext \" speaking…\""], "de": ["\ttext \".\""]},
+  {"id": "GavenAnswerPhoneText", "line": 8, "en": ["\tline \"Good morning!\""], "de": ["\tline \"Guten Morgen!\""]},
+  {"id": "GavenAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GavenAnswerPhoneDayText", "line": 15, "en": ["\ttext \" speaking…\""], "de": ["\ttext \".\""]},
+  {"id": "GavenAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GavenAnswerPhoneNiteText", "line": 24, "en": ["\ttext \" speaking…\""], "de": ["\ttext \".\""]},
+  {"id": "GavenAnswerPhoneNiteText", "line": 27, "en": ["\tline \"Good evening!\""], "de": ["\tline \"Guten Abend!\""]},
+  {"id": "GavenGreetText", "line": 31, "en": ["\ttext \"<PLAYER>, good\"", "\tline \"morning!\""], "de": ["\ttext \"Guten Morgen,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "GavenGreetText", "line": 34, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "GavenGreetText", "line": 37, "en": ["\tline \"How are you doing?\""], "de": ["\tline \"Wie geht's dir?\""]},
+  {"id": "GavenGreetDayText", "line": 41, "en": ["\ttext \"Hi, <PLAYER>!\""], "de": ["\ttext \"Guten Tag,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "GavenGreetDayText", "line": 43, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "GavenGreetDayText", "line": 46, "en": ["\tline \"How are you doing?\""], "de": ["\tline \"Alles in Butter?\""]},
+  {"id": "GavenGreetNiteText", "line": 50, "en": ["\ttext \"<PLAYER>, good\"", "\tline \"evening!\""], "de": ["\ttext \"Guten Abend,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "GavenGreetNiteText", "line": 53, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "GavenGreetNiteText", "line": 56, "en": ["\tline \"How are you doing?\""], "de": ["\tline \"Alles paletti?\""]},
+  {"id": "GavenGenericText", "line": 60, "en": ["\ttext \"How are your\"", "\tline \"#mon doing?\""], "de": ["\ttext \"Wie geht es\"", "\tline \"deinen #mon?\""]},
+  {"id": "GavenGenericText", "line": 63, "en": ["\tpara \"My \""], "de": ["\tpara \"Meinem \""]},
+  {"id": "GavenGenericText", "line": 65, "en": ["\ttext \"'s\"", "\tline \"doing as great as\"", "\tcont \"ever.\""], "de": ["\tline \"geht's so gut\"", "\tcont \"wie immer!\""]},
+  {"id": "GavenGenericText", "line": 69, "en": ["\tpara \"Let's keep at it\"", "\tline \"and become #mon\"", "\tcont \"Champs!\""], "de": ["\tpara \"Bleiben wir am\"", "\tline \"Ball, dann werden\"", "\tcont \"wir noch beide\"", "\tcont \"#mon-Champs!\""]}
+]

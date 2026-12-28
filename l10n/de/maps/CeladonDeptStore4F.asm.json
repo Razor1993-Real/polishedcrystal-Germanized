@@ -1,0 +1,18 @@
+[
+  {"id": "PosterClerkScript.MenuData2", "line": 101, "en": ["\tdb \"Clefairy    ¥4800@\""], "de": ["\tdb \"Piepi       ¥4800@\""]},
+  {"id": "PosterClerkScript.MenuData2", "line": 103, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "PosterClerkText", "line": 106, "en": ["\ttext \"Welcome! Would you\"", "\tline \"like a poster?\""], "de": ["\ttext \"Willkommen! Darf\"", "\tline \"es ein Poster\"", "\tcont \"sein?\""]},
+  {"id": "PosterClerkNoMoneyText", "line": 111, "en": ["\ttext \"You don't have\"", "\tline \"enough money.\""], "de": ["\ttext \"Dafür reicht dein\"", "\tline \"Geld leider nicht.\""]},
+  {"id": "PosterClerkAlreadyBoughtText", "line": 116, "en": ["\ttext \"You bought that\"", "\tline \"already.\""], "de": ["\ttext \"Das Poster hast\"", "\tline \"du schon gekauft.\""]},
+  {"id": "BoughtMarillPosterText", "line": 121, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Marill Poster.\""], "de": ["\ttext \"<PLAYER> kauft ein\"", "\tline \"Marill-Poster.\""]},
+  {"id": "MarillPosterSentText", "line": 126, "en": ["\ttext \"Marill Poster\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Marill-Poster\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BoughtClefairyPosterText", "line": 131, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Clefairy Poster.\""], "de": ["\ttext \"<PLAYER> kauft ein\"", "\tline \"Piepi-Poster.\""]},
+  {"id": "ClefairyPosterSentText", "line": 136, "en": ["\ttext \"Clefairy Poster\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Piepi-Poster\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BoughtPikachuPosterText", "line": 141, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Pikachu Poster.\""], "de": ["\ttext \"<PLAYER> kauft ein\"", "\tline \"Pikachu-Poster.\""]},
+  {"id": "PikachuPosterSentText", "line": 146, "en": ["\ttext \"Pikachu Poster\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Pikachu-Poster\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "CeladonDeptStore4FSuperNerdText", "line": 151, "en": ["\ttext \"I'm here to buy\"", "\tline \"Lovely Mail for\"", "\tcont \"my girlfriend.\""], "de": ["\ttext \"Ich will meiner\"", "\tline \"Freundin einen\"", "\tcont \"Herzbrief kaufen.\""]},
+  {"id": "CeladonDeptStore4FYoungsterText", "line": 157, "en": ["\ttext \"This is the only\"", "\tline \"place where you\""], "de": ["\ttext \"Nur hier gibt es\"", "\tline \"Poster zu kaufen.\""]},
+  {"id": "CeladonDeptStore4FYoungsterText", "line": 160, "en": ["\tpara \"can buy posters.\"", "\tline \"I collect them!\""], "de": ["\tpara \"Ich sammle sie!\""]},
+  {"id": "CeladonDeptStore4FDirectoryText", "line": 165, "en": ["\ttext \"Express Yourself\"", "\tline \"With Gifts!\""], "de": ["\ttext \"Sag es mit einem\"", "\tline \"Geschenk!\""]},
+  {"id": "CeladonDeptStore4FDirectoryText", "line": 168, "en": ["\tpara \"4F: Wiseman Gifts\""], "de": ["\tpara \"3. OG Geschenke\""]}
+]

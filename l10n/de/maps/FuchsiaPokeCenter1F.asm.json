@@ -1,0 +1,11 @@
+[
+  {"id": "PokemonJournalJanineScript", "line": 29, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalJanineScript", "line": 31, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Janine!\""], "de": ["\tpara \"Arenaleiterin\"", "\tline \"Janina im Porträt!\""]},
+  {"id": "PokemonJournalJanineScript", "line": 34, "en": ["\tpara \"Janine was said to\"", "\tline \"be a fan of the\"", "", "\tpara \"#mon zoo in\"", "\tline \"Fuchsia City\"", "\tcont \"as a child.\""], "de": ["\tpara \"Janina soll\"", "\tline \"als Kind vom\"", "\tcont \"#mon-Zoo\"", "\tcont \"in Fuchsania\"", "\tcont \"City begeistert\"", "\tcont \"gewesen sein.\""]},
+  {"id": "JanineImpersonatorScript.Text1", "line": 56, "en": ["\ttext \"I'm Janine! Hocus-\"", "\tline \"pocus… Poof!\""], "de": ["\ttext \"Ich bin Janina!\"", "\tline \"Hokuspokus… Poff!\""]},
+  {"id": "JanineImpersonatorScript.Text2", "line": 61, "en": ["\ttext \"See? I look just\"", "\tline \"like her now!\""], "de": ["\ttext \"Siehst du? Jetzt\"", "\tline \"sehe ich genauso\"", "\tcont \"aus wie sie!\""]},
+  {"id": "FuchsiaPokeCenter1FCooltrainerMText", "line": 76, "en": ["\ttext \"Hey! You have a\"", "\tline \"brand new kind of\"", "\tcont \"#dex.\""], "de": ["\ttext \"Hey! Du hast ja\"", "\tline \"einen ganz neuen\"", "\tcont \"#dex!\""]},
+  {"id": "FuchsiaPokeCenter1FCooltrainerMText", "line": 80, "en": ["\tpara \"Did Prof.Oak give\"", "\tline \"that to you?\""], "de": ["\tpara \"Hast du den von\"", "\tline \"Prof. Eich?\""]},
+  {"id": "FuchsiaPokeCenter1FCooltrainerFText", "line": 85, "en": ["\ttext \"I got quite a\"", "\tline \"shock at the Gym.\""], "de": ["\ttext \"In der Arena bekam\"", "\tline \"ich vielleicht\"", "\tcont \"einen Schreck!\""]},
+  {"id": "FuchsiaPokeCenter1FCooltrainerFText", "line": 88, "en": ["\tpara \"There were all\"", "\tline \"these girls who\"", "\tcont \"looked identical.\""], "de": ["\tpara \"Die Mädchen sahen\"", "\tline \"alle gleich aus!\""]}
+]

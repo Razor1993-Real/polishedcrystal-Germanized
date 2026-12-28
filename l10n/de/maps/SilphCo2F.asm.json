@@ -1,0 +1,15 @@
+[
+  {"id": "SilphCo2FEmployee1Script.Text1", "line": 42, "en": ["\ttext \"You traveled here\"", "\tline \"from Johto?\""], "de": ["\ttext \"Du kommst aus\"", "\tline \"Johto? Das ist ja\"", "\tcont \"eine weite Reise!\""]},
+  {"id": "SilphCo2FEmployee1Script.Text1", "line": 45, "en": ["\tpara \"Since you came\"", "\tline \"such a long way,\"", "", "\tpara \"have this neat\"", "\tline \"little souvenir.\""], "de": ["\tpara \"Hier, ein kleines\"", "\tline \"Andenken für dich.\""]},
+  {"id": "SilphCo2FEmployee1Script.Text2", "line": 53, "en": ["\ttext \"It's Silph Co.'s\"", "\tline \"latest product.\""], "de": ["\ttext \"Das Upgrade ist\"", "\tline \"unser neuestes\"", "\tcont \"Produkt!\""]},
+  {"id": "SilphCo2FEmployee1Script.Text2", "line": 56, "en": ["\tpara \"It's not for sale\"", "\tline \"anywhere yet.\""], "de": ["\tpara \"Eine Etage höher\"", "\tline \"kannst du es\"", "\tcont \"auch kaufen.\""]},
+  {"id": "SilphCo2FSilphEmployee2Text", "line": 61, "en": ["\ttext \"We used to use\"", "\tline \"teleporters to get\""], "de": ["\ttext \"Früher nutzten wir\"", "\tline \"hier Teleporter.\""]},
+  {"id": "SilphCo2FSilphEmployee2Text", "line": 64, "en": ["\tpara \"around, but they\"", "\tline \"were disabled.\""], "de": ["\tpara \"Jetzt sind alle\"", "\tline \"abgeschaltet.\""]},
+  {"id": "SilphCo2FSilphEmployee2Text", "line": 67, "en": ["\tpara \"Good thing I'm on\"", "\tline \"the second floor!\""], "de": ["\tpara \"Zum Glück sitze\"", "\tline \"ich im 1. Stock!\""]},
+  {"id": "SilphCo2FScientist1Text", "line": 72, "en": ["\ttext \"We're always work-\"", "\tline \"ing on new TMs.\""], "de": ["\ttext \"Wir entwickeln\"", "\tline \"ständig neue TMs.\""]},
+  {"id": "SilphCo2FScientist1Text", "line": 75, "en": ["\tpara \"Some have been\"", "\tline \"discontinued, but\""], "de": ["\tpara \"Manche nehmen wir\"", "\tline \"aus dem Programm.\""]},
+  {"id": "SilphCo2FScientist1Text", "line": 78, "en": ["\tpara \"others are so pop-\"", "\tline \"ular that they\"", "", "\tpara \"haven't changed in\"", "\tline \"over 30 years!\""], "de": ["\tpara \"Andere sind so\"", "\tline \"beliebt, dass wir\"", "\tcont \"sie seit über\"", "\tcont \"30 Jahren nicht\"", "\tcont \"geändert haben!\""]},
+  {"id": "SilphCo2FScientist2Text", "line": 86, "en": ["\ttext \"I'm coding! Don't\"", "\tline \"break my concen-\"", "\tcont \"tration!\""], "de": ["\ttext \"Ich programmiere!\"", "\tline \"Nicht stören!\""]},
+  {"id": "SilphCo2FDeptSignText", "line": 92, "en": ["\ttext \"Silph Co. 2F\"", "\tline \"Software Dev.\""], "de": ["\ttext \"Silph Co.  1. OG\"", "\tline \"Software-Abteilung\""]},
+  {"id": "SilphCo2FPrinterText", "line": 97, "en": ["\ttext \"It's a printer.\""], "de": ["\ttext \"Ein Drucker.\""]}
+]

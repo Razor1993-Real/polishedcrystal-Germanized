@@ -1,0 +1,14 @@
+[
+  {"id": "GenericTrainerBreederCarlene", "line": 28, "en": ["\ttext \"I make my Smeargle\"", "\tline \"Sketch a move,\""], "de": ["\ttext \"Mein Farbeagle\"", "\tline \"kopiert mit\"", "\tcont \"Nachahmer\"", "\tcont \"bestimmte\"", "\tcont \"Attacken.\""]},
+  {"id": "GenericTrainerBreederCarlene", "line": 31, "en": ["\tpara \"then breed it\"", "\tline \"to pass the move\"", "\tcont \"down!\"", "", "\tpara \"Isn't that smart?\""], "de": ["\tpara \"Die kann es dann\"", "\tline \"an seinen\"", "\tcont \"Nachwuchs\"", "\tcont \"vererben! Clever,\"", "\tcont \"was?\""]},
+  {"id": "GenericTrainerBreederCarlene.SeenText", "line": 39, "en": ["\ttext \"My team is bred\"", "\tline \"to handle any\"", "\tcont \"situation!\""], "de": ["\ttext \"Ich habe mein Team\"", "\tline \"so gezüchtet, dass\"", "\tcont \"es für jede Lage\"", "\tcont \"gewappnet ist!\""]},
+  {"id": "GenericTrainerBreederCarlene.BeatenText", "line": 45, "en": ["\ttext \"We couldn't\"", "\tline \"handle you!\""], "de": ["\ttext \"Nur für dich waren\"", "\tline \"wir nicht\"", "\tcont \"gewappnet!\""]},
+  {"id": "Route7Snorlax", "line": 55, "en": ["\ttext \"Snorlax is snoring\"", "\tline \"peacefully…\""], "de": ["\ttext \"Relaxo schnarcht\"", "\tline \"friedlich…\""]},
+  {"id": "Route7Snorlax.AwakeText", "line": 73, "en": ["\ttext \"The #gear was\"", "\tline \"placed near the\"", "\tcont \"sleeping Snorlax…\""], "de": ["\ttext \"Du legst den\"", "\tline \"#Com neben das\"", "\tcont \"schlafende Relaxo…\""]},
+  {"id": "Route7Snorlax.AwakeText", "line": 79, "en": ["\tpara \"Snorlax woke up!\""], "de": ["\tpara \"Relaxo ist\"", "\tline \"aufgewacht!\""]},
+  {"id": "Route7UndergroundPathSignText", "line": 83, "en": ["\ttext \"What's this flyer?\""], "de": ["\ttext \"Was steht auf dem\"", "\tline \"Flugblatt?\""]},
+  {"id": "Route7UndergroundPathSignText", "line": 85, "en": ["\tpara \"“Uncouth trainers\"", "\tline \"have been holding\""], "de": ["\tpara \"“Rücksichtslose\"", "\tline \"Trainer haben in\"", "\tcont \"der Unterführung\"", "\tcont \"Kämpfe\"", "\tcont \"ausgetragen.\""]},
+  {"id": "Route7UndergroundPathSignText", "line": 88, "en": ["\tpara \"battles in the\"", "\tline \"Underground Path.\""], "de": ["\tpara \"Nach vielen\"", "\tline \"Beschwerden der\"", "\tcont \"Anwohner bleibt\"", "\tcont \"die Unterführung\"", "\tcont \"bis auf Weiteres\"", "\tcont \"gesperrt.”\""]},
+  {"id": "Route7UndergroundPathSignText", "line": 91, "en": ["\tpara \"Because of rising\"", "\tline \"complaints by lo-\"", "\tcont \"cal residents, the\"", "\tcont \"Underground Path\"", "\tcont \"has been sealed\"", "\tcont \"indefinitely.”\"", "", "\tpara \"-- Celadon Police\""], "de": ["\tpara \"Polizei von\"", "\tline \"Prismania City\""]},
+  {"id": "Route7LockedDoorText", "line": 102, "en": ["\ttext \"It's locked…\""], "de": ["\ttext \"Es ist verriegelt…\""]}
+]

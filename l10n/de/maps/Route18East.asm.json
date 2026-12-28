@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerBird_keeperBoris", "line": 22, "en": ["\ttext \"Since you're so\"", "\tline \"strong, it must be\"", "\tcont \"fun to battle.\""], "de": ["\ttext \"So stark wie du\"", "\tline \"bist, macht dir\"", "\tcont \"das Kämpfen sicher\"", "\tcont \"Spaß.\""]},
+  {"id": "GenericTrainerBird_keeperBob", "line": 30, "en": ["\ttext \"If you don't have\"", "\tline \"a Bicycle, you're\"", "", "\tpara \"not allowed to use\"", "\tline \"the shortcut.\""], "de": ["\ttext \"Ohne Fahrrad\"", "\tline \"darfst du diese\"", "\tcont \"Abkürzung nicht\"", "\tcont \"nehmen.\""]},
+  {"id": "Bird_keeperBorisSeenText", "line": 38, "en": ["\ttext \"If you're looking\"", "\tline \"for #mon, you\"", "", "\tpara \"have to look in\"", "\tline \"the tall grass.\""], "de": ["\ttext \"Du suchst #mon?\"", "\tline \"Sieh mal im hohen\"", "\tcont \"Gras nach.\""]},
+  {"id": "Bird_keeperBorisBeatenText", "line": 46, "en": ["\ttext \"Ayieee!\""], "de": ["\ttext \"Aiiih!\""]},
+  {"id": "Bird_keeperBobSeenText", "line": 50, "en": ["\ttext \"Cycling Road is a\"", "\tline \"quick shortcut to\"", "\tcont \"Celadon.\""], "de": ["\ttext \"Über den Radweg\"", "\tline \"bist du schnell in\"", "\tcont \"Prismania City.\""]},
+  {"id": "Bird_keeperBobBeatenText", "line": 56, "en": ["\ttext \"…Whew!\""], "de": ["\ttext \"…Puh!\""]},
+  {"id": "Route18SignText", "line": 62, "en": ["\tpara \"Celadon City -\"", "\tline \"Fuchsia City\""], "de": ["\tpara \"Prismania City -\"", "\tline \"Fuchsania City\""]}
+]

@@ -1,0 +1,11 @@
+[
+  {"id": "OfferGoodRodText", "line": 35, "en": ["\ttext \"Olivine is on the\"", "\tline \"sea!\""], "de": ["\ttext \"Oliviana City\"", "\tline \"liegt am Meer!\""]},
+  {"id": "OfferGoodRodText", "line": 38, "en": ["\tpara \"And if it's on the\"", "\tline \"sea, there are\"", "\tcont \"bound to be fish!\""], "de": ["\tpara \"Und wo Meer ist,\"", "\tline \"da gibt's\"", "\tcont \"auch Fische!\""]},
+  {"id": "OfferGoodRodText", "line": 42, "en": ["\tpara \"I've fished here\"", "\tline \"for 30 years.\""], "de": ["\tpara \"Seit 30 Jahren\"", "\tline \"angle ich hier.\""]},
+  {"id": "OfferGoodRodText", "line": 45, "en": ["\tpara \"Would you like to\"", "\tline \"face the sea and\"", "\tcont \"fish?\""], "de": ["\tpara \"Möchtest du auch\"", "\tline \"mal die Angel\"", "\tcont \"ins Meer werfen?\""]},
+  {"id": "GiveGoodRodText", "line": 51, "en": ["\ttext \"Ah, hahah!\"", "\tline \"We have ourselves\"", "\tcont \"a new angler!\""], "de": ["\ttext \"Hahaha! Schon\"", "\tline \"haben wir einen\"", "\tcont \"neuen Angler!\""]},
+  {"id": "GaveGoodRodText", "line": 57, "en": ["\ttext \"Fish aren't found\"", "\tline \"in the sea alone.\""], "de": ["\ttext \"Fische gibt es\"", "\tline \"nicht nur im Meer.\""]},
+  {"id": "GaveGoodRodText", "line": 60, "en": ["\tpara \"They go wherever\"", "\tline \"there is water.\""], "de": ["\tpara \"Wo Wasser ist,\"", "\tline \"sind auch Fische!\""]},
+  {"id": "DontWantGoodRodText", "line": 65, "en": ["\ttext \"Whaaat? You don't\"", "\tline \"like to fish?!\"", "\tcont \"Incomprehensible!\""], "de": ["\ttext \"Waaas? Du angelst\"", "\tline \"nicht gern?!\"", "\tcont \"Unfassbar!\""]},
+  {"id": "HaveGoodRodText", "line": 71, "en": ["\ttext \"How are things?\"", "\tline \"Land the big one?\""], "de": ["\ttext \"Na, wie läuft's?\"", "\tline \"Schon einen\"", "\tcont \"dicken Fisch\"", "\tcont \"an Land gezogen?\""]}
+]

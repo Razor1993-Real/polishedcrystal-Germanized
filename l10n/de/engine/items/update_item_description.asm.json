@@ -1,0 +1,7 @@
+[
+  {"id": "UpdateItemDescriptionAndBagQuantity", "line": 19, "en": ["\t; \"Bag ×  9\", \"Bag × 99\" \"Bag ×999\", or \"Bag×9999\""], "de": ["\t; \"Anz.×  9\", \"Anz.× 99\", \"Anz.×999\" or \"Anz×9999\""]},
+  {"id": "BagString", "line": 40, "en": ["\tdb \"Bag @\""], "de": ["\tdb \"Anz.@\""]},
+  {"id": "UpdateExpCandyDescriptionAndBagQuantity", "line": 60, "en": ["\t; \"Bag ×  9\", \"Bag × 99\" \"Bag ×999\", or \"Bag×9999\""], "de": ["\t; \"Anz.×  9\", \"Anz.× 99\", \"Anz.×999\" or \"Anz×9999\""]},
+  {"id": "OwnedTMString", "line": 108, "en": ["\tdb \"Owned@\""], "de": ["\tdb \"Schon da@\""]},
+  {"id": "UnownedTMString", "line": 110, "en": ["\tdb \"Unowned@\""], "de": ["\tdb \"Fehlt@\""]}
+]

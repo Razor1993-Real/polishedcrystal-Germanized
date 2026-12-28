@@ -1,0 +1,8 @@
+[
+  {"id": "VioletNicknameSpeechHouseTeacherText", "line": 26, "en": ["\ttext \"She uses the names\"", "\tline \"of her favorite\"", "\tcont \"things to eat.\""], "de": ["\ttext \"Sie nimmt die\"", "\tline \"Namen ihrer\"", "\tcont \"Lieblingsspeisen.\""]},
+  {"id": "VioletNicknameSpeechHouseTeacherText", "line": 30, "en": ["\tpara \"For the nicknames\"", "\tline \"she gives to her\"", "\tcont \"#mon, I mean.\""], "de": ["\tpara \"Für die Spitznamen\"", "\tline \"ihrer #mon,\"", "\tcont \"meine ich.\""]},
+  {"id": "VioletNicknameSpeechHouseLassText", "line": 36, "en": ["\ttext \"I call my Eevee\"", "\tline \"Strawberry!\""], "de": ["\ttext \"Mein Evoli nenne\"", "\tline \"ich Erdbeere!\""]},
+  {"id": "VioletNicknameSpeechHouseGrampsText", "line": 41, "en": ["\ttext \"The Zephyr Badge\"", "\tline \"is named after an\""], "de": ["\ttext \"Der Flügelorden\"", "\tline \"erinnert mich\"", "\tcont \"an den alten Gott\"", "\tcont \"des Westwinds.\""]},
+  {"id": "VioletNicknameSpeechHouseGrampsText", "line": 44, "en": ["\tpara \"ancient god of the\"", "\tline \"west wind.\"", "", "\tpara \"Very fitting for a\"", "\tline \"Flying-type Gym.\""], "de": ["\tpara \"Wie passend für\"", "\tline \"eine Flug-Arena!\""]},
+  {"id": "VioletNicknameSpeechHouseBirdText", "line": 52, "en": ["\ttext \"Strawberry: Vui!\""], "de": ["\ttext \"Erdbeere: Vui!\""]}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "OlivineMartCooltrainerFText", "line": 20, "en": ["\ttext \"Do your #mon\"", "\tline \"already know the\"", "", "\tpara \"move for carrying\"", "\tline \"people on water?\""], "de": ["\ttext \"Können deine\"", "\tline \"#mon schon\"", "\tcont \"mit einer Attacke\"", "\tcont \"Leute übers\"", "\tcont \"Wasser tragen?\""]},
+  {"id": "OlivineMartLassText", "line": 28, "en": ["\ttext \"My Butterfree came\"", "\tline \"from my boyfriend\"", "\tcont \"overseas.\""], "de": ["\ttext \"Mein Freund hat\"", "\tline \"mir dieses Smettbo\"", "\tcont \"aus Übersee\"", "\tcont \"geschickt.\""]},
+  {"id": "OlivineMartLassText", "line": 32, "en": ["\tpara \"It carried some\"", "\tline \"Mail from him.\""], "de": ["\tpara \"Es hatte\"", "\tline \"einen Brief\"", "\tcont \"von ihm dabei.\""]},
+  {"id": "OlivineMartLassText", "line": 35, "en": ["\tpara \"Want to know what\"", "\tline \"it says?\""], "de": ["\tpara \"Willst du wissen,\"", "\tline \"was drinsteht?\"", "\tcont \"Mal sehen…\""]},
+  {"id": "OlivineMartLassText", "line": 38, "en": ["\tpara \"Let's see… Nope!\"", "\tline \"It's a secret!\""], "de": ["\tpara \"Nö! Das bleibt\"", "\tline \"mein Geheimnis!\""]}
+]

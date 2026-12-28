@@ -1,0 +1,4 @@
+[
+  {"id": "Route43MahoganyGateOfficer", "line": 24, "en": ["\ttext \"Only people headed\"", "\tline \"up to Lake of Rage\"", "", "\tpara \"have been through\"", "\tline \"here lately.\""], "de": ["\ttext \"In letzter Zeit\"", "\tline \"kamen hier nur\"", "\tcont \"Leute vorbei, die\"", "\tcont \"zum See des Zorns\"", "\tcont \"wollten.\""]},
+  {"id": "Route43MahoganyGateOfficerRocketsClearedText", "line": 32, "en": ["\ttext \"Nobody goes up to\"", "\tline \"Lake of Rage these\"", "\tcont \"days.\""], "de": ["\ttext \"Inzwischen geht\"", "\tline \"niemand mehr zum\"", "\tcont \"See des Zorns.\""]}
+]

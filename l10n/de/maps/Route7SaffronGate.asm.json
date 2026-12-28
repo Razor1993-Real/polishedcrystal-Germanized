@@ -1,0 +1,9 @@
+[
+  {"id": "Route7SaffronGuardScript", "line": 25, "en": ["\ttext \"Did you hear about\"", "\tline \"the accident at\"", "\tcont \"the Power Plant?\""], "de": ["\ttext \"Hast du von dem\"", "\tline \"Vorfall im\"", "\tcont \"Kraftwerk gehört?\""]},
+  {"id": "Route7SaffronGuardScript", "line": 29, "en": ["\tpara \"It's located in\"", "\tline \"the East, close to\"", "\tcont \"Lavender Town.\""], "de": ["\tpara \"Es liegt östlich\"", "\tline \"von hier, nahe\"", "\tcont \"Lavandia.\""]},
+  {"id": "Route7SaffronGuardSeriousText", "line": 35, "en": ["\ttext \"I take my guard\"", "\tline \"job seriously.\""], "de": ["\ttext \"Ich nehme meine\"", "\tline \"Aufgabe als Wache\"", "\tcont \"ernst.\""]},
+  {"id": "Route7SaffronGuardSeriousText", "line": 38, "en": ["\tpara \"Hey! You have a\"", "\tline \"#dex.\""], "de": ["\tpara \"Hey, du hast ja\"", "\tline \"einen #dex!\""]},
+  {"id": "Route7SaffronGuardSeriousText", "line": 41, "en": ["\tpara \"OK. You can go\"", "\tline \"through.\""], "de": ["\tpara \"Alles klar, du\"", "\tline \"darfst durch.\""]},
+  {"id": "Route7SaffronGateSilphEmployeeText", "line": 46, "en": ["\ttext \"The Elite Four's\"", "\tline \"Bruno used to hone\""], "de": ["\ttext \"Bruno von den\"", "\tline \"Top Vier hat\"", "\tcont \"früher hier in\"", "\tcont \"Saffronia City\"", "\tcont \"trainiert.\""]},
+  {"id": "Route7SaffronGateSilphEmployeeText", "line": 49, "en": ["\tpara \"his skills in\"", "\tline \"Saffron.\"", "", "\tpara \"He trained with a\"", "\tline \"guy named Brawly\"", "", "\tpara \"back in the early\"", "\tline \"days.\""], "de": ["\tpara \"Damals war ein\"", "\tline \"gewisser Kamillo\"", "\tcont \"sein\"", "\tcont \"Trainingspartner.\""]}
+]

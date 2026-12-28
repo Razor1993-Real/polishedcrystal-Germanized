@@ -1,0 +1,17 @@
+[
+  {"id": "DimCave4FSetUpStoneTable.Boulder", "line": 59, "en": ["\ttext \"The boulder fell\"", "\tline \"through.\""], "de": ["\ttext \"Der Felsen ist\"", "\tline \"durch das Loch\"", "\tcont \"gefallen!\""]},
+  {"id": "GenericTrainerScientistJoseph", "line": 66, "en": ["\ttext \"Water underground\"", "\tline \"leaves behind\"", "\tcont \"mineral deposits.\""], "de": ["\ttext \"Das Grundwasser\"", "\tline \"hinterlässt\"", "\tcont \"Mineralien im\"", "\tcont \"Gestein.\""]},
+  {"id": "GenericTrainerScientistJoseph", "line": 70, "en": ["\tpara \"Humans mine for\"", "\tline \"them, and microbes\"", "\tcont \"feed on them.\""], "de": ["\tpara \"Wir bauen sie ab,\"", "\tline \"Mikroben ernähren\"", "\tcont \"sich davon.\""]},
+  {"id": "GenericTrainerScientistJoseph.SeenText", "line": 76, "en": ["\ttext \"I'm studying the\"", "\tline \"ancient microbes\""], "de": ["\ttext \"Ich untersuche\"", "\tline \"uralte Mikroben,\""]},
+  {"id": "GenericTrainerScientistJoseph.SeenText", "line": 79, "en": ["\tpara \"preserved in these\"", "\tline \"rocks.\""], "de": ["\tpara \"die in diesem\"", "\tline \"Gestein erhalten\"", "\tcont \"geblieben sind.\""]},
+  {"id": "GenericTrainerScientistJoseph.BeatenText", "line": 84, "en": ["\ttext \"It feels good to\"", "\tline \"get out of the lab\"", "\tcont \"and do some field\"", "\tcont \"work.\""], "de": ["\ttext \"Es tut gut, mal\"", "\tline \"aus dem Labor\"", "\tcont \"rauszukommen und\"", "\tcont \"hier zu forschen.\""]},
+  {"id": "GenericTrainerScientistNigel", "line": 93, "en": ["\ttext \"The flowing water\"", "\tline \"pushes through a\"", "\tcont \"water wheel to\""], "de": ["\ttext \"Das Wasserrad\"", "\tline \"treibt mehrere\"", "\tcont \"Generatoren an.\""]},
+  {"id": "GenericTrainerScientistNigel", "line": 97, "en": ["\tpara \"energize a series\"", "\tline \"of generators,\""], "de": ["\tpara \"So wird aus der\"", "\tline \"Kraft des Wassers\"", "\tcont \"Strom.\""]},
+  {"id": "GenericTrainerScientistNigel", "line": 100, "en": ["\tpara \"turning kinetic\"", "\tline \"energy into elec-\"", "\tcont \"trical energy.\"", "", "\tpara \"Fascinating,\"", "\tline \"right?\""], "de": ["\tpara \"Faszinierend,\"", "\tline \"oder?\""]},
+  {"id": "GenericTrainerScientistNigel.SeenText", "line": 109, "en": ["\ttext \"How do we get pow-\"", "\tline \"er out of water?\""], "de": ["\ttext \"Wie gewinnen wir\"", "\tline \"Strom aus Wasser?\""]},
+  {"id": "GenericTrainerScientistNigel.SeenText", "line": 112, "en": ["\tpara \"I'll tell you if\"", "\tline \"you can beat me.\""], "de": ["\tpara \"Besieg mich, dann\"", "\tline \"verrate ich's dir!\""]},
+  {"id": "GenericTrainerScientistNigel.BeatenText", "line": 117, "en": ["\ttext \"Yikes! OK, I'll\"", "\tline \"tell you.\""], "de": ["\ttext \"Huch! Na gut, ich\"", "\tline \"verrat's dir.\""]},
+  {"id": "DimCave4FSuper_nerdText", "line": 122, "en": ["\ttext \"I'm walking along\"", "\tline \"the tracks, just\""], "de": ["\ttext \"Ich laufe auf den\"", "\tline \"Gleisen, genau\"", "\tcont \"wie in dem Film!\""]},
+  {"id": "DimCave4FSuper_nerdText", "line": 125, "en": ["\tpara \"like in that\"", "\tline \"movie!\""], "de": ["\tpara \"…Nur bin ich\"", "\tline \"in einer Höhle…\"", "\tcont \"Ganz allein…\""]},
+  {"id": "DimCave4FSuper_nerdText", "line": 128, "en": ["\tpara \"…Except I'm in a\"", "\tline \"cave… all alone…\"", "", "\tpara \"…This isn't fun\"", "\tline \"anymore.\""], "de": ["\tpara \"…Jetzt macht es\"", "\tline \"keinen Spaß mehr.\""]}
+]

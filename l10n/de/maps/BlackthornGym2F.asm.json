@@ -1,0 +1,10 @@
+[
+  {"id": "BlackthornGym2FBoulders.Fall", "line": 61, "en": ["\ttext \"The boulder fell\"", "\tline \"through!\""], "de": ["\ttext \"Der Felsen ist\"", "\tline \"durch das Loch\"", "\tcont \"gefallen!\""]},
+  {"id": "GenericTrainerCooltrainermCody", "line": 68, "en": ["\ttext \"Members of our\"", "\tline \"dragon-user clan\"", "", "\tpara \"can use dragon\"", "\tline \"#mon only after\"", "", "\tpara \"our Master allows\"", "\tline \"it.\""], "de": ["\ttext \"Bei uns\"", "\tline \"im Clan dürfen\"", "\tcont \"wir erst mit\"", "\tcont \"Drachen-#mon\"", "\tcont \"kämpfen, wenn\"", "\tcont \"unser Meister\"", "\tcont \"es erlaubt.\""]},
+  {"id": "GenericTrainerCooltrainermCody.SeenText", "line": 79, "en": ["\ttext \"It's not as if we\"", "\tline \"all use Dragon-\"", "\tcont \"type #mon.\""], "de": ["\ttext \"Längst nicht\"", "\tline \"alle von uns\"", "\tcont \"kämpfen mit\"", "\tcont \"Drachen-#mon.\""]},
+  {"id": "GenericTrainerCooltrainermCody.BeatenText", "line": 85, "en": ["\ttext \"Rats! If only I\"", "\tline \"had a dragon!\""], "de": ["\ttext \"Mist!\"", "\tline \"Hätte ich doch\"", "\tcont \"einen Drachen!\""]},
+  {"id": "GenericTrainerCooltrainerfFran", "line": 92, "en": ["\ttext \"Uh-oh… Clair is\"", "\tline \"going to be mad…\""], "de": ["\ttext \"Oje… Sandra wird\"", "\tline \"wütend sein…\""]},
+  {"id": "GenericTrainerCooltrainerfFran.SeenText", "line": 97, "en": ["\ttext \"I can't allow a\"", "\tline \"nameless trainer\"", "\tcont \"past me!\""], "de": ["\ttext \"Ich kann doch\"", "\tline \"niemanden an mir\"", "\tcont \"vorbeilassen,\"", "\tcont \"von dem ich noch\"", "\tcont \"nie gehört habe!\""]},
+  {"id": "GenericTrainerCooltrainerfFran.SeenText", "line": 101, "en": ["\tpara \"Clair would be\"", "\tline \"livid if I did!\""], "de": ["\tpara \"Sandra wäre\"", "\tline \"außer sich!\""]},
+  {"id": "GenericTrainerCooltrainerfFran.BeatenText", "line": 106, "en": ["\ttext \"Awww… I lost…\""], "de": ["\ttext \"Och… Verloren…\""]}
+]

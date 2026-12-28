@@ -1,0 +1,19 @@
+[
+  {"id": "GoldenrodDeptStore5FReceptionistScript", "line": 53, "en": ["\ttext \"It's adorable!\""], "de": ["\ttext \"Ist das süß!\""]},
+  {"id": "GoldenrodDeptStore5FReceptionistScript", "line": 55, "en": ["\tpara \"You should teach\"", "\tline \"it good TM moves.\""], "de": ["\tpara \"Mit TMs kannst du\"", "\tline \"ihm tolle Attacken\"", "\tcont \"beibringen.\""]},
+  {"id": "GoldenrodDeptStore5FReceptionistScript.EventIsOver", "line": 69, "en": ["\ttext \"There are sure to\"", "\tline \"be TMs that are\"", "", "\tpara \"just perfect for\"", "\tline \"your #mon.\""], "de": ["\ttext \"Bestimmt gibt es\"", "\tline \"TMs, die perfekt\"", "\tcont \"zu deinem #mon\"", "\tcont \"passen.\""]},
+  {"id": "GoldenrodDeptStore5FTwinScript.ComeBackText", "line": 91, "en": ["\ttext \"You can have\"", "\tline \"another Berry\"", "\tcont \"tomorrow.\""], "de": ["\ttext \"Morgen habe ich\"", "\tline \"wieder eine Beere\"", "\tcont \"für dich.\""]},
+  {"id": "GoldenrodDeptStore5FReceptionistOhYourMonDotDotDotText", "line": 97, "en": ["\ttext \"Hello. Oh, your\""], "de": ["\ttext \"Hallo! Oh, dein\""]},
+  {"id": "GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText", "line": 102, "en": ["\ttext \"It's very attached\"", "\tline \"to you.\""], "de": ["\ttext \"Es hängt sehr an\"", "\tline \"dir!\""]},
+  {"id": "GoldenrodDeptStore5FReceptionistThisMoveShouldBePerfectText", "line": 105, "en": ["\tpara \"This move should\"", "\tline \"be perfect for a\"", "\tcont \"pair like you.\""], "de": ["\tpara \"Diese Attacke ist\"", "\tline \"wie gemacht für\"", "\tcont \"euch beide.\""]},
+  {"id": "GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText", "line": 112, "en": ["\ttext \"Looking at the\"", "\tline \"ground while I was\""], "de": ["\ttext \"Beim Gehen habe\"", "\tline \"ich dauernd\"", "\tcont \"auf den Boden\"", "\tcont \"geschaut.\""]},
+  {"id": "GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText", "line": 115, "en": ["\tpara \"walking made me\"", "\tline \"dizzy.\""], "de": ["\tpara \"Mir wurde schon\"", "\tline \"ganz schwindlig!\""]},
+  {"id": "GoldenrodDeptStore5FCarrieMysteryGiftRequiresGBCText", "line": 118, "en": ["\tpara \"But, I did find\"", "\tline \"this Berry!\""], "de": ["\tpara \"Aber dabei habe\"", "\tline \"ich diese Beere\"", "\tcont \"gefunden!\""]},
+  {"id": "MysteryGiftGirl_NoRoomText", "line": 123, "en": ["\ttext \"But you can't\"", "\tline \"carry it…\""], "de": ["\ttext \"Aber du hast gar\"", "\tline \"keinen Platz\"", "\tcont \"dafür…\""]},
+  {"id": "GoldenrodDeptStore5FLassText", "line": 128, "en": ["\ttext \"On Sundays, a lady\"", "\tline \"comes to check out\"", "\tcont \"#mon.\""], "de": ["\ttext \"Sonntags kommt\"", "\tline \"eine Frau, die\"", "\tcont \"sich die #mon\"", "\tcont \"ansieht.\""]},
+  {"id": "GoldenrodDeptStore5FLassText", "line": 132, "en": ["\tpara \"She even gives\"", "\tline \"away TMs!\""], "de": ["\tpara \"Sie verschenkt\"", "\tline \"sogar TMs!\""]},
+  {"id": "GoldenrodDeptStore5FPokefanMText", "line": 137, "en": ["\ttext \"You can't rename a\"", "\tline \"#mon you get in\"", "\tcont \"a trade.\""], "de": ["\ttext \"Ertauschte #mon\"", "\tline \"behalten meist\"", "\tcont \"ihren Spitznamen.\""]},
+  {"id": "GoldenrodDeptStore5FPokefanMText", "line": 141, "en": ["\tpara \"The name is a re-\"", "\tline \"flection of the\"", "", "\tpara \"original trainer's\"", "\tline \"feelings for it.\""], "de": ["\tpara \"Darin zeigt sich\"", "\tline \"die Zuneigung des\"", "\tcont \"ersten Trainers.\""]},
+  {"id": "GoldenrodDeptStore5FDirectoryText", "line": 149, "en": ["\ttext \"Customize Your\"", "\tline \"#mon\""], "de": ["\ttext \"Gib deinem #mon\"", "\tline \"eine eigene Note!\""]},
+  {"id": "GoldenrodDeptStore5FDirectoryText", "line": 152, "en": ["\tpara \"5F TM Corner\""], "de": ["\tpara \"4. OG TM-Ecke\""]}
+]

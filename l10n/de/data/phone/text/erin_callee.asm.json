@@ -1,0 +1,19 @@
+[
+  {"id": "ErinAnswerPhoneText", "line": 2, "en": ["\ttext \"Yes, this is\""], "de": ["\ttext \"Ja, hier ist\""]},
+  {"id": "ErinAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ErinAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh. Hi, <PLAYER>!\"", "\tline \"Good morning!\""], "de": ["\tpara \"Oh, hi, <PLAYER>!\"", "\tline \"Guten Morgen!\""]},
+  {"id": "ErinAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Yes, this is\""], "de": ["\ttext \"Ja, hier ist\""]},
+  {"id": "ErinAnswerPhoneDayText", "line": 15, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ErinAnswerPhoneDayText", "line": 18, "en": ["\tline \"Yahoo!\""], "de": ["\tline \"Juhu!\""]},
+  {"id": "ErinAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Yes, this is\""], "de": ["\ttext \"Ja, hier ist\""]},
+  {"id": "ErinAnswerPhoneNiteText", "line": 25, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ErinGreetText", "line": 32, "en": ["", "\tpara \"It's \""], "de": ["\tline \"Hier ist \""]},
+  {"id": "ErinGreetText", "line": 36, "en": ["\tline \"Good morning!\""], "de": ["", "\tpara \"Guten Morgen!\""]},
+  {"id": "ErinGreetDayText", "line": 41, "en": ["", "\tpara \"It's \""], "de": ["\tline \"Hier ist \""]},
+  {"id": "ErinGreetDayText", "line": 45, "en": ["\tline \"Working hard?\""], "de": ["", "\tpara \"Schön fleißig?\""]},
+  {"id": "ErinGreetNiteText", "line": 50, "en": ["", "\tpara \"It's \""], "de": ["\tline \"Hier ist \""]},
+  {"id": "ErinGreetNiteText", "line": 54, "en": ["\tline \"Were you up?\""], "de": ["", "\tpara \"Noch wach?\""]},
+  {"id": "ErinGenericText", "line": 58, "en": ["\ttext \"Are you raising\"", "\tline \"your #mon?\""], "de": ["\ttext \"Trainierst du\"", "\tline \"deine #mon?\""]},
+  {"id": "ErinGenericText", "line": 63, "en": ["\ttext \"'s\""], "de": ["\ttext \"s\""]},
+  {"id": "ErinGenericText", "line": 66, "en": ["\ttext \" is\"", "\tcont \"looking good!\""], "de": ["\ttext \" sieht\"", "\tcont \"richtig gut aus!\""]}
+]

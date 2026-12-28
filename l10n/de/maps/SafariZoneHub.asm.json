@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerBug_maniacKai", "line": 31, "en": ["\ttext \"Venonat is so\"", "\tline \"similar to\"", "\tcont \"Butterfree!\""], "de": ["\ttext \"Bluzuk und Smettbo\"", "\tline \"sind sich so\"", "\tcont \"ähnlich!\""]},
+  {"id": "GenericTrainerBug_maniacKai", "line": 35, "en": ["\tpara \"Their weight,\"", "\tline \"their eyes,\"", "\tcont \"their abilities…\""], "de": ["\tpara \"Ihr Gewicht,\"", "\tline \"ihre Augen, ihre\"", "\tcont \"Fähigkeiten…\""]},
+  {"id": "GenericTrainerBug_maniacKai", "line": 39, "en": ["\tpara \"Evolution is\"", "\tline \"weird sometimes.\""], "de": ["\tpara \"Manchmal ist\"", "\tline \"die Entwicklung\"", "\tcont \"schon seltsam.\""]},
+  {"id": "Bug_maniacKaiSeenText", "line": 44, "en": ["\ttext \"My Venonat evolved\"", "\tline \"into a Venomoth?!\""], "de": ["\ttext \"Mein Bluzuk hat\"", "\tline \"sich zu Omot\"", "\tcont \"entwickelt?!\""]},
+  {"id": "Bug_maniacKaiBeatenText", "line": 49, "en": ["\ttext \"I thought it would\"", "\tline \"for sure evolve\"", "\tcont \"into Butterfree!\""], "de": ["\ttext \"Ich war mir so\"", "\tline \"sicher, dass es\"", "\tcont \"sich zu Smettbo\"", "\tcont \"entwickelt!\""]},
+  {"id": "SafariZoneHubAreaSignText", "line": 55, "en": ["\ttext \"Safari Zone\"", "\tline \"Center Area\""], "de": ["\ttext \"Safari-Zone\"", "", "\tpara \"Zentralgebiet\""]},
+  {"id": "SafariZoneHubRestHouseSignText", "line": 60, "en": ["\ttext \"Rest House\""], "de": ["\ttext \"Rasthaus\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "WiltonAskNumber1Text", "line": 2, "en": ["\ttext \"Eh, our battle was\"", "\tline \"fun, I'd say…\""], "de": ["\ttext \"Unser Kampf hat\"", "\tline \"mir Spaß gemacht…\""]},
+  {"id": "WiltonAskNumber1Text", "line": 5, "en": ["\tpara \"When I'm fishing,\"", "\tline \"I sometimes snag\""], "de": ["\tpara \"Beim Angeln ziehe\"", "\tline \"ich manchmal\""]},
+  {"id": "WiltonAskNumber1Text", "line": 8, "en": ["\tpara \"items that people\"", "\tline \"have dropped.\""], "de": ["\tpara \"Items an Land,\"", "\tline \"die jemand\"", "\tcont \"verloren hat.\""]},
+  {"id": "WiltonAskNumber1Text", "line": 11, "en": ["\tpara \"Do you want them?\"", "\tline \"What's the number?\""], "de": ["\tpara \"Willst du sie\"", "\tline \"haben? Wie ist\"", "\tcont \"deine Nummer?\""]},
+  {"id": "WiltonAskNumber2Text", "line": 16, "en": ["\ttext \"If I snag an item\"", "\tline \"while I'm fishing,\""], "de": ["\ttext \"Wenn ich beim\"", "\tline \"Angeln ein Item\"", "\tcont \"finde, gehört es\"", "\tcont \"dir.\""]},
+  {"id": "WiltonAskNumber2Text", "line": 19, "en": ["\tpara \"it's yours. What's\"", "\tline \"your number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Nummer?\""]},
+  {"id": "WiltonNumberAcceptedText", "line": 24, "en": ["\ttext \"If I snag anything\"", "\tline \"good, I'll be sure\"", "\tcont \"to let you know.\""], "de": ["\ttext \"Ich melde mich,\"", "\tline \"wenn ich etwas\"", "\tcont \"Gutes an die\"", "\tcont \"Angel bekomme.\""]},
+  {"id": "WiltonNumberDeclinedText", "line": 30, "en": ["\ttext \"All right… Come\"", "\tline \"back if you have a\"", "\tcont \"change of heart.\""], "de": ["\ttext \"Na gut…\"", "\tline \"Komm wieder,\"", "", "\tpara \"wenn du es dir\"", "\tline \"anders überlegst.\""]},
+  {"id": "WiltonPhoneFullText", "line": 36, "en": ["\ttext \"You can't register\"", "\tline \"another number.\""], "de": ["\ttext \"Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll.\""]},
+  {"id": "WiltonRematchText", "line": 41, "en": ["\ttext \"Argh! You startled\"", "\tline \"Poliwag into\"", "\tcont \"fleeing again!\""], "de": ["\ttext \"Ach! Jetzt\"", "\tline \"hast du Quapsel\"", "\tcont \"schon wieder\"", "\tcont \"verscheucht!\""]},
+  {"id": "WiltonGiftText", "line": 47, "en": ["\ttext \"So here you are.\""], "de": ["\ttext \"Ah, da bist du ja.\"", "\tline \"Siehst du das?\""]},
+  {"id": "WiltonGiftText", "line": 49, "en": ["\tpara \"See this?\"", "\tline \"I snagged it just\"", "", "\tpara \"a little while\"", "\tline \"ago. It's yours.\""], "de": ["\tpara \"Das habe ich\"", "\tline \"eben geangelt.\"", "\tcont \"Es gehört dir.\""]},
+  {"id": "WiltonPackFullText", "line": 57, "en": ["\ttext \"Your Bag's full?\""], "de": ["\ttext \"Dein Beutel ist\"", "\tline \"voll?\""]},
+  {"id": "WiltonPackFullText", "line": 59, "en": ["\tpara \"I'll give it to\"", "\tline \"you later.\""], "de": ["\tpara \"Ich gebe es dir\"", "\tline \"später.\""]}
+]

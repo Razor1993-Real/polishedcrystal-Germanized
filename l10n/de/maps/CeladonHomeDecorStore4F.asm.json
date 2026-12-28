@@ -1,0 +1,23 @@
+[
+  {"id": "BigDollClerkNoMoneyScript", "line": 33, "en": ["\ttext \"Clerk: You can't\"", "\tline \"afford it!\""], "de": ["\ttext \"Verkäufer: Dafür\"", "\tline \"reicht dein Geld\"", "\tcont \"leider nicht.\""]},
+  {"id": "BigLaprasDollScript", "line": 55, "en": ["\ttext \"Big Lapras Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Riesen-Lapras\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BigSnorlaxDollScript", "line": 77, "en": ["\ttext \"Big Snorlax Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Riesen-Relaxo\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BigOnixDollScript", "line": 99, "en": ["\ttext \"Big Onix Doll\"", "\tline \"was sent home.\""], "de": ["\ttext \"Das Riesen-Onix\"", "\tline \"wurde zu dir nach\"", "\tcont \"Hause geschickt.\""]},
+  {"id": "BigDollClerkText", "line": 104, "en": ["\ttext \"Aren't our jumbo\"", "\tline \"dolls impressive?\""], "de": ["\ttext \"Sind unsere\"", "\tline \"Riesenpuppen nicht\"", "\tcont \"beeindruckend?\""]},
+  {"id": "BigDollClerkText", "line": 107, "en": ["\tpara \"They're so big,\"", "\tline \"we can barely fit\"", "\tcont \"them in the room.\""], "de": ["\tpara \"Sie passen kaum\"", "\tline \"in den Raum!\""]},
+  {"id": "BigDollClerkNoSaleText", "line": 113, "en": ["\ttext \"Clerk: Well, if\"", "\tline \"you say so.\""], "de": ["\ttext \"Verkäufer: Na gut,\"", "\tline \"wie du meinst.\""]},
+  {"id": "BigDollClerkSellLaprasText", "line": 119, "en": ["\ttext \"Clerk: You like\"", "\tline \"the Lapras doll?\""], "de": ["\ttext \"Verkäufer:\"", "\tline \"Gefällt dir unser\"", "\tcont \"Riesen-Lapras?\""]},
+  {"id": "BigDollClerkSellLaprasText", "line": 122, "en": ["\tpara \"It'll cost you\"", "\tline \"¥300,000.\""], "de": ["\tpara \"Willst du es für\"", "\tline \"¥300.000 kaufen?\""]},
+  {"id": "BigDollClerkSellSnorlaxText", "line": 127, "en": ["\ttext \"Clerk: You like\"", "\tline \"the Snorlax doll?\""], "de": ["\ttext \"Verkäufer:\"", "\tline \"Gefällt dir unser\"", "\tcont \"Riesen-Relaxo?\""]},
+  {"id": "BigDollClerkSellSnorlaxText", "line": 130, "en": ["\tpara \"It'll cost you\"", "\tline \"¥200,000.\""], "de": ["\tpara \"Willst du es für\"", "\tline \"¥200.000 kaufen?\""]},
+  {"id": "BigDollClerkSellOnixText", "line": 135, "en": ["\ttext \"Clerk: You like\"", "\tline \"the Onix doll?\""], "de": ["\ttext \"Verkäufer:\"", "\tline \"Gefällt dir unser\"", "\tcont \"Riesen-Onix?\""]},
+  {"id": "BigDollClerkSellOnixText", "line": 138, "en": ["\tpara \"It'll cost you\"", "\tline \"¥250,000.\""], "de": ["\tpara \"Willst du es für\"", "\tline \"¥250.000 kaufen?\""]},
+  {"id": "BoughtBigLaprasDollText", "line": 143, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Big Lapras Doll.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"Riesen-Lapras.\""]},
+  {"id": "BoughtBigSnorlaxDollText", "line": 149, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Big Snorlax Doll.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"Riesen-Relaxo.\""]},
+  {"id": "BoughtBigOnixDollText", "line": 155, "en": ["\ttext \"<PLAYER> bought\"", "\tline \"Big Onix Doll.\""], "de": ["\ttext \"<PLAYER> kauft das\"", "\tline \"Riesen-Onix.\""]},
+  {"id": "BigLaprasDollText", "line": 161, "en": ["\ttext \"It's a jumbo-size\"", "\tline \"Lapras Doll!\""], "de": ["\ttext \"Eine riesige\"", "\tline \"Lapras-Puppe!\""]},
+  {"id": "BigSnorlaxDollText", "line": 166, "en": ["\ttext \"It's a jumbo-size\"", "\tline \"Snorlax Doll!\""], "de": ["\ttext \"Eine riesige\"", "\tline \"Relaxo-Puppe!\""]},
+  {"id": "BigOnixDollText", "line": 171, "en": ["\ttext \"It's a jumbo-size\"", "\tline \"Onix Doll!\""], "de": ["\ttext \"Eine riesige\"", "\tline \"Onix-Puppe!\""]},
+  {"id": "CeladonHomeDecorStore4FDirectoryText", "line": 176, "en": ["\ttext \"A Stuffed\"", "\tline \"Companion!\""], "de": ["\ttext \"Ein Freund zum\"", "\tline \"Kuscheln!\""]},
+  {"id": "CeladonHomeDecorStore4FDirectoryText", "line": 179, "en": ["\tpara \"4F: Jumbo Dolls\""], "de": ["\tpara \"3. OG Riesenpuppen\""]}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "EcruteakMartSuperNerdText", "line": 20, "en": ["\ttext \"My Eevee evolved\"", "\tline \"into an Espeon.\""], "de": ["\ttext \"Mein Evoli hat\"", "\tline \"sich zu Psiana\"", "\tcont \"entwickelt.\""]},
+  {"id": "EcruteakMartSuperNerdText", "line": 23, "en": ["\tpara \"But my friend's\"", "\tline \"Eevee turned into\"", "\tcont \"an Umbreon.\""], "de": ["\tpara \"Das Evoli meines\"", "\tline \"Freundes wurde\"", "\tcont \"zu Nachtara.\""]},
+  {"id": "EcruteakMartSuperNerdText", "line": 27, "en": ["\tpara \"I wonder why? We\"", "\tline \"both were raising\"", "", "\tpara \"our Eevee in the\"", "\tline \"same way…\""], "de": ["\tpara \"Woran das wohl\"", "\tline \"liegt? Wir haben\"", "\tcont \"unsere Evoli doch\"", "\tcont \"gleich aufgezogen…\""]},
+  {"id": "EcruteakMartGrannyText", "line": 35, "en": ["\ttext \"The Magnet Train\"", "\tline \"in Goldenrod is\"", "\tcont \"great, but there\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"in Dukatia City\"", "\tcont \"ist toll!\""]},
+  {"id": "EcruteakMartGrannyText", "line": 39, "en": ["\tpara \"were also plans to\"", "\tline \"put a station in\"", "\tcont \"Ecruteak at first.\""], "de": ["\tpara \"Anfangs war auch\"", "\tline \"in Teak City ein\"", "\tcont \"Bahnhof geplant.\""]}
+]

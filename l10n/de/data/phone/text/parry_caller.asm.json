@@ -1,0 +1,18 @@
+[
+  {"id": "ParryNothingCanMatchText", "line": 2, "en": ["\ttext \"Nothing can match\"", "\tline \"my \""], "de": ["\ttext \"Nichts kann es mit\"", "\tline \"meinem \""]},
+  {"id": "ParryNothingCanMatchText", "line": 5, "en": ["\ttext \" now.\""], "de": ["\tcont \"aufnehmen.\""]},
+  {"id": "ParryDefeatedMonText", "line": 9, "en": ["\ttext \"Yeah, we KO'd a\"", "\tline \"wild \""], "de": ["\ttext \"Wir haben ein\"", "\tline \"wildes \""]},
+  {"id": "ParryDefeatedMonText", "line": 12, "en": ["\ttext \"!\""], "de": ["\tcont \"besiegt.\""]},
+  {"id": "ParryDefeatedMonText", "line": 14, "en": ["\tpara \"That was OK, but I\"", "\tline \"wanted to get it…\""], "de": ["\tpara \"Schön und gut,\"", "\tline \"aber ich wollte es\"", "\tcont \"eigentlich fangen…\""]},
+  {"id": "ParryLostAMonText", "line": 19, "en": ["\ttext \"And yesterday, we\"", "\tline \"spotted a wild\""], "de": ["\ttext \"Gestern haben\"", "\tline \"wir ein wildes\""]},
+  {"id": "ParryLostAMonText", "line": 24, "en": ["\ttext \".\"", "\tline \"We were debating\""], "de": ["\tline \"gesehen.\""]},
+  {"id": "ParryLostAMonText", "line": 27, "en": ["\tpara \"whether to catch\"", "\tline \"it or beat it.\""], "de": ["\tpara \"Wir überlegten\"", "\tline \"noch, ob wir\"", "\tcont \"es fangen oder\"", "\tcont \"besiegen sollten.\""]},
+  {"id": "ParryLostAMonText", "line": 30, "en": ["\tpara \"When along came\"", "\tline \"another guy who\""], "de": ["\tpara \"Da kommt so ein\"", "\tline \"Kerl daher und\"", "\tcont \"fängt es uns vor\"", "\tcont \"der Nase weg!\""]},
+  {"id": "ParryLostAMonText", "line": 33, "en": ["\tpara \"caught it!\"", "\tline \"How about that!\""], "de": ["\tpara \"Potztausend!\""]},
+  {"id": "ParryBattleRematchText", "line": 38, "en": ["\ttext \"You're thinking\"", "\tline \"you'd like to\""], "de": ["\ttext \"Du willst wieder\"", "\tline \"gegen mich\"", "\tcont \"kämpfen, stimmt's?\""]},
+  {"id": "ParryBattleRematchText", "line": 41, "en": ["\tpara \"battle me. Am I\"", "\tline \"right or what?\"", "", "\tpara \"Yep! We'll meet on\"", "\tline \"\""], "de": ["\tpara \"Na klar!\"", "\tline \"Wir treffen uns\"", "\tcont \"auf \""]},
+  {"id": "ParryHangUpText", "line": 51, "en": ["\ttext \"OK, give me a call\"", "\tline \"again!\""], "de": ["\ttext \"Okay, ruf mich an!\""]},
+  {"id": "ParryBattleWithMeText", "line": 56, "en": ["\ttext \"You'll battle with\"", "\tline \"me again, right?\""], "de": ["\ttext \"Du kämpfst wieder\"", "\tline \"gegen mich, oder?\""]},
+  {"id": "ParryHaventYouGottenToText", "line": 61, "en": ["\ttext \"Haven't you gotten\"", "\tline \"to \""], "de": ["\ttext \"Bist du noch nicht\"", "\tline \"auf \""]},
+  {"id": "ParryHaventYouGottenToText", "line": 66, "en": ["\tpara \"Waiting here isn't\"", "\tline \"bad, but I'd sure\"", "\tcont \"like to battle!\""], "de": ["\tpara \"Hier lässt es\"", "\tline \"sich gut warten,\"", "", "\tpara \"aber ich würde\"", "\tline \"zu gern kämpfen!\""]}
+]

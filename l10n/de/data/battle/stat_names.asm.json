@@ -1,0 +1,3 @@
+[
+  {"id": "StatNames", "line": 4, "en": ["\tli \"Attack\"", "\tli \"Defense\"", "\tli \"Speed\"", "\tli \"Sp.Atk\"", "\tli \"Sp.Def\"", "\tli \"Accuracy\"", "\tli \"Evasion\"", "\tli \"stats\" ; used for Curse"], "de": ["\tli \"Angriff\"", "\tli \"Vert.\"", "\tli \"Init.\"", "\tli \"Sp.-Ang.\"", "\tli \"Sp.-Vert.\"", "\tli \"Genauigkeit\"", "\tli \"Fluchtwert\"", "\tli \"Werte\" ; used for Curse"]}
+]

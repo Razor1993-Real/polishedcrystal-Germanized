@@ -1,0 +1,7 @@
+[
+  {"id": "GoldenrodPPSpeechHouseFisherText", "line": 20, "en": ["\ttext \"Once while I was\"", "\tline \"battling, my\""], "de": ["\ttext \"Einmal konnte\"", "\tline \"mein #mon\"", "\tcont \"mitten im Kampf\"", "\tcont \"keine Attacke\"", "\tcont \"mehr einsetzen.\""]},
+  {"id": "GoldenrodPPSpeechHouseFisherText", "line": 23, "en": ["\tpara \"#mon couldn't\"", "\tline \"make any moves.\""], "de": ["\tpara \"Alle AP waren\"", "\tline \"verbraucht!\""]},
+  {"id": "GoldenrodPPSpeechHouseFisherText", "line": 26, "en": ["\tpara \"The Power Points,\"", "\tline \"or PP, of its\"", "", "\tpara \"moves were all\"", "\tline \"gone.\""], "de": ["\tpara \"AP steht für\"", "\tline \"Angriffspunkte.\""]},
+  {"id": "GoldenrodPPSpeechHouseLassText", "line": 34, "en": ["\ttext \"Sometimes, a\"", "\tline \"healthy #mon\""], "de": ["\ttext \"Dein #mon ist\"", "\tline \"gesund, kann aber\"", "\tcont \"nicht angreifen?\""]},
+  {"id": "GoldenrodPPSpeechHouseLassText", "line": 37, "en": ["\tpara \"may be unable to\"", "\tline \"use its moves.\"", "", "\tpara \"If that happens,\"", "\tline \"heal it at a #-\"", "\tcont \"mon Center or use\"", "\tcont \"an item.\""], "de": ["\tpara \"Geh mit ihm ins\"", "\tline \"#mon-Center\"", "\tcont \"oder setze\"", "\tcont \"ein Item ein.\""]}
+]

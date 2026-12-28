@@ -1,0 +1,8 @@
+[
+  {"id": "Route32RuinsOfAlphGateOfficerText", "line": 22, "en": ["\ttext \"Ruins of Alph\""], "de": ["\ttext \"Alph-Ruinen\""]},
+  {"id": "Route32RuinsOfAlphGateOfficerText", "line": 24, "en": ["\tpara \"A Look-and-Touch\"", "\tline \"Tourist Site\""], "de": ["\tpara \"Geschichte zum\"", "\tline \"Anfassen!\""]},
+  {"id": "Route32RuinsOfAlphGateOfficerText", "line": 27, "en": ["\tpara \"Try the sliding\"", "\tline \"stone panels!\""], "de": ["\tpara \"Verschiebe die\"", "\tline \"Steintafeln und\"", "\tcont \"löse das Rätsel!\""]},
+  {"id": "Route32RuinsOfAlphGatePokefanMText", "line": 32, "en": ["\ttext \"You're studying\"", "\tline \"the ruins?\"", "", "\tpara \"I see a scientist\"", "\tline \"in the making.\""], "de": ["\ttext \"Du erforschst die\"", "\tline \"Ruinen? In dir\"", "\tcont \"steckt wohl ein\"", "\tcont \"echter Forscher!\""]},
+  {"id": "Route32RuinsOfAlphGateYoungsterText", "line": 40, "en": ["\ttext \"There are drawings\"", "\tline \"on stone panels.\""], "de": ["\ttext \"Auf den\"", "\tline \"Steintafeln sind\"", "\tcont \"Zeichnungen.\""]},
+  {"id": "Route32RuinsOfAlphGateYoungsterText", "line": 43, "en": ["\tpara \"I tried moving\"", "\tline \"them. I wonder\"", "\tcont \"what they are.\""], "de": ["\tpara \"Ich habe versucht,\"", "\tline \"die Tafeln zu\"", "\tcont \"verschieben.\"", "", "\tpara \"Was sie wohl\"", "\tline \"darstellen?\""]}
+]

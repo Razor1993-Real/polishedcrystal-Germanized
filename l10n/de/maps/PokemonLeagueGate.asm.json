@@ -1,0 +1,10 @@
+[
+  {"id": "VictoryRoadGateOfficerText", "line": 48, "en": ["\ttext \"Only trainers who\"", "\tline \"have proven them-\"", "\tcont \"selves may pass.\""], "de": ["\ttext \"Nur wer sich\"", "\tline \"als Trainer\"", "\tcont \"bewährt hat,\"", "\tcont \"darf hier durch.\""]},
+  {"id": "VictoryRoadGateOfficerText", "line": 52, "en": ["\tpara \"You took the Johto\"", "\tline \"Gym challenge?\""], "de": ["\tpara \"Du hast dich\"", "\tline \"den Arenen von\"", "\tcont \"Johto gestellt?\""]},
+  {"id": "VictoryRoadGateOfficerText", "line": 55, "en": ["\tpara \"The guards ahead\"", "\tline \"will check your\"", "\tcont \"Badges.\"", "", "\tpara \"Go on now.\""], "de": ["\tpara \"Die Wachen da\"", "\tline \"vorn prüfen deine\"", "\tcont \"Orden. Geh weiter!\""]},
+  {"id": "VictoryRoadGateLeftBlackBeltText", "line": 63, "en": ["\ttext \"This way leads to\"", "\tline \"Mt.Silver.\""], "de": ["\ttext \"Dieser Weg führt\"", "\tline \"zum Silberberg.\""]},
+  {"id": "VictoryRoadGateLeftBlackBeltText", "line": 66, "en": ["\tpara \"You'll see scary-\"", "\tline \"strong #mon out\"", "\tcont \"there.\""], "de": ["\tpara \"Dort leben\"", "\tline \"unheimlich starke\"", "\tcont \"#mon.\""]},
+  {"id": "VictoryRoadGateRightBlackBeltText", "line": 72, "en": ["\ttext \"Off to the #mon\"", "\tline \"League, are you?\""], "de": ["\ttext \"Du willst\"", "\tline \"zur #mon-Liga?\""]},
+  {"id": "VictoryRoadGateRightBlackBeltText", "line": 75, "en": ["\tpara \"The Elite Four are\"", "\tline \"so strong it's\""], "de": ["\tpara \"Die Top Vier\"", "\tline \"sind so stark,\""]},
+  {"id": "VictoryRoadGateRightBlackBeltText", "line": 78, "en": ["\tpara \"scary, and they're\"", "\tline \"ready for you!\""], "de": ["\tpara \"dass man es mit\"", "\tline \"der Angst bekommt.\"", "", "\tpara \"Und sie warten\"", "\tline \"schon auf dich!\""]}
+]

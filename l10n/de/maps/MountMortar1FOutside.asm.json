@@ -1,0 +1,6 @@
+[
+  {"id": "GenericTrainerBattleGirlSubaru", "line": 31, "en": ["\ttext \"All this climbing\"", "\tline \"and I'm still not\"", "\tcont \"the toughest…\""], "de": ["\ttext \"Ich klettere und\"", "\tline \"klettere und bin\"", "\tcont \"immer noch nicht\"", "\tcont \"die Stärkste…\""]},
+  {"id": "GenericTrainerBattleGirlDiane", "line": 39, "en": ["\ttext \"I bow to you.\""], "de": ["\ttext \"Ich verneige mich\"", "\tline \"vor dir.\""]},
+  {"id": "BattleGirlSubaruBeatenText", "line": 47, "en": ["\ttext \"Ooof!\""], "de": ["\ttext \"Uff!\""]},
+  {"id": "BattleGirlDianeBeatenText", "line": 55, "en": ["\ttext \"This round goes\"", "\tline \"to you.\""], "de": ["\ttext \"Diese Runde geht\"", "\tline \"an dich.\""]}
+]

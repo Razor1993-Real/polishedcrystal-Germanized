@@ -1,0 +1,17 @@
+[
+  {"id": "Text_MoomooIsSick", "line": 153, "en": ["\ttext \"Moomoo is sick…\""], "de": ["\ttext \"Kuhmuh ist krank…\"", "\tline \"Sie braucht ganz\"", "\tcont \"viele gesunde\"", "\tcont \"Beeren.\""]},
+  {"id": "Text_MoomooIsSick", "line": 155, "en": ["\tpara \"She needs lots of\"", "\tline \"healthy Berries.\""], "de": ["\tpara \"Frag mal den\"", "\tline \"Bauern im Haus\"", "\tcont \"nebenan!\""]},
+  {"id": "Text_WereFeedingMoomoo", "line": 160, "en": ["\ttext \"We're feeding\"", "\tline \"Moomoo!\""], "de": ["\ttext \"Wir füttern gerade\"", "\tline \"Kuhmuh!\""]},
+  {"id": "Text_WeakMoo", "line": 165, "en": ["\ttext \"Miltank: …Moo…\""], "de": ["\ttext \"Miltank: …Muh…\""]},
+  {"id": "Text_ItsCryIsWeak", "line": 169, "en": ["\ttext \"Its cry is weak…\""], "de": ["\ttext \"Sein Ruf ist\"", "\tline \"schwach…\""]},
+  {"id": "MoomooHappyMooText", "line": 173, "en": ["\ttext \"Miltank: Mooo!\""], "de": ["\ttext \"Miltank: Muuuh!\""]},
+  {"id": "Text_AskGiveBerry", "line": 177, "en": ["\ttext \"Give an Oran or\"", "\tline \"Sitrus Berry to\"", "\tcont \"Miltank?\""], "de": ["\ttext \"Miltank eine\"", "\tline \"Sinel- oder\"", "\tcont \"Tsitrubeere geben?\""]},
+  {"id": "Text_GaveOranBerry", "line": 183, "en": ["\ttext \"<PLAYER> gave an\"", "\tline \"Oran Berry to\"", "\tcont \"Miltank.\""], "de": ["\ttext \"<PLAYER> gibt\"", "\tline \"Miltank eine\"", "\tcont \"Sinelbeere.\""]},
+  {"id": "Text_GaveSitrusBerry", "line": 189, "en": ["\ttext \"<PLAYER> gave a\"", "\tline \"Sitrus Berry to\"", "\tcont \"Miltank.\""], "de": ["\ttext \"<PLAYER> gibt\"", "\tline \"Miltank eine\"", "\tcont \"Tsitrubeere.\""]},
+  {"id": "Text_LittleHealthier", "line": 195, "en": ["\ttext \"Miltank became a\"", "\tline \"little healthier!\""], "de": ["\ttext \"Miltank geht es\"", "\tline \"schon etwas\"", "\tcont \"besser!\""]},
+  {"id": "Text_QuiteHealthy", "line": 200, "en": ["\ttext \"Miltank became\"", "\tline \"quite healthy!\""], "de": ["\ttext \"Miltank geht es\"", "\tline \"schon viel besser!\""]},
+  {"id": "Text_TotallyHealthy", "line": 205, "en": ["\ttext \"Miltank became\"", "\tline \"totally healthy!\""], "de": ["\ttext \"Miltank ist wieder\"", "\tline \"kerngesund!\""]},
+  {"id": "Text_NoBerries", "line": 210, "en": ["\ttext \"<PLAYER> has no\"", "\tline \"Oran or Sitrus\"", "\tcont \"Berries…\""], "de": ["\ttext \"<PLAYER> hat weder\"", "\tline \"Sinel- noch\"", "\tcont \"Tsitrubeeren…\""]},
+  {"id": "Text_RefusedToGiveBerry", "line": 216, "en": ["\ttext \"<PLAYER> wouldn't\"", "\tline \"give a Berry.\"", "", "\tpara \"Miltank looks sad.\""], "de": ["\ttext \"<PLAYER> gibt\"", "\tline \"Miltank keine\"", "\tcont \"Beere. Es sieht\"", "\tcont \"traurig aus.\""]},
+  {"id": "Route39BarnBucketText", "line": 223, "en": ["\ttext \"It's a bucket.\""], "de": ["\ttext \"Ein Eimer.\""]}
+]

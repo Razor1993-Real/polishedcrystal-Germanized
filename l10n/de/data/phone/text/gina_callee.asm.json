@@ -1,0 +1,19 @@
+[
+  {"id": "GinaAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GinaAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "GinaAnswerPhoneText", "line": 8, "en": ["\tline \"Good morning!\""], "de": ["\tline \"Guten Morgen!\""]},
+  {"id": "GinaAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GinaAnswerPhoneDayText", "line": 15, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "GinaAnswerPhoneDayText", "line": 18, "en": ["\tline \"Hi, how are you?\""], "de": ["\tline \"Wie geht es dir?\""]},
+  {"id": "GinaAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Hello? This is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "GinaAnswerPhoneNiteText", "line": 25, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "GinaAnswerPhoneNiteText", "line": 28, "en": ["\tline \"Good evening!\""], "de": ["\tline \"Guten Abend!\""]},
+  {"id": "GinaGreetText", "line": 32, "en": ["\ttext \"<PLAYER>?\""], "de": ["\ttext \"<PLAYER>!\"", "\tline \"Hier ist \"", "\ttext_ram wStringBuffer3", "\ttext \"!\""]},
+  {"id": "GinaGreetText", "line": 34, "en": ["\tpara \"It's \"", "\ttext_ram wStringBuffer3", "\ttext \".\"", "\tline \"Good morning!\""], "de": ["\tpara \"Guten Morgen!\""]},
+  {"id": "GinaGreetDayText", "line": 41, "en": ["\ttext \"<PLAYER>?\""], "de": ["\ttext \"<PLAYER>!\"", "\tline \"Hier ist \"", "\ttext_ram wStringBuffer3", "\ttext \"!\""]},
+  {"id": "GinaGreetDayText", "line": 43, "en": ["\tpara \"It's \"", "\ttext_ram wStringBuffer3", "\ttext \". Is\"", "\tline \"this a bad time?\""], "de": ["\tpara \"Hast du Zeit?\""]},
+  {"id": "GinaGreetNiteText", "line": 50, "en": ["\ttext \"<PLAYER>?\""], "de": ["\ttext \"<PLAYER>!\"", "\tline \"Hier ist \"", "\ttext_ram wStringBuffer3", "\ttext \"!\""]},
+  {"id": "GinaGreetNiteText", "line": 52, "en": ["\tpara \"It's \"", "\ttext_ram wStringBuffer3", "\ttext \".\"", "\tline \"Got time to chat?\""], "de": ["\tpara \"Zeit zum Plaudern?\""]},
+  {"id": "GinaGenericText", "line": 59, "en": ["\ttext \"Are your #mon\"", "\tline \"still tough?\""], "de": ["\ttext \"Sind deine #mon\"", "\tline \"immer noch\"", "\tcont \"so stark?\""]},
+  {"id": "GinaGenericText", "line": 62, "en": ["\tpara \"I train every day\"", "\tline \"with \""], "de": ["\tpara \"Ich trainiere\"", "\tline \"jeden Tag\"", "\tcont \"mit \""]}
+]

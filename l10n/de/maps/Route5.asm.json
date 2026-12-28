@@ -1,0 +1,9 @@
+[
+  {"id": "Route5UndergroundPathSignText", "line": 22, "en": ["\ttext \"Underground Path\""], "de": ["\ttext \"Unterführung\""]},
+  {"id": "Route5UndergroundPathSignText", "line": 24, "en": ["\tpara \"Cerulean City -\"", "\tline \"Vermilion City\""], "de": ["\tpara \"Azuria City -\"", "\tline \"Orania City\""]},
+  {"id": "Route5AdvancedTipsSignText", "line": 29, "en": ["\ttext \"Advanced Tips!\""], "de": ["\ttext \"Tipps für Profis!\""]},
+  {"id": "Route5AdvancedTipsSignText", "line": 31, "en": ["\tpara \"Berserk Gene is\"", "\tline \"a powerful held\""], "de": ["\tpara \"Das Berserk-Gen\"", "\tline \"verleiht seinem\"", "\tcont \"Träger große\"", "\tcont \"Kraft, verwirrt\"", "\tcont \"ihn aber auch.\""]},
+  {"id": "Route5AdvancedTipsSignText", "line": 34, "en": ["\tpara \"item, but it\"", "\tline \"causes confusion.\"", "", "\tpara \"But a #mon\"", "\tline \"with the Own Tempo\"", "", "\tpara \"Ability won't\"", "\tline \"get confused!\""], "de": ["\tpara \"Ein #mon mit\"", "\tline \"der Fähigkeit\"", "\tcont \"Tempomacher kann\"", "\tcont \"jedoch nicht\"", "\tcont \"verwirrt werden!\""]},
+  {"id": "HouseForSaleSignText", "line": 45, "en": ["\ttext \"What's this?\""], "de": ["\ttext \"Was steht da?\"", "\tline \"“Haus zu\"", "\tcont \"verkaufen”…\""]},
+  {"id": "HouseForSaleSignText", "line": 47, "en": ["\tpara \"House for Sale…\"", "\tline \"Nobody lives here.\""], "de": ["\tpara \"Hier wohnt\"", "\tline \"niemand.\""]}
+]

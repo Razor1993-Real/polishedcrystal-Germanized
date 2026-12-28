@@ -1,0 +1,22 @@
+[
+  {"id": "HueyAskNumber1Text", "line": 2, "en": ["\ttext \"Cool! That's the\"", "\tline \"first time I've\"", "\tcont \"lost in a while!\""], "de": ["\ttext \"Donnerwetter!\"", "\tline \"So eine Niederlage\"", "\tcont \"habe ich ewig\"", "\tcont \"nicht erlebt!\""]},
+  {"id": "HueyAskNumber1Text", "line": 6, "en": ["\tpara \"Hey, give me your\"", "\tline \"phone number.\""], "de": ["\tpara \"Hey, gib mir deine\"", "\tline \"Telefonnummer!\""]},
+  {"id": "HueyAskNumber1Text", "line": 9, "en": ["\tpara \"You'd be fun to\"", "\tline \"battle, so I'll\""], "de": ["\tpara \"Gegen dich macht\"", "\tline \"das Kämpfen Spaß!\""]},
+  {"id": "HueyAskNumber1Text", "line": 12, "en": ["\tpara \"call you when I\"", "\tline \"get stronger!\""], "de": ["\tpara \"Sobald ich stärker\"", "\tline \"bin, rufe ich an!\""]},
+  {"id": "HueyAskNumber2Text", "line": 17, "en": ["\ttext \"Hey, give me your\"", "\tline \"phone number.\""], "de": ["\ttext \"Hey, gib mir deine\"", "\tline \"Telefonnummer!\""]},
+  {"id": "HueyAskNumber2Text", "line": 20, "en": ["\tpara \"You'd be fun to\"", "\tline \"battle, so I'll\""], "de": ["\tpara \"Gegen dich macht\"", "\tline \"das Kämpfen Spaß!\""]},
+  {"id": "HueyAskNumber2Text", "line": 23, "en": ["\tpara \"call you when I\"", "\tline \"get stronger!\""], "de": ["\tpara \"Sobald ich stärker\"", "\tline \"bin, rufe ich an!\""]},
+  {"id": "HueyNumberAcceptedText", "line": 28, "en": ["\ttext \"Hey, let's battle\"", "\tline \"again!\""], "de": ["\ttext \"Lass uns wieder\"", "\tline \"kämpfen!\""]},
+  {"id": "HueyNumberDeclinedText", "line": 33, "en": ["\ttext \"Looks like you're\"", "\tline \"a wimp…\""], "de": ["\ttext \"Du bist wohl ein\"", "\tline \"Feigling…\""]},
+  {"id": "HueyPhoneFullText", "line": 38, "en": ["\ttext \"Hey! Your phone's\"", "\tline \"already full!\""], "de": ["\ttext \"Oh, dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll!\""]},
+  {"id": "HueyRematchText", "line": 43, "en": ["\ttext \"Hey! I'm tired of\"", "\tline \"waiting for you!\""], "de": ["\ttext \"Na endlich!\"", "\tline \"Ich warte mir\"", "\tcont \"schon die Beine\"", "\tcont \"in den Bauch!\""]},
+  {"id": "HueyPackFullText", "line": 48, "en": ["\ttext \"Oh… Your Bag's\"", "\tline \"full. I'll give it\"", "\tcont \"to you later.\""], "de": ["\ttext \"Oh, dein Beutel\"", "\tline \"ist voll.\"", "", "\tpara \"Dann gebe ich es\"", "\tline \"dir später.\""]},
+  {"id": "HueyRematchGiftText", "line": 54, "en": ["\ttext \"Man! You're as\"", "\tline \"tough as ever!\""], "de": ["\ttext \"Mann, bist du zäh!\"", "\tline \"Genau wie immer!\""]},
+  {"id": "HueyRematchGiftText", "line": 57, "en": ["\tpara \"I've battled you\"", "\tline \"over and over, but\""], "de": ["\tpara \"<PLAYER>, so oft\"", "\tline \"haben wir schon\"", "\tcont \"gekämpft und ich\"", "\tcont \"habe nie gewonnen.\""]},
+  {"id": "HueyRematchGiftText", "line": 60, "en": ["\tpara \"<PLAYER>, I haven't\"", "\tline \"won once.\""], "de": ["\tpara \"Dabei habe\"", "\tline \"ich Unmengen\"", "\tcont \"an Items gekauft,\"", "\tcont \"um meine #mon\"", "\tcont \"zu stärken.\""]},
+  {"id": "HueyRematchGiftText", "line": 63, "en": ["\tpara \"I bought tons of\"", "\tline \"items to toughen\""], "de": ["\tpara \"Alles umsonst…\""]},
+  {"id": "HueyRematchGiftText", "line": 66, "en": ["\tpara \"up my #mon, but\"", "\tline \"to no avail…\""], "de": ["\tpara \"Mit Items allein\"", "\tline \"kommt man wohl\"", "\tcont \"nicht weit.\""]},
+  {"id": "HueyRematchGiftText", "line": 69, "en": ["\tpara \"Items alone aren't\"", "\tline \"the answer.\""], "de": ["\tpara \"Ja, das muss\"", "\tline \"es sein…\""]},
+  {"id": "HueyRematchGiftText", "line": 72, "en": ["\tpara \"That must be what\"", "\tline \"it is…\"", "", "\tpara \"Here, take this,\""], "de": ["\tpara \"Nimm das hier,\""]},
+  {"id": "HueyRematchGiftText", "line": 78, "en": ["\tpara \"I won't be needing\"", "\tline \"it anymore…\""], "de": ["\tpara \"Ich brauche\"", "\tline \"es nicht mehr…\""]}
+]

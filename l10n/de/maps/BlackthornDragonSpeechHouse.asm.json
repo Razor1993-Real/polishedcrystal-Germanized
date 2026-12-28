@@ -1,0 +1,5 @@
+[
+  {"id": "BlackthornDragonSpeechHouseGrannyText", "line": 20, "en": ["\ttext \"A clan of trainers\"", "\tline \"who can freely\""], "de": ["\ttext \"Hier in Ebenholz\"", "\tline \"City lebt\"", "\tcont \"eine ganze Sippe\"", "\tcont \"von Trainern,\"", "\tcont \"denen Drachen aufs\"", "\tcont \"Wort gehorchen.\""]},
+  {"id": "BlackthornDragonSpeechHouseGrannyText", "line": 23, "en": ["\tpara \"command dragons\"", "\tline \"live right here in\"", "\tcont \"Blackthorn.\"", "", "\tpara \"As a result, there\"", "\tline \"are many legends\"", "", "\tpara \"about dragons in\"", "\tline \"this town.\""], "de": ["\tpara \"Kein Wunder,\"", "\tline \"dass man sich\"", "\tcont \"bei uns so viele\"", "\tcont \"Sagen über Drachen\"", "\tcont \"erzählt.\""]},
+  {"id": "BlackthornDragonSpeechHouseDratiniText", "line": 35, "en": ["\ttext \"Dratini: Draa!\""], "de": ["\ttext \"Dratini: Draaa!\""]}
+]

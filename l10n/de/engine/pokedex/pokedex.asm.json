@@ -1,0 +1,15 @@
+[
+  {"id": "Pokedex_Main.ResultString", "line": 1620, "en": ["\tdb \" Results/  @\""], "de": ["\tdb \" Treffer   @\""]},
+  {"id": "Pokedex_Bio", "line": 1639, "en": ["\thlcoord 8, 5"], "de": ["\thlcoord 10, 5"]},
+  {"id": "Pokedex_Bio.got_exp", "line": 1714, "en": ["\thlcoord 8, 7"], "de": ["\thlcoord 10, 7"]},
+  {"id": "Pokedex_Bio.got_exp", "line": 1726, "en": ["\thlcoord 6, 12", "\tld a, 's'", "\tld [hli], a", "\tinc hl"], "de": ["\thlcoord 8, 12"]},
+  {"id": "Pokedex_Bio.goteggsteps", "line": 1759, "en": ["\thlcoord 8, 14"], "de": ["\thlcoord 9, 14"]},
+  {"id": "Pokedex_Bio.goteggsteps", "line": 1772, "en": ["\thlcoord 8, 16"], "de": ["\thlcoord 9, 16"]},
+  {"id": "_Pokedex_Mode.UnownMode", "line": 2208, "en": ["\tdb \"Unown Mode@\""], "de": ["\tdb \"Icognito-Dex@\""]},
+  {"id": "_Pokedex_Mode.MenuDescriptions", "line": 2211, "en": ["\tdb   \"<PK><MN> are listed in\"", "\tnext \"regional order.@\""], "de": ["\tdb   \"Reihenfolge im\"", "\tnext \"Johto-Dex.@\""]},
+  {"id": "_Pokedex_Mode.MenuDescriptions", "line": 2214, "en": ["\tdb   \"<PK><MN> are listed in\"", "\tnext \"national order.@\""], "de": ["\tdb   \"Reihenfolge im\"", "\tnext \"Nationalen Dex.@\""]},
+  {"id": "_Pokedex_Mode.MenuDescriptions", "line": 2217, "en": ["\tdb   \"Display Unown\"", "\tnext \"information.@\""], "de": ["\tdb   \"Infos zu\"", "\tnext \"Icognito.@\""]},
+  {"id": "_Pokedex_Mode.MenuDescriptions", "line": 2220, "en": ["\tdb   \"Return to the <PK><MN>\"", "\tnext \"list.@\""], "de": ["\tdb   \"Zurück zur\"", "\tnext \"Pokémon-Liste.@\""]},
+  {"id": "_Pokedex_Search.DexOrdering", "line": 2540, "en": ["\t; \"byNumber\" is default and thus part of the tilemap"], "de": ["\t; The default sorting order is part of the tilemap."]},
+  {"id": "_Pokedex_Search.byNameString", "line": 2544, "en": ["\tdb \"by Name  @\""], "de": ["\tdb \"Nach Namen @\""]}
+]

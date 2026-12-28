@@ -1,0 +1,5 @@
+[
+  {"id": "CherrygroveEvolutionSpeechHouseYoungsterText", "line": 19, "en": ["\ttext \"#mon gain expe-\"", "\tline \"rience in battle\"", "", "\tpara \"and change their\"", "\tline \"form.\""], "de": ["\ttext \"#mon sammeln\"", "\tline \"im Kampf Erfahrung\"", "\tcont \"und verändern\"", "\tcont \"ihre Gestalt.\""]},
+  {"id": "CherrygroveEvolutionSpeechHouseLassText", "line": 27, "en": ["\ttext \"#mon change?\""], "de": ["\ttext \"#mon verändern\"", "\tline \"sich?\""]},
+  {"id": "CherrygroveEvolutionSpeechHouseLassText", "line": 29, "en": ["\tpara \"I would be shocked\"", "\tline \"if one did that!\""], "de": ["\tpara \"Da würde ich mich\"", "\tline \"aber erschrecken!\""]}
+]

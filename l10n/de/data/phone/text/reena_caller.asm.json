@@ -1,0 +1,20 @@
+[
+  {"id": "ReenaMonsIsAPerfectMatchText", "line": 2, "en": ["\ttext \"Listen, dear…\""], "de": ["\ttext \"Sag mal…\"", "\tline \"Weißt du noch, wie\"", "\tcont \"mein \"", "\ttext_ram wStringBuffer4", "\tcont \"aussieht?\""]},
+  {"id": "ReenaMonsIsAPerfectMatchText", "line": 4, "en": ["\tpara \"Do you recall my\"", "\tline \"\"", "\ttext_ram wStringBuffer4", "\ttext \"?\"", "", "\tpara \"Yes, exactly. That\"", "\tline \"lovely \""], "de": ["\tpara \"Ja, genau!\"", "\tline \"Dieses reizende\"", "\tcont \"\""]},
+  {"id": "ReenaMonsIsAPerfectMatchText", "line": 14, "en": ["\tpara \"Wouldn't you agree\"", "\tline \"it's a perfect\"", "\tcont \"match for me?\""], "de": ["\tpara \"Findest du\"", "\tline \"nicht auch,\"", "", "\tpara \"dass es perfekt\"", "\tline \"zu mir passt?\""]},
+  {"id": "ReenaDefeatedMonText", "line": 20, "en": ["\ttext \"Have I ever faced\"", "\tline \"a wild \""], "de": ["\ttext \"Ob ich schon\"", "\tline \"mal gegen ein\"", "\tcont \"wildes \""]},
+  {"id": "ReenaDefeatedMonText", "line": 23, "en": ["\ttext \"?\""], "de": ["\tcont \"gekämpft habe?\""]},
+  {"id": "ReenaDefeatedMonText", "line": 25, "en": ["\tpara \"You need to ask?\"", "", "\tpara \"\""], "de": ["\tpara \"Du stellst Fragen!\"", "\tline \"\""]},
+  {"id": "ReenaDefeatedMonText", "line": 29, "en": ["\ttext \" I've\"", "\tline \"beaten on numerous\"", "\tcont \"occasions!\""], "de": ["\tcont \"habe ich schon\"", "\tcont \"unzählige\"", "\tcont \"Male besiegt!\""]},
+  {"id": "ReenaLostAMonText", "line": 35, "en": ["\ttext \"Have I ever failed\"", "\tline \"to catch a wild\"", "\tcont \"#mon?\""], "de": ["\ttext \"Ob mir je ein\"", "\tline \"wildes #mon\"", "\tcont \"entwischt ist?\""]},
+  {"id": "ReenaLostAMonText", "line": 39, "en": ["\tpara \"You need to ask?\""], "de": ["\tpara \"Du stellst Fragen!\"", "\tline \"Mir würde nie ein\"", "\tcont \"wildes \"", "\ttext_ram wStringBuffer4", "\tcont \"entkommen…\""]},
+  {"id": "ReenaLostAMonText", "line": 41, "en": ["\tpara \"I would never fail\"", "\tline \"to catch a wild\"", "", "\tpara \"\"", "\ttext_ram wStringBuffer4", "\ttext \"…\"", "\tline \"Oh! Never mind!\""], "de": ["\tpara \"Oh! Vergiss es!\""]},
+  {"id": "ReenaBattleRematchText", "line": 51, "en": ["\ttext \"We are going to\"", "\tline \"battle!\"", "", "\tpara \"The place shall be\"", "\tline \"\""], "de": ["\ttext \"Wir kämpfen\"", "\tline \"gegeneinander! Und\"", "\tcont \"zwar auf \""]},
+  {"id": "ReenaBattleRematchText", "line": 59, "en": ["\tpara \"Don't make me\"", "\tline \"wait! Got it?\""], "de": ["\tpara \"Lass mich nicht\"", "\tline \"warten! Kapiert?\""]},
+  {"id": "ReenaHangUpText", "line": 64, "en": ["\ttext \"Fine, you may go.\""], "de": ["\ttext \"Na gut, du darfst\"", "\tline \"auflegen.\""]},
+  {"id": "ReenaForwardText", "line": 68, "en": ["\ttext \"Don't be too proud\"", "\tline \"just because you\""], "de": ["\ttext \"Bilde dir bloß\"", "\tline \"nichts auf\"", "\tcont \"deinen Sieg\"", "\tcont \"gegen mich ein…\""]},
+  {"id": "ReenaForwardText", "line": 71, "en": ["\tpara \"happened to beat\"", "\tline \"me…\"", "", "\tpara \"It was a fluke!\""], "de": ["\tpara \"Das war\"", "\tline \"reines Glück!\""]},
+  {"id": "ReenaHurryText", "line": 78, "en": ["\ttext \"What are you\"", "\tline \"doing?\""], "de": ["\ttext \"Was treibst du da?\""]},
+  {"id": "ReenaHurryText", "line": 81, "en": ["\tpara \"I told you that\"", "\tline \"the place was\"", "", "\tpara \"\""], "de": ["\tpara \"Ich sagte doch,\"", "\tline \"wir treffen uns\"", "\tcont \"auf \""]},
+  {"id": "ReenaHurryText", "line": 87, "en": ["\tline \"Don't try to run!\""], "de": ["", "\tpara \"Wehe, du kneifst!\""]}
+]

@@ -1,0 +1,21 @@
+[
+  {"id": "ReenaAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ReenaAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ReenaAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh. Hi, <PLAYER>.\"", "\tline \"What's up?\""], "de": ["\tpara \"Oh, hi, <PLAYER>!\"", "\tline \"Was gibt's?\""]},
+  {"id": "ReenaAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ReenaAnswerPhoneDayText", "line": 15, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ReenaAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Oh, hi, <PLAYER>,\"", "\tline \"what's up?\""], "de": ["\tpara \"Oh, hi, <PLAYER>!\"", "\tline \"Was gibt's?\""]},
+  {"id": "ReenaAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ReenaAnswerPhoneNiteText", "line": 25, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "ReenaAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"Oh, hi, <PLAYER>,\"", "\tline \"what's up?\""], "de": ["\tpara \"Oh, hi, <PLAYER>!\"", "\tline \"Was gibt's?\""]},
+  {"id": "ReenaGreetText", "line": 32, "en": ["\ttext \"You're slow! Hurry\"", "\tline \"up and answer!\""], "de": ["\ttext \"Das dauert ja\"", "\tline \"ewig, bis du\"", "\tcont \"rangehst!\""]},
+  {"id": "ReenaGreetText", "line": 35, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "ReenaGreetDayText", "line": 41, "en": ["\ttext \"You're slow! Hurry\"", "\tline \"up and answer!\""], "de": ["\ttext \"Das dauert ja\"", "\tline \"ewig, bis du\"", "\tcont \"rangehst!\""]},
+  {"id": "ReenaGreetDayText", "line": 44, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "ReenaGreetNiteText", "line": 50, "en": ["\ttext \"You're slow! Hurry\"", "\tline \"up and answer!\""], "de": ["\ttext \"Das dauert ja\"", "\tline \"ewig, bis du\"", "\tcont \"rangehst!\""]},
+  {"id": "ReenaGreetNiteText", "line": 53, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "ReenaGenericText", "line": 59, "en": ["\ttext \"Hey, how are your\"", "\tline \"#mon doing?\""], "de": ["\ttext \"Na, wie geht's\"", "\tline \"deinen #mon?\""]},
+  {"id": "ReenaGenericText", "line": 62, "en": ["\tpara \"What? Great?\"", "\tline \"I see…\""], "de": ["\tpara \"Was? Prima?\"", "\tline \"Ach so…\""]},
+  {"id": "ReenaGenericText", "line": 65, "en": ["\tpara \"What? My #mon?\""], "de": ["\tpara \"Meinen #mon?\"", "\tline \"Natürlich geht's\"", "\tcont \"denen blendend!\""]},
+  {"id": "ReenaGenericText", "line": 67, "en": ["\tpara \"Of course they're\"", "\tline \"doing great! What\"", "", "\tpara \"kind of a question\"", "\tline \"is that?\""], "de": ["\tpara \"Was stellst du\"", "\tline \"denn für Fragen?\""]}
+]

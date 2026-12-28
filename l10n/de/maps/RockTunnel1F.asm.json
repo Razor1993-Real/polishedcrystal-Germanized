@@ -1,0 +1,5 @@
+[
+  {"id": "GenericTrainerHikerSeamus", "line": 30, "en": ["\ttext \"Was Rock Tunnel\"", "\tline \"always this much\"", "\tcont \"of a trek?\""], "de": ["\ttext \"War der Weg durch\"", "\tline \"den Felstunnel\"", "\tcont \"schon immer\"", "\tcont \"so lang?\""]},
+  {"id": "HikerSeamusSeenText", "line": 36, "en": ["\ttext \"Almost…\"", "\tline \"there…\""], "de": ["\ttext \"Gleich… geschafft…\""]},
+  {"id": "HikerSeamusBeatenText", "line": 41, "en": ["\ttext \"Where do you get\"", "\tline \"your energy?\""], "de": ["\ttext \"Woher nimmst du\"", "\tline \"bloß diese\"", "\tcont \"Energie?\""]}
+]

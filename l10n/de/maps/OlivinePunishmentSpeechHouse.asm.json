@@ -1,0 +1,5 @@
+[
+  {"id": "OlivinePunishmentSpeechHouseDadText", "line": 19, "en": ["\ttext \"Along the way to\"", "\tline \"Cianwood, there\""], "de": ["\ttext \"Auf dem Weg\"", "\tline \"nach Anemonia City\"", "\tcont \"liegen vier\"", "\tcont \"einsame Inseln.\""]},
+  {"id": "OlivinePunishmentSpeechHouseDadText", "line": 22, "en": ["\tpara \"are four deserted\"", "\tline \"islands.\"", "", "\tpara \"Bad kids are taken\"", "\tline \"to the islands as\"", "\tcont \"punishment!\""], "de": ["\tpara \"Wer unartig ist,\"", "\tline \"wird zur Strafe\"", "\tcont \"dorthin gebracht!\""]},
+  {"id": "OlivinePunishmentSpeechHouseDaughterText", "line": 31, "en": ["\ttext \"Whenever I get in\"", "\tline \"trouble, Daddy\"", "\tcont \"always scares me.\""], "de": ["\ttext \"Wenn ich was\"", "\tline \"angestellt habe,\"", "\tcont \"macht Papa\"", "\tcont \"mir immer Angst.\""]}
+]

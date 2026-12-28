@@ -1,0 +1,15 @@
+[
+  {"id": "NewGamePlus.text", "line": 59, "en": ["\ttext \"New Game+ will\"", "\tline \"keep your previous\""], "de": ["\ttext \"Geld, Gewinnpunkte\"", "\tline \"und Pins bleiben\"", "\tcont \"dir erhalten.\""]},
+  {"id": "NewGamePlus.text", "line": 62, "en": ["\tpara \"game's money,\"", "\tline \"Battle Points, and\""], "de": ["\tpara \"Alle #mon in\"", "\tline \"deinen PC-Boxen\"", "\tcont \"bleiben dort.\""]},
+  {"id": "NewGamePlus.text", "line": 65, "en": ["\tpara \"any #mon stored\"", "\tline \"in the PC!\""], "de": ["\tpara \"Dein Team wird\"", "\tline \"nicht übernommen!\""]},
+  {"id": "NewGamePlus.text", "line": 68, "en": ["\tpara \"Are you sure you\"", "\tline \"you want to start\"", "\tcont \"New Game+?\""], "de": ["\tpara \"Neues Spiel+\"", "\tline \"wirklich starten?\""]},
+  {"id": "InitializeMagikarpHouse.Ralph", "line": 286, "en": ["\tdb \"Ralph@\""], "de": ["\tdb \"Angelo@\""]},
+  {"id": "InitializeNPCNames.Backup", "line": 307, "en": [".Trendy: db \"Prism@\""], "de": [".Trendy: db \"Prisma@\""]},
+  {"id": "Continue.GoDownstairsText", "line": 430, "en": ["\ttext \"Your save was\"", "\tline \"successfully\"", "\tcont \"patched.\""], "de": ["\ttext \"Spielstand\"", "\tline \"aktualisiert.\""]},
+  {"id": "Continue.GoDownstairsText", "line": 434, "en": ["\tpara \"Please go straight\"", "\tline \"downstairs.\""], "de": ["\tpara \"Geh bitte gleich\"", "\tline \"nach unten.\""]},
+  {"id": "Continue.NewDestinationText", "line": 439, "en": ["\ttext \"The stairs now\"", "\tline \"lead to\""], "de": ["\ttext \"Die Treppe führt\"", "\tline \"jetzt nach\""]},
+  {"id": "Continue_LoadMenuHeader.MenuData2_Dex", "line": 580, "en": ["\tdb \"Player@\"", "\tdb \"Badges@\""], "de": ["\tdb \"Name@\"", "\tdb \"Orden@\""]},
+  {"id": "Continue_LoadMenuHeader.MenuData2_Dex", "line": 583, "en": ["\tdb \"Time@\""], "de": ["\tdb \"Zeit@\""]},
+  {"id": "Continue_LoadMenuHeader.MenuData2_NoDex", "line": 594, "en": ["\tdb \"Player <PLAYER>@\"", "\tdb \"Badges@\""], "de": ["\tdb \"Name@\"", "\tdb \"Orden@\""]},
+  {"id": "Continue_LoadMenuHeader.MenuData2_NoDex", "line": 597, "en": ["\tdb \"Time@\""], "de": ["\tdb \"Zeit@\""]}
+]

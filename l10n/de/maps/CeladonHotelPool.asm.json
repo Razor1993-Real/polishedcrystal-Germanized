@@ -1,0 +1,8 @@
+[
+  {"id": "CeladonHotelPoolSwimmerMScript.Text2", "line": 33, "en": ["\ttext \"This is quite a\"", "\tline \"relaxing swim…\""], "de": ["\ttext \"Ach, wie herrlich\"", "\tline \"entspannend so\"", "\tcont \"ein paar Bahnen\"", "\tcont \"doch sind…\""]},
+  {"id": "CeladonHotelPoolSwimmerMScript.Text1", "line": 38, "en": ["\ttext \"For a slow back-\"", "\tline \"stroke, I don't\"", "\tcont \"need my goggles.\""], "de": ["\ttext \"Zum gemütlichen\"", "\tline \"Rückenschwimmen\"", "\tcont \"brauche ich keine\"", "\tcont \"Schutzbrille.\""]},
+  {"id": "CeladonHotelPoolSwimmerMScript.Text1", "line": 42, "en": ["\tpara \"You can have them.\""], "de": ["\tpara \"Du kannst sie\"", "\tline \"haben.\""]},
+  {"id": "CeladonHotelPoolPokefanMText", "line": 46, "en": ["\ttext \"Well, color me\"", "\tline \"impressed.\"", "", "\tpara \"This hotel's\"", "\tline \"facilities are\"", "\tcont \"second-to-none!\""], "de": ["\ttext \"Donnerwetter!\"", "\tline \"Die Ausstattung\"", "\tcont \"dieses Hotels\"", "\tcont \"ist wirklich\"", "\tcont \"unschlagbar!\""]},
+  {"id": "CeladonHotelPoolChildText", "line": 55, "en": ["\ttext \"Whee!\""], "de": ["\ttext \"Huiii!\""]},
+  {"id": "CeladonHotelPoolSwimRingText", "line": 59, "en": ["\ttext \"It's a swim ring.\""], "de": ["\ttext \"Das ist ein\"", "\tline \"Schwimmring.\""]}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "CopycatsHouse1FPokefanMText", "line": 21, "en": ["\ttext \"My daughter likes\"", "\tline \"to mimic people.\""], "de": ["\ttext \"Meine Tochter\"", "\tline \"ahmt gern andere\"", "\tcont \"Leute nach.\""]},
+  {"id": "CopycatsHouse1FPokefanMText", "line": 24, "en": ["\tpara \"Her mimicry has\"", "\tline \"earned her the\"", "", "\tpara \"nickname Copycat\"", "\tline \"around here.\""], "de": ["\tpara \"Darum nennen\"", "\tline \"sie hier alle\"", "\tcont \"die Nachahmerin.\""]},
+  {"id": "CopycatsHouse1FPokefanFScript", "line": 36, "en": ["\ttext \"My daughter is so\"", "\tline \"self-centered…\"", "", "\tpara \"She only has a few\"", "\tline \"friends.\""], "de": ["\ttext \"Meine Tochter\"", "\tline \"denkt immer nur\"", "\tcont \"an sich… Sie hat\"", "\tcont \"kaum Freunde.\""]},
+  {"id": "CopycatsHouse1FPokefanFScript.Text2", "line": 44, "en": ["\ttext \"She recently lost\"", "\tline \"the # Doll that\""], "de": ["\ttext \"Neulich hat sie\"", "\tline \"die #puppe\"", "\tcont \"verloren,\"", "\tcont \"die ihr vor drei\"", "\tcont \"Jahren ein Junge\"", "\tcont \"geschenkt hat.\""]},
+  {"id": "CopycatsHouse1FPokefanFScript.Text2", "line": 47, "en": ["\tpara \"a boy gave her\"", "\tline \"three years ago.\"", "", "\tpara \"Ever since then,\"", "\tline \"she's gotten even\"", "\tcont \"better at mimicry…\""], "de": ["\tpara \"Seitdem kann sie\"", "\tline \"andere noch besser\"", "\tcont \"nachahmen…\""]},
+  {"id": "CopycatsHouse1FBlisseyText", "line": 56, "en": ["\ttext \"Blissey: Bliisii!\""], "de": ["\ttext \"Heiteira: Teirii!\""]}
+]

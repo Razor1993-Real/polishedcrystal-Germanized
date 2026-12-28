@@ -1,0 +1,5 @@
+[
+  {"id": "DisplayCaughtContestMonStats.Health", "line": 83, "en": ["\tdb \"Health@\""], "de": ["\tdb \"KP@\""]},
+  {"id": "DisplayCaughtContestMonStats.Stock", "line": 85, "en": ["\tdb \" Stock <PK><MN> @\""], "de": ["\tdb \" Bisher   @\""]},
+  {"id": "DisplayCaughtContestMonStats.This", "line": 87, "en": ["\tdb \" This <PK><MN>  @\""], "de": ["\tdb \" Neu      @\""]}
+]

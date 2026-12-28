@@ -1,0 +1,21 @@
+[
+  {"id": "BrentAnswerPhoneText", "line": 2, "en": ["\ttext \"Yes? \""], "de": ["\ttext \"Ja? Hier ist \""]},
+  {"id": "BrentAnswerPhoneText", "line": 4, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "BrentAnswerPhoneText", "line": 6, "en": ["\tpara \"Ah, <PLAYER>. What\"", "\tline \"can I do for you?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Was kann ich für\"", "\tcont \"dich tun?\""]},
+  {"id": "BrentAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Yes? \""], "de": ["\ttext \"Ja? Hier ist \""]},
+  {"id": "BrentAnswerPhoneDayText", "line": 13, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "BrentAnswerPhoneDayText", "line": 15, "en": ["\tpara \"Ah, <PLAYER>. What\"", "\tline \"can I do for you?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Was kann ich für\"", "\tcont \"dich tun?\""]},
+  {"id": "BrentAnswerPhoneNiteText", "line": 20, "en": ["\ttext \"Yes? \""], "de": ["\ttext \"Ja? Hier ist \""]},
+  {"id": "BrentAnswerPhoneNiteText", "line": 22, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "BrentAnswerPhoneNiteText", "line": 24, "en": ["\tpara \"Ah, <PLAYER>. What\"", "\tline \"can I do for you?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Was kann ich für\"", "\tcont \"dich tun?\""]},
+  {"id": "BrentGreetText", "line": 29, "en": ["\ttext \"Hiya, <PLAYER>. How\"", "\tline \"are you doing?\""], "de": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Wie geht's dir?\""]},
+  {"id": "BrentGreetText", "line": 32, "en": ["\tpara \"Hey! It's me,\""], "de": ["\tpara \"Hehe, ich bin's,\""]},
+  {"id": "BrentGreetDayText", "line": 39, "en": ["\ttext \"Hiya, <PLAYER>, how\"", "\tline \"are you doing?\""], "de": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Wie geht's dir?\""]},
+  {"id": "BrentGreetDayText", "line": 42, "en": ["\tpara \"Hey, it's me,\""], "de": ["\tpara \"Hehe, ich bin's,\""]},
+  {"id": "BrentGreetNiteText", "line": 49, "en": ["\ttext \"Hiya, <PLAYER>, how\"", "\tline \"are you doing?\""], "de": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Wie geht's dir?\""]},
+  {"id": "BrentGreetNiteText", "line": 52, "en": ["\tpara \"Hey, it's me,\""], "de": ["\tpara \"Hehe, ich bin's,\""]},
+  {"id": "BrentGenericText", "line": 59, "en": ["\ttext \"Oh yeah, I saw you\"", "\tline \"coming out of a\""], "de": ["\ttext \"Ach ja,\"", "\tline \"neulich sah ich\"", "\tcont \"dich aus einem\"", "\tcont \"#mon-Center\"", "\tcont \"kommen.\""]},
+  {"id": "BrentGenericText", "line": 62, "en": ["\tpara \"#mon Center the\"", "\tline \"other day.\""], "de": ["\tpara \"Du lässt deine\"", "\tline \"#mon regelmäßig\"", "\tcont \"heilen, oder?\""]},
+  {"id": "BrentGenericText", "line": 65, "en": ["\tpara \"You heal your\"", "\tline \"#mon regularly,\""], "de": ["\tpara \"Alle Achtung!\"", "\tline \"Mein \"", "\ttext_ram wStringBuffer4"]},
+  {"id": "BrentGenericText", "line": 68, "en": ["\tpara \"don't you?\"", "\tline \"I'm impressed.\"", "", "\tpara \"Heh, my \"", "\ttext_ram wStringBuffer4", "\tline \"is so tough, it\"", "", "\tpara \"doesn't need to go\"", "\tline \"to #mon Centers\"", "\tcont \"often. Heheh!\""], "de": ["\tpara \"ist so zäh,\"", "\tline \"dass es nur selten\"", "\tcont \"ins #mon-Center\"", "\tcont \"muss. Hehe!\""]}
+]

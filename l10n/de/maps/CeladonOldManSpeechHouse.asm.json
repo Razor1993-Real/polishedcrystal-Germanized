@@ -1,0 +1,5 @@
+[
+  {"id": "CeladonOldManSpeechHouseGrampsText", "line": 19, "en": ["\ttext \"Whashat?\"", "\tline \"#-mon?\"", "\tcont \"Never heard of it.\""], "de": ["\ttext \"Hä? #… was?\"", "\tline \"Noch nie gehört.\""]},
+  {"id": "CeladonOldManSpeechHouseLadyText", "line": 25, "en": ["\ttext \"I'm sorry about\"", "\tline \"my grandpa.\""], "de": ["\ttext \"Entschuldige bitte\"", "\tline \"meinen Opa.\""]},
+  {"id": "CeladonOldManSpeechHouseLadyText", "line": 28, "en": ["\tpara \"Age hasn't been\"", "\tline \"kind to him.\""], "de": ["\tpara \"Das Alter hat\"", "\tline \"ihm ganz schön\"", "\tcont \"zugesetzt.\""]}
+]

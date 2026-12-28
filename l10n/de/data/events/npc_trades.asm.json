@@ -1,0 +1,6 @@
+[
+  {"id": "NPCTrades", "line": 7, "en": ["\trawchar \"Muscle@@@@@\""], "de": ["\trawchar \"Muskel@@@@@\""]},
+  {"id": "NPCTrades", "line": 15, "en": ["\trawchar \"Mimic@@@@@@\""], "de": ["\trawchar \"Attrappe@@@\""]},
+  {"id": "NPCTrades", "line": 47, "en": ["\trawchar \"Chance@@@@@\""], "de": ["\trawchar \"Glücksi@@@@\""]},
+  {"id": "NPCTrades", "line": 71, "en": ["\trawchar \"Batty@@@@@@\""], "de": ["\trawchar \"Dandy@@@@@@\""]}
+]

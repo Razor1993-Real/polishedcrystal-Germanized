@@ -1,0 +1,22 @@
+[
+  {"id": "SeagallopFerryFarawayToVermilionQuestionText", "line": 144, "en": ["\ttext \"Ready to head back\"", "\tline \"to Vermilion City?\""], "de": ["\ttext \"Bereit für die\"", "\tline \"Rückfahrt nach\"", "\tcont \"Orania City?\""]},
+  {"id": "SeagallopFerryFarawayToVermilionText", "line": 149, "en": ["\ttext \"All right!\"", "", "\tpara \"All aboard the\"", "\tline \"Seagallop Ferry!\""], "de": ["\ttext \"Alles klar! Alle\"", "\tline \"an Bord der\"", "\tcont \"Seesprint-Fähre!\""]},
+  {"id": "SeagallopFerryFarawayIslandRefusedText", "line": 156, "en": ["\ttext \"I'll be waiting\"", "\tline \"right here.\""], "de": ["\ttext \"Ich warte hier auf\"", "\tline \"dich.\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 161, "en": ["\ttext \"Lawrence: Well,\"", "\tline \"this certainly is\""], "de": ["\ttext \"Lawrence: Welch\"", "\tline \"unerwartete\"", "\tcont \"Freude!\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 164, "en": ["\tpara \"a pleasure, though\"", "\tline \"an unexpected one.\""], "de": ["\tpara \"Ich dachte gerade\"", "\tline \"an den Beginn\"", "\tcont \"meiner Sammlung…\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 167, "en": ["\tpara \"I came here to\"", "\tline \"remember how my\"", "\tcont \"collection began…\""], "de": ["\tpara \"An eine Mew-Figur,\"", "\tline \"die man auf dieser\"", "\tcont \"Insel fand.\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 171, "en": ["\tpara \"with a Mew carving\"", "\tline \"found on this very\"", "\tcont \"island.\""], "de": ["\tpara \"…Auch unser Kampf\"", "\tline \"ging mir durch\"", "\tcont \"den Kopf.\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 175, "en": ["\tpara \"…I have been\"", "\tline \"thinking about our\"", "\tcont \"last battle.\""], "de": ["\tpara \"Was verbindet dich\"", "\tline \"so eng mit deiner\"", "\tcont \"Sammlung?\""]},
+  {"id": "FarawayIslandSouthLawrenceText1", "line": 179, "en": ["\tpara \"I want to under-\"", "\tline \"stand the bond\"", "", "\tpara \"you have with your\"", "\tline \"collection.\"", "", "\tpara \"Will you battle\"", "\tline \"me again?\""], "de": ["\tpara \"Ich möchte es\"", "\tline \"verstehen. Kämpfst\"", "\tcont \"du noch einmal\"", "\tcont \"gegen mich?\""]},
+  {"id": "FarawayIslandSouthLawrenceYesText", "line": 190, "en": ["\ttext \"Excellent!\""], "de": ["\ttext \"Ausgezeichnet!\""]},
+  {"id": "FarawayIslandSouthLawrenceNoText", "line": 194, "en": ["\ttext \"…Very well.\""], "de": ["\ttext \"…Nun gut.\""]},
+  {"id": "FarawayIslandSouthLawrenceBeatenText", "line": 198, "en": ["\ttext \"You beat me once\"", "\tline \"again…\""], "de": ["\ttext \"Wieder hast du\"", "\tline \"mich besiegt…\""]},
+  {"id": "FarawayIslandSouthLawrenceText2", "line": 203, "en": ["\ttext \"Lawrence: …I see.\"", "\tline \"I still have far\"", "\tcont \"to go before I\""], "de": ["\ttext \"Lawrence: …Ich\"", "\tline \"verstehe.\""]},
+  {"id": "FarawayIslandSouthLawrenceText2", "line": 207, "en": ["\tpara \"can build an even\"", "\tline \"better collection.\""], "de": ["\tpara \"Ich habe noch viel\"", "\tline \"zu lernen, bis ich\"", "\tcont \"meine Sammlung\"", "\tcont \"verbessern kann.\""]},
+  {"id": "FarawayIslandSouthLawrenceText2", "line": 210, "en": ["\tpara \"Farewell.\""], "de": ["\tpara \"Leb wohl.\""]},
+  {"id": "FarawayIslandSouthSignText", "line": 214, "en": ["\ttext \"The writing is\"", "\tline \"fading as if it\""], "de": ["\ttext \"Die Schrift ist\"", "\tline \"schon verblasst.\"", "\tcont \"Sie muss sehr\"", "\tcont \"alt sein…\""]},
+  {"id": "FarawayIslandSouthSignText", "line": 217, "en": ["\tpara \"was written a long\"", "\tline \"time ago…\""], "de": ["\tpara \"“6. …ber\""]},
+  {"id": "FarawayIslandSouthSignText", "line": 220, "en": ["\tpara \"“…ber, 6th day\""], "de": ["\tpara \"Wenn je wieder ein\"", "\tline \"Mensch… Fuß auf\"", "\tcont \"diese Insel setzt…\""]},
+  {"id": "FarawayIslandSouthSignText", "line": 222, "en": ["\tpara \"If any human…sets\"", "\tline \"foot here…\"", "\tcont \"again…et it be a\"", "\tcont \"kindhearted pers…\""], "de": ["\tpara \"…möge er ein gutes\"", "\tline \"Herz hab…\""]},
+  {"id": "FarawayIslandSouthSignText", "line": 227, "en": ["\tpara \"…ith that hope,\"", "\tline \"I depar…\""], "de": ["\tpara \"…it dieser\"", "\tline \"Hoffnung gehe i…\""]}
+]

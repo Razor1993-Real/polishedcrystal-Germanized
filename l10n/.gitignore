@@ -1,0 +1,12 @@
+/out/
+/pruefung/
+__pycache__/
+*.py[cod]
+*.gbc
+*.sym
+*.map
+*.tmp
+*.o
+*.sav
+*.ram
+*.rtc

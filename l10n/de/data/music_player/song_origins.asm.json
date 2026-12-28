@@ -1,0 +1,7 @@
+[
+  {"id": "SongOrigins", "line": 4, "en": ["\tli \"Y\""], "de": ["\tli \"Gelb\""]},
+  {"id": "SongOrigins", "line": 6, "en": ["\tli \"C\"", "\tli \"R/S/E\"", "\tli \"FR/LG\""], "de": ["\tli \"Kristall\"", "\tli \"R/S/Sm\"", "\tli \"FR/BG\""]},
+  {"id": "SongOrigins", "line": 11, "en": ["\tli \"B/W\"", "\tli \"B2/W2\""], "de": ["\tli \"S/W\"", "\tli \"S2/W2\""]},
+  {"id": "SongOrigins", "line": 16, "en": ["\tli \"Sw/Sh\""], "de": ["\tli \"Schwert/Schild\""]},
+  {"id": "SongOrigins", "line": 18, "en": ["\tli \"Go\"", "\tli \"M02\""], "de": ["\tli \"GO\"", "\tli \"Film 2\""]}
+]

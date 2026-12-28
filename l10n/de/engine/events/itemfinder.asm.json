@@ -1,0 +1,6 @@
+[
+  {"id": "ItemFinder.Script_FoundSomething", "line": 56, "en": ["\ttext \"Yes! Itemfinder\"", "\tline \"is responding!\""], "de": ["\ttext \"Ja! Der Detektor\"", "\tline \"schlägt an!\""]},
+  {"id": "ItemFinder.UnderfootText", "line": 61, "en": ["\ttext \"Oh! Itemfinder is\"", "\tline \"shaking wildly!\""], "de": ["\ttext \"Oh! Der Detektor\"", "\tline \"schlägt stark aus!\""]},
+  {"id": "ItemFinder.Script_FoundNothingNearby", "line": 69, "en": ["\ttext \"…Nope! Itemfinder\"", "\tline \"isn't responding.\""], "de": ["\ttext \"Der Detektor\"", "\tline \"reagiert nicht.\""]},
+  {"id": "ItemFinder.Script_FoundNothingAtAll", "line": 77, "en": ["\ttext \"Nope! There's no-\"", "\tline \"thing hidden here.\""], "de": ["\ttext \"Hier ist nichts\"", "\tline \"versteckt.\""]}
+]

@@ -1,0 +1,22 @@
+[
+  {"id": "OlivineLighthouseJasmine.ExplainedSickness", "line": 37, "en": ["\ttext \"…May I ask you to\"", "\tline \"get some medicine\"", "\tcont \"for me? Please?\""], "de": ["\ttext \"…Könntest du mir\"", "\tline \"etwas Medizin\"", "\tcont \"besorgen? Bitte?\""]},
+  {"id": "OlivineLighthouseJasmine.Refused", "line": 97, "en": ["\ttext \"…Amphy, hang on!\""], "de": ["\ttext \"…Amphi, halte\"", "\tline \"durch!\""]},
+  {"id": "OlivineLighthouseAmphy", "line": 111, "en": ["\ttext \"Its breathing is\"", "\tline \"terribly labored…\""], "de": ["\ttext \"Es bekommt kaum\"", "\tline \"noch Luft…\""]},
+  {"id": "JasmineCianwoodPharmacyText", "line": 157, "en": ["\ttext \"Jasmine: …This\"", "\tline \"#mon always\""], "de": ["\ttext \"Jasmin:\"", "\tline \"…Dieses #mon\"", "\tcont \"hat nachts immer\"", "\tcont \"das Meer erhellt.\""]},
+  {"id": "JasmineCianwoodPharmacyText", "line": 160, "en": ["\tpara \"kept the sea lit\"", "\tline \"at night.\""], "de": ["\tpara \"…Doch plötzlich\"", "\tline \"wurde es krank… Es\"", "\tcont \"ringt nach Luft…\""]},
+  {"id": "JasmineCianwoodPharmacyText", "line": 163, "en": ["\tpara \"…But it suddenly\"", "\tline \"got sick… It's\"", "\tcont \"gasping for air…\""], "de": ["\tpara \"…In Anemonia City\"", "\tline \"soll es eine\"", "\tcont \"sehr gute\"", "\tcont \"Apotheke geben.\""]},
+  {"id": "JasmineCianwoodPharmacyText", "line": 167, "en": ["\tpara \"…I understand\"", "\tline \"that there is a\""], "de": ["\tpara \"Aber dafür müsste\"", "\tline \"ich übers Meer…\""]},
+  {"id": "JasmineCianwoodPharmacyText", "line": 170, "en": ["\tpara \"wonderful Pharmacy\"", "\tline \"in Cianwood…\"", "", "\tpara \"But that's across\"", "\tline \"the sea…\"", "", "\tpara \"And I can't leave\"", "\tline \"Amphy unattended…\""], "de": ["\tpara \"Und ich kann\"", "\tline \"Amphi doch nicht\"", "\tcont \"allein lassen…\""]},
+  {"id": "JasmineCureAmphyText", "line": 182, "en": ["\ttext \"Jasmine: …Will\"", "\tline \"that medicine cure\"", "\tcont \"Amphy?\""], "de": ["\ttext \"Jasmin: …Kann ich\"", "\tline \"Amphi mit dieser\"", "\tcont \"Medizin helfen?\""]},
+  {"id": "PlayerHandedSecretpotionText", "line": 188, "en": ["\ttext \"<PLAYER> handed the\"", "\tline \"SecretPotion to\"", "\tcont \"Jasmine.\""], "de": ["\ttext \"<PLAYER> übergibt\"", "\tline \"Jasmin den\"", "\tcont \"Geheimtrank.\""]},
+  {"id": "JasmineDontBeOffendedText", "line": 194, "en": ["\ttext \"Jasmine: …Um,\"", "\tline \"please don't be\"", "\tcont \"offended…\""], "de": ["\ttext \"Jasmin: …Ähm,\"", "\tline \"bitte nimm es mir\"", "\tcont \"nicht übel…\""]},
+  {"id": "JasmineDontBeOffendedText", "line": 198, "en": ["\tpara \"…Amphy will not\"", "\tline \"take anything from\"", "\tcont \"anyone but me…\""], "de": ["\tpara \"…Amphi nimmt nur\"", "\tline \"von mir etwas an…\""]},
+  {"id": "JasmineAmphyHowAreYouFeelingText", "line": 204, "en": ["\ttext \"Jasmine: …\"", "", "\tpara \"Amphy, how are you\"", "\tline \"feeling?\""], "de": ["\ttext \"Jasmin: …Amphi,\"", "\tline \"wie geht's dir?\""]},
+  {"id": "JasmineThankYouText", "line": 211, "en": ["\ttext \"Jasmine: …Oh, I'm\"", "\tline \"so relieved…\""], "de": ["\ttext \"Jasmin: …Oh, bin\"", "\tline \"ich erleichtert…\""]},
+  {"id": "JasmineThankYouText", "line": 214, "en": ["\tpara \"This is just so\"", "\tline \"wonderful…\""], "de": ["\tpara \"Das ist einfach\"", "\tline \"wunderbar…\""]},
+  {"id": "JasmineThankYouText", "line": 217, "en": ["\tpara \"Thank you so very,\"", "\tline \"very much.\""], "de": ["\tpara \"Ich danke dir von\"", "\tline \"ganzem Herzen.\""]},
+  {"id": "JasmineThankYouText", "line": 220, "en": ["\tpara \"…I will return to\"", "\tline \"the Gym…\""], "de": ["\tpara \"…Ich gehe jetzt\"", "\tline \"zurück in die\"", "\tcont \"Arena…\""]},
+  {"id": "JasmineISeeText", "line": 225, "en": ["\ttext \"Jasmine: …I see…\""], "de": ["\ttext \"Jasmin: …Ich\"", "\tline \"verstehe…\""]},
+  {"id": "AmphyPalPalooText", "line": 230, "en": ["\ttext \"Amphy: …\"", "\tline \"…Pa… paloo…\""], "de": ["\ttext \"Amphi: ……Pa…\"", "\tline \"Paluu…\""]},
+  {"id": "AmphyPaluPaluluText", "line": 236, "en": ["\ttext \"Amphy: Palu!\""], "de": ["\ttext \"Amphi: Palu!\""]}
+]

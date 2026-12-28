@@ -1,0 +1,10 @@
+[
+  {"id": "LoadBoldPDoubled", "line": 141, "en": ["\t; point hl to the '<BOLDP>' 1bpp tile in ROM"], "de": ["\t; Center German \"AP\" in the original three-tile PP slot. Use the", "\t; selected face's matching A and P, shifted by four pixels as before."]},
+  {"id": "LoadBoldPDoubled", "line": 143, "en": ["\tld de, ('<BOLDP>' - $80) * TILE_1BPP_SIZE", "\tadd hl, de", "\t; copy the bold P, with halves swapped, to the middle char of wSummaryScreenPPTileBuffer", "\tld de, wSummaryScreenPPTileBuffer + TILE_1BPP_SIZE", "\tpush de", "\tld c, TILE_1BPP_SIZE"], "de": ["\tld de, wSummaryScreenPPTileBuffer", "\tld a, TILE_1BPP_SIZE"]},
+  {"id": "LoadBoldPDoubled.loop", "line": 150, "en": ["\tld a, [hli]"], "de": ["\tpush af", "\tld a, [hli]"]},
+  {"id": "LoadBoldPDoubled.loop", "line": 152, "en": ["\tld [de], a", "\tinc de", "\tdec c", "\tjr nz, .loop", "\tpop hl", "\t; copy the left and right halves to the two other chars of wSummaryScreenPPTileBuffer", "\tld c, TILE_1BPP_SIZE", ".loop2"], "de": []},
+  {"id": "LoadBoldPDoubled.loop2", "line": 161, "index": 0, "count": 2, "en": ["\tld a, [hl]"], "de": ["\tld bc, ('P' - 'A') * TILE_1BPP_SIZE - 1", "\tadd hl, bc", "\tld b, [hl]", "\tswap b", "\tld c, a"]},
+  {"id": "LoadBoldPDoubled.loop2", "line": 163, "en": ["\tld de, -TILE_1BPP_SIZE", "\tadd hl, de"], "de": ["\tld [de], a ; left half of A", "\tld a, c", "\txor b", "\tand $f0", "\txor b ; right half of A and left half of P", "\tld h, d", "\tld l, e", "\tpush bc", "\tld bc, TILE_1BPP_SIZE", "\tadd hl, bc"]},
+  {"id": "LoadBoldPDoubled.loop2", "line": 166, "en": ["\tld de, TILE_1BPP_SIZE", "\tadd hl, de", "\tld a, [hl]", "\tand $f0", "\tadd hl, de"], "de": ["\tadd hl, bc", "\tpop bc", "\tld a, b", "\tand $f0 ; right half of P"]},
+  {"id": "LoadBoldPDoubled.loop2", "line": 173, "en": ["\tinc hl", "\tdec c", "\tjr nz, .loop2"], "de": ["\tinc de", "\tpop af", "\tdec a", "\tjr nz, .loop"]}
+]

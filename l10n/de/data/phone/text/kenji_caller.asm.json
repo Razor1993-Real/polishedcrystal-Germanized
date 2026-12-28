@@ -1,0 +1,15 @@
+[
+  {"id": "KenjiHangUpText", "line": 2, "en": ["\ttext \"Anyway, we'll chat\"", "\tline \"again!\""], "de": ["\ttext \"Also, wir reden\"", "\tline \"später weiter!\""]},
+  {"id": "KenjiRemainDedicatedText", "line": 7, "en": ["\ttext \"Are you still on\"", "\tline \"your journey?\""], "de": ["\ttext \"Bist du noch\"", "\tline \"auf Reisen?\""]},
+  {"id": "KenjiRemainDedicatedText", "line": 10, "en": ["\tpara \"I remain dedicated\"", "\tline \"to my training.\""], "de": ["\tpara \"Ich trainiere\"", "\tline \"nach wie vor\"", "\tcont \"mit aller Kraft!\""]},
+  {"id": "KenjiCallMeBackAnotherTimeText", "line": 17, "en": ["\ttext \"I'm in training\"", "\tline \"now. I apologize,\""], "de": ["\ttext \"Ich trainiere\"", "\tline \"gerade.\""]},
+  {"id": "KenjiCallMeBackAnotherTimeText", "line": 20, "en": ["\tpara \"but call me back\"", "\tline \"another time.\""], "de": ["\tpara \"Verzeih, aber ruf\"", "\tline \"mich bitte später\"", "\tcont \"noch mal an.\""]},
+  {"id": "KenjiIllHaveTimeToChatTomorrowText", "line": 27, "en": ["\ttext \"I apologize, but I\"", "\tline \"don't have time to\""], "de": ["\ttext \"Verzeih!\"", "\tline \"Beim Training\"", "\tcont \"habe ich keine\"", "\tcont \"Zeit zum Plaudern!\""]},
+  {"id": "KenjiIllHaveTimeToChatTomorrowText", "line": 30, "en": ["\tpara \"chat while I am in\"", "\tline \"training!\"", "", "\tpara \"I'll have time to\"", "\tline \"chat tomorrow!\""], "de": ["\tpara \"Morgen habe ich\"", "\tline \"Zeit für dich!\""]},
+  {"id": "KenjiHangUpMorningText", "line": 40, "en": ["\ttext \"I plan to take a\"", "\tline \"lunch break, so\""], "de": ["\ttext \"Mittags mache\"", "\tline \"ich eine Pause.\""]},
+  {"id": "KenjiHangUpMorningText", "line": 43, "en": ["\tpara \"come see me then!\"", "\tline \"Ayiiiyah!\""], "de": ["\tpara \"Komm mich\"", "\tline \"dann besuchen!\"", "", "\tpara \"Ayiiiyah!\""]},
+  {"id": "KenjiTakingABreakText", "line": 48, "en": ["\ttext \"I'm taking a break\"", "\tline \"on Route 45!\""], "de": ["\ttext \"Ich mache auf\"", "\tline \"Route 45 Pause!\""]},
+  {"id": "KenjiTakingABreakText", "line": 51, "en": ["\tpara \"Why not drop by if\"", "\tline \"you are free?\""], "de": ["\tpara \"Komm vorbei, wenn\"", "\tline \"du Zeit hast!\""]},
+  {"id": "KenjiHangUpNightText", "line": 56, "en": ["\ttext \"I rested up over\"", "\tline \"my lunch break.\""], "de": ["\ttext \"In der\"", "\tline \"Mittagspause\"", "\tcont \"habe ich mich\"", "\tcont \"gut erholt.\""]},
+  {"id": "KenjiHangUpNightText", "line": 59, "en": ["\tpara \"Now it's time to\"", "\tline \"resume training!\""], "de": ["\tpara \"Jetzt geht das\"", "\tline \"Training weiter!\""]}
+]

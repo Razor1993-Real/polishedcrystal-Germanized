@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerCowgirlApril", "line": 29, "en": ["\ttext \"Sometimes you'll\"", "\tline \"see 10 of the same\"", "", "\tpara \"#mon, all in a\"", "\tline \"row!\""], "de": ["\ttext \"Manchmal triffst\"", "\tline \"du zehnmal\"", "\tcont \"hintereinander\"", "\tcont \"auf #mon\"", "\tcont \"derselben Art!\""]},
+  {"id": "CowgirlAprilSeenText", "line": 37, "en": ["\ttext \"Yeehaw!\"", "\tline \"I just caught a\"", "\tcont \"whole herd of\"", "\tcont \"#mon!\""], "de": ["\ttext \"Juhu! Ich habe\"", "\tline \"gerade eine ganze\"", "\tcont \"Herde #mon\"", "\tcont \"gefangen!\""]},
+  {"id": "CowgirlAprilBeatenText", "line": 44, "en": ["\ttext \"Well, shoot!\""], "de": ["\ttext \"So ein Mist!\""]},
+  {"id": "SafariZoneEastAreaSignText", "line": 48, "en": ["\ttext \"Safari Zone\"", "\tline \"East Area\""], "de": ["\ttext \"Safari-Zone\"", "", "\tpara \"Ostgebiet\""]},
+  {"id": "SafariZoneEastRestHouseSignText", "line": 53, "en": ["\ttext \"Rest House\""], "de": ["\ttext \"Rasthaus\""]},
+  {"id": "SafariZoneEastTrainerTipsSignText", "line": 57, "en": ["\ttext \"Trainer Tips\""], "de": ["\ttext \"Tipps für Trainer\""]},
+  {"id": "SafariZoneEastTrainerTipsSignText", "line": 59, "en": ["\tpara \"Search for rare\"", "\tline \"#mon at night\"", "\tcont \"or in the morning!\""], "de": ["\tpara \"Suche nachts oder\"", "\tline \"morgens nach\"", "\tcont \"seltenen #mon!\""]}
+]

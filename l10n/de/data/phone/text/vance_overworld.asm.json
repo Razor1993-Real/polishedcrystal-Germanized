@@ -1,0 +1,19 @@
+[
+  {"id": "VanceAskNumber1Text", "line": 2, "en": ["\ttext \"You know, you are\"", "\tline \"really strong.\""], "de": ["\ttext \"Weißt du, du\"", "\tline \"bist echt stark!\""]},
+  {"id": "VanceAskNumber1Text", "line": 5, "en": ["\tpara \"But I don't want\"", "\tline \"to just slink off…\""], "de": ["\tpara \"Aber ich will\"", "\tline \"mich jetzt nicht\"", "\tcont \"einfach so aus\"", "\tcont \"dem Staub machen…\""]},
+  {"id": "VanceAskNumber1Text", "line": 8, "en": ["\tpara \"I know! Could I\"", "\tline \"get your number?\""], "de": ["\tpara \"Ich hab's!\"", "\tline \"Gibst du mir\"", "\tcont \"deine Nummer?\""]},
+  {"id": "VanceAskNumber1Text", "line": 11, "en": ["\tpara \"Let's meet up for\"", "\tline \"more battles!\""], "de": ["\tpara \"Dann können wir\"", "\tline \"wieder kämpfen!\""]},
+  {"id": "VanceAskNumber2Text", "line": 16, "en": ["\ttext \"I want to battle\"", "\tline \"tough trainers as\"", "\tcont \"often as I can!\""], "de": ["\ttext \"Ich will möglichst\"", "\tline \"oft gegen starke\"", "\tcont \"Trainer antreten!\""]},
+  {"id": "VanceAskNumber2Text", "line": 20, "en": ["\tpara \"Could I get your\"", "\tline \"number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "VanceAskNumber2Text", "line": 23, "en": ["\tpara \"Let's meet up for\"", "\tline \"more battles!\""], "de": ["\tpara \"Dann können wir\"", "\tline \"öfter kämpfen!\""]},
+  {"id": "VanceNumberAcceptedText", "line": 28, "en": ["\ttext \"Don't forget to\"", "\tline \"come see me when I\"", "\tcont \"challenge you!\""], "de": ["\ttext \"Vergiss nicht, zu\"", "\tline \"mir zu kommen,\"", "\tcont \"wenn ich dich\"", "\tcont \"herausfordere!\""]},
+  {"id": "VanceNumberDeclinedText", "line": 34, "en": ["\ttext \"A bird-user friend\"", "\tline \"isn't a bad thing\"", "\tcont \"to have, I think…\""], "de": ["\ttext \"Es ist doch gar\"", "\tline \"nicht schlecht,\""]},
+  {"id": "VanceNumberDeclinedText", "line": 38, "en": ["\tpara \"Won't you\"", "\tline \"reconsider?\""], "de": ["\tpara \"einen Freund\"", "\tline \"zu haben, der\"", "\tcont \"mit Vogel-#mon\"", "\tcont \"kämpft…\"", "", "\tpara \"Überlegst du es\"", "\tline \"dir noch mal?\""]},
+  {"id": "VancePhoneFullText", "line": 43, "en": ["\ttext \"Your phone's out\"", "\tline \"of memory. Delete\"", "\tcont \"a number for me!\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist voll!\"", "", "\tpara \"Lösch doch eine\"", "\tline \"Nummer für mich!\""]},
+  {"id": "VanceRematchText", "line": 49, "en": ["\ttext \"Am I happy to see\"", "\tline \"you! I won't lose!\""], "de": ["\ttext \"Wie schön,\"", "\tline \"dich zu sehen!\"", "", "\tpara \"Diesmal verliere\"", "\tline \"ich nicht!\""]},
+  {"id": "VancePackFullText", "line": 54, "en": ["\ttext \"Oh, too bad. You\"", "\tline \"don't have room.\""], "de": ["\ttext \"Schade. Du hast\"", "\tline \"keinen Platz mehr.\""]},
+  {"id": "VancePackFullText", "line": 57, "en": ["\tpara \"I'll give it to\"", "\tline \"you next time!\""], "de": ["\tpara \"Ich gebe es dir\"", "\tline \"beim nächsten Mal!\""]},
+  {"id": "VanceRematchGiftText", "line": 62, "en": ["\ttext \"You are really,\"", "\tline \"really strong!\""], "de": ["\ttext \"Du bist wirklich\"", "\tline \"unglaublich stark!\""]},
+  {"id": "VanceRematchGiftText", "line": 65, "en": ["\tpara \"Thanks for taking\"", "\tline \"me on so often--I\""], "de": ["\tpara \"Danke, dass du\"", "\tline \"so oft gegen mich\"", "\tcont \"gekämpft hast.\"", "\tcont \"Ich habe viel\"", "\tcont \"von dir gelernt!\""]},
+  {"id": "VanceRematchGiftText", "line": 68, "en": ["\tpara \"learned a whole\"", "\tline \"lot from you.\"", "", "\tpara \"I know! This will\"", "\tline \"do as my thanks!\""], "de": ["\tpara \"Ich weiß schon,\"", "\tline \"wie ich dir\"", "\tcont \"danken kann. Hier!\""]}
+]

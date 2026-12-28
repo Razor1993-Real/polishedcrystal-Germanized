@@ -1,0 +1,9 @@
+[
+  {"id": "BattleTowerTrainers", "line": 27, "en": ["\trawchar \"Satoshi@@\", BUG_MANIAC"], "de": ["\trawchar \"Tajiri@@@\", BUG_MANIAC"]},
+  {"id": "BattleTowerTrainers", "line": 70, "en": ["\trawchar \"Rebecca@@\", SKIER"], "de": ["\trawchar \"Becca@@@@\", SKIER"]},
+  {"id": "BattleTowerTrainers", "line": 90, "en": ["\trawchar \"Valentine\", BEAUTY"], "de": ["\trawchar \"Vali@@@@@\", BEAUTY"]},
+  {"id": "BattleTowerTrainers", "line": 104, "en": ["\trawchar \"Darwin@@@\", BUG_CATCHER"], "de": ["\trawchar \"Darw.@@@@\", BUG_CATCHER"]},
+  {"id": "BattleTowerTrainers", "line": 107, "en": ["\trawchar \"Tajiri@@@\", BUG_CATCHER"], "de": ["\trawchar \"Sato@@@@@\", BUG_CATCHER"]},
+  {"id": "BattleTowerTrainers", "line": 121, "en": ["\trawchar \"Dorothy@@\", SKIER"], "de": ["\trawchar \"Doro@@@@@\", SKIER"]},
+  {"id": "BattleTowerTrainers", "line": 136, "en": ["\trawchar \"Palmer@@@\", TOWERTYCOON", "\trawchar \"Thorton@@\", FACTORYHEAD"], "de": ["\trawchar \"Viktor@@@\", TOWERTYCOON", "\trawchar \"Distmar@@\", FACTORYHEAD"]}
+]

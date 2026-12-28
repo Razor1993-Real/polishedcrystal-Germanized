@@ -1,0 +1,12 @@
+[
+  {"id": "Script_BattleRoomLoop", "line": 53, "en": ["\t\ttext \"<PLAYER> earned\""], "de": ["\t\ttext \"<PLAYER> erhält\""]},
+  {"id": "Script_BattleRoomLoop", "line": 56, "en": ["\t\ttext \" BP!\""], "de": ["\t\ttext \" GP!\""]},
+  {"id": "Script_BattleRoomLoop.AskNextBattle", "line": 65, "en": ["\t\ttext \"Next up, opponent\"", "\t\tline \"No. \""], "de": ["\t\ttext \"Gegner Nr. \""]},
+  {"id": "Script_BattleRoomLoop.AskNextBattle", "line": 68, "en": ["\t\ttext \". Ready?\""], "de": ["\t\tline \"Bist du bereit?\""]},
+  {"id": "Script_BattleRoomLoop.WarnAboutTycoon", "line": 73, "en": ["\t\ttext \"Congratulations\"", "\t\tline \"on your winning\"", "\t\tcont \"streak, trainer!\""], "de": ["\t\ttext \"Glückwunsch zur\"", "\t\tline \"Siegesserie!\""]},
+  {"id": "Script_BattleRoomLoop.WarnAboutTycoon", "line": 77, "en": ["\t\tpara \"The Tower Tycoon\"", "\t\tline \"has sent word that\""], "de": ["\t\tpara \"Dein Können hat\"", "\t\tline \"den Kampfkoloss\"", "\t\tcont \"beeindruckt.\""]},
+  {"id": "Script_BattleRoomLoop.WarnAboutTycoon", "line": 80, "en": ["\t\tpara \"he is impressed\"", "\t\tline \"with your skill.\"", "", "\t\tpara \"Are you ready to\"", "\t\tline \"battle the Tower\"", "\t\tcont \"Tycoon?\""], "de": ["\t\tpara \"Bist du bereit,\"", "\t\tline \"gegen ihn\"", "\t\tcont \"anzutreten?\""]},
+  {"id": "Script_BattleRoomLoop.DontBattleNextOpponent", "line": 97, "en": ["\t\ttext \"Save and end the\"", "\t\tline \"session?\""], "de": ["\t\ttext \"Speichern und\"", "\t\tline \"pausieren?\""]},
+  {"id": "Script_BattleRoomLoop.DontSaveAndEndTheSession", "line": 111, "en": ["\t\ttext \"Cancel your Battle\"", "\t\tline \"Room challenge?\""], "de": ["\t\ttext \"Willst du wirklich\"", "\t\tline \"aufgeben?\""]},
+  {"id": "Script_BattleRoomLoop.DontSaveAndEndTheSession", "line": 114, "en": ["\t\tpara \"Beware, it counts\"", "\t\tline \"as a loss.\""], "de": ["\t\tpara \"Das zählt als\"", "\t\tline \"Niederlage.\""]}
+]

@@ -1,0 +1,10 @@
+[
+  {"id": "PlayersNeighborsDaughterText", "line": 21, "en": ["\ttext \"Pikachu is an\"", "\tline \"evolved #mon.\""], "de": ["\ttext \"Pikachu hat sich\"", "\tline \"schon einmal\"", "\tcont \"entwickelt!\""]},
+  {"id": "PlayersNeighborsDaughterText", "line": 24, "en": ["\tpara \"I was amazed by\"", "\tline \"Prof.Elm's find-\"", "\tcont \"ings.\""], "de": ["\tpara \"Ich war baff,\"", "\tline \"als Prof. Lind\"", "\tcont \"das herausfand.\""]},
+  {"id": "PlayersNeighborsDaughterText", "line": 28, "en": ["\tpara \"He's so famous for\"", "\tline \"his research on\"", "\tcont \"#mon evolution.\""], "de": ["\tpara \"Er ist berühmt für\"", "\tline \"seine Forschung\"", "\tcont \"zur Entwicklung\"", "\tcont \"von #mon.\""]},
+  {"id": "PlayersNeighborsDaughterText", "line": 32, "en": ["\tpara \"…sigh…\"", "", "\tpara \"I wish I could be\"", "\tline \"a researcher like\"", "\tcont \"him…\""], "de": ["\tpara \"Seufz… Ich wäre\"", "\tline \"so gern\"", "\tcont \"Forscherin wie er…\""]},
+  {"id": "PlayersNeighborsHusbandText", "line": 40, "en": ["\ttext \"This town is the\"", "\tline \"farthest south-\"", "", "\tpara \"east one in all\"", "\tline \"of Johto.\""], "de": ["\ttext \"Kein anderer Ort\"", "\tline \"in Johto liegt so\"", "\tcont \"weit im Südosten.\""]},
+  {"id": "PlayersNeighborText", "line": 48, "en": ["\ttext \"My daughter is\"", "\tline \"adamant about\""], "de": ["\ttext \"Meine Tochter will\"", "\tline \"unbedingt die\"", "\tcont \"Assistentin von\"", "\tcont \"Prof. Lind werden.\""]},
+  {"id": "PlayersNeighborText", "line": 51, "en": ["\tpara \"becoming Prof.\"", "\tline \"Elm's assistant.\""], "de": ["\tpara \"Sie ist ganz\"", "\tline \"verrückt nach\"", "\tcont \"#mon!\""]},
+  {"id": "PlayersNeighborText", "line": 54, "en": ["\tpara \"She really loves\"", "\tline \"#mon!\"", "", "\tpara \"But then, so do I!\""], "de": ["\tpara \"Ich aber auch!\""]}
+]

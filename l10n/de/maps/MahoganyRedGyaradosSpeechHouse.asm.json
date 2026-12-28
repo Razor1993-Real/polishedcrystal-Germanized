@@ -1,0 +1,7 @@
+[
+  {"id": "MahoganyRedGyaradosSpeechHouseTeacherScript", "line": 23, "en": ["\ttext \"My favorite radio\"", "\tline \"program? I'd say\"", "\tcont \"#mon Music.\""], "de": ["\ttext \"Meine liebste\"", "\tline \"Radiosendung?\"", "", "\tpara \"Das ist wohl\"", "\tline \"“#mon-Musik”.\""]},
+  {"id": "MahoganyRedGyaradosSpeechHouseBlackBeltText", "line": 29, "en": ["\ttext \"I heard that a red\"", "\tline \"Gyarados appeared\"", "\tcont \"at the lake.\""], "de": ["\ttext \"Im See soll\"", "\tline \"ein rotes Garados\"", "\tcont \"aufgetaucht sein.\""]},
+  {"id": "MahoganyRedGyaradosSpeechHouseBlackBeltText", "line": 33, "en": ["\tpara \"That's odd, since\"", "\tline \"even ordinary\"", "", "\tpara \"Gyarados are rare\"", "\tline \"in that lake…\""], "de": ["\tpara \"Seltsam…\"", "\tline \"Dort sieht\"", "\tcont \"man doch schon\"", "\tcont \"normale Garados\"", "\tcont \"nur selten.\""]},
+  {"id": "MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower", "line": 41, "en": ["\ttext \"I've been hearing\"", "\tline \"laughter on the\""], "de": ["\ttext \"Im Radio höre\"", "\tline \"ich immer wieder\"", "\tcont \"Gelächter…\""]},
+  {"id": "MahoganyRedGyaradosSpeechHouseTeacherText_RocketsInRadioTower", "line": 44, "en": ["\tpara \"radio…\"", "\tline \"It's creepy.\""], "de": ["\tpara \"Unheimlich.\""]}
+]

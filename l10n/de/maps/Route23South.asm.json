@@ -1,0 +1,7 @@
+[
+  {"id": "Route23SouthZephyrBadgeTriggerScript.ZephyrBadgeText", "line": 65, "en": ["\tdb \"Zephyr Badge@\""], "de": ["\tdb \"Flügelorden@\""]},
+  {"id": "Route23SouthHiveBadgeTriggerScript.HiveBadgeText", "line": 83, "en": ["\tdb \"Hive Badge@\""], "de": ["\tdb \"Insektorden@\""]},
+  {"id": "Route23SouthPlainBadgeTriggerScript.PlainBadgeText", "line": 101, "en": ["\tdb \"Plain Badge@\""], "de": ["\tdb \"Basisorden@\""]},
+  {"id": "Route23SouthFogBadgeTriggerScript.FogBadgeText", "line": 119, "en": ["\tdb \"Fog Badge@\""], "de": ["\tdb \"Phantomorden@\""]},
+  {"id": "Route23SouthStormBadgeTriggerScript.StormBadgeText", "line": 137, "en": ["\tdb \"Storm Badge@\""], "de": ["\tdb \"Faustorden@\""]}
+]

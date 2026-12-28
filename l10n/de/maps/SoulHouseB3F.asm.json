@@ -1,0 +1,4 @@
+[
+  {"id": "SoulHouseB3FMrFujiScript.Text1", "line": 44, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Mr. Fuji: Du bist\"", "\tline \"weit gekommen.\"", "", "\tpara \"Manches bleibt\"", "\tline \"unseren Augen\"", "\tcont \"verborgen.\"", "", "\tpara \"Nimm das hier.\""]},
+  {"id": "SoulHouseB3FMrFujiScript.Text2", "line": 48, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Mr. Fuji: Mit\"", "\tline \"dem SilphScope 2\"", "\tcont \"kannst du Geister\"", "\tcont \"erkennen.\"", "", "\tpara \"Geh behutsam\"", "\tline \"damit um.\"", "\tcont \"Auch die #mon\"", "\tcont \"hier verdienen\"", "\tcont \"ihren Frieden.\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanCoupleHousePokefanMText", "line": 19, "en": ["\ttext \"I first met my\"", "\tline \"dear wife in this\"", "\tcont \"city.\""], "de": ["\ttext \"Hier in dieser\"", "\tline \"Stadt habe ich\"", "\tcont \"meine liebe Frau\"", "\tcont \"kennengelernt.\""]},
+  {"id": "CeruleanCoupleHousePokefanMText", "line": 23, "en": ["\tpara \"Her eyes were a\"", "\tline \"deep cerulean…\""], "de": ["\tpara \"Ihre Augen waren\"", "\tline \"von einem tiefen\"", "\tcont \"Azurblau…\""]},
+  {"id": "CeruleanCoupleHousePokefanFText", "line": 28, "en": ["\ttext \"The language of\"", "\tline \"love needs no\"", "\tcont \"translation.\""], "de": ["\ttext \"Die Sprache\"", "\tline \"der Liebe braucht\"", "\tcont \"keine Übersetzung.\""]},
+  {"id": "CeruleanCoupleHousePokefanFText", "line": 32, "en": ["\tpara \"You'll under-\"", "\tline \"stand some day.\""], "de": ["\tpara \"Eines Tages wirst\"", "\tline \"du das verstehen.\""]}
+]

@@ -1,0 +1,19 @@
+[
+  {"id": "VanceMonHasBecomeTougherText", "line": 2, "en": ["\ttext \"My \""], "de": ["\ttext \"Mein \""]},
+  {"id": "VanceMonHasBecomeTougherText", "line": 4, "en": ["\ttext \"'s\"", "\tline \"become tougher.\""], "de": ["\tline \"ist stärker\"", "\tcont \"geworden!\""]},
+  {"id": "VanceMonHasBecomeTougherText", "line": 7, "en": ["\tpara \"We've achieved\"", "\tline \"liftoff!\""], "de": ["\tpara \"Jetzt heben\"", "\tline \"wir ab!\""]},
+  {"id": "VanceDefeatedMonText", "line": 12, "en": ["\ttext \"We can easily beat\"", "\tline \"\""], "de": ["\ttext \"Mit \""]},
+  {"id": "VanceDefeatedMonText", "line": 15, "en": ["\ttext \"!\""], "de": ["\tline \"werden wir\"", "\tcont \"spielend fertig!\""]},
+  {"id": "VanceDefeatedMonText", "line": 17, "en": ["\tpara \"…Huh? You too?\"", "\tline \"Isn't that great?\""], "de": ["\tpara \"…Wie bitte?\"", "\tline \"Du auch? Ist\"", "\tcont \"das nicht klasse?\""]},
+  {"id": "VanceLostAMonText", "line": 22, "en": ["\ttext \"But get this, a\"", "\tline \"wild \""], "de": ["\ttext \"Aber stell dir\"", "\tline \"vor, ein wildes\"", "", "\tpara \"\""]},
+  {"id": "VanceLostAMonText", "line": 25, "index": 0, "count": 3, "en": [""], "de": ["\tline \"ist uns gerade\"", "\tcont \"so entwischt.\"", ""]},
+  {"id": "VanceLostAMonText", "line": 26, "en": ["\tpara \"just barely eluded\"", "\tline \"us.\"", "", "\tpara \"I wanted to Fly\"", "\tline \"after it…\""], "de": ["\tpara \"Am liebsten\"", "\tline \"wäre ich ihm\"", "\tcont \"hinterhergeflogen…\""]},
+  {"id": "VanceBattleRematchText", "line": 34, "en": ["\ttext \"Right now, I'm on\"", "\tline \"\""], "de": ["\ttext \"Ich bin gerade\"", "\tline \"auf \""]},
+  {"id": "VanceBattleRematchText", "line": 39, "en": ["\tpara \"You know, where I\"", "\tline \"first met you?\""], "de": ["\tpara \"Du weißt schon,\"", "\tline \"da haben wir uns\"", "\tcont \"kennengelernt.\""]},
+  {"id": "VanceBattleRematchText", "line": 42, "en": ["\tpara \"Want to battle?\"", "\tline \"I'll wait here.\""], "de": ["\tpara \"Lust auf einen\"", "\tline \"Kampf? Ich warte\"", "\tcont \"hier auf dich.\""]},
+  {"id": "VanceHangUpText", "line": 47, "en": ["\ttext \"OK, bye for now!\""], "de": ["\ttext \"Okay, mach's gut!\""]},
+  {"id": "VanceLookingForwardText", "line": 51, "en": ["\ttext \"I'll be looking\"", "\tline \"forward to our\"", "\tcont \"next battle!\""], "de": ["\ttext \"Ich freue mich auf\"", "\tline \"unseren nächsten\"", "\tcont \"Kampf!\""]},
+  {"id": "VanceHurryHurryText", "line": 58, "en": ["\tline \"Hurry, hurry!\""], "de": ["\tline \"Beeil dich!\""]},
+  {"id": "VanceHurryHurryText", "line": 60, "en": ["\tpara \"\""], "de": ["\tpara \"Flieg schnell zu\"", "\tline \"mir auf \""]},
+  {"id": "VanceHurryHurryText", "line": 63, "en": ["\tline \"Fly over now!\""], "de": []}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "EcruteakShrineOutsideTwinText", "line": 31, "en": ["\ttext \"My Hoothoot's\"", "\tline \"Foresight helps\"", "\tcont \"shoo away ghosts.\""], "de": ["\ttext \"Mit Scharfblick\"", "\tline \"vertreibt mein\"", "\tcont \"Hoothoot Geister.\""]},
+  {"id": "EcruteakShrineOutsideHoothootText", "line": 37, "en": ["\ttext \"Hoothoot: Hoot!\""], "de": ["\ttext \"Hoothoot: Huuuh!\""]},
+  {"id": "EcruteakShrineOutsideSageText", "line": 41, "en": ["\ttext \"On New Year's Eve,\"", "\tline \"people visit this\""], "de": ["\ttext \"An Silvester\"", "\tline \"kommen die Leute\"", "\tcont \"zu diesem Schrein.\""]},
+  {"id": "EcruteakShrineOutsideSageText", "line": 44, "en": ["\tpara \"shrine and make\"", "\tline \"wishes for their\"", "\tcont \"future.\""], "de": ["\tpara \"Hier wünschen\"", "\tline \"sie sich etwas\"", "\tcont \"für die Zukunft.\""]},
+  {"id": "EcruteakShrineOutsideStatueText", "line": 50, "en": ["\ttext \"A #mon statue…\""], "de": ["\ttext \"Eine\"", "\tline \"#mon-Statue…\""]},
+  {"id": "EcruteakShrineOutsideStatueText", "line": 52, "en": ["\tpara \"It looks very\"", "\tline \"serene.\""], "de": ["\tpara \"Sie strahlt tiefen\"", "\tline \"Frieden aus.\""]}
+]

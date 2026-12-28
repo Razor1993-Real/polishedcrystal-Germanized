@@ -1,0 +1,10 @@
+[
+  {"id": "GoldenrodDeptStore2FYoungsterText", "line": 32, "en": ["\ttext \"#gear has no\"", "\tline \"storage limit.\""], "de": ["\ttext \"Im #Com ist\"", "\tline \"Platz für beliebig\"", "\tcont \"viele Nummern.\""]},
+  {"id": "GoldenrodDeptStore2FYoungsterText", "line": 35, "en": ["\tpara \"But getting too\"", "\tline \"many phone calls\"", "\tcont \"can be annoying.\""], "de": ["\tpara \"Aber wenn ständig\"", "\tline \"jemand anruft,\"", "\tcont \"nervt das schon.\""]},
+  {"id": "GoldenrodDeptStore2FCooltrainerFText", "line": 41, "en": ["\ttext \"I got my Abra at\"", "\tline \"the Game Corner.\""], "de": ["\ttext \"Mein Abra habe ich\"", "\tline \"in der Spielhalle\"", "\tcont \"gewonnen.\""]},
+  {"id": "GoldenrodDeptStore2FCooltrainerFText", "line": 44, "en": ["\tpara \"Now it's my best\"", "\tline \"partner.\""], "de": ["\tpara \"Jetzt sind wir\"", "\tline \"das perfekte Team!\""]},
+  {"id": "GoldenrodDeptStore2FGentlemanText", "line": 49, "en": ["\ttext \"This Dept.Store\"", "\tline \"makes me realize\""], "de": ["\ttext \"An diesem Kaufhaus\"", "\tline \"sieht man erst,\"", "\tcont \"wie groß Dukatia\"", "\tcont \"City ist.\""]},
+  {"id": "GoldenrodDeptStore2FGentlemanText", "line": 52, "en": ["\tpara \"that Goldenrod is\"", "\tline \"a big city.\"", "", "\tpara \"The selection here\"", "\tline \"is unmatched any-\"", "\tcont \"where else.\""], "de": ["\tpara \"So eine Auswahl\"", "\tline \"gibt es sonst\"", "\tcont \"nirgends!\""]},
+  {"id": "GoldenrodDeptStore2FDirectoryText", "line": 61, "en": ["\ttext \"Your Travel\"", "\tline \"Companion\""], "de": ["\ttext \"Alles für die\"", "\tline \"Reise\""]},
+  {"id": "GoldenrodDeptStore2FDirectoryText", "line": 64, "en": ["\tpara \"2F Trainer's\"", "\tline \"   Market\""], "de": ["\tpara \"1. OG Trainermarkt\""]}
+]

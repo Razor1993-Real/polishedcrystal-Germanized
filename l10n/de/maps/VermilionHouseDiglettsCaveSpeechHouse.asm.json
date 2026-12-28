@@ -1,0 +1,4 @@
+[
+  {"id": "VermilionDiglettsCaveSpeechHouseGentlemanText", "line": 18, "en": ["\ttext \"Over many years,\"", "\tline \"Diglett dug a\"", "\tcont \"large tunnel.\""], "de": ["\ttext \"Über viele Jahre\"", "\tline \"haben Digda\"", "\tcont \"einen langen\"", "\tcont \"Tunnel gegraben.\""]},
+  {"id": "VermilionDiglettsCaveSpeechHouseGentlemanText", "line": 22, "en": ["\tpara \"That tunnel goes\"", "\tline \"to a distant town.\""], "de": ["\tpara \"Er führt\"", "\tline \"zu einer weit\"", "\tcont \"entfernten Stadt.\""]}
+]

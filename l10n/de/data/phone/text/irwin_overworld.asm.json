@@ -1,0 +1,15 @@
+[
+  {"id": "IrwinAskNumber1Text", "line": 2, "en": ["\ttext \"You're the best\"", "\tline \"I've ever battled!\""], "de": ["\ttext \"Ich habe noch nie\"", "\tline \"gegen jemanden\"", "\tcont \"gekämpft, der so\"", "\tcont \"stark ist wie du!\""]},
+  {"id": "IrwinAskNumber1Text", "line": 5, "en": ["\tpara \"Huh? You're the\"", "\tline \"one who saved all\"", "\tcont \"the Slowpoke?\""], "de": ["\tpara \"Was? Du hast\"", "\tline \"all die Flegmon\"", "\tcont \"gerettet?\""]},
+  {"id": "IrwinAskNumber1Text", "line": 9, "en": ["\tpara \"Well, no wonder I\"", "\tline \"couldn't beat you!\""], "de": ["\tpara \"Kein Wunder, dass\"", "\tline \"ich verloren habe!\""]},
+  {"id": "IrwinAskNumber1Text", "line": 12, "en": ["\tpara \"Would it be OK to\"", "\tline \"get your number?\""], "de": ["\tpara \"Darf ich deine\"", "\tline \"Nummer haben?\""]},
+  {"id": "IrwinAskNumber1Text", "line": 15, "en": ["\tpara \"I don't want to\"", "\tline \"miss anything you\"", "\tcont \"do from now on!\""], "de": ["\tpara \"Ab jetzt will ich\"", "\tline \"nichts mehr von\"", "\tcont \"deinen Abenteuern\"", "\tcont \"verpassen!\""]},
+  {"id": "IrwinAskNumber2Text", "line": 21, "en": ["\ttext \"You will tell me\"", "\tline \"your phone number?\""], "de": ["\ttext \"Verrätst du mir\"", "\tline \"deine Nummer?\""]},
+  {"id": "IrwinNumberAcceptedText", "line": 26, "en": ["\ttext \"Wow! Gee, thanks!\"", "\tline \"Now I can call you\""], "de": ["\ttext \"Wow, danke! Jetzt\"", "\tline \"kann ich dich\"", "\tcont \"jederzeit anrufen!\""]},
+  {"id": "IrwinNumberAcceptedText", "line": 29, "en": ["\tpara \"anytime, whether\"", "\tline \"anything's up or\""], "de": ["\tpara \"Auch wenn es gar\"", "\tline \"nichts Neues gibt.\""]},
+  {"id": "IrwinNumberAcceptedText", "line": 32, "en": ["\tpara \"not. You know,\"", "\tline \"just to chat!\""], "de": ["\tpara \"Einfach so,\"", "\tline \"zum Plaudern!\""]},
+  {"id": "IrwinNumberDeclinedText", "line": 37, "en": ["\ttext \"Oh, but…\"", "\tline \"I'm not dangerous!\""], "de": ["\ttext \"Oh, aber… Ich\"", "\tline \"bin doch harmlos!\""]},
+  {"id": "IrwinNumberDeclinedText", "line": 40, "en": ["\tpara \"I just want to\"", "\tline \"call and chat\"", "", "\tpara \"about everything\"", "\tline \"and nothing!\""], "de": ["\tpara \"Ich will doch\"", "\tline \"nur mit dir\"", "\tcont \"über Gott und\"", "\tcont \"die Welt plaudern!\""]},
+  {"id": "IrwinPhoneFullText", "line": 48, "en": ["\ttext \"Your phone list is\"", "\tline \"already full…\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist schon voll…\""]},
+  {"id": "IrwinPhoneFullText", "line": 51, "en": ["\tpara \"You must be really\"", "\tline \"popular…\""], "de": ["\tpara \"Du musst ja sehr\"", "\tline \"beliebt sein…\""]}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "String_PressBToCancel", "line": 223, "en": ["\tdb \"Press B to Cancel@\""], "de": ["\tdb \"  B für Abbruch@\""]},
+  {"id": "GBPrinterString_Null", "line": 236, "en": ["GBPrinterString_CheckingLink: next \" Checking link…@\"", "GBPrinterString_Transmitting: next \"  Transmitting…@\"", "GBPrinterString_Printing:     next \"    Printing…@\""], "de": ["GBPrinterString_CheckingLink: next \"Verbindungstest…@\"", "GBPrinterString_Transmitting: next \"  Übertragung…@\"", "GBPrinterString_Printing:     next \"    Drucke…@\""]},
+  {"id": "GBPrinterString_PrinterError1", "line": 240, "en": ["\tdb   \" Printer Error 1\""], "de": ["\tdb   \" Druckerfehler 1\""]},
+  {"id": "GBPrinterString_PrinterError1", "line": 242, "en": ["\tnext \"The batteries have\"", "\tnext \"lost their charge.\""], "de": ["\tnext \"Die Batterien\"", "\tnext \"sind leer.\""]},
+  {"id": "GBPrinterString_PrinterError2", "line": 246, "en": ["\tdb   \" Printer Error 2\""], "de": ["\tdb   \" Druckerfehler 2\""]},
+  {"id": "GBPrinterString_PrinterError2", "line": 248, "en": ["\tnext \"The Game Link\"", "\tnext \"Cable is not set.\""], "de": ["\tnext \"Linkkabel nicht\"", "\tnext \"angeschlossen.\""]},
+  {"id": "GBPrinterString_PrinterError3", "line": 252, "en": ["\tdb   \" Printer Error 3\""], "de": ["\tdb   \" Druckerfehler 3\""]},
+  {"id": "GBPrinterString_PrinterError3", "line": 254, "en": ["\tnext \"The paper is\"", "\tnext \"jammed or empty.\""], "de": ["\tnext \"Papier fehlt oder\"", "\tnext \"steckt fest.\""]},
+  {"id": "GBPrinterString_PrinterError4", "line": 258, "en": ["\tdb   \" Printer Error 4\""], "de": ["\tdb   \" Druckerfehler 4\""]},
+  {"id": "GBPrinterString_PrinterError4", "line": 260, "en": ["\tnext \"The temperature is\"", "\tnext \"too hot or cold.\""], "de": ["\tnext \"Der Drucker ist zu\"", "\tnext \"heiß oder zu kalt.\""]}
+]

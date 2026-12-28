@@ -1,0 +1,4 @@
+[
+  {"id": "TreeItemEncounter.cap_not_reached", "line": 49, "en": ["\tld hl, wStringBuffer1"], "de": ["\t; _FoundWingsText prints the quantity before the uninflected name.", "\tld hl, wStringBuffer1"]},
+  {"id": "TreeItemEncounter.cap_not_reached", "line": 50, "en": ["\tld a, [wCurWingQuantity]", "\tdec a", "\tjr z, .no_plural", "\tpush hl", ".find_terminator", "\tld a, [hli]", "\tcp '@'", "\tjr nz, .find_terminator", "\tdec hl", "\tld a, 's'", "\tld [hli], a", "\tld [hl], '@'", "\tpop hl", ".no_plural"], "de": []}
+]

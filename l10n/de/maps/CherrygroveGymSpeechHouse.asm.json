@@ -1,0 +1,7 @@
+[
+  {"id": "CherrygroveGymSpeechHousePokefanMText", "line": 19, "en": ["\ttext \"You're trying to\"", "\tline \"see how good you\""], "de": ["\ttext \"Du willst wissen,\"", "\tline \"wie gut du als\"", "\tcont \"#mon-Trainer\"", "\tcont \"bist?\""]},
+  {"id": "CherrygroveGymSpeechHousePokefanMText", "line": 22, "en": ["\tpara \"are as a #mon\"", "\tline \"trainer?\"", "", "\tpara \"You better visit\"", "\tline \"the #mon Gyms\"", "", "\tpara \"all over Johto and\"", "\tline \"collect Badges.\""], "de": ["\tpara \"Dann besuch\"", "\tline \"die Arenen\"", "\tcont \"in ganz Johto\"", "\tcont \"und sammle Orden!\""]},
+  {"id": "CherrygroveGymSpeechHouseBugCatcherText", "line": 33, "en": ["\ttext \"When I get older,\"", "\tline \"I'm going to be a\"", "\tcont \"Gym Leader!\""], "de": ["\ttext \"Wenn ich groß\"", "\tline \"bin, werde ich\"", "\tcont \"Arenaleiter!\""]},
+  {"id": "CherrygroveGymSpeechHouseBugCatcherText", "line": 37, "en": ["\tpara \"I make my #mon\"", "\tline \"battle with my\""], "de": ["\tpara \"Meine #mon\"", "\tline \"kämpfen oft gegen\"", "\tcont \"die von meinem\"", "\tcont \"Freund.\""]},
+  {"id": "CherrygroveGymSpeechHouseBugCatcherText", "line": 40, "en": ["\tpara \"friend's to make\"", "\tline \"them tougher!\""], "de": ["\tpara \"So werden sie\"", "\tline \"stärker!\""]}
+]

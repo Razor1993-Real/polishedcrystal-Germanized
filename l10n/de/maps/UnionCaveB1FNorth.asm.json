@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerRuin_maniacLeland", "line": 27, "en": ["\ttext \"Someday I'll dis-\"", "\tline \"cover a new ruin\"", "\tcont \"and become famous.\""], "de": ["\ttext \"Eines Tages\"", "\tline \"entdecke ich eine\"", "\tcont \"neue Ruine und\"", "\tcont \"werde berühmt.\""]},
+  {"id": "GenericTrainerRuin_maniacLeland.SeenText", "line": 33, "en": ["\ttext \"I'm on the trail of\"", "\tline \"an ancient ruin\"", "\tcont \"site!\""], "de": ["\ttext \"Ich bin\"", "\tline \"einer uralten\"", "\tcont \"Ruinenstätte\"", "\tcont \"auf der Spur!\""]},
+  {"id": "GenericTrainerRuin_maniacLeland.BeatenText", "line": 39, "en": ["\ttext \"I was distracted\"", "\tline \"by clues the\"", "\tcont \"ancients left.\""], "de": ["\ttext \"Die Spuren der\"", "\tline \"Menschen von einst\"", "\tcont \"haben mich\"", "\tcont \"abgelenkt.\""]},
+  {"id": "GenericTrainerRuin_maniacPetry", "line": 47, "en": ["\ttext \"Ancient history\"", "\tline \"is my passion,\""], "de": ["\ttext \"Meine Leidenschaft\"", "\tline \"gilt dem Altertum.\""]},
+  {"id": "GenericTrainerRuin_maniacPetry", "line": 50, "en": ["\tpara \"but to investigate\"", "\tline \"it properly we use\"", "\tcont \"modern technology.\""], "de": ["\tpara \"Um es gründlich\"", "\tline \"zu erforschen,\"", "\tcont \"nutzen wir\"", "\tcont \"modernste Technik.\""]},
+  {"id": "GenericTrainerRuin_maniacPetry.SeenText", "line": 56, "en": ["\ttext \"I'll go anywhere\"", "\tline \"to investigate\"", "\tcont \"old secrets and\"", "\tcont \"legends.\""], "de": ["\ttext \"Um alte\"", "\tline \"Geheimnisse\"", "\tcont \"und Legenden zu\"", "\tcont \"ergründen, ist mir\"", "\tcont \"kein Weg zu weit.\""]},
+  {"id": "GenericTrainerRuin_maniacPetry.BeatenText", "line": 63, "en": ["\ttext \"What is the secret\"", "\tline \"of your power?\""], "de": ["\ttext \"Was ist das\"", "\tline \"Geheimnis deiner\"", "\tcont \"Stärke?\""]}
+]

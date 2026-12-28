@@ -1,0 +1,9 @@
+[
+  {"id": "SlowpokeWellEntranceKurtText", "line": 19, "en": ["\ttext \"Kurt: Hey there,\"", "\tline \"<PLAYER>!\""], "de": ["\ttext \"Kurt: He, <PLAYER>!\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 22, "en": ["\tpara \"The guard up top\"", "\tline \"took off when I\"", "\tcont \"shouted at him.\""], "de": ["\tpara \"Als ich die\"", "\tline \"Wache da oben\"", "\tcont \"angeschrien hab,\"", "\tcont \"ist sie abgehauen.\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 26, "en": ["\tpara \"But then I took a\"", "\tline \"tumble down the\"", "\tcont \"well.\""], "de": ["\tpara \"Aber dann bin ich\"", "\tline \"in den Brunnen\"", "\tcont \"gestürzt.\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 30, "en": ["\tpara \"I slammed down\"", "\tline \"hard on my back,\"", "\tcont \"so I can't move.\""], "de": ["\tpara \"Ich bin so hart\"", "\tline \"auf dem Rücken\"", "\tcont \"gelandet, dass\"", "\tcont \"ich mich nicht\"", "\tcont \"rühren kann.\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 34, "en": ["\tpara \"Rats! If I were\"", "\tline \"fit, my #mon\""], "de": ["\tpara \"Verflixt! Wäre\"", "\tline \"ich fit, hätten\"", "\tcont \"meine #mon\"", "\tcont \"ihnen schon eine\"", "\tcont \"Lektion erteilt…\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 37, "en": ["\tpara \"would've punished\"", "\tline \"them…\""], "de": ["\tpara \"Ach, es hilft\"", "\tline \"ja nichts.\""]},
+  {"id": "SlowpokeWellEntranceKurtText", "line": 40, "en": ["\tpara \"Ah, it can't be\"", "\tline \"helped.\"", "", "\tpara \"<PLAYER>, show them\"", "\tline \"how gutsy you are\"", "\tcont \"in my place!\""], "de": ["\tpara \"<PLAYER>, spring\"", "\tline \"für mich ein und\"", "\tcont \"zeig ihnen, was\"", "\tcont \"in dir steckt!\""]}
+]

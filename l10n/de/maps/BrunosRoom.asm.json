@@ -1,0 +1,20 @@
+[
+  {"id": "BrunoScript.SeenText", "line": 82, "en": ["\ttext \"I am Bruno of the\"", "\tline \"Elite Four.\""], "de": ["\ttext \"Ich bin Bruno von\"", "\tline \"den Top Vier.\""]},
+  {"id": "BrunoScript.SeenText", "line": 85, "en": ["\tpara \"I always train to\"", "\tline \"the extreme be-\"", "\tcont \"cause I believe in\"", "\tcont \"our potential.\""], "de": ["\tpara \"Ich weiß, was in\"", "\tline \"uns steckt.\""]},
+  {"id": "BrunoScript.SeenText", "line": 90, "en": ["\tpara \"That is how we\"", "\tline \"became strong.\""], "de": ["\tpara \"Darum gehen wir im\"", "\tline \"Training immer bis\"", "\tcont \"an unsere Grenzen!\""]},
+  {"id": "BrunoScript.SeenText", "line": 93, "en": ["\tpara \"Can you withstand\"", "\tline \"our power?\""], "de": ["\tpara \"So sind wir stark\"", "\tline \"geworden.\""]},
+  {"id": "BrunoScript.SeenText", "line": 96, "en": ["\tpara \"Hm? I see no fear\"", "\tline \"in you. You look\""], "de": ["\tpara \"Kannst du unserer\"", "\tline \"Kraft standhalten?\""]},
+  {"id": "BrunoScript.SeenText", "line": 99, "en": ["\tpara \"determined. Per-\"", "\tline \"fect for battle!\""], "de": ["\tpara \"Hm? Du hast keine\"", "\tline \"Angst.\""]},
+  {"id": "BrunoScript.SeenText", "line": 102, "en": ["\tpara \"Ready, <PLAYER>?\"", "\tline \"You will bow down\""], "de": ["\tpara \"Ich sehe nur\"", "\tline \"Entschlossenheit.\"", "\tcont \"Genau richtig für\"", "\tcont \"einen Kampf!\""]},
+  {"id": "BrunoScript.SeenText", "line": 105, "en": ["\tpara \"to our overwhelm-\"", "\tline \"ing power!\""], "de": ["\tpara \"Bereit, <PLAYER>?\""]},
+  {"id": "BrunoScript.SeenText", "line": 108, "en": ["\tpara \"Hoo hah!\""], "de": ["\tpara \"Du wirst dich\"", "\tline \"unserer gewaltigen\"", "\tcont \"Kraft beugen!\"", "", "\tpara \"Hu! Ha!\""]},
+  {"id": "BrunoScript.BeatenText", "line": 112, "en": ["\ttext \"Why? How could we\"", "\tline \"lose?\""], "de": ["\ttext \"Warum? Wie konnten\"", "\tline \"wir verlieren?\""]},
+  {"id": "BrunoScript.AfterText", "line": 117, "en": ["\ttext \"Having lost, I\"", "\tline \"have no right to\"", "\tcont \"say anything…\""], "de": ["\ttext \"Ich habe verloren.\"", "\tline \"Mir steht kein\"", "\tcont \"Urteil zu…\""]},
+  {"id": "BrunoScript.AfterText", "line": 121, "en": ["\tpara \"Go face your next\"", "\tline \"challenge!\""], "de": ["\tpara \"Geh! Stell dich\"", "\tline \"der nächsten\"", "\tcont \"Herausforderung!\""]},
+  {"id": "BrunoScript.SeenRematchText", "line": 126, "en": ["\ttext \"Hello again.\""], "de": ["\ttext \"Da bist du wieder.\""]},
+  {"id": "BrunoScript.SeenRematchText", "line": 128, "en": ["\tpara \"As one of the\"", "\tline \"Elite Four, I will\"", "\tcont \"stand up to your\"", "\tcont \"challenge!\""], "de": ["\tpara \"Als einer der\"", "\tline \"Top Vier stelle\"", "\tcont \"ich mich dir!\""]},
+  {"id": "BrunoScript.SeenRematchText", "line": 133, "en": ["\tpara \"It would disturb\"", "\tline \"me for you to\"", "\tcont \"underestimate my\"", "\tcont \"fighting #mon.\""], "de": ["\tpara \"Unterschätze meine\"", "\tline \"Kampf-#mon\"", "\tcont \"lieber nicht!\""]},
+  {"id": "BrunoScript.SeenRematchText", "line": 138, "en": ["\tpara \"Get ready!\""], "de": ["\tpara \"Mach dich bereit!\""]},
+  {"id": "BrunoScript.AfterRematchText", "line": 142, "en": ["\ttext \"We tried hard.\""], "de": ["\ttext \"Wir haben alles\"", "\tline \"gegeben.\""]},
+  {"id": "BrunoScript.AfterRematchText", "line": 144, "en": ["\tpara \"Continue on!\""], "de": ["\tpara \"Geh weiter!\""]}
+]

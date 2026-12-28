@@ -1,0 +1,23 @@
+[
+  {"id": "KarenScript.SeenText", "line": 82, "en": ["\ttext \"I am Karen of the\"", "\tline \"Elite Four.\""], "de": ["\ttext \"Ich bin Melanie\"", "\tline \"von den Top Vier.\""]},
+  {"id": "KarenScript.SeenText", "line": 85, "en": ["\tpara \"You're <PLAYER>?\"", "\tline \"How amusing.\""], "de": ["\tpara \"Du bist <PLAYER>?\"", "\tline \"Wie amüsant.\""]},
+  {"id": "KarenScript.SeenText", "line": 88, "en": ["\tpara \"I love Dark-type\"", "\tline \"#mon.\""], "de": ["\tpara \"Ich liebe\"", "\tline \"Unlicht-#mon.\""]},
+  {"id": "KarenScript.SeenText", "line": 91, "en": ["\tpara \"I find their wild,\"", "\tline \"tough image to be\""], "de": ["\tpara \"Sie sehen so wild\"", "\tline \"und verwegen aus.\"", "\tcont \"Das gefällt mir.\""]},
+  {"id": "KarenScript.SeenText", "line": 94, "en": ["\tpara \"so appealing. And\"", "\tline \"they're so strong.\""], "de": ["\tpara \"Und wie stark sie\"", "\tline \"erst sind!\""]},
+  {"id": "KarenScript.SeenText", "line": 97, "en": ["\tpara \"Think you can take\"", "\tline \"them? Just try to\"", "\tcont \"entertain me.\""], "de": ["\tpara \"Glaubst du, du\"", "\tline \"kommst gegen sie\"", "\tcont \"an?\""]},
+  {"id": "KarenScript.SeenText", "line": 101, "en": ["\tpara \"Let's go.\""], "de": ["\tpara \"Ich hoffe, du\"", "\tline \"bietest mir eine\"", "\tcont \"gute Show.\"", "", "\tpara \"Los geht's!\""]},
+  {"id": "KarenScript.BeatenText", "line": 105, "en": ["\ttext \"Well, aren't you\"", "\tline \"good. I like that\"", "\tcont \"in a trainer.\""], "de": ["\ttext \"Du hast es drauf!\"", "", "\tpara \"Das gefällt mir\"", "\tline \"an einem Trainer.\""]},
+  {"id": "KarenScript.AfterText", "line": 111, "en": ["\ttext \"Strong #mon.\""], "de": ["\ttext \"Starke #mon.\"", "\tline \"Schwache #mon.\""]},
+  {"id": "KarenScript.AfterText", "line": 113, "en": ["\tpara \"Weak #mon.\""], "de": ["\tpara \"So urteilen wir\"", "\tline \"Menschen, weil wir\"", "\tcont \"nur an uns denken.\""]},
+  {"id": "KarenScript.AfterText", "line": 115, "en": ["\tpara \"That is only the\"", "\tline \"selfish perception\"", "\tcont \"of people.\""], "de": ["\tpara \"Wirklich gute\"", "\tline \"Trainer versuchen,\""]},
+  {"id": "KarenScript.AfterText", "line": 119, "en": ["\tpara \"Truly skilled\"", "\tline \"trainers should\""], "de": ["\tpara \"mit ihren\"", "\tline \"Lieblingen\"", "\tcont \"zu gewinnen.\""]},
+  {"id": "KarenScript.AfterText", "line": 122, "en": ["\tpara \"try to win with\"", "\tline \"their favorites.\""], "de": ["\tpara \"Mir gefällt, wie\"", "\tline \"du kämpfst.\""]},
+  {"id": "KarenScript.AfterText", "line": 125, "en": ["\tpara \"I like your style.\"", "\tline \"You understand\"", "\tcont \"what's important.\""], "de": ["\tpara \"Du weißt, worauf\"", "\tline \"es ankommt.\""]},
+  {"id": "KarenScript.AfterText", "line": 129, "en": ["\tpara \"Go on--the Cham-\"", "\tline \"pion is waiting.\""], "de": ["\tpara \"Geh weiter. Der\"", "\tline \"Champ wartet.\""]},
+  {"id": "KarenScript.SeenRematchText", "line": 134, "en": ["\ttext \"You fought through\"", "\tline \"the ranks to reach\"", "\tcont \"me. I'm impressed.\""], "de": ["\ttext \"Du hast dir den\"", "\tline \"Weg bis zu mir\"", "\tcont \"erkämpft. Respekt!\""]},
+  {"id": "KarenScript.SeenRematchText", "line": 138, "en": ["\tpara \"You've assembled a\"", "\tline \"charming team.\""], "de": ["\tpara \"Ein reizendes Team\"", "\tline \"hast du da\"", "\tcont \"zusammengestellt.\""]},
+  {"id": "KarenScript.SeenRematchText", "line": 141, "en": ["\tpara \"Our battle should\"", "\tline \"be a good one.\""], "de": ["\tpara \"Das verspricht ein\"", "\tline \"guter Kampf zu\"", "\tcont \"werden.\""]},
+  {"id": "KarenScript.SeenRematchText", "line": 144, "en": ["\tpara \"Let's begin!\""], "de": ["\tpara \"Fangen wir an!\""]},
+  {"id": "KarenScript.AfterRematchText", "line": 148, "en": ["\ttext \"I will not stray\"", "\tline \"from my chosen\"", "\tcont \"path.\""], "de": ["\ttext \"Ich werde meinen\"", "\tline \"Weg weitergehen.\""]},
+  {"id": "KarenScript.AfterRematchText", "line": 152, "en": ["\tpara \"Lance is looking\"", "\tline \"forward to meeting\"", "\tcont \"you again.\""], "de": ["\tpara \"Siegfried freut\"", "\tline \"sich schon auf das\"", "\tcont \"Wiedersehen.\""]}
+]

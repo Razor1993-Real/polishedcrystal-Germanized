@@ -1,0 +1,15 @@
+[
+  {"id": "PalletTownTeacherText", "line": 31, "en": ["\ttext \"I'm raising #-\"", "\tline \"mon too.\""], "de": ["\ttext \"Ich ziehe\"", "\tline \"auch #mon auf.\""]},
+  {"id": "PalletTownTeacherText", "line": 34, "en": ["\tpara \"They serve as my\"", "\tline \"private guards.\""], "de": ["\tpara \"Sie sind meine\"", "\tline \"Leibwächter!\""]},
+  {"id": "PalletTownFisherText", "line": 39, "en": ["\ttext \"Technology is\"", "\tline \"incredible!\""], "de": ["\ttext \"Die Technik ist\"", "\tline \"unglaublich!\""]},
+  {"id": "PalletTownFisherText", "line": 42, "en": ["\tpara \"You can now make\"", "\tline \"games just by\""], "de": ["\tpara \"Heute kann man\"", "\tline \"Spiele einfach\"", "\tcont \"programmieren,\""]},
+  {"id": "PalletTownFisherText", "line": 45, "en": ["\tpara \"writing code in-\"", "\tline \"stead of editing\"", "\tcont \"binary data.\""], "de": ["\tpara \"ohne die\"", "\tline \"Binärdaten direkt\"", "\tcont \"zu bearbeiten!\""]},
+  {"id": "PalletTownYoungsterText", "line": 51, "en": ["\ttext \"Smell ya later!\""], "de": ["\ttext \"Wir riechen uns!\""]},
+  {"id": "PalletTownYoungsterText", "line": 53, "en": ["\tpara \"…People started\"", "\tline \"saying that around\"", "\tcont \"here, but it's\""], "de": ["\tpara \"…Das sagen hier\"", "\tline \"neuerdings alle.\""]},
+  {"id": "PalletTownYoungsterText", "line": 57, "en": ["\tpara \"kinda weird if you\"", "\tline \"think about it.\""], "de": ["\tpara \"Klingt schon\"", "\tline \"komisch,\"", "", "\tpara \"wenn man mal\"", "\tline \"drüber nachdenkt.\""]},
+  {"id": "PalletTownSignText", "line": 62, "en": ["\ttext \"Pallet Town\""], "de": ["\ttext \"Alabastia\""]},
+  {"id": "PalletTownSignText", "line": 64, "en": ["\tpara \"A Tranquil Setting\"", "\tline \"of Peace & Purity\""], "de": ["\tpara \"Ein stiller Ort\"", "\tline \"des Friedens und\"", "\tcont \"der Reinheit\""]},
+  {"id": "RedsHouseSignText", "line": 69, "en": ["\ttext \"Red's House\""], "de": ["\ttext \"Haus von Rot\""]},
+  {"id": "OaksLabSignText", "line": 73, "en": ["\ttext \"Oak #mon\"", "\tline \"Research Lab\""], "de": ["\ttext \"Prof. Eichs\"", "\tline \"#mon-Labor\""]},
+  {"id": "BluesHouseSignText", "line": 78, "en": ["\ttext \"Blue's House\""], "de": ["\ttext \"Haus von Blau\""]}
+]

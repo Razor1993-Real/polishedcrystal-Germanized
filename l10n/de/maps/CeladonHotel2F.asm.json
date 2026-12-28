@@ -1,0 +1,7 @@
+[
+  {"id": "CeladonHotel2FTeacherText", "line": 23, "en": ["\ttext \"I'm on a surprise\"", "\tline \"visit to see my\"", "\tcont \"son at university!\""], "de": ["\ttext \"Ich will meinen\"", "\tline \"Sohn mit einem\"", "\tcont \"Besuch an der Uni\"", "\tcont \"überraschen!\""]},
+  {"id": "CeladonHotel2FTeacherText", "line": 27, "en": ["\tpara \"Hopefully he isn't\"", "\tline \"too embarrassed…\""], "de": ["\tpara \"Hoffentlich ist\"", "\tline \"ihm das nicht\"", "\tcont \"zu peinlich…\""]},
+  {"id": "CeladonHotel2FRoom1Text", "line": 32, "en": ["\ttext \"Room 1\""], "de": ["\ttext \"Zimmer 1\""]},
+  {"id": "CeladonHotel2FRoom2Text", "line": 36, "en": ["\ttext \"Room 2\""], "de": ["\ttext \"Zimmer 2\""]},
+  {"id": "CeladonHotel2FRoom3Text", "line": 40, "en": ["\ttext \"Room 3\""], "de": ["\ttext \"Zimmer 3\""]}
+]

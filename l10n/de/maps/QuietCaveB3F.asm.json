@@ -1,0 +1,14 @@
+[
+  {"id": "QuietCaveB3FMarleyScript.ChallengeText", "line": 59, "en": ["\ttext \"…I'm Marley.\"", "\tline \"…You are?\""], "de": ["\ttext \"…Ich bin Charlie.\"", "\tline \"…Und du?\""]},
+  {"id": "QuietCaveB3FMarleyScript.ChallengeText", "line": 63, "en": ["\tline \"will you battle\"", "\tcont \"me, please?\""], "de": ["\tline \"würdest\"", "\tcont \"du bitte gegen\"", "\tcont \"mich kämpfen?\""]},
+  {"id": "QuietCaveB3FMarleyScript.YesText", "line": 68, "en": ["\ttext \"…OK. I'll do my\"", "\tline \"best.\""], "de": ["\ttext \"…Gut. Ich gebe\"", "\tline \"mein Bestes.\""]},
+  {"id": "QuietCaveB3FMarleyScript.NoText", "line": 73, "en": ["\ttext \"…Too bad…\""], "de": ["\ttext \"…Schade…\""]},
+  {"id": "QuietCaveB3FMarleyScript.BeatenText", "line": 77, "en": ["\ttext \"…Awww.\""], "de": ["\ttext \"…Ach…\""]},
+  {"id": "QuietCaveB3FMarleyScript.ItemText", "line": 81, "en": ["\ttext \"I… I don't like to\"", "\tline \"talk…\""], "de": ["\ttext \"Ich… rede\"", "\tline \"nicht gern…\""]},
+  {"id": "QuietCaveB3FMarleyScript.ItemText", "line": 84, "en": ["\tpara \"I choose my words\"", "\tline \"carefully, but\""], "de": ["\tpara \"Ich wähle meine\"", "\tline \"Worte mit Bedacht.\""]},
+  {"id": "QuietCaveB3FMarleyScript.ItemText", "line": 87, "en": ["\tpara \"they may still\"", "\tline \"hurt someone acci-\"", "\tcont \"dentally…\""], "de": ["\tpara \"Trotzdem könnte\"", "\tline \"ich jemanden\"", "\tcont \"verletzen,\"", "\tcont \"ohne es zu wollen…\""]},
+  {"id": "QuietCaveB3FMarleyScript.ItemText", "line": 91, "en": ["\tpara \"So, I'll have to\"", "\tline \"convey thanks an-\"", "\tcont \"other way…\""], "de": ["\tpara \"Also muss\"", "\tline \"ich dir wohl\"", "\tcont \"anders danken…\""]},
+  {"id": "QuietCaveB3FMarleyScript.GoodbyeText", "line": 97, "en": ["\ttext \"…I appreciate your\"", "\tline \"battling with me…\"", "\tcont \"…Just a little…\""], "de": ["\ttext \"…Danke, dass\"", "\tline \"du gegen mich\"", "\tcont \"gekämpft hast.\""]},
+  {"id": "QuietCaveB3FMarleyScript.GoodbyeText", "line": 101, "en": ["\tpara \"I'm going to\"", "\tline \"Battle Tower…\""], "de": ["\tpara \"Ich hab mich\"", "\tline \"gefreut…\""]},
+  {"id": "QuietCaveB3FMarleyScript.GoodbyeText", "line": 104, "en": ["\tpara \"Bye-bye…\""], "de": ["\tpara \"…Ein bisschen nur…\"", "", "\tpara \"Ich gehe jetzt\"", "\tline \"zum Duellturm…\"", "", "\tpara \"Bis dann…\""]}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "SummaryScreen_PinkPage.doneTypes", "line": 138, "en": ["\thlcoord 13, 17"], "de": ["\thlcoord 12, 17"]},
+  {"id": "SummaryScreen_PinkPage.Rental_OT", "line": 260, "en": ["\ttext  \"Rental\""], "de": ["\ttext  \"Leih-\""]},
+  {"id": "SummaryScreen_PinkPage.ExpPointStr", "line": 265, "en": ["\tdb \"Exp.Points@\""], "de": ["\tdb \"EP gesamt@\""]},
+  {"id": "SummaryScreen_PinkPage.LevelUpStr", "line": 268, "en": ["\tdb \"Level Up@\""], "de": ["\tdb \"Es fehlen@\""]},
+  {"id": "SummaryScreen_PinkPage.ToStr", "line": 271, "en": ["\tdb \"to@\""], "de": ["\tdb \"bis@\""]}
+]

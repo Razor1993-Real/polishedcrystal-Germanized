@@ -1,0 +1,5 @@
+[
+  {"id": "SaffronMartCooltrainerMText", "line": 20, "en": ["\ttext \"There's a big\"", "\tline \"Radio Tower in\"", "\tcont \"Lavender.\""], "de": ["\ttext \"In Lavandia steht\"", "\tline \"ein großer\"", "\tcont \"Radioturm.\""]},
+  {"id": "SaffronMartCooltrainerFText", "line": 26, "en": ["\ttext \"I want to become\"", "\tline \"stronger, but I'm\"", "\tcont \"not good yet…\""], "de": ["\ttext \"Ich möchte stärker\"", "\tline \"werden, aber ich\"", "\tcont \"bin noch nicht\"", "\tcont \"besonders gut…\""]},
+  {"id": "SaffronMartCooltrainerFText", "line": 30, "en": ["\tpara \"Could you show me\"", "\tline \"how sometime?\""], "de": ["\tpara \"Zeigst du mir bei\"", "\tline \"Gelegenheit, wie\"", "\tcont \"du das machst?\""]}
+]

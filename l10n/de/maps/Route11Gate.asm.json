@@ -1,0 +1,5 @@
+[
+  {"id": "Route11GateOfficerText", "line": 21, "en": ["\ttext \"When you catch\"", "\tline \"lots of #mon,\"", "\tcont \"isn't it hard to\"", "\tcont \"think up names?\""], "de": ["\ttext \"Wenn du viele\"", "\tline \"#mon fängst,\"", "\tcont \"gehen dir da nicht\"", "\tcont \"die Namen aus?\""]},
+  {"id": "Route11GateOfficerText", "line": 26, "en": ["\tpara \"In Lavender Town,\"", "\tline \"there's a man who\"", "\tcont \"rates #mon\"", "\tcont \"nicknames.\""], "de": ["\tpara \"In Lavandia\"", "\tline \"wohnt der\"", "\tcont \"Namensbewerter.\""]},
+  {"id": "Route11GateOfficerText", "line": 31, "en": ["\tpara \"He'll help you\"", "\tline \"rename them too!\""], "de": ["\tpara \"Er bewertet\"", "\tline \"die Spitznamen\"", "\tcont \"deiner #mon\"", "\tcont \"und hilft dir,\"", "\tcont \"sie zu ändern!\""]}
+]

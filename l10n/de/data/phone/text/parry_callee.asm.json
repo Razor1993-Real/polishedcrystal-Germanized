@@ -1,0 +1,17 @@
+[
+  {"id": "ParryAnswerPhoneText", "line": 2, "en": ["\ttext \"Yup, yup!\"", "\tline \"It's \""], "de": ["\ttext \"Ja, hier ist\"", "\tline \"\""]},
+  {"id": "ParryAnswerPhoneText", "line": 7, "en": ["\tpara \"Hah, and here's\""], "de": ["\tpara \"Ha, da ist ja\""]},
+  {"id": "ParryAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Yup, yup!\"", "\tline \"It's \""], "de": ["\ttext \"Ja, hier ist\"", "\tline \"\""]},
+  {"id": "ParryAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Hah, and here's\""], "de": ["\tpara \"Ha, da ist ja\""]},
+  {"id": "ParryAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Yup, yup!\"", "\tline \"It's \""], "de": ["\ttext \"Ja, hier ist\"", "\tline \"\""]},
+  {"id": "ParryAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"Hah, and here's\""], "de": ["\tpara \"Ha, da ist ja\""]},
+  {"id": "ParryGreetText", "line": 32, "en": ["\ttext \"<PLAYER>, it's\"", "\tline \"\""], "de": ["\ttext \"<PLAYER>, ich\"", "\tline \"bin's, \""]},
+  {"id": "ParryGreetText", "line": 37, "en": ["\tpara \"Have you had a\"", "\tline \"proper breakfast?\""], "de": ["\tpara \"Gut gefrühstückt?\""]},
+  {"id": "ParryGreetDayText", "line": 42, "en": ["\ttext \"<PLAYER>, it's\"", "\tline \"\""], "de": ["\ttext \"<PLAYER>, ich\"", "\tline \"bin's, \""]},
+  {"id": "ParryGreetDayText", "line": 47, "en": ["\tpara \"Have you had a\"", "\tline \"proper lunch?\""], "de": ["\tpara \"Gut zu Mittag\"", "\tline \"gegessen?\""]},
+  {"id": "ParryGreetNiteText", "line": 52, "en": ["\ttext \"<PLAYER>, it's\"", "\tline \"\""], "de": ["\ttext \"<PLAYER>, ich\"", "\tline \"bin's, \""]},
+  {"id": "ParryGreetNiteText", "line": 57, "en": ["\tpara \"Have you had a\"", "\tline \"proper dinner?\""], "de": ["\tpara \"Gut zu Abend\"", "\tline \"gegessen?\""]},
+  {"id": "ParryGenericText", "line": 62, "en": ["\ttext \"Are your #mon\"", "\tline \"looking good?\""], "de": ["\ttext \"Sehen deine\"", "\tline \"#mon gut aus?\""]},
+  {"id": "ParryGenericText", "line": 65, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "ParryGenericText", "line": 67, "en": ["\ttext \" and\"", "\tline \"me--we're looking\"", "", "\tpara \"mighty dandy!\"", "\tline \"Hahahah!\""], "de": ["\tline \"und ich, wir sehen\"", "\tcont \"hervorragend aus!\"", "\tcont \"Hahaha!\""]}
+]

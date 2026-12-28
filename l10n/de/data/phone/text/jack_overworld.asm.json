@@ -1,0 +1,16 @@
+[
+  {"id": "JackAskNumber1Text", "line": 2, "en": ["\ttext \"Your knowledge is\"", "\tline \"impressive!\""], "de": ["\ttext \"Du weißt ja\"", "\tline \"eine Menge!\"", "\tcont \"Das gefällt mir!\""]},
+  {"id": "JackAskNumber1Text", "line": 5, "en": ["\tpara \"I like that!\""], "de": ["\tpara \"Wollen wir uns\"", "\tline \"gegenseitig\"", "\tcont \"Kampftipps geben?\""]},
+  {"id": "JackAskNumber1Text", "line": 7, "en": ["\tpara \"Want to trade\"", "\tline \"battle tips?\""], "de": ["\tpara \"Ich rufe an, wenn\"", "\tline \"ich etwas erfahre.\""]},
+  {"id": "JackAskNumber1Text", "line": 10, "en": ["\tpara \"I'll phone if I\"", "\tline \"get good info.\"", "", "\tpara \"Would you tell me\"", "\tline \"your number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "JackAskNumber2Text", "line": 18, "en": ["\ttext \"Want to trade\"", "\tline \"battle tips?\""], "de": ["\ttext \"Wollen wir uns\"", "\tline \"gegenseitig\"", "\tcont \"Kampftipps geben?\""]},
+  {"id": "JackAskNumber2Text", "line": 21, "en": ["\tpara \"I'll phone if I\"", "\tline \"get good info.\""], "de": ["\tpara \"Ich rufe an, wenn\"", "\tline \"ich etwas erfahre.\""]},
+  {"id": "JackAskNumber2Text", "line": 24, "en": ["\tpara \"Would you tell me\"", "\tline \"your number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "JackNumberAcceptedText", "line": 29, "en": ["\ttext \"I'll call you if I\"", "\tline \"hear anything!\""], "de": ["\ttext \"Ich rufe an, wenn\"", "\tline \"ich etwas erfahre!\""]},
+  {"id": "JackNumberDeclinedText", "line": 34, "en": ["\ttext \"Oh, OK. Too bad…\""], "de": ["\ttext \"Okay, dann nicht…\""]},
+  {"id": "JackNumberDeclinedText", "line": 36, "en": ["\tpara \"Well, if you ever\"", "\tline \"want my number,\"", "\tcont \"come see me, OK?\""], "de": ["\tpara \"Komm vorbei, wenn\"", "\tline \"du meine Nummer\"", "\tcont \"möchtest!\""]},
+  {"id": "JackPhoneFullText", "line": 42, "en": ["\ttext \"Oh?\"", "\tline \"Your phone's full.\""], "de": ["\ttext \"Oh? Deine\"", "\tline \"Telefonliste\"", "\tcont \"ist schon voll.\""]},
+  {"id": "JackPhoneFullText", "line": 45, "en": ["\tpara \"It can't register\"", "\tline \"my number.\""], "de": ["\tpara \"Da passt\"", "\tline \"meine Nummer\"", "\tcont \"nicht mehr rein.\""]},
+  {"id": "JackRematchText", "line": 50, "en": ["\ttext \"Hi, I was waiting\"", "\tline \"for you to show!\""], "de": ["\ttext \"Ich habe schon\"", "\tline \"auf dich gewartet!\""]},
+  {"id": "JackRematchText", "line": 53, "en": ["\tpara \"Let's get started\"", "\tline \"right away!\""], "de": ["\tpara \"Lass uns gleich\"", "\tline \"loslegen!\""]}
+]

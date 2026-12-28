@@ -1,0 +1,18 @@
+[
+  {"id": "DanaAnswerPhoneText", "line": 2, "en": ["\ttext \"Hi, \""], "de": ["\ttext \"Hi, hier ist\"", "\tline \"\""]},
+  {"id": "DanaAnswerPhoneText", "line": 4, "en": ["\ttext \" on the\"", "\tline \"line.\""], "de": ["\ttext \"!\""]},
+  {"id": "DanaAnswerPhoneText", "line": 7, "en": ["\tpara \"Hey! It's <PLAYER>!\""], "de": ["\tpara \"Hey, wenn das\"", "\tline \"nicht <PLAYER> ist!\""]},
+  {"id": "DanaAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Hi, \""], "de": ["\ttext \"Hi, hier ist\"", "\tline \"\""]},
+  {"id": "DanaAnswerPhoneDayText", "line": 13, "en": ["\ttext \" on the\"", "\tline \"line.\""], "de": ["\ttext \"!\""]},
+  {"id": "DanaAnswerPhoneDayText", "line": 16, "en": ["\tpara \"I know!\"", "\tline \"It's <PLAYER>!\""], "de": ["\tpara \"Ich weiß, wer dran\"", "\tline \"ist! <PLAYER>!\""]},
+  {"id": "DanaAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Hi, \""], "de": ["\ttext \"Hi, hier ist\"", "\tline \"\""]},
+  {"id": "DanaAnswerPhoneNiteText", "line": 23, "en": ["\ttext \" on the\"", "\tline \"line.\""], "de": ["\ttext \"!\""]},
+  {"id": "DanaAnswerPhoneNiteText", "line": 26, "en": ["\tpara \"<PLAYER>?\"", "\tline \"What's up?\""], "de": ["\tpara \"<PLAYER>? Was ist\"", "\tline \"los?\""]},
+  {"id": "DanaGreetText", "line": 31, "en": ["\ttext \"Uh, <PLAYER>?\"", "", "\tpara \"It's me!\"", "\tline \"It's me, \""], "de": ["\ttext \"<PLAYER>? Ich\"", "\tline \"bin's, \""]},
+  {"id": "DanaGreetDayText", "line": 40, "en": ["\ttext \"Uh, <PLAYER>?\"", "", "\tpara \"It's me!\"", "\tline \"It's me, \""], "de": ["\ttext \"<PLAYER>? Ich\"", "\tline \"bin's, \""]},
+  {"id": "DanaGreetNiteText", "line": 49, "en": ["\ttext \"Uh, <PLAYER>?\"", "", "\tpara \"It's me!\"", "\tline \"It's me, \""], "de": ["\ttext \"<PLAYER>? Ich\"", "\tline \"bin's, \""]},
+  {"id": "DanaGenericText", "line": 58, "en": ["\ttext \"My \""], "de": ["\ttext \"Mein \""]},
+  {"id": "DanaGenericText", "line": 60, "en": ["\ttext \" is\"", "\tline \"so full of energy,\""], "de": ["\tline \"hat so viel\""]},
+  {"id": "DanaGenericText", "line": 63, "en": ["\tpara \"it's a little\"", "\tline \"scary.\""], "de": ["\tpara \"Energie,\"", "\tline \"dass es mir fast\"", "\tcont \"Angst macht!\""]},
+  {"id": "DanaGenericText", "line": 66, "en": ["\tpara \"How are your\"", "\tline \"#mon doing?\""], "de": ["\tpara \"Wie geht's\"", "\tline \"deinen #mon?\""]}
+]

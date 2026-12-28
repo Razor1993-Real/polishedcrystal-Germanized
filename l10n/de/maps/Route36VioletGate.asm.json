@@ -1,0 +1,7 @@
+[
+  {"id": "Route36VioletGateOfficerScript", "line": 27, "en": ["\ttext \"Lately, I don't\"", "\tline \"see people coming\"", "", "\tpara \"from Goldenrod\"", "\tline \"City.\""], "de": ["\ttext \"In letzter Zeit\"", "\tline \"kommt hier niemand\"", "\tcont \"mehr aus\"", "\tcont \"Dukatia City\"", "\tcont \"vorbei.\""]},
+  {"id": "Route36VioletGateOfficerScript.ClearedSudowoodo", "line": 37, "en": ["\ttext \"Things are busy\"", "\tline \"lately, because\""], "de": ["\ttext \"Hier ist\"", "\tline \"neuerdings viel\"", "\tcont \"los!\""]},
+  {"id": "Route36VioletGateOfficerScript.ClearedSudowoodo", "line": 40, "en": ["\tpara \"many people are\"", "\tline \"coming from\"", "", "\tpara \"Goldenrod and\"", "\tline \"Ecruteak!\""], "de": ["\tpara \"So viele Leute\"", "\tline \"kommen aus\"", "\tcont \"Dukatia City und\"", "\tcont \"Teak City!\""]},
+  {"id": "Route36VioletGateYoungsterText", "line": 50, "en": ["\ttext \"Plants are living\"", "\tline \"things too!\""], "de": ["\ttext \"Pflanzen sind doch\"", "\tline \"auch Lebewesen!\""]},
+  {"id": "Route36VioletGateYoungsterText", "line": 53, "en": ["\tpara \"They would want to\"", "\tline \"move around from\"", "\tcont \"time to time!\""], "de": ["\tpara \"Die wollen\"", "\tline \"bestimmt ab und zu\"", "\tcont \"mal herumlaufen!\""]}
+]

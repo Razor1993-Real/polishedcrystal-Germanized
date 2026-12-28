@@ -1,0 +1,5 @@
+[
+  {"id": "Route1ViridianGateOfficerText", "line": 21, "en": ["\ttext \"To the south is\"", "\tline \"Pallet Town.\"", "", "\tpara \"That's where\"", "\tline \"Prof.Oak lives.\""], "de": ["\ttext \"Im Süden liegt\"", "\tline \"Alabastia. Dort\"", "\tcont \"wohnt Prof. Eich.\""]},
+  {"id": "Route1ViridianGateRockerText", "line": 29, "en": ["\ttext \"If you really\"", "\tline \"think about it,\""], "de": ["\ttext \"Wenn man es sich\"", "\tline \"recht überlegt…\""]},
+  {"id": "Route1ViridianGateRockerText", "line": 32, "en": ["\tpara \"aren't we ALL on\"", "\tline \"the road to Vir-\"", "\tcont \"idian City?\""], "de": ["\tpara \"Sind wir nicht\"", "\tline \"ALLE auf dem Weg\"", "\tcont \"nach\"", "\tcont \"Vertania City?\""]}
+]

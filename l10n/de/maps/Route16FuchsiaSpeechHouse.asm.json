@@ -1,0 +1,8 @@
+[
+  {"id": "Route16FuchsiaSpeechHouseSuperNerdText", "line": 20, "en": ["\ttext \"If you cruise down\"", "\tline \"Cycling Road, you\""], "de": ["\ttext \"Folge dem Radweg\"", "\tline \"bergab.\""]},
+  {"id": "Route16FuchsiaSpeechHouseSuperNerdText", "line": 23, "en": ["\tpara \"will end up in\"", "\tline \"Fuchsia City.\""], "de": ["\tpara \"So kommst du nach\"", "\tline \"Fuchsania City.\""]},
+  {"id": "Route16FuchsiaSpeechHouseLadyScript.Text2", "line": 39, "en": ["\ttext \"The celebrity who\"", "\tline \"lived here…\""], "de": ["\ttext \"Früher wohnte hier\"", "\tline \"eine Berühmtheit…\""]},
+  {"id": "Route16FuchsiaSpeechHouseLadyScript.Text2", "line": 42, "en": ["\tpara \"I wonder where\"", "\tline \"she went?\""], "de": ["\tpara \"Wo sie wohl jetzt\"", "\tline \"lebt?\""]},
+  {"id": "Route16FuchsiaSpeechHouseLadyScript.Text1", "line": 47, "en": ["\ttext \"The celebrity who\"", "\tline \"used to live here\""], "de": ["\ttext \"Hier wohnte früher\"", "\tline \"eine Berühmtheit.\""]},
+  {"id": "Route16FuchsiaSpeechHouseLadyScript.Text1", "line": 50, "en": ["\tpara \"moved away three\"", "\tline \"years ago.\"", "", "\tpara \"But she left this\"", "\tline \"item behind.\""], "de": ["\tpara \"Vor drei Jahren\"", "\tline \"ist sie weggezogen\"", "\tcont \"und hat dieses\"", "\tcont \"Item dagelassen.\""]}
+]

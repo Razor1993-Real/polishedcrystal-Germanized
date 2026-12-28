@@ -1,0 +1,23 @@
+[
+  {"id": "AnthonyAnswerPhoneText", "line": 2, "en": ["\ttext \"Yeah, \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "AnthonyAnswerPhoneText", "line": 4, "en": ["\ttext \" the\"", "\tline \"Hiker here.\""], "de": ["\ttext \", der Wanderer!\""]},
+  {"id": "AnthonyAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Yeah, \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "AnthonyAnswerPhoneDayText", "line": 13, "en": ["\ttext \" the\"", "\tline \"Hiker here.\""], "de": ["\ttext \", der Wanderer!\""]},
+  {"id": "AnthonyAnswerPhoneDayText", "line": 16, "en": ["\tpara \"Ah, <PLAYER>,\"", "\tline \"right?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Du bist es, oder?\""]},
+  {"id": "AnthonyAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Yeah, \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "AnthonyAnswerPhoneNiteText", "line": 23, "en": ["\ttext \" the\"", "\tline \"Hiker here.\""], "de": ["\ttext \", der Wanderer!\""]},
+  {"id": "AnthonyAnswerPhoneNiteText", "line": 26, "en": ["\tpara \"Ah, <PLAYER>, isn't\"", "\tline \"it?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Du bist es, oder?\""]},
+  {"id": "AnthonyGreetText", "line": 31, "en": ["\ttext \"Yo, <PLAYER>?\""], "de": ["\ttext \"He, <PLAYER>!\""]},
+  {"id": "AnthonyGreetText", "line": 33, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "AnthonyGreetText", "line": 35, "en": ["\tline \"the Hiker!\""], "de": ["\ttext \",\"", "\tline \"der Wanderer!\""]},
+  {"id": "AnthonyGreetDayText", "line": 39, "en": ["\ttext \"Hey, is this\"", "\tline \"<PLAYER>?\""], "de": ["\ttext \"Na, <PLAYER>?\""]},
+  {"id": "AnthonyGreetDayText", "line": 42, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "AnthonyGreetDayText", "line": 44, "en": ["\tline \"the Hiker!\""], "de": ["\ttext \",\"", "\tline \"der Wanderer!\""]},
+  {"id": "AnthonyGreetNiteText", "line": 48, "en": ["\ttext \"<PLAYER>, you still\"", "\tline \"awake?\""], "de": ["\ttext \"<PLAYER>, bist du\"", "\tline \"noch wach?\""]},
+  {"id": "AnthonyGreetNiteText", "line": 51, "en": ["\tpara \"This is \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "AnthonyGreetNiteText", "line": 53, "en": ["\tline \"the Hiker!\""], "de": ["\ttext \",\"", "\tline \"der Wanderer!\""]},
+  {"id": "AnthonyGenericText", "line": 57, "en": ["\ttext \"Are your #mon\"", "\tline \"as feisty as ever?\""], "de": ["\ttext \"Sind deine #mon\"", "\tline \"noch so munter\"", "\tcont \"wie früher?\""]},
+  {"id": "AnthonyGenericText", "line": 60, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "AnthonyGenericText", "line": 62, "en": ["\ttext \" and\"", "\tline \"me--we have energy\""], "de": ["\tline \"und ich strotzen\"", "\tcont \"vor Energie!\""]},
+  {"id": "AnthonyGenericText", "line": 65, "en": ["\tpara \"to burn. We hike\"", "\tline \"up mountains every\"", "", "\tpara \"day to work out\"", "\tline \"all our energy.\""], "de": ["\tpara \"Wir wandern jeden\"", "\tline \"Tag in die Berge,\"", "\tcont \"um uns auszutoben.\""]}
+]

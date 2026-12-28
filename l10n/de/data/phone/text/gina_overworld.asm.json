@@ -1,0 +1,18 @@
+[
+  {"id": "GinaAskNumber1Text", "line": 2, "en": ["\ttext \"Whenever I see a\"", "\tline \"strong trainer, I\""], "de": ["\ttext \"Wenn ich starke\"", "\tline \"Trainer sehe,\""]},
+  {"id": "GinaAskNumber1Text", "line": 5, "en": ["\tpara \"want to be their\"", "\tline \"cheerleader.\""], "de": ["\tpara \"will ich sie\"", "\tline \"am liebsten\"", "\tcont \"gleich anfeuern!\""]},
+  {"id": "GinaAskNumber1Text", "line": 8, "en": ["\tpara \"When I'm on my\"", "\tline \"walk, I sometimes\"", "\tcont \"pick up items.\""], "de": ["\tpara \"Beim Spazieren\"", "\tline \"finde ich ab\"", "\tcont \"und zu ein Item.\""]},
+  {"id": "GinaAskNumber1Text", "line": 12, "en": ["\tpara \"If I get anything,\"", "\tline \"you can have it!\""], "de": ["\tpara \"Wenn ich\"", "\tline \"was finde,\"", "\tcont \"gehört es dir!\""]},
+  {"id": "GinaAskNumber1Text", "line": 15, "en": ["\tpara \"Want to give me\"", "\tline \"your number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "GinaAskNumber1Text", "line": 18, "en": ["\tpara \"I'll call as soon\"", "\tline \"as I get anything.\""], "de": ["\tpara \"Ich rufe an,\"", "\tline \"sobald ich\"", "\tcont \"was habe.\""]},
+  {"id": "GinaAskNumber2Text", "line": 23, "en": ["\ttext \"If I find an item,\"", "\tline \"you can have it!\""], "de": ["\ttext \"Wenn ich ein\"", "\tline \"Item finde,\"", "\tcont \"gehört es dir!\""]},
+  {"id": "GinaAskNumber2Text", "line": 26, "en": ["\tpara \"Want to give me\"", "\tline \"your number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "GinaNumberAcceptedText", "line": 31, "en": ["\ttext \"I'll call as soon\"", "\tline \"as I get anything!\""], "de": ["\ttext \"Ich rufe an, wenn\"", "\tline \"ich etwas habe!\""]},
+  {"id": "GinaNumberDeclinedText", "line": 36, "en": ["\ttext \"Is that so? Well,\"", "\tline \"I'll still be\"", "\tcont \"rooting for you!\""], "de": ["\ttext \"Ach so… Ich feuere\"", "\tline \"dich trotzdem an!\""]},
+  {"id": "GinaPhoneFullText", "line": 42, "en": ["\ttext \"But your phone is\"", "\tline \"all filled up!\""], "de": ["\ttext \"Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll!\""]},
+  {"id": "GinaRematchText", "line": 47, "en": ["\ttext \"I've been waiting!\"", "", "\tpara \"I've gotten a bit\"", "\tline \"better at this!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Ich bin schon\"", "\tcont \"ein Stück\"", "\tcont \"besser geworden!\""]},
+  {"id": "GinaGiftText", "line": 54, "en": ["\ttext \"So you're finally\"", "\tline \"here!\""], "de": ["\ttext \"Endlich\"", "\tline \"bist du da!\""]},
+  {"id": "GinaGiftText", "line": 57, "en": ["\tpara \"I think this will\"", "\tline \"make you happy.\""], "de": ["\tpara \"Das hier wird dir\"", "\tline \"bestimmt gefallen.\""]},
+  {"id": "GinaPackFullText", "line": 62, "en": ["\ttext \"Your Bag looks\"", "\tline \"completely full.\""], "de": ["\ttext \"Dein Beutel ist\"", "\tline \"ja randvoll!\""]},
+  {"id": "GinaPackFullText", "line": 65, "en": ["\tpara \"I'll have to hold\"", "\tline \"on to this.\""], "de": ["\tpara \"Dann hebe ich\"", "\tline \"es erst mal\"", "\tcont \"für dich auf.\""]}
+]

@@ -1,0 +1,14 @@
+[
+  {"id": "ArnieAskNumber1Text", "line": 2, "en": ["\ttext \"Do you get the\"", "\tline \"feeling that there\""], "de": ["\ttext \"Glaubst du auch,\"", "\tline \"dass es hier\"", "\tcont \"noch mehr seltene\"", "\tcont \"#mon gibt?\""]},
+  {"id": "ArnieAskNumber1Text", "line": 5, "en": ["\tpara \"are more rare\"", "\tline \"#mon around?\""], "de": ["\tpara \"Ich bin mir ganz\"", "\tline \"sicher! Deshalb\"", "\tcont \"halte ich immer\"", "\tcont \"die Augen offen.\""]},
+  {"id": "ArnieAskNumber1Text", "line": 8, "en": ["\tpara \"I'm positive there\"", "\tline \"are, so I look all\"", "\tcont \"the time.\""], "de": ["\tpara \"Wenn ich eins\"", "\tline \"entdecke,\""]},
+  {"id": "ArnieAskNumber1Text", "line": 12, "en": ["\tpara \"If I find one, I\"", "\tline \"want to share the\""], "de": ["\tpara \"möchte ich\"", "\tline \"die gute Nachricht\"", "\tcont \"allen erzählen,\"", "\tcont \"die ich kenne.\""]},
+  {"id": "ArnieAskNumber1Text", "line": 15, "en": ["\tpara \"good news with\"", "\tline \"everyone I know.\"", "", "\tpara \"I know! Give me\"", "\tline \"your phone number.\""], "de": ["\tpara \"Ich hab's!\"", "\tline \"Gibst du mir deine\"", "\tcont \"Telefonnummer?\""]},
+  {"id": "ArnieAskNumber2Text", "line": 23, "en": ["\ttext \"I want to let\"", "\tline \"people know if I\"", "\tcont \"see rare #mon.\""], "de": ["\ttext \"Wenn ich seltene\"", "\tline \"#mon sehe,\""]},
+  {"id": "ArnieAskNumber2Text", "line": 27, "en": ["\tpara \"Please give me\"", "\tline \"your phone number!\""], "de": ["\tpara \"will ich allen\"", "\tline \"davon erzählen.\"", "", "\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "ArnieNumberAcceptedText", "line": 32, "en": ["\ttext \"If I spot any\"", "\tline \"awesome #mon,\"", "", "\tpara \"I'll be sure to\"", "\tline \"give you a call!\""], "de": ["\ttext \"Sobald ich ein\"", "\tline \"tolles #mon\"", "\tcont \"entdecke,\"", "\tcont \"ruf ich dich an!\""]},
+  {"id": "ArnieNumberDeclinedText", "line": 40, "en": ["\ttext \"Aww! I want to\"", "\tline \"tell someone about\"", "\tcont \"my discoveries!\""], "de": ["\ttext \"Ach, ich möchte\"", "\tline \"doch jemandem von\"", "\tcont \"meinen Funden\"", "\tcont \"erzählen!\""]},
+  {"id": "ArniePhoneFullText", "line": 46, "en": ["\ttext \"There's no space\"", "\tline \"for my number.\""], "de": ["\ttext \"Du hast keinen\"", "\tline \"Platz für meine\"", "\tcont \"Nummer. Wenn du\"", "\tcont \"Platz schaffst,\""]},
+  {"id": "ArniePhoneFullText", "line": 49, "en": ["\tpara \"If you make room,\"", "\tline \"register me!\""], "de": ["\tpara \"kannst du mich\"", "\tline \"eintragen!\""]},
+  {"id": "ArnieRematchText", "line": 54, "en": ["\ttext \"It's my turn to\"", "\tline \"win now!\"", "", "\tpara \"I've turned over a\"", "\tline \"new leaf!\""], "de": ["\ttext \"Diesmal gewinne\"", "\tline \"ich! Ich bin wie\"", "\tcont \"ausgewechselt!\""]}
+]

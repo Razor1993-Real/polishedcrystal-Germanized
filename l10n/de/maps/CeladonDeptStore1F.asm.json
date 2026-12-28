@@ -1,0 +1,12 @@
+[
+  {"id": "CeladonDeptStore1FReceptionistText", "line": 23, "en": ["\ttext \"Hello! Welcome to\"", "\tline \"Celadon Dept.\"", "\tcont \"Store!\""], "de": ["\ttext \"Willkommen im\"", "\tline \"Kaufhaus von\"", "\tcont \"Prismania City!\""]},
+  {"id": "CeladonDeptStore1FReceptionistText", "line": 27, "en": ["\tpara \"The directory is\"", "\tline \"on the wall.\""], "de": ["\tpara \"Die Übersicht\"", "\tline \"hängt an der Wand.\""]},
+  {"id": "CeladonDeptStore1FGentlemanText", "line": 32, "en": ["\ttext \"This Dept.Store is\"", "\tline \"part of the same\""], "de": ["\ttext \"Unser Kaufhaus\"", "\tline \"und das in Dukatia\"", "\tcont \"City gehören\"", "\tcont \"zur selben Kette.\""]},
+  {"id": "CeladonDeptStore1FGentlemanText", "line": 35, "en": ["\tpara \"chain as the one\"", "\tline \"in Goldenrod City.\"", "", "\tpara \"They were both\"", "\tline \"renovated at the\"", "\tcont \"same time.\""], "de": ["\tpara \"Beide wurden\"", "\tline \"zur gleichen Zeit\"", "\tcont \"renoviert.\""]},
+  {"id": "CeladonDeptStore1FTeacherText", "line": 44, "en": ["\ttext \"This is my first\"", "\tline \"time here.\""], "de": ["\ttext \"Ich bin heute zum\"", "\tline \"ersten Mal hier.\""]},
+  {"id": "CeladonDeptStore1FTeacherText", "line": 47, "en": ["\tpara \"It's so big…\""], "de": ["\tpara \"Es ist so groß…\""]},
+  {"id": "CeladonDeptStore1FTeacherText", "line": 49, "en": ["\tpara \"I'm afraid I'll\"", "\tline \"get lost.\""], "de": ["\tpara \"Hoffentlich\"", "\tline \"verlaufe ich mich\"", "\tcont \"nicht.\""]},
+  {"id": "CeladonDeptStore1FDirectoryText", "line": 54, "en": ["\ttext \"1F: Service\"", "\tline \"    Counter\""], "de": ["\ttext \"EG    Information\"", "\tline \"1. OG Trainermarkt\""]},
+  {"id": "CeladonDeptStore1FDirectoryText", "line": 57, "en": ["\tpara \"2F: Trainer's\"", "\tline \"    Market\""], "de": ["\tpara \"2. OG Technik\"", "\tline \"3. OG Geschenke\""]},
+  {"id": "CeladonDeptStore1FDirectoryText", "line": 60, "en": ["\tpara \"3F: Tech Shop\"", "", "\tpara \"4F: Wiseman Gifts\"", "", "\tpara \"5F: Drug Store\"", "", "\tpara \"6F: Rooftop\"", "\tline \"    Square\""], "de": ["\tpara \"4. OG Drogerie\"", "\tline \"5. OG Dachterrasse\""]}
+]

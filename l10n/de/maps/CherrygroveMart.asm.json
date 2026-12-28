@@ -1,0 +1,9 @@
+[
+  {"id": "CherrygroveMartCooltrainerMScript", "line": 32, "en": ["\ttext \"They're fresh out\"", "\tline \"of # Balls!\""], "de": ["\ttext \"Alle #bälle\"", "\tline \"sind ausverkauft!\""]},
+  {"id": "CherrygroveMartCooltrainerMScript", "line": 35, "en": ["\tpara \"When will they get\"", "\tline \"more of them?\""], "de": ["\tpara \"Wann kriegen die\"", "\tline \"wohl neue?\""]},
+  {"id": "CherrygroveMartCooltrainerMText_PokeBallsInStock", "line": 40, "en": ["\ttext \"# Balls are in\"", "\tline \"stock! Now I can\"", "\tcont \"catch #mon!\""], "de": ["\ttext \"Es gibt wieder\"", "\tline \"#bälle! Jetzt\"", "\tcont \"kann ich #mon\"", "\tcont \"fangen!\""]},
+  {"id": "CherrygroveMartYoungsterText", "line": 46, "en": ["\ttext \"When I was walking\"", "\tline \"in the grass, a\""], "de": ["\ttext \"Im hohen Gras hat\"", "\tline \"ein Käfer-#mon\"", "\tcont \"mein #mon\"", "\tcont \"vergiftet!\""]},
+  {"id": "CherrygroveMartYoungsterText", "line": 49, "en": ["\tpara \"bug #mon poi-\"", "\tline \"soned my #mon!\""], "de": ["\tpara \"Ich bin einfach\"", "\tline \"weitergelaufen.\""]},
+  {"id": "CherrygroveMartYoungsterText", "line": 52, "en": ["\tpara \"I just kept going,\"", "\tline \"and my #mon\"", "\tcont \"barely recovered.\""], "de": ["\tpara \"Mein #mon\"", "\tline \"hat sich gerade\"", "\tcont \"noch erholt.\""]},
+  {"id": "CherrygroveMartYoungsterText", "line": 56, "en": ["\tpara \"You should keep an\"", "\tline \"Antidote with you.\""], "de": ["\tpara \"Hab lieber immer\"", "\tline \"ein Gegengift\"", "\tcont \"dabei!\""]}
+]

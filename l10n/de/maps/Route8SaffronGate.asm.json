@@ -1,0 +1,4 @@
+[
+  {"id": "Route8SaffronGateOfficerText", "line": 20, "en": ["\ttext \"Have you been to\"", "\tline \"Lavender Town?\""], "de": ["\ttext \"Warst du schon\"", "\tline \"in Lavandia?\""]},
+  {"id": "Route8SaffronGateOfficerText", "line": 23, "en": ["\tpara \"There's a tall\"", "\tline \"Radio Tower there.\""], "de": ["\tpara \"Dort steht ein\"", "\tline \"hoher Radioturm.\""]}
+]

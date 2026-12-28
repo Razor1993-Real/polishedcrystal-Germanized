@@ -1,0 +1,11 @@
+[
+  {"id": "GiveTakePartyMonItem.noItemString", "line": 219, "en": ["\tdb \"No held item@\""], "de": ["\tdb \"Kein Item@\""]},
+  {"id": "GiveTakeItemMenuData", "line": 514, "en": ["\tmenu_coords 13, 10, 19, 17"], "de": ["\tmenu_coords 9, 6, 19, 13 ; above the held item name in the bottom textbox"]},
+  {"id": "GiveTakeItemMenuData.Items", "line": 521, "en": ["\tdb \"Give@\"", "\tdb \"Take@\"", "\tdb \"Swap@\""], "de": ["\tdb \"Geben@\"", "\tdb \"Nehmen@\"", "\tdb \"Tauschen@\""]},
+  {"id": "CantPlaceMailInStorageText", "line": 542, "en": ["\ttext \"Can't place Mail in\"", "\tline \"storage.\""], "de": ["\ttext \"Briefe können\"", "\tline \"nicht in die Box.\""]},
+  {"id": "MonMailAction.MenuDataHeader", "line": 634, "en": ["\tmenu_coords 12, 10, 19, 17"], "de": ["\tmenu_coords 11, 10, 19, 17"]},
+  {"id": "MonMailAction.MenuData2", "line": 641, "en": ["\tdb \"Read@\"", "\tdb \"Take@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Lesen@\"", "\tdb \"Nehmen@\"", "\tdb \"Zurück@\""]},
+  {"id": "MoveScreenLoop.MustSaveFirst", "line": 1354, "en": ["\ttext \"Please save the\"", "\tline \"game first.\""], "de": ["\ttext \"Speichere zuerst\"", "\tline \"das Spiel.\""]},
+  {"id": "String_MoveSwap", "line": 1441, "en": ["\tdb \"Switch with?@\""], "de": ["\tdb \"Tauschen mit?@\""]},
+  {"id": "String_PowAcc", "line": 1712, "en": ["\tdb \"   <BOLDP>/   %@\""], "de": ["\tdb \"   S/   %@\""]}
+]

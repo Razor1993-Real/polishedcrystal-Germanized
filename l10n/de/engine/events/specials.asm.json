@@ -1,0 +1,5 @@
+[
+  {"id": "SpecialNameRival.DefaultRivalName", "line": 85, "en": ["\trawchar \"Silver@\""], "de": ["\trawchar \"Silber@\""]},
+  {"id": "SpecialTrendyPhrase.DefaultTrendyPhrase", "line": 97, "en": ["\trawchar \"Nothing@\""], "de": ["\trawchar \"Nichts@\""]},
+  {"id": "CheckIfTrendyPhraseIsLucky.KeyPhrase", "line": 326, "en": ["\trawchar \"Lucky@\""], "de": ["\trawchar \"Glück@\""]}
+]

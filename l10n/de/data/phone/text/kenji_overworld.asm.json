@@ -1,0 +1,16 @@
+[
+  {"id": "KenjiAskNumber1Text", "line": 2, "en": ["\ttext \"Our battle was\"", "\tline \"remarkable!\""], "de": ["\ttext \"Was für ein Kampf!\"", "\tline \"Ich hätte gern ein\"", "\tcont \"Andenken an dich!\""]},
+  {"id": "KenjiAskNumber1Text", "line": 5, "en": ["\tpara \"I wish for some-\"", "\tline \"thing to remember\"", "\tcont \"you by!\""], "de": ["\tpara \"Wie wäre es\"", "\tline \"mit deiner Nummer?\""]},
+  {"id": "KenjiAskNumber1Text", "line": 9, "en": ["\tpara \"Perhaps your phone\"", "\tline \"number will do?\"", "", "\tpara \"My training makes\"", "\tline \"it impossible to\"", "\tcont \"chat much, but…\""], "de": ["\tpara \"Mein Training\"", "\tline \"lässt mir zwar\"", "\tcont \"kaum Zeit zum\"", "\tcont \"Plaudern, aber…\""]},
+  {"id": "KenjiAskNumber2Text", "line": 18, "en": ["\ttext \"My training makes\"", "\tline \"chatting tough,\""], "de": ["\ttext \"Mein Training\"", "\tline \"lässt mir kaum\"", "\tcont \"Zeit zum Plaudern.\""]},
+  {"id": "KenjiAskNumber2Text", "line": 21, "en": ["\tpara \"but will you take\"", "\tline \"down my number?\""], "de": ["\tpara \"Willst du dir\"", "\tline \"trotzdem meine\"", "\tcont \"Nummer notieren?\""]},
+  {"id": "KenjiNumberAcceptedText", "line": 26, "en": ["\ttext \"I must train\"", "\tline \"harder to become\"", "\tcont \"the mightiest!\""], "de": ["\ttext \"Ich muss härter\"", "\tline \"trainieren, um der\"", "\tcont \"Beste zu werden!\""]},
+  {"id": "KenjiNumberDeclinedText", "line": 32, "en": ["\ttext \"If you decide you\"", "\tline \"want my number,\"", "\tcont \"come see me.\""], "de": ["\ttext \"Wenn du meine\"", "\tline \"Nummer möchtest,\"", "\tcont \"komm wieder.\""]},
+  {"id": "KenjiPhoneFullText", "line": 38, "en": ["\ttext \"Your phone appears\"", "\tline \"to be full.\"", "", "\tpara \"Come back later!\""], "de": ["\ttext \"Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll. Komm\"", "\tcont \"später wieder!\""]},
+  {"id": "KenjiGiftText", "line": 45, "en": ["\ttext \"I wish to thank\"", "\tline \"you, <PLAYER>!\""], "de": ["\ttext \"Danke, <PLAYER>!\""]},
+  {"id": "KenjiGiftText", "line": 48, "en": ["\tpara \"I've been training\"", "\tline \"all alone…\""], "de": ["\tpara \"Ich trainiere\"", "\tline \"immer ganz allein…\""]},
+  {"id": "KenjiGiftText", "line": 51, "en": ["\tpara \"I was happy that\"", "\tline \"you cared to call…\""], "de": ["\tpara \"Da hat es mich\"", "\tline \"sehr gefreut, dass\"", "\tcont \"du angerufen hast.\""]},
+  {"id": "KenjiGiftText", "line": 54, "en": ["\tpara \"I want you to have\"", "\tline \"this!\""], "de": ["\tpara \"Das hier ist\"", "\tline \"für dich!\""]},
+  {"id": "KenjiPackFullText", "line": 59, "en": ["\ttext \"Your strength will\"", "\tline \"not let you carry\""], "de": ["\ttext \"Du kannst nichts\"", "\tline \"mehr tragen!\""]},
+  {"id": "KenjiPackFullText", "line": 62, "en": ["\tpara \"another thing!\"", "\tline \"I will hold this\"", "", "\tpara \"till you lighten\"", "\tline \"your Bag!\""], "de": ["\tpara \"Ich hebe es auf,\"", "\tline \"bis du Platz im\"", "\tcont \"Beutel hast!\""]}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "ValenciaPortSailorScript.QuestionText", "line": 48, "en": ["\ttext \"Going back to\"", "\tline \"Shamouti Island?\""], "de": ["\ttext \"Geht's zurück nach\"", "\tline \"Shamouti?\""]},
+  {"id": "ValenciaPortSailorScript.DepartText", "line": 53, "en": ["\ttext \"All right!\"", "", "\tpara \"All aboard the\"", "\tline \"Seagallop Ferry!\""], "de": ["\ttext \"Alles klar! Alle\"", "\tline \"an Bord der\"", "\tcont \"Seesprint-Fähre!\""]},
+  {"id": "ValenciaPortSailorScript.RefuseText", "line": 60, "en": ["\ttext \"I'll be waiting\"", "\tline \"right here.\""], "de": ["\ttext \"Ich warte hier auf\"", "\tline \"dich.\""]},
+  {"id": "ValenciaPortFisherText", "line": 65, "en": ["\ttext \"Have you noticed\"", "\tline \"the sea?\""], "de": ["\ttext \"Ist dir am Meer\"", "\tline \"etwas aufgefallen?\""]},
+  {"id": "ValenciaPortFisherText", "line": 68, "en": ["\tpara \"These waters are\"", "\tline \"different from\"", "", "\tpara \"those found in\"", "\tline \"Kanto and Johto.\""], "de": ["\tpara \"Die Gewässer\"", "\tline \"hier sind anders\"", "\tcont \"als die in Kanto\"", "\tcont \"und Johto.\""]}
+]

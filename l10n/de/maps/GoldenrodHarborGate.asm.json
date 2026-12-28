@@ -1,0 +1,3 @@
+[
+  {"id": "GoldenrodHarborGateOfficerText", "line": 20, "en": ["\ttext \"If your #mon\"", "\tline \"knows how to Surf,\"", "", "\tpara \"you can head north\"", "\tline \"to Olivine City.\""], "de": ["\ttext \"Mit Surfer kommst\"", "\tline \"du von hier aus\"", "\tcont \"nach Norden bis\"", "\tcont \"Oliviana City.\""]}
+]

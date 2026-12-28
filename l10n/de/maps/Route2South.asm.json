@@ -1,0 +1,10 @@
+[
+  {"id": "GenericTrainerBug_maniacRob", "line": 28, "en": ["\ttext \"I'm going to look\"", "\tline \"for stronger bug\"", "\tcont \"#mon.\""], "de": ["\ttext \"Ich suche mir\"", "\tline \"stärkere\"", "\tcont \"Käfer-#mon.\""]},
+  {"id": "GenericTrainerBug_maniacDoug", "line": 36, "en": ["\ttext \"Bug #mon squish\"", "\tline \"like plush toys\""], "de": ["\ttext \"Käfer-#mon\"", "\tline \"haben so schön\"", "\tcont \"weiche Bäuche!\""]},
+  {"id": "GenericTrainerBug_maniacDoug", "line": 39, "en": ["\tpara \"when you squeeze\"", "\tline \"their bellies.\"", "", "\tpara \"I love how they\"", "\tline \"feel!\""], "de": ["\tpara \"Drückt man drauf,\"", "\tline \"ist das wie bei\"", "\tcont \"einem Plüschtier.\"", "\tcont \"Ich liebe das!\""]},
+  {"id": "Bug_maniacRobSeenText", "line": 47, "en": ["\ttext \"My bug #mon are\"", "\tline \"tough. Prepare to\"", "\tcont \"lose!\""], "de": ["\ttext \"Meine\"", "\tline \"Käfer-#mon sind\"", "\tcont \"zäh. Du wirst\"", "\tcont \"verlieren!\""]},
+  {"id": "Bug_maniacRobBeatenText", "line": 53, "en": ["\ttext \"I was whipped…\""], "de": ["\ttext \"Ich wurde\"", "\tline \"vermöbelt…\""]},
+  {"id": "Bug_maniacDougSeenText", "line": 57, "en": ["\ttext \"Why don't girls\"", "\tline \"like bug #mon?\""], "de": ["\ttext \"Warum mögen\"", "\tline \"Mädchen keine\"", "\tcont \"Käfer-#mon?\""]},
+  {"id": "Bug_maniacDougBeatenText", "line": 62, "en": ["\ttext \"No good!\""], "de": ["\ttext \"Sinnlos!\""]},
+  {"id": "Route2SignText", "line": 68, "en": ["\tpara \"Viridian City -\"", "\tline \"Pewter City\""], "de": ["\tpara \"Vertania City -\"", "\tline \"Marmoria City\""]}
+]

@@ -1,0 +1,8 @@
+[
+  {"id": "GoldenrodDeptStore3FSuperNerdText", "line": 22, "en": ["\ttext \"I, I, I'm really\"", "\tline \"impatient!\""], "de": ["\ttext \"I-ich bin so\"", "\tline \"ungeduldig!\""]},
+  {"id": "GoldenrodDeptStore3FSuperNerdText", "line": 25, "en": ["\tpara \"I use X Speed in\"", "\tline \"battle to speed up\"", "\tcont \"my #mon.\""], "de": ["\tpara \"Im Kampf nehme ich\"", "\tline \"X-Initiative.\"", "", "\tpara \"So sind meine\"", "\tline \"#mon schneller!\""]},
+  {"id": "GoldenrodDeptStore3FRockerText", "line": 31, "en": ["\ttext \"Hey! When you bat-\"", "\tline \"tle, do you use\"", "\tcont \"X Sp.Atk?\""], "de": ["\ttext \"Hey! Setzt du im\"", "\tline \"Kampf X-Sp.-Ang.\"", "\tcont \"ein?\""]},
+  {"id": "GoldenrodDeptStore3FRockerText", "line": 35, "en": ["\tpara \"It's awesome. It\"", "\tline \"really jacks up\"", "\tcont \"Special Attack!\""], "de": ["\tpara \"Das ist genial!\"", "", "\tpara \"Dein Sp.-Ang.\"", "\tline \"geht durch die\"", "\tcont \"Decke!\""]},
+  {"id": "GoldenrodDeptStore3FDirectoryText", "line": 41, "en": ["\ttext \"For Victory\"", "\tline \"Seekers\""], "de": ["\ttext \"Für alle, die\"", "\tline \"siegen wollen!\""]},
+  {"id": "GoldenrodDeptStore3FDirectoryText", "line": 44, "en": ["\tpara \"3F Battle\"", "\tline \"   Collection\""], "de": ["\tpara \"2. OG Kampfbedarf\""]}
+]

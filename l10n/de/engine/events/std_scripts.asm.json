@@ -1,0 +1,11 @@
+[
+  {"id": "DayToTextScript.SundayText", "line": 342, "en": ["\tdb \"Sunday@\""], "de": ["\tdb \"Sonntag@\""]},
+  {"id": "DayToTextScript.MondayText", "line": 344, "en": ["\tdb \"Monday@\""], "de": ["\tdb \"Montag@\""]},
+  {"id": "DayToTextScript.TuesdayText", "line": 346, "en": ["\tdb \"Tuesday@\""], "de": ["\tdb \"Dienstag@\""]},
+  {"id": "DayToTextScript.WednesdayText", "line": 348, "en": ["\tdb \"Wednesday@\""], "de": ["\tdb \"Mittwoch@\""]},
+  {"id": "DayToTextScript.ThursdayText", "line": 350, "en": ["\tdb \"Thursday@\""], "de": ["\tdb \"Donnerstag@\""]},
+  {"id": "DayToTextScript.FridayText", "line": 352, "en": ["\tdb \"Friday@\""], "de": ["\tdb \"Freitag@\""]},
+  {"id": "DayToTextScript.SaturdayText", "line": 354, "en": ["\tdb \"Saturday@\""], "de": ["\tdb \"Samstag@\""]},
+  {"id": "CoinVendor_IntroScript.MenuData2", "line": 1597, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "VendingMachineScript.MenuData2", "line": 1714, "en": ["\tdb \"Fresh Water  ¥200@\"", "\tdb \"Soda Pop     ¥300@\"", "\tdb \"Lemonade     ¥350@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Tafelwasser  ¥200@\"", "\tdb \"Sprudel      ¥300@\"", "\tdb \"Limonade     ¥350@\"", "\tdb \"Zurück@\""]}
+]

@@ -1,0 +1,10 @@
+[
+  {"id": "GenericTrainerCoupleErikandsara1", "line": 25, "en": ["\ttext \"Erik: I used to\"", "\tline \"get lost in the\"", "\tcont \"Safari Zone.\""], "de": ["\ttext \"Erik: Früher\"", "\tline \"habe ich mich\"", "\tcont \"in der Safari-Zone\"", "\tcont \"ständig verlaufen.\""]},
+  {"id": "GenericTrainerCoupleErikandsara1", "line": 29, "en": ["\tpara \"Now it's become\"", "\tline \"our favorite\"", "\tcont \"quiet spot.\""], "de": ["\tpara \"Heute ist das\"", "\tline \"unser liebster\"", "\tcont \"Ort, wenn wir\"", "\tcont \"unsere Ruhe\"", "\tcont \"haben wollen.\""]},
+  {"id": "GenericTrainerCoupleErikandsara1.SeenText", "line": 35, "en": ["\ttext \"Erik: You found\"", "\tline \"our secret spot?!\""], "de": ["\ttext \"Erik: Du hast\"", "\tline \"unser Versteck\"", "\tcont \"gefunden?!\""]},
+  {"id": "GenericTrainerCoupleErikandsara1.BeatenText", "line": 40, "en": ["\ttext \"Erik: Not so\"", "\tline \"secret now…\""], "de": ["\ttext \"Erik: So geheim\"", "\tline \"ist unser Versteck\"", "\tcont \"jetzt wohl\"", "\tcont \"nicht mehr…\""]},
+  {"id": "GenericTrainerCoupleErikandsara2", "line": 47, "en": ["\ttext \"Sara: We had our\"", "\tline \"first date at the\"", "\tcont \"Safari Zone.\""], "de": ["\ttext \"Sara: Unser erstes\"", "\tline \"Date hatten wir in\"", "\tcont \"der Safari-Zone.\""]},
+  {"id": "GenericTrainerCoupleErikandsara2", "line": 51, "en": ["\tpara \"It's been three\"", "\tline \"years now!\""], "de": ["\tpara \"Das ist jetzt\"", "\tline \"schon drei\"", "\tcont \"Jahre her!\""]},
+  {"id": "GenericTrainerCoupleErikandsara2.SeenText", "line": 56, "en": ["\ttext \"Sara: You found\"", "\tline \"our secret spot?!\""], "de": ["\ttext \"Sara: Du hast\"", "\tline \"unser Versteck\"", "\tcont \"gefunden?!\""]},
+  {"id": "GenericTrainerCoupleErikandsara2.BeatenText", "line": 61, "en": ["\ttext \"Sara: Not so\"", "\tline \"secret now…\""], "de": ["\ttext \"Sara: So geheim\"", "\tline \"ist unser Versteck\"", "\tcont \"jetzt wohl\"", "\tcont \"nicht mehr…\""]}
+]

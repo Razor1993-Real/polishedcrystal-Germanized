@@ -1,0 +1,11 @@
+[
+  {"id": "GoldenrodDeptStoreB1FBlackBelt1Text", "line": 56, "en": ["\ttext \"Hey, kid! You're\"", "\tline \"holding us up!\""], "de": ["\ttext \"He, du hältst uns\"", "\tline \"auf!\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt1Text", "line": 59, "en": ["\tpara \"Our policy is to\"", "\tline \"work behind the\""], "de": ["\tpara \"Hier im Lager\"", "\tline \"arbeiten wir im\"", "\tcont \"Verborgenen.\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt1Text", "line": 62, "en": ["\tpara \"scenes where no\"", "\tline \"one can see us!\""], "de": ["\tpara \"Niemand soll uns\"", "\tline \"dabei sehen!\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt2Text", "line": 67, "en": ["\ttext \"I lose my passion\"", "\tline \"for work if some-\"", "\tcont \"one's watching.\""], "de": ["\ttext \"Wenn mir jemand\"", "\tline \"zusieht, vergeht\"", "\tcont \"mir die Lust\"", "\tcont \"an der Arbeit.\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt2Text", "line": 71, "en": ["\tpara \"Come on, kid,\"", "\tline \"scoot!\""], "de": ["\tpara \"Also los, hau ab!\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt3Text", "line": 76, "en": ["\ttext \"Oohah! Oohah!\""], "de": ["\ttext \"Hau ruck!\"", "\tline \"Hau ruck!\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt3Text", "line": 78, "en": ["\tpara \"The stuff on the\"", "\tline \"ground's junk.\""], "de": ["\tpara \"Das Zeug am Boden\"", "\tline \"ist Krimskrams.\""]},
+  {"id": "GoldenrodDeptStoreB1FBlackBelt3Text", "line": 81, "en": ["\tpara \"Take it if you\"", "\tline \"want it!\""], "de": ["\tpara \"Nimm mit, was du\"", "\tline \"willst!\""]},
+  {"id": "GoldenrodDeptStoreB1FMachokeText", "line": 86, "en": ["\ttext \"Machoke: Maaacho!\""], "de": ["\ttext \"Maschock: Maaasch!\""]}
+]

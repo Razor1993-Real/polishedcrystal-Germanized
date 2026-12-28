@@ -1,0 +1,4 @@
+[
+  {"id": "SummaryScreen_GreenPage.NoHeldItemString", "line": 92, "en": ["\tdb \"No held item@\""], "de": ["\tdb \"Kein Item@\""]},
+  {"id": "SummaryScreen_GreenPage.String_PowAcc", "line": 248, "en": ["\tdb \"  <BOLDP>/   %@\""], "de": ["\tdb \"  S/   %@\""]}
+]

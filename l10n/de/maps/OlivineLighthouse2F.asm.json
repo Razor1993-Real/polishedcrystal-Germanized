@@ -1,0 +1,14 @@
+[
+  {"id": "GentlemanAlfredScript", "line": 31, "en": ["\ttext \"Up top is a #-\"", "\tline \"mon that keeps the\"", "\tcont \"Lighthouse lit.\""], "de": ["\ttext \"Ganz oben lebt\"", "\tline \"ein #mon, das\"", "\tcont \"für das Licht im\"", "\tcont \"Leuchtturm sorgt.\""]},
+  {"id": "GentlemanAlfredScript", "line": 35, "en": ["\tpara \"But I hear that\"", "\tline \"it's sick now and\""], "de": ["\tpara \"Jetzt soll\"", "\tline \"es krank sein.\""]},
+  {"id": "GentlemanAlfredScript", "line": 38, "en": ["\tpara \"can't be cured by\"", "\tline \"ordinary medicine.\""], "de": ["\tpara \"Gewöhnliche\"", "\tline \"Medizin hilft\"", "\tcont \"wohl nicht.\""]},
+  {"id": "SailorHuey1SeenText", "line": 165, "en": ["\ttext \"Men of the sea are\"", "\tline \"always spoiling\"", "\tcont \"for a good fight!\""], "de": ["\ttext \"Wir Seeleute\"", "\tline \"sind immer\"", "\tcont \"für einen guten\"", "\tcont \"Kampf zu haben!\""]},
+  {"id": "SailorHuey1BeatenText", "line": 171, "en": ["\ttext \"Urf!\"", "\tline \"I lose!\""], "de": ["\ttext \"Uff! Ich habe\"", "\tline \"verloren!\""]},
+  {"id": "GentlemanAlfredSeenText", "line": 176, "en": ["\ttext \"Hm? This is no\"", "\tline \"place for playing.\""], "de": ["\ttext \"Hm? Dies ist kein\"", "\tline \"Ort für Spielchen.\""]},
+  {"id": "GentlemanAlfredBeatenText", "line": 181, "en": ["\ttext \"Ah! I can see that\"", "\tline \"you're serious.\""], "de": ["\ttext \"Ah! Ich sehe, du\"", "\tline \"meinst es ernst.\""]},
+  {"id": "GentlemanAlfredFinalText", "line": 186, "en": ["\ttext \"Up top is a #-\"", "\tline \"mon that keeps the\"", "\tcont \"Lighthouse lit.\""], "de": ["\ttext \"Ganz oben sorgt\"", "\tline \"ein #mon\"", "\tcont \"für das Licht\"", "\tcont \"im Leuchtturm.\""]},
+  {"id": "GentlemanAlfredFinalText", "line": 190, "en": ["\tpara \"You helped cure\"", "\tline \"its sickness?\""], "de": ["\tpara \"Du hast geholfen,\"", "\tline \"es zu heilen?\""]},
+  {"id": "GentlemanAlfredFinalText", "line": 193, "en": ["\tpara \"You've done us a\"", "\tline \"real service!\""], "de": ["\tpara \"Damit hast du uns\"", "\tline \"einen großen\"", "\tcont \"Dienst erwiesen!\""]},
+  {"id": "SailorHueyGiveProteinText", "line": 198, "en": ["\ttext \"Man! You're as\"", "\tline \"tough as ever!\""], "de": ["\ttext \"Mann! Du bist\"", "\tline \"so stark\"", "\tcont \"wie eh und je!\""]},
+  {"id": "SailorHueyGiveProteinText", "line": 201, "en": ["\tpara \"Anyway, here's\"", "\tline \"that medicine from\"", "\tcont \"before.\""], "de": ["\tpara \"Hier ist noch\"", "\tline \"das Protein vom\"", "\tcont \"letzten Mal!\""]}
+]

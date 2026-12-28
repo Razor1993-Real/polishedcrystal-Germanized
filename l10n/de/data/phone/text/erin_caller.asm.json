@@ -1,0 +1,18 @@
+[
+  {"id": "ErinMonIsMuchStrongerText", "line": 2, "en": ["\ttext_ram wStringBuffer3"], "de": ["\ttext \"\"", "\ttext_ram wStringBuffer3"]},
+  {"id": "ErinMonIsMuchStrongerText", "line": 3, "en": ["\ttext \"'s \""], "de": ["\ttext \"s\"", "\tline \"\""]},
+  {"id": "ErinMonIsMuchStrongerText", "line": 5, "en": ["\tline \"is much stronger\"", "\tcont \"than before!\""], "de": ["\ttext \" ist\"", "\tcont \"viel stärker als\"", "\tcont \"früher!\""]},
+  {"id": "ErinDefeatedMonText", "line": 10, "en": ["\ttext \"And, and…\"", "\tline \"I just battled and\"", "\tcont \"beat \""], "de": ["\ttext \"Und, und…\"", "\tline \"Ich habe gerade\"", "\tcont \"ein \""]},
+  {"id": "ErinDefeatedMonText", "line": 14, "en": ["\ttext \"!\""], "de": ["\tcont \"besiegt!\""]},
+  {"id": "ErinDefeatedMonText", "line": 16, "en": ["\tpara \"I've raised my\"", "\tline \"#mon properly!\""], "de": ["\tpara \"Siehst du, wie gut\"", "\tline \"ich meine #mon\"", "\tcont \"trainiert habe?\""]},
+  {"id": "ErinLostAMonText", "line": 21, "en": ["\ttext \"But, but…\""], "de": ["\ttext \"Aber, aber… Schon\"", "\tline \"wieder ist mir ein\"", "\tcont \"wildes \"", "\ttext_ram wStringBuffer4", "\tcont \"entwischt!\""]},
+  {"id": "ErinLostAMonText", "line": 23, "en": ["\tpara \"A wild \"", "\ttext_ram wStringBuffer4", "\tline \"got away from me\"", "", "\tpara \"again. It's just\"", "\tline \"not fair!\""], "de": ["\tpara \"Das ist so gemein!\""]},
+  {"id": "ErinBattleRematchText", "line": 32, "en": ["\ttext \"I'm Erin. Want to\"", "\tline \"battle me again?\""], "de": ["\ttext \"Hier ist Lotte!\"", "\tline \"Kämpfen wir noch\"", "\tcont \"mal gegeneinander?\""]},
+  {"id": "ErinBattleRematchText", "line": 35, "en": ["\tpara \"I won't lose this\"", "\tline \"time!\""], "de": ["\tpara \"Diesmal verliere\"", "\tline \"ich nicht!\""]},
+  {"id": "ErinBattleRematchText", "line": 38, "en": ["\tpara \"I'll be waiting on\"", "\tline \"\""], "de": ["\tpara \"Wir sehen uns\"", "\tline \"auf \""]},
+  {"id": "ErinHangUpText", "line": 45, "en": ["\ttext \"See you. Bye-bye!\""], "de": ["\ttext \"Bis denn. Tschüss!\""]},
+  {"id": "ErinWorkingHardText", "line": 49, "en": ["\ttext \"I'm working hard\"", "\tline \"to raise my\""], "de": ["\ttext \"Ich trainiere\"", "\tline \"fleißig mit meinen\""]},
+  {"id": "ErinWorkingHardText", "line": 53, "en": ["\tpara \"Come back for\"", "\tline \"another battle!\""], "de": ["\tpara \"Komm bald wieder,\"", "\tline \"dann kämpfen\"", "\tcont \"wir noch mal!\""]},
+  {"id": "ErinComeBattleText", "line": 59, "en": ["\tline \"Come battle Erin!\""], "de": ["\tline \"Komm und kämpf\"", "\tcont \"gegen Lotte!\""]},
+  {"id": "ErinComeBattleText", "line": 61, "en": ["\tpara \"I'll be waiting on\"", "\tline \"\""], "de": ["\tpara \"Wir sehen uns\"", "\tline \"auf \""]}
+]

@@ -1,0 +1,10 @@
+[
+  {"id": "Route12SuperRodHouseFishingGuruScript.GaveSuperRodText", "line": 33, "en": ["\ttext \"Try your hand at\"", "\tline \"fishing wherever\"", "\tcont \"there is water.\""], "de": ["\ttext \"Wirf die Angel\"", "\tline \"aus, wo immer\"", "\tcont \"du Wasser findest.\""]},
+  {"id": "Route12SuperRodHouseFishingGuruScript.GaveSuperRodText", "line": 37, "en": ["\tpara \"Remember--you can\"", "\tline \"catch different\"", "", "\tpara \"#mon using\"", "\tline \"different Rods.\""], "de": ["\tpara \"Denk dran,\"", "\tline \"mit jeder Angel\"", "\tcont \"kannst du andere\"", "\tcont \"#mon fangen.\""]},
+  {"id": "OfferSuperRodText", "line": 51, "en": ["\ttext \"I'm the Fishing\"", "\tline \"Guru's younger\"", "\tcont \"brother.\""], "de": ["\ttext \"Ich bin\"", "\tline \"der kleine Bruder\"", "\tcont \"des Angelprofis.\""]},
+  {"id": "OfferSuperRodText", "line": 55, "en": ["\tpara \"I can see that you\"", "\tline \"like fishing.\""], "de": ["\tpara \"Dir sieht man\"", "\tline \"gleich an, dass\"", "\tcont \"du gern angelst!\""]},
+  {"id": "OfferSuperRodText", "line": 58, "en": ["\tpara \"There's no doubt\"", "\tline \"in my mind at all!\"", "", "\tpara \"So? I know I'm\"", "\tline \"right.\""], "de": ["\tpara \"Na, hab ich recht?\""]},
+  {"id": "GiveSuperRodText", "line": 66, "en": ["\ttext \"Yes, yes. Just as\"", "\tline \"I thought!\""], "de": ["\ttext \"Ha, ich wusste es!\""]},
+  {"id": "GiveSuperRodText", "line": 69, "en": ["\tpara \"Here, fishing fan!\"", "\tline \"Take this--it's a\"", "\tcont \"Super Rod.\""], "de": ["\tpara \"Hier, für einen\"", "\tline \"echten Angelfan\"", "\tcont \"wie dich!\"", "\tcont \"Eine Superangel!\""]},
+  {"id": "DontWantSuperRodText", "line": 75, "en": ["\ttext \"Huh? My own eyes\"", "\tline \"deceived me?\""], "de": ["\ttext \"Was? Haben mich\"", "\tline \"meine Augen\"", "\tcont \"getäuscht?\""]}
+]

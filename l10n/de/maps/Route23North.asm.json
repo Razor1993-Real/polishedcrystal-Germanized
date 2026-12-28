@@ -1,0 +1,16 @@
+[
+  {"id": "VictoryRoadSignText", "line": 44, "en": ["\ttext \"Victory Road\""], "de": ["\ttext \"Siegesstraße\""]},
+  {"id": "Route23NorthHealOfficerScript", "line": 58, "en": ["\ttext \"The #mon League\"", "\tline \"awaits you!\""], "de": ["\ttext \"Die #mon-Liga\"", "\tline \"wartet auf dich!\""]},
+  {"id": "Route23NorthHealOfficerScript", "line": 61, "en": ["\tpara \"Just don't give up,\"", "\tline \"OK?\""], "de": ["\tpara \"Gib bloß nicht\"", "\tline \"auf, ja?\""]},
+  {"id": "Route23NorthHealOfficerScript.IntroText", "line": 66, "en": ["\ttext \"You need to be\"", "\tline \"ready to face\""], "de": ["\ttext \"Auf der\"", "\tline \"Siegesstraße musst\"", "\tcont \"du auf alles\"", "\tcont \"gefasst sein.\""]},
+  {"id": "Route23NorthHealOfficerScript.IntroText", "line": 69, "en": ["\tpara \"anything on\"", "\tline \"Victory Road.\"", "", "\tpara \"Let me give you a\"", "\tline \"bit of encourage-\"", "\tcont \"ment!\""], "de": ["\tpara \"Komm, ich mache\"", "\tline \"deine #mon\"", "\tcont \"wieder fit!\""]},
+  {"id": "Route23NorthMineralBadgeTriggerScript.MineralBadgeText", "line": 93, "en": ["\tdb \"Mineral Badge@\""], "de": ["\tdb \"Stahlorden@\""]},
+  {"id": "Route23NorthGlacierBadgeTriggerScript.GlacierBadgeText", "line": 111, "en": ["\tdb \"Glacier Badge@\""], "de": ["\tdb \"Eisorden@\""]},
+  {"id": "Route23NorthRisingBadgeTriggerScript.RisingBadgeText", "line": 129, "en": ["\tdb \"Rising Badge@\""], "de": ["\tdb \"Drachenorden@\""]},
+  {"id": "Route23OfficerNoBadgeScript.NoBadgeText", "line": 139, "en": ["\ttext \"You don't have the\""], "de": ["\ttext \"Dir fehlt noch der\""]},
+  {"id": "Route23OfficerNoBadgeScript.NoBadgeText", "line": 142, "en": ["\ttext \" yet!\""], "de": ["\ttext \"!\""]},
+  {"id": "Route23OfficerNoBadgeScript.NoBadgeText", "line": 144, "en": ["\tpara \"You have to have\"", "\tline \"it to get to the\"", "\tcont \"#mon League!\""], "de": ["\tpara \"Ohne ihn kommst du\"", "\tline \"nicht zur\"", "\tcont \"#mon-Liga!\""]},
+  {"id": "Route23OfficerHaveBadgeScript", "line": 155, "en": ["\ttext \"OK then! Please,\"", "\tline \"go right ahead!\""], "de": ["\ttext \"In Ordnung! Bitte\"", "\tline \"geh weiter!\""]},
+  {"id": "Route23OfficerHaveBadgeScript.SeeBadgeText", "line": 160, "en": ["\ttext \"Oh! That is the\""], "de": ["\ttext \"Oh! Das ist der\""]},
+  {"id": "Route23OfficerNeedBadgeText", "line": 167, "en": ["\ttext \"You can pass here\"", "\tline \"only if you have\"", "\tcont \"the \""], "de": ["\ttext \"Du brauchst hier\"", "\tline \"den \""]}
+]

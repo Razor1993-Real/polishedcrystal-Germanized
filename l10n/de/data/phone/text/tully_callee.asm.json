@@ -1,0 +1,22 @@
+[
+  {"id": "TullyAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "TullyAnswerPhoneText", "line": 7, "en": ["\tpara \"Oh, Good morning,\""], "de": ["\tpara \"Oh, guten Morgen,\""]},
+  {"id": "TullyAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyAnswerPhoneDayText", "line": 15, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "TullyAnswerPhoneDayText", "line": 17, "en": ["\tpara \"That voice…\"", "\tline \"<PLAYER>, right?\""], "de": ["\tpara \"Diese Stimme…\"", "\tline \"<PLAYER>, richtig?\""]},
+  {"id": "TullyAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyAnswerPhoneNiteText", "line": 25, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "TullyAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"This must be\"", "\tline \"<PLAYER>!\""], "de": ["\tpara \"Das muss <PLAYER>\"", "\tline \"sein!\""]},
+  {"id": "TullyGreetText", "line": 32, "en": ["\ttext \"Hello!\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyGreetText", "line": 35, "en": ["\ttext \" here…\""], "de": ["\ttext \"!\""]},
+  {"id": "TullyGreetText", "line": 37, "en": ["\tpara \"Good morning! The\"", "\tline \"weather's great!\""], "de": ["\tpara \"Guten Morgen! Das\"", "\tline \"Wetter ist toll!\""]},
+  {"id": "TullyGreetDayText", "line": 42, "en": ["\ttext \"Hello!\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyGreetDayText", "line": 45, "en": ["\ttext \" here…\""], "de": ["\ttext \"!\""]},
+  {"id": "TullyGreetDayText", "line": 47, "en": ["\tpara \"What a perfect day\"", "\tline \"for fishing!\""], "de": ["\tpara \"Ein perfekter Tag\"", "\tline \"zum Angeln!\""]},
+  {"id": "TullyGreetNiteText", "line": 52, "en": ["\ttext \"Hello!\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "TullyGreetNiteText", "line": 55, "en": ["\ttext \" here…\""], "de": ["\ttext \"!\""]},
+  {"id": "TullyGreetNiteText", "line": 57, "en": ["\tpara \"It's a great night\"", "\tline \"for fishing!\""], "de": ["\tpara \"Die perfekte Nacht\"", "\tline \"zum Angeln!\""]},
+  {"id": "TullyGenericText", "line": 62, "en": ["\ttext \"How's your trip\"", "\tline \"coming along?\""], "de": ["\ttext \"Wie läuft\"", "\tline \"deine Reise?\""]},
+  {"id": "TullyGenericText", "line": 65, "en": ["\tpara \"I can't complain\"", "\tline \"about my fishing!\""], "de": ["\tpara \"Bei mir beißen die\"", "\tline \"Fische ganz gut!\""]}
+]

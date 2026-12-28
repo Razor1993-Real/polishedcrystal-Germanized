@@ -1,0 +1,5 @@
+[
+  {"id": "PlaceDiplomaPage1OnScreen.PlayerString", "line": 35, "en": ["\ttext \"Player\""], "de": ["\ttext \"Name\""]},
+  {"id": "PlaceDiplomaPage1OnScreen.DiplomaString", "line": 39, "en": ["\ttext \"This certifies\"", "\tnext \"that you have\"", "\tnext \"completed the\"", "\tnext \"National #dex.\"", "\tnext \"Congratulations!\""], "de": ["\ttext \"Du hast den\"", "\tnext \"Nationalen\"", "\tnext \"Pokédex\"", "\tnext \"vervollständigt!\"", "\tnext \"Glückwunsch!\""]},
+  {"id": "PlaceDiplomaPage2OnScreen.PlayTime", "line": 72, "en": ["\ttext \"Play Time\""], "de": ["\ttext \"Spielzeit\""]}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": "IcePathB1FSetUpStoneTable.FinishBoulder", "line": 74, "en": ["\ttext \"The boulder fell\"", "\tline \"through.\""], "de": ["\ttext \"Der Felsen ist\"", "\tline \"durch das Loch\"", "\tcont \"gefallen!\""]},
+  {"id": "GenericTrainerBoarderMax", "line": 81, "en": ["\ttext \"I'm not giving up!\""], "de": ["\ttext \"Ich gebe nicht\"", "\tline \"auf!\""]},
+  {"id": "GenericTrainerSkierBecky", "line": 87, "en": ["\ttext \"Don't forget to\"", "\tline \"wear a scarf!\""], "de": ["\ttext \"Vergiss deinen\"", "\tline \"Schal nicht!\""]},
+  {"id": "BoarderMaxSeenText", "line": 92, "en": ["\ttext \"Blackthorn can't be\"", "\tline \"much farther…\""], "de": ["\ttext \"Bis Ebenholz City\"", "\tline \"kann es nicht mehr\"", "\tcont \"weit sein…\""]},
+  {"id": "BoarderMaxBeatenText", "line": 97, "en": ["\ttext \"Wiped out!\""], "de": ["\ttext \"Voll hingeflogen!\""]},
+  {"id": "SkierBeckySeenText", "line": 101, "en": ["\ttext \"I can see my\"", "\tline \"breath freezing!\""], "de": ["\ttext \"Mein Atem gefriert\"", "\tline \"vor meinen Augen!\""]},
+  {"id": "SkierBeckyBeatenText", "line": 106, "en": ["\ttext \"Achoo!\""], "de": ["\ttext \"Hatschi!\""]}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "GenericTrainerSuper_nerdGregg", "line": 27, "en": ["\ttext \"The Magnet Train\"", "\tline \"is fast, but it\"", "\tcont \"can't drift.\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"ist schnell,\"", "\tcont \"aber driften\"", "\tcont \"kann er nicht.\""]},
+  {"id": "GenericTrainerSuper_nerdGregg.SeenText", "line": 33, "en": ["\ttext \"These carts are\"", "\tline \"lame! They can't\"", "\tcont \"drift at all!\""], "de": ["\ttext \"Diese Loren\"", "\tline \"sind öde!\"", "", "\tpara \"Damit kann man\"", "\tline \"überhaupt nicht\"", "\tcont \"driften!\""]},
+  {"id": "GenericTrainerSuper_nerdGregg.BeatenText", "line": 39, "en": ["\ttext \"I don't care!\""], "de": ["\ttext \"Ist mir doch egal!\""]},
+  {"id": "GenericTrainerScientistDexter", "line": 45, "en": ["\ttext \"I work for the\"", "\tline \"Power Plant.\""], "de": ["\ttext \"Ich arbeite\"", "\tline \"im Kraftwerk.\""]},
+  {"id": "GenericTrainerScientistDexter", "line": 48, "en": ["\tpara \"We use the water-\"", "\tline \"fall from this\"", "\tcont \"cave for clean,\"", "\tcont \"renewable energy!\""], "de": ["\tpara \"Mit dem Wasserfall\"", "\tline \"hier in der Höhle\"", "\tcont \"gewinnen\"", "\tcont \"wir saubere,\"", "\tcont \"erneuerbare\"", "\tcont \"Energie!\""]},
+  {"id": "GenericTrainerScientistDexter.SeenText", "line": 55, "en": ["\ttext \"I'm a hydrologist\"", "\tline \"first, and a\"", "\tcont \"trainer second.\""], "de": ["\ttext \"In erster Linie\"", "\tline \"bin ich Hydrologe.\"", "", "\tpara \"Trainer bin ich\"", "\tline \"erst in zweiter\"", "\tcont \"Linie.\""]},
+  {"id": "GenericTrainerScientistDexter.BeatenText", "line": 61, "en": ["\ttext \"I should stick to\"", "\tline \"hydrology…\""], "de": ["\ttext \"Ich sollte wohl\"", "\tline \"bei der Hydrologie\"", "\tcont \"bleiben…\""]},
+  {"id": "TrainerGuitaristmBiff.Script", "line": 72, "en": ["\ttext \"I love heavy metal\"", "\tline \"and heavy metals!\""], "de": ["\ttext \"Ich liebe Heavy\"", "\tline \"Metal und\"", "\tcont \"Schwermetalle!\""]},
+  {"id": "TrainerGuitaristmBiff.SeenText", "line": 77, "en": ["\ttext \"I dig rock and\"", "\tline \"dig rock!\""], "de": ["\ttext \"Ich steh auf Rock\"", "\tline \"und klopf\"", "\tcont \"auf Fels!\""]},
+  {"id": "TrainerGuitaristmBiff.BeatenText", "line": 82, "en": ["\ttext \"Ground into the\"", "\tline \"ground!\""], "de": ["\ttext \"In Grund und Boden\"", "\tline \"gestampft!\""]}
+]

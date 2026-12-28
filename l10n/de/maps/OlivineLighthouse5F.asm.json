@@ -1,0 +1,11 @@
+[
+  {"id": "GenericTrainerBird_keeperDenis", "line": 30, "en": ["\ttext \"My #mon learned\"", "\tline \"how to use Fly in\"", "\tcont \"the Yellow Forest.\""], "de": ["\ttext \"Meine #mon\"", "\tline \"haben im\"", "\tcont \"Goldgelben Wald\"", "\tcont \"Fliegen gelernt.\""]},
+  {"id": "GenericTrainerBird_keeperDenis", "line": 34, "en": ["\tpara \"Well, since I'm a\"", "\tline \"loser, I'll Fly\"", "\tcont \"across the sea…\""], "de": ["\tpara \"Na ja, jetzt,\"", "\tline \"wo ich verloren\"", "\tcont \"habe, fliege\"", "\tcont \"ich übers Meer…\""]},
+  {"id": "GenericTrainerSailorErnest", "line": 42, "en": ["\ttext \"A Gym Leader isn't\"", "\tline \"just about being\"", "", "\tpara \"strong. A Leader\"", "\tline \"also needs to be\"", "\tcont \"compassionate.\""], "de": ["\ttext \"Ein Arenaleiter\"", "\tline \"braucht\"", "\tcont \"außer Stärke\"", "\tcont \"auch Mitgefühl.\""]},
+  {"id": "SailorErnestSeenText", "line": 51, "en": ["\ttext \"I wanted to battle\"", "\tline \"Jasmine, but she's\""], "de": ["\ttext \"Ich wollte gegen\"", "\tline \"Jasmin antreten,\"", "\tcont \"aber ihr war nicht\"", "\tcont \"nach Kämpfen\"", "\tcont \"zumute.\""]},
+  {"id": "SailorErnestSeenText", "line": 54, "en": ["\tpara \"not up to it now.\"", "\tline \"So, how about you?\""], "de": ["\tpara \"Wie wär's mit dir?\""]},
+  {"id": "SailorErnestBeatenText", "line": 59, "en": ["\ttext \"Whoa, whoa. You're\"", "\tline \"overwhelming!\""], "de": ["\ttext \"Wow, wow! Gegen\"", "\tline \"dich hab ich ja\"", "\tcont \"keine Chance!\""]},
+  {"id": "Bird_keeperDenisSeenText", "line": 64, "en": ["\ttext \"We're pretty high\"", "\tline \"up here. My bird\""], "de": ["\ttext \"Wir sind hier ganz\"", "\tline \"schön weit oben.\""]},
+  {"id": "Bird_keeperDenisSeenText", "line": 67, "en": ["\tpara \"#mon are in\"", "\tline \"prime form.\""], "de": ["\tpara \"Meine\"", "\tline \"Vogel-#mon sind\"", "\tcont \"in Bestform!\""]},
+  {"id": "Bird_keeperDenisBeatenText", "line": 72, "en": ["\ttext \"Oops…They crashed…\""], "de": ["\ttext \"Ups… Sie sind\"", "\tline \"abgestürzt…\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "GenericTrainerLassConnie", "line": 29, "en": ["\ttext \"Right. Anybody\"", "\tline \"would be worried\""], "de": ["\ttext \"Stimmt.\"", "\tline \"Jeder würde sich\"", "\tcont \"Sorgen machen,\""]},
+  {"id": "GenericTrainerLassConnie", "line": 32, "en": ["\tpara \"if their own #-\"", "\tline \"mon were hurt.\""], "de": ["\tpara \"wenn sein #mon\"", "\tline \"verletzt wäre.\""]},
+  {"id": "GenericTrainerLassConnie", "line": 35, "en": ["\tpara \"I'll pray for the\"", "\tline \"#mon here, so\""], "de": ["\tpara \"Ich bete dafür,\"", "\tline \"dass es bald\"", "\tcont \"gesund wird.\""]},
+  {"id": "GenericTrainerLassConnie", "line": 38, "en": ["\tpara \"Jasmine can come\"", "\tline \"back to the Gym.\""], "de": ["\tpara \"Dann kann\"", "\tline \"Jasmin zurück\"", "\tcont \"in die Arena.\""]},
+  {"id": "SailorKentScript", "line": 51, "en": ["\ttext \"Speaking of sick,\"", "\tline \"I've heard there's\"", "", "\tpara \"a good Pharmacy in\"", "\tline \"Cianwood.\""], "de": ["\ttext \"Apropos krank…\"", "\tline \"In Anemonia City\"", "\tcont \"soll es eine gute\"", "\tcont \"Apotheke geben.\""]},
+  {"id": "SailorKentSeenText", "line": 59, "en": ["\ttext \"Jasmine must be\"", "\tline \"worried sick about\"", "\tcont \"the #mon here.\""], "de": ["\ttext \"Jasmin ist ganz\"", "\tline \"krank vor Sorge um\"", "\tcont \"das #mon hier.\""]},
+  {"id": "SailorKentSeenText", "line": 63, "en": ["\tpara \"She won't even\"", "\tline \"smile these days.\""], "de": ["\tpara \"Sie lächelt\"", "\tline \"nicht mal mehr.\""]},
+  {"id": "SailorKentBeatenText", "line": 68, "en": ["\ttext \"I can't manage a\"", "\tline \"smile either…\""], "de": ["\ttext \"Mir ist auch nicht\"", "\tline \"zum Lächeln\"", "\tcont \"zumute…\""]},
+  {"id": "SailorKentFinalText", "line": 73, "en": ["\ttext \"The #mon here\"", "\tline \"is well again.\""], "de": ["\ttext \"Das #mon ist\"", "\tline \"wieder gesund!\""]},
+  {"id": "SailorKentFinalText", "line": 76, "en": ["\tpara \"Cianwood Pharmacy\"", "\tline \"lived up to its\"", "\tcont \"reputation!\""], "de": ["\tpara \"Die Apotheke in\"", "\tline \"Anemonia City wird\"", "\tcont \"ihrem Ruf gerecht!\""]},
+  {"id": "LassConnieSeenText", "line": 82, "en": ["\ttext \"Jasmine is this\"", "\tline \"city's Gym Leader.\""], "de": ["\ttext \"Jasmin ist\"", "\tline \"die Arenaleiterin\"", "\tcont \"dieser Stadt.\""]},
+  {"id": "LassConnieSeenText", "line": 85, "en": ["\tpara \"I mean to bring\"", "\tline \"her back with me.\""], "de": ["\tpara \"Ich werde\"", "\tline \"sie zurückholen.\""]},
+  {"id": "LassConnieSeenText", "line": 88, "en": ["\tpara \"Nobody had better\"", "\tline \"get in my way!\""], "de": ["\tpara \"Wehe, es stellt\"", "\tline \"sich mir jemand\"", "\tcont \"in den Weg!\""]},
+  {"id": "LassConnieBeatenText", "line": 93, "en": ["\ttext \"Aaack! My #mon!\""], "de": ["\ttext \"Aaah! Meine\"", "\tline \"#mon!\""]}
+]

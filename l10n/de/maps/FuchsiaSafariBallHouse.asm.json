@@ -1,0 +1,11 @@
+[
+  {"id": "FuchsiaSafariBallHouseOfficerScript", "line": 29, "en": ["\ttext \"What will I do\"", "\tline \"with them all?\""], "de": ["\ttext \"Wohin bloß mit all\"", "\tline \"den Bällen?\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.NotEnoughMoney", "line": 58, "en": ["\ttext \"You don't have\"", "\tline \"enough money.\""], "de": ["\ttext \"Du hast nicht\"", "\tline \"genügend Geld.\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.IntroText", "line": 63, "en": ["\ttext \"I used to manage\"", "\tline \"the Safari Game.\""], "de": ["\ttext \"Früher leitete ich\"", "\tline \"das Safari-Spiel.\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.IntroText", "line": 66, "en": ["\tpara \"Now that it's\"", "\tline \"closed I need to\""], "de": ["\tpara \"Jetzt muss ich\"", "\tline \"mir anders Geld\"", "\tcont \"verdienen.\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.IntroText", "line": 69, "en": ["\tpara \"make money an-\"", "\tline \"other way.\""], "de": ["\tpara \"Ich hab noch\"", "\tline \"Safaribälle. Echte\"", "\tcont \"Sammlerstücke!\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.IntroText", "line": 72, "en": ["\tpara \"Want to buy some\"", "\tline \"leftover Safari\"", "\tcont \"Balls?\"", "", "\tpara \"They're a collec-\"", "\tline \"tor's item!\""], "de": ["\tpara \"Kaufst du mir\"", "\tline \"welche ab?\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.GoodbyeText", "line": 81, "en": ["\ttext \"Thanks, pal!\""], "de": ["\ttext \"Danke dir!\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.BagFullText", "line": 85, "en": ["\ttext \"You can't carry\"", "\tline \"them!\""], "de": ["\ttext \"Dafür hast du\"", "\tline \"keinen Platz!\""]},
+  {"id": "FuchsiaSafariBallHouseOfficerScript.MenuData2", "line": 100, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]}
+]

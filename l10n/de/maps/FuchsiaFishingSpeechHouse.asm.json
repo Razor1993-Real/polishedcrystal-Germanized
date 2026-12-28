@@ -1,0 +1,5 @@
+[
+  {"id": "FuchsiaCityFishingGuruText", "line": 19, "en": ["\ttext \"I'm the Fishing\"", "\tline \"Guru's older\"", "\tcont \"brother.\""], "de": ["\ttext \"Ich bin der große\"", "\tline \"Bruder des\"", "\tcont \"Angelprofis.\""]},
+  {"id": "FuchsiaCityFishingGuruText", "line": 23, "en": ["\tpara \"I simply looove\"", "\tline \"fishing!\""], "de": ["\tpara \"Ich liiiebe\"", "\tline \"Angeln!\""]},
+  {"id": "FuchsiaCityFishingGuruText", "line": 26, "en": ["\tpara \"If you like to\"", "\tline \"fish too, you're\"", "", "\tpara \"welcome to try\"", "\tline \"the pond in my\"", "\tcont \"back yard!\""], "de": ["\tpara \"Du auch? Versuch\"", "\tline \"dein Glück doch\"", "\tcont \"am Teich hinter\"", "\tcont \"meinem Haus!\""]}
+]

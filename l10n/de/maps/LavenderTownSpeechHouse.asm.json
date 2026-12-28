@@ -1,0 +1,5 @@
+[
+  {"id": "LavenderSpeechHousePokefanFText", "line": 18, "en": ["\ttext \"Lavender is a\"", "\tline \"tiny, quiet town\""], "de": ["\ttext \"Lavandia ist\"", "\tline \"ein kleines,\"", "\tcont \"ruhiges Städtchen\"", "\tcont \"am Fuß der Berge.\""]},
+  {"id": "LavenderSpeechHousePokefanFText", "line": 21, "en": ["\tpara \"at the foot of the\"", "\tline \"mountains.\""], "de": ["\tpara \"Seit es den\"", "\tline \"Radioturm gibt,\""]},
+  {"id": "LavenderSpeechHousePokefanFText", "line": 24, "en": ["\tpara \"It's gotten a bit\"", "\tline \"busier since the\"", "", "\tpara \"Radio Tower was\"", "\tline \"built.\""], "de": ["\tpara \"ist hier etwas\"", "\tline \"mehr los.\""]}
+]

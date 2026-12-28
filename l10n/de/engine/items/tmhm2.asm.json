@@ -1,0 +1,5 @@
+[
+  {"id": "TMHM_DisplayPocketItems.HM", "line": 210, "en": ["\tld a, '<BOLDH>'"], "de": ["\tld a, '<BOLDH>' ; bold V in the German font"]},
+  {"id": "TMHM_String_Cancel", "line": 260, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "_GetTMHMName.HMText", "line": 582, "en": ["\tdb \"HM\""], "de": ["\tdb \"VM\""]}
+]

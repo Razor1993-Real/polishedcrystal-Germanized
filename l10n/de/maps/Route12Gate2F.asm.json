@@ -1,0 +1,6 @@
+[
+  {"id": "Route12Gate2FBinoculars1", "line": 20, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust\"", "\tline \"durchs Fernrohr.\""]},
+  {"id": "Route12Gate2FBinoculars1", "line": 23, "en": ["\tpara \"A man fishing!\""], "de": ["\tpara \"Da angelt\"", "\tline \"ein Mann!\""]},
+  {"id": "Route12Gate2FBinoculars2", "line": 29, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust\"", "\tline \"durchs Fernrohr.\""]},
+  {"id": "Route12Gate2FBinoculars2", "line": 32, "en": ["\tpara \"It's the Radio\"", "\tline \"Tower!\""], "de": ["\tpara \"Da ist der\"", "\tline \"Radioturm!\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "GenericTrainerSchoolboyDanny", "line": 24, "en": ["\ttext \"For trainers, it's\"", "\tline \"a given that we'll\""], "de": ["\ttext \"Wenn wir Trainer\"", "\tline \"uns begegnen,\"", "\tcont \"kämpfen wir.\""]},
+  {"id": "GenericTrainerSchoolboyDanny", "line": 27, "en": ["\tpara \"battle whenever we\"", "\tline \"meet.\""], "de": ["\tpara \"Ehrensache!\""]},
+  {"id": "GenericTrainerSchoolboySherman", "line": 34, "en": ["\ttext \"I should record\"", "\tline \"all of today's\"", "\tcont \"mistakes.\""], "de": ["\ttext \"Ich sollte\"", "\tline \"mir alle Fehler\"", "\tcont \"von heute\"", "\tcont \"aufschreiben.\""]},
+  {"id": "GenericTrainerCooltrainermFrench", "line": 42, "en": ["\ttext \"That was a great\"", "\tline \"fight!\"", "\tcont \"Don't you agree?\""], "de": ["\ttext \"Das war ein\"", "\tline \"großartiger Kampf!\"", "", "\tpara \"Findest du das\"", "\tline \"nicht auch?\""]},
+  {"id": "GenericTrainerCooltrainerfQuinn", "line": 50, "en": ["\ttext \"You're strong.\"", "", "\tpara \"You obviously must\"", "\tline \"have trained hard.\""], "de": ["\ttext \"Du bist stark. Du\"", "\tline \"hast offenbar hart\"", "\tcont \"trainiert.\""]},
+  {"id": "SchoolboyDannySeenText", "line": 57, "en": ["\ttext \"If trainers meet,\"", "\tline \"the first thing to\"", "\tcont \"do is battle.\""], "de": ["\ttext \"Wenn sich zwei\"", "\tline \"Trainer begegnen,\"", "\tcont \"wollen sie sofort\"", "\tcont \"kämpfen.\""]},
+  {"id": "SchoolboyDannyBeatenText", "line": 63, "en": ["\ttext \"Awww… I've got a\"", "\tline \"losing record…\""], "de": ["\ttext \"Och… Jetzt hab\"", "\tline \"ich mehr\"", "\tcont \"Kämpfe verloren\"", "\tcont \"als gewonnen…\""]},
+  {"id": "SchoolboyShermanSeenText", "line": 68, "en": ["\ttext \"Right after class,\"", "\tline \"I head outside to\"", "\tcont \"practice!\""], "de": ["\ttext \"Gleich nach dem\"", "\tline \"Unterricht gehe\"", "\tcont \"ich zum Üben\"", "\tcont \"nach draußen!\""]},
+  {"id": "SchoolboyShermanBeatenText", "line": 74, "en": ["\ttext \"I need to follow\"", "\tline \"the textbook.\""], "de": ["\ttext \"Ich muss mich ans\"", "\tline \"Lehrbuch halten.\""]},
+  {"id": "CooltrainermFrenchSeenText", "line": 79, "en": ["\ttext \"You!\"", "", "\tpara \"I've been waiting\"", "\tline \"for someone like\"", "\tcont \"you!\""], "de": ["\ttext \"Du! Auf jemanden\"", "\tline \"wie dich habe ich\"", "\tcont \"gewartet!\""]},
+  {"id": "CooltrainermFrenchBeatenText", "line": 87, "en": ["\ttext \"Yep, as strong as\"", "\tline \"expected!\""], "de": ["\ttext \"Ja, so stark wie\"", "\tline \"erwartet!\""]},
+  {"id": "CooltrainerfQuinnSeenText", "line": 92, "en": ["\ttext \"You there!\"", "\tline \"Want to battle?\""], "de": ["\ttext \"Du da! Willst du\"", "\tline \"kämpfen?\""]},
+  {"id": "CooltrainerfQuinnBeatenText", "line": 97, "en": ["\ttext \"Down and out…\""], "de": ["\ttext \"Am Boden… Aus und\"", "\tline \"vorbei…\""]},
+  {"id": "Route1SignText", "line": 103, "en": ["\tpara \"Pallet Town -\"", "\tline \"Viridian City\""], "de": ["\tpara \"Alabastia -\"", "\tline \"Vertania City\""]}
+]

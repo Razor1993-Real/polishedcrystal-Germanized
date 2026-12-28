@@ -1,0 +1,9 @@
+[
+  {"id": "CeruleanBikeShopClerkText", "line": 23, "en": ["\ttext \"A long time ago,\"", "\tline \"this cool boy rode\"", "\tcont \"my Bike around,\""], "de": ["\ttext \"Vor langer Zeit\"", "\tline \"fuhr ein cooler\"", "\tcont \"Junge mit meinem\"", "\tcont \"Rad durch\"", "\tcont \"die Gegend.\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 27, "en": ["\tpara \"and that started\"", "\tline \"a Bicycle boom.\""], "de": ["\tpara \"Plötzlich wollten\"", "\tline \"alle ein Fahrrad!\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 30, "en": ["\tpara \"Then I decided to\"", "\tline \"open a branch at\"", "\tcont \"Goldenrod City.\""], "de": ["\tpara \"Also eröffnete\"", "\tline \"ich eine Filiale\"", "\tcont \"in Dukatia City.\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 34, "en": ["\tpara \"And they sold\"", "\tline \"like the wind!\""], "de": ["\tpara \"Dort gingen\"", "\tline \"die Räder weg wie\"", "\tcont \"warme Semmeln!\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 37, "en": ["\tpara \"But no one comes\"", "\tline \"to this shop\"", "\tcont \"anymore.\""], "de": ["\tpara \"Aber hier im Laden\"", "\tline \"lässt sich keiner\"", "\tcont \"mehr blicken.\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 41, "en": ["\tpara \"All I have left\"", "\tline \"is a bicycle pump…\""], "de": ["\tpara \"Mir ist nur noch\"", "\tline \"eine Luftpumpe\"", "\tcont \"geblieben…\""]},
+  {"id": "CeruleanBikeShopClerkText", "line": 44, "en": ["\tpara \"Should I sell\"", "\tline \"inflatable tubes?\""], "de": ["\tpara \"Soll ich jetzt\"", "\tline \"Schwimmreifen\"", "\tcont \"verkaufen?\""]}
+]

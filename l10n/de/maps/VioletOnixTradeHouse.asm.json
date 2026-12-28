@@ -1,0 +1,4 @@
+[
+  {"id": "VioletKylesHousePokefanMText", "line": 19, "en": ["\ttext \"A #mon you get\"", "\tline \"in a trade grows\"", "\tcont \"quickly.\""], "de": ["\ttext \"Ein getauschtes\"", "\tline \"#mon wächst\"", "\tcont \"schnell heran.\""]},
+  {"id": "VioletKylesHousePokefanMText", "line": 23, "en": ["\tpara \"But if you don't\"", "\tline \"have the right Gym\"", "", "\tpara \"Badge, they may\"", "\tline \"disobey you.\""], "de": ["\tpara \"Aber wenn dir\"", "\tline \"der richtige\"", "\tcont \"Orden fehlt,\"", "\tcont \"gehorcht es dir\"", "\tcont \"womöglich nicht.\""]}
+]

@@ -1,0 +1,16 @@
+[
+  {"id": "GenericTrainerSwimmerfWoda", "line": 29, "en": ["\ttext \"The strong curr-\"", "\tline \"ents here make it\"", "\tcont \"a good place to\"", "\tcont \"train.\""], "de": ["\ttext \"Dank der starken\"", "\tline \"Strömung kann\"", "\tcont \"man hier prima\"", "\tcont \"trainieren.\""]},
+  {"id": "GenericTrainerSwimmerfWoda.SeenText", "line": 36, "en": ["\ttext \"Did you come here\"", "\tline \"to train too?\""], "de": ["\ttext \"Bist du auch zum\"", "\tline \"Trainieren hier?\""]},
+  {"id": "GenericTrainerSwimmerfWoda.BeatenText", "line": 41, "en": ["\ttext \"You don't need\"", "\tline \"more training!\""], "de": ["\ttext \"Du hast gar kein\"", "\tline \"Training mehr\"", "\tcont \"nötig!\""]},
+  {"id": "GenericTrainerCooltrainermKieran", "line": 48, "en": ["\ttext \"I couldn't get my\"", "\tline \"#m-on.\""], "de": ["\ttext \"Bei mir lief's\"", "\tline \"gar nicht rund.\""]},
+  {"id": "GenericTrainerCooltrainermKieran", "line": 51, "en": ["\tpara \"I need to get my\"", "\tline \"head back in the\"", "\tcont \"game.\""], "de": ["\tpara \"Ich muss\"", "\tline \"mich wieder\"", "\tcont \"aufs Kämpfen\"", "\tcont \"konzentrieren!\""]},
+  {"id": "GenericTrainerCooltrainermKieran.SeenText", "line": 57, "en": ["\ttext \"It's on like\"", "\tline \"#mon!\""], "de": ["\ttext \"Jetzt geht's rund\"", "\tline \"mit #mon!\""]},
+  {"id": "GenericTrainerCooltrainermKieran.BeatenText", "line": 62, "en": ["\ttext \"Game over.\""], "de": ["\ttext \"Spiel vorbei.\""]},
+  {"id": "GenericTrainerBikerTyrone", "line": 68, "en": ["\ttext \"I fell in the\"", "\tline \"water while show-\"", "\tcont \"ing off on Cycling\"", "\tcont \"Road.\""], "de": ["\ttext \"Ich hab auf\"", "\tline \"dem Radweg ein\"", "\tcont \"bisschen angegeben\"", "\tcont \"und bin ins Wasser\"", "\tcont \"gefallen.\""]},
+  {"id": "GenericTrainerBikerTyrone", "line": 73, "en": ["\tpara \"Then the strong\"", "\tline \"currents dragged\"", "\tcont \"me here.\""], "de": ["\tpara \"Dann hat mich die\"", "\tline \"starke Strömung\"", "\tcont \"bis hierher\"", "\tcont \"getrieben.\""]},
+  {"id": "GenericTrainerBikerTyrone.SeenText", "line": 79, "en": ["\ttext \"Cough! Splutter!\""], "de": ["\ttext \"Hust! Röchel!\""]},
+  {"id": "GenericTrainerBikerTyrone.BeatenText", "line": 83, "en": ["\ttext \"…Gasp!\""], "de": ["\ttext \"…Keuch!\""]},
+  {"id": "UragaChannelSignText", "line": 87, "en": ["\ttext \"Uraga Channel\""], "de": ["\ttext \"Uraga-Kanal\""]},
+  {"id": "ScaryCaveEastSignText", "line": 91, "en": ["\ttext \"There's graffiti\"", "\tline \"on this sign…\""], "de": ["\ttext \"Jemand hat aufs\"", "\tline \"Schild gekritzelt…\""]},
+  {"id": "ScaryCaveEastSignText", "line": 94, "en": ["\tpara \"“This cave is\"", "\tline \"scary!”\""], "de": ["\tpara \"“Diese Höhle ist\"", "\tline \"gruselig!”\""]}
+]

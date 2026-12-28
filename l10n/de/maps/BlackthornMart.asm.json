@@ -1,0 +1,9 @@
+[
+  {"id": "BlackthornMartCooltrainermText", "line": 21, "en": ["\ttext \"You can't buy Max\"", "\tline \"Revive, but it\""], "de": ["\ttext \"Top-Beleber gibt's\"", "\tline \"hier leider nicht.\""]},
+  {"id": "BlackthornMartCooltrainermText", "line": 24, "en": ["\tpara \"fully restores a\"", "\tline \"fainted #mon.\""], "de": ["\tpara \"Ein Top-Beleber\"", "\tline \"macht ein\"", "\tcont \"besiegtes #mon\"", "\tcont \"wieder fit und\"", "\tcont \"füllt alle KP auf.\""]},
+  {"id": "BlackthornMartCooltrainermText", "line": 27, "en": ["\tpara \"Beware--it won't\"", "\tline \"restore PP, the\"", "", "\tpara \"Power Points\"", "\tline \"needed for moves.\""], "de": ["\tpara \"Aber Vorsicht!\"", "\tline \"Die AP, also die\"", "\tcont \"Angriffspunkte für\"", "\tcont \"Attacken, füllt\"", "\tcont \"er nicht auf.\""]},
+  {"id": "BlackthornMartBlackbeltText", "line": 35, "en": ["\ttext \"Max Repel keeps\"", "\tline \"weak #mon away\"", "\tcont \"from you.\""], "de": ["\ttext \"Top-Schutz hält\"", "\tline \"dir schwache\"", "\tcont \"#mon vom Leib.\""]},
+  {"id": "BlackthornMartBlackbeltText", "line": 39, "en": ["\tpara \"It's the longest\"", "\tline \"lasting of the\"", "\tcont \"Repel sprays.\""], "de": ["\tpara \"Von allen\"", "\tline \"Schutzsprays wirkt\"", "\tcont \"er am längsten.\""]},
+  {"id": "BlackthornMartSuperNerdText", "line": 45, "en": ["\ttext \"The towns in Johto\"", "\tline \"are all named\"", "\tcont \"after plants.\""], "de": ["\ttext \"Die Städte\"", "\tline \"in Johto sind\"", "\tcont \"alle nach Pflanzen\"", "\tcont \"benannt.\""]},
+  {"id": "BlackthornMartSuperNerdText", "line": 49, "en": ["\tpara \"Did you ever\"", "\tline \"notice?\""], "de": ["\tpara \"Ist dir das schon\"", "\tline \"mal aufgefallen?\""]}
+]

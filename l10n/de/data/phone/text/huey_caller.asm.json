@@ -1,0 +1,14 @@
+[
+  {"id": "HueyBattleRematchText", "line": 2, "en": ["\ttext \"Hey, I challenge\"", "\tline \"you to a battle!\""], "de": ["\ttext \"Hey, ich fordere\"", "\tline \"dich heraus!\""]},
+  {"id": "HueyBattleRematchText", "line": 5, "en": ["\tpara \"It won't be like\"", "\tline \"last time!\""], "de": ["\tpara \"Diesmal läuft's\"", "\tline \"anders, das\"", "\tcont \"schwöre ich dir!\""]},
+  {"id": "HueyBattleRematchText", "line": 8, "en": ["\tpara \"\""], "de": ["\tpara \"Ich warte\"", "\tline \"im \""]},
+  {"id": "HueyBattleRematchText", "line": 10, "en": ["\ttext \"'s\"", "\tline \"where I'm waiting\""], "de": ["\tcont \"auf dich!\""]},
+  {"id": "HueyBattleRematchText", "line": 13, "en": ["\tpara \"for you. Hustle\"", "\tline \"over here pronto!\""], "de": ["\tpara \"Komm her,\"", "\tline \"aber dalli!\""]},
+  {"id": "HueyHangUpText", "line": 18, "en": ["\ttext \"See ya!\""], "de": ["\ttext \"Bis später!\""]},
+  {"id": "HueyWeHaveToBattleAgainSometimeText", "line": 22, "en": ["\ttext \"We have to battle\"", "\tline \"again sometime.\""], "de": ["\ttext \"Wir müssen bald\"", "\tline \"wieder kämpfen.\""]},
+  {"id": "HueyWeHaveToBattleAgainSometimeText", "line": 25, "en": ["\tpara \"You can bet I'm\"", "\tline \"going to keep\""], "de": ["\tpara \"Ich fordere dich\"", "\tline \"so lange heraus,\"", "\tcont \"bis ich gewinne.\""]},
+  {"id": "HueyWeHaveToBattleAgainSometimeText", "line": 28, "en": ["\tpara \"challenging you\"", "\tline \"till I win.\""], "de": ["\tpara \"Darauf kannst\"", "\tline \"du wetten!\""]},
+  {"id": "HueyReminderText", "line": 33, "en": ["\ttext \"Hey, you'd better\"", "\tline \"not have forgotten\"", "\tcont \"about our battle!\""], "de": ["\ttext \"Hey, du hast doch\"", "\tline \"unseren Kampf\"", "\tcont \"nicht vergessen?\""]},
+  {"id": "HueyReminderText", "line": 37, "en": ["\tpara \"\""], "de": ["\tpara \"Ich warte\"", "\tline \"im \""]},
+  {"id": "HueyReminderText", "line": 41, "en": ["\tpara \"Hustle over quick!\"", "\tline \"I'm waiting!\""], "de": ["\tpara \"Komm schon,\"", "\tline \"aber flott!\""]}
+]

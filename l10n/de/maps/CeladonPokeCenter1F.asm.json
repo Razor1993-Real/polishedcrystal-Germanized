@@ -1,0 +1,11 @@
+[
+  {"id": "PokemonJournalErikaScript", "line": 27, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalErikaScript", "line": 29, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Erika!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Arenaleiterin\"", "\tcont \"Erika!\""]},
+  {"id": "PokemonJournalErikaScript", "line": 32, "en": ["\tpara \"Rumor has it that\"", "\tline \"if you peek into\"", "\tcont \"Celadon Gym, you\"", "", "\tpara \"can often see\"", "\tline \"Erika snoozing.\""], "de": ["\tpara \"Wer in die Arena\"", "\tline \"von Prismania City\"", "\tcont \"späht, soll\"", "\tcont \"Erika oft bei\"", "\tcont \"einem Nickerchen\"", "\tcont \"erwischen.\""]},
+  {"id": "CeladonPokeCenter1FPharmacistText", "line": 41, "en": ["\ttext \"Team Rocket's\"", "\tline \"hideout is in the\""], "de": ["\ttext \"Team Rocket hat\"", "\tline \"sein Versteck\"", "\tcont \"im Keller\"", "\tcont \"der Spielhalle.\""]},
+  {"id": "CeladonPokeCenter1FPharmacistText", "line": 44, "en": ["\tpara \"basement of the\"", "\tline \"Game Corner.\""], "de": ["\tpara \"Ach, halt. Das war\"", "\tline \"vor drei Jahren.\""]},
+  {"id": "CeladonPokeCenter1FPharmacistText", "line": 47, "en": ["\tpara \"Oh, wait. That was\"", "\tline \"three years ago.\"", "", "\tpara \"I wonder what it's\"", "\tline \"used for now?\""], "de": ["\tpara \"Wozu der Keller\"", "\tline \"wohl heute dient?\""]},
+  {"id": "CeladonPokeCenter1FCooltrainerfText", "line": 55, "en": ["\ttext \"Erika is a master\"", "\tline \"of grass #mon.\""], "de": ["\ttext \"Erika ist\"", "\tline \"eine Meisterin\"", "\tcont \"im Umgang mit\"", "\tcont \"Pflanzen-#mon.\""]},
+  {"id": "CeladonPokeCenter1FCooltrainerfText", "line": 58, "en": ["\tpara \"She'll make you\"", "\tline \"pay if you don't\"", "\tcont \"watch yourself.\""], "de": ["\tpara \"Bei ihr kann dich\"", "\tline \"jede Unachtsamkeit\"", "\tcont \"teuer zu stehen\"", "\tcont \"kommen.\""]},
+  {"id": "CeladonPokeCenter1FLassText", "line": 64, "en": ["\ttext \"Erika isn't just\"", "\tline \"a Gym Leader.\"", "", "\tpara \"She also lectures\"", "\tline \"at the university.\""], "de": ["\ttext \"Neben ihrer Arbeit\"", "\tline \"als Arenaleiterin\"", "\tcont \"hält Erika auch\"", "\tcont \"Vorlesungen\"", "\tcont \"an der Uni.\""]}
+]

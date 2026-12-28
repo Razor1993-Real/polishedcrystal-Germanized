@@ -1,0 +1,10 @@
+[
+  {"id": "CeladonDeptStore5FGentlemanText", "line": 24, "en": ["\ttext \"I want to buy some\"", "\tline \"items that raise\""], "de": ["\ttext \"Ich hätte gern ein\"", "\tline \"paar Items, die\"", "\tcont \"die Werte meiner\"", "\tcont \"#mon erhöhen.\""]},
+  {"id": "CeladonDeptStore5FGentlemanText", "line": 27, "en": ["\tpara \"#mon stats, but\"", "\tline \"I don't have\"", "\tcont \"enough money…\""], "de": ["\tpara \"Aber dafür fehlt\"", "\tline \"mir das Geld…\""]},
+  {"id": "CeladonDeptStore5FSailorText", "line": 33, "en": ["\ttext \"I want PP Up, so I\"", "\tline \"can raise the PP\""], "de": ["\ttext \"Mit AP-Plus könnte\"", "\tline \"ich die AP meiner\"", "\tcont \"Attacken erhöhen.\""]},
+  {"id": "CeladonDeptStore5FSailorText", "line": 36, "en": ["\tpara \"of moves. But you\"", "\tline \"can't buy it…\""], "de": ["\tpara \"Schade, dass\"", "\tline \"man das nicht\"", "\tcont \"kaufen kann…\""]},
+  {"id": "CeladonDeptStore5FTeacherText", "line": 41, "en": ["\ttext \"Using items on\"", "\tline \"them makes #-\"", "\tcont \"mon happy.\""], "de": ["\ttext \"#mon freuen\"", "\tline \"sich, wenn du\"", "\tcont \"Items bei ihnen\"", "\tcont \"einsetzt.\""]},
+  {"id": "CeladonDeptStore5FTeacherText", "line": 45, "en": ["\tpara \"They hate certain\"", "\tline \"items, though…\""], "de": ["\tpara \"Aber manche Items\"", "\tline \"können sie gar\"", "\tcont \"nicht leiden…\""]},
+  {"id": "CeladonDeptStore5FDirectoryText", "line": 50, "en": ["\ttext \"Bring Out\"", "\tline \"#mon Potential\""], "de": ["\ttext \"Weck das Potenzial\"", "\tline \"deiner #mon!\""]},
+  {"id": "CeladonDeptStore5FDirectoryText", "line": 53, "en": ["\tpara \"5F: Drug Store\""], "de": ["\tpara \"4. OG Drogerie\""]}
+]

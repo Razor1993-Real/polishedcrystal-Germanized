@@ -1,0 +1,4 @@
+[
+  {"id": "MainMenu.Strings", "line": 38, "en": ["\tdb \"Continue@\"", "\tdb \"New Game@\"", "\tdb \"New Game+@\"", "\tdb \"Options@\"", "\tdb \"Music Player@\""], "de": ["\tdb \"Weiter@\"", "\tdb \"Neues Spiel@\"", "\tdb \"Neues Spiel+@\"", "\tdb \"Optionen@\"", "\tdb \"Musikbox@\""]},
+  {"id": "MainMenu_PrintCurrentTimeAndDay.TimeNotSet", "line": 197, "en": ["\tdb \"Time not set@\""], "de": ["\tdb \"Uhr fehlt@\""]}
+]

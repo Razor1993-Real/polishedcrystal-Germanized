@@ -1,0 +1,8 @@
+[
+  {"id": "LavenderMartPokefanMText", "line": 20, "en": ["\ttext \"Repel is a neces-\"", "\tline \"sity if you are\""], "de": ["\ttext \"Ohne Schutz\"", "\tline \"gehe ich in\"", "\tcont \"keine Höhle!\""]},
+  {"id": "LavenderMartPokefanMText", "line": 23, "en": ["\tpara \"going to explore a\"", "\tline \"cave.\""], "de": ["\tpara \"Ich erkunde\"", "\tline \"für mein Leben\"", "\tcont \"gern Höhlen.\""]},
+  {"id": "LavenderMartPokefanMText", "line": 26, "en": ["\tpara \"Even though I like\"", "\tline \"exploring, I still\"", "", "\tpara \"haven't made it to\"", "\tline \"all the caves.\""], "de": ["\tpara \"Aber in allen\"", "\tline \"war ich noch\"", "\tcont \"lange nicht.\""]},
+  {"id": "LavenderMartRockerText", "line": 34, "en": ["\ttext \"I heard about a\"", "\tline \"craftsman who\""], "de": ["\ttext \"Kennst du den\"", "\tline \"Handwerker\"", "\tcont \"in Azalea City\"", "\tcont \"in Johto?\""]},
+  {"id": "LavenderMartRockerText", "line": 37, "en": ["\tpara \"makes custom Balls\"", "\tline \"in the Johto town\""], "de": ["\tpara \"Er fertigt ganz\"", "\tline \"besondere Bälle\"", "\tcont \"auf Bestellung an.\""]},
+  {"id": "LavenderMartRockerText", "line": 40, "en": ["\tpara \"of Azalea. I wish\"", "\tline \"I had some.\""], "de": ["\tpara \"Von denen hätte\"", "\tline \"ich auch gern\"", "\tcont \"ein paar!\""]}
+]

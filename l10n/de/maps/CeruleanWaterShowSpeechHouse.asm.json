@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanWaterShowSpeechHouseCooltrainerMText", "line": 19, "en": ["\ttext \"Misty sometimes\"", "\tline \"performs in water\"", "\tcont \"shows at her Gym.\""], "de": ["\ttext \"Misty tritt\"", "\tline \"manchmal bei\"", "\tcont \"Wassershows in\"", "\tcont \"ihrer Arena auf.\""]},
+  {"id": "CeruleanWaterShowSpeechHouseCooltrainerMText", "line": 23, "en": ["\tpara \"They're a sight to\"", "\tline \"behold!\""], "de": ["\tpara \"Das musst du\"", "\tline \"gesehen haben!\""]},
+  {"id": "CeruleanWaterShowSpeechHouseSuperNerdText", "line": 28, "en": ["\ttext \"I drew some graff-\"", "\tline \"iti on the roof of\"", "\tcont \"Celadon Condo.\""], "de": ["\ttext \"Ich hab\"", "\tline \"auf dem Dach vom\"", "\tcont \"Prismania-Wohnhaus\"", "\tcont \"ein Graffiti\"", "\tcont \"gemalt.\""]},
+  {"id": "CeruleanWaterShowSpeechHouseSuperNerdText", "line": 32, "en": ["\tpara \"Have you seen it?\"", "\tline \"It's a bit hidden,\"", "\tcont \"hehe…\""], "de": ["\tpara \"Hast du's gesehen?\"", "", "\tpara \"Es ist\"", "\tline \"ein bisschen\"", "\tcont \"versteckt, hehe…\""]}
+]

@@ -1,0 +1,3 @@
+[
+  {"id": "PrintHLNum.got_value", "line": 203, "en": ["\tld a, '.'"], "de": ["\tld a, ','"]}
+]

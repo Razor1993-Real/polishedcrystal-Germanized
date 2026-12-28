@@ -1,0 +1,20 @@
+[
+  {"id": "GoldenrodHoneyHousePokefanFScript", "line": 29, "en": ["\ttext \"My little brother\""], "de": ["\ttext \"Mein Bruder gibt\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript", "line": 31, "en": ["\tline \"takes Honey and\""], "de": ["\tline \"Honig ins\"", "else", "\tline \"Süßen Honig ins\"", "endc", "\tcont \"hohe Gras.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript", "line": 33, "en": ["\tpara \"spreads it around\"", "else", "\tline \"takes Sweet Honey\""], "de": ["\tpara \"Das lockt #mon\"", "\tline \"auf dem Level\"", "\tcont \"deines ersten\"", "\tcont \"#mon an.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript", "line": 37, "en": ["\tpara \"and spreads it in\"", "endc", "\tline \"tall grass.\"", "", "\tpara \"#mon are\"", "\tline \"enticed by it.\"", "", "\tpara \"It tends to draw\"", "\tline \"in #mon at the\"", "", "\tpara \"same level as\"", "\tline \"your own!\"", "", "\tpara \"If you like it,\"", "\tline \"I'm happy to sell\"", "\tcont \"you some more.\""], "de": ["\tpara \"Mehr gibt's hier\"", "\tline \"zu kaufen.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.IntroText", "line": 56, "en": ["\ttext \"My #mon is an\"", "\tline \"expert at collect-\""], "de": ["\ttext \"Mein #mon ist\"", "\tline \"Profi im Sammeln\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.IntroText", "line": 59, "en": ["\tcont \"ing Honey.\""], "de": ["\tcont \"von Honig.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.IntroText", "line": 61, "en": ["\tcont \"ing Sweet Honey.\""], "de": ["\tcont \"von Süßem Honig.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.IntroText", "line": 64, "en": ["\tpara \"I'll share some\"", "\tline \"with you.\""], "de": ["\tpara \"Hier, nimm etwas!\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.SellHoney", "line": 80, "en": ["\ttext \"Well, come again,\"", "\tline \"honey!\""], "de": ["\ttext \"Dann bis bald,\"", "\tline \"mein Schatz!\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.NotEnoughMoney", "line": 109, "en": ["\ttext \"You don't have\"", "\tline \"enough money,\"", "\tcont \"honey!\""], "de": ["\ttext \"Zu wenig Geld,\"", "\tline \"mein Schatz!\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.SellText", "line": 115, "en": ["\ttext \"Would you like to\""], "de": ["\ttext \"Möchtest du\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.SellText", "line": 117, "en": ["\tline \"buy some Honey\""], "de": ["\tline \"Honig kaufen?\"", "else", "\tline \"Süßen Honig\"", "\tcont \"kaufen?\"", "endc"]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.SellText", "line": 119, "en": ["\tpara \"for attracting\"", "\tline \"#mon?\"", "else", "\tline \"buy some Sweet\""], "de": ["\tpara \"Damit lockst du\"", "\tline \"#mon an.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.SellText", "line": 124, "en": ["\tpara \"Honey for attract-\"", "\tline \"ing #mon?\"", "endc", "\tcont \"Just ¥1000 each!\""], "de": ["\tpara \"Nur ¥1000 pro\"", "\tline \"Glas!\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.GoodbyeText", "line": 131, "en": ["\ttext \"Here you go,\"", "\tline \"honey!\""], "de": ["\ttext \"Bitte schön,\"", "\tline \"mein Schatz!\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.BagFullText", "line": 136, "en": ["\ttext \"Oopsy! You have\"", "\tline \"no room for it.\""], "de": ["\ttext \"Hoppla! Du hast\"", "\tline \"keinen Platz mehr.\""]},
+  {"id": "GoldenrodHoneyHousePokefanFScript.MenuData2", "line": 152, "en": ["\tdb \"Cancel@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "GoldenrodHoneyHouseButterfreeText", "line": 155, "en": ["\ttext \"Butterfree: Freeh!\""], "de": ["\ttext \"Smettbo: Smeee!\""]}
+]

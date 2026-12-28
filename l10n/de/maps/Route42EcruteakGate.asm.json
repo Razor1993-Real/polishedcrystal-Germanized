@@ -1,0 +1,4 @@
+[
+  {"id": "Route42EcruteakGateOfficerText", "line": 20, "en": ["\ttext \"Mt.Mortar is like\"", "\tline \"a maze inside.\""], "de": ["\ttext \"Der Kesselberg ist\"", "\tline \"innen wie ein\"", "\tcont \"Labyrinth.\""]},
+  {"id": "Route42EcruteakGateOfficerText", "line": 23, "en": ["\tpara \"Be careful. Don't\"", "\tline \"get lost in there.\""], "de": ["\tpara \"Pass auf, dass du\"", "\tline \"dich nicht\"", "\tcont \"verirrst!\""]}
+]

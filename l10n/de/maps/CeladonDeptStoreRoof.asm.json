@@ -1,0 +1,12 @@
+[
+  {"id": "CeladonDeptStoreRoofGameboyKid1Script.Text", "line": 26, "en": ["\ttext \"I traded my\"", "\tline \"#mon while\"", "", "\tpara \"it was holding\"", "\tline \"an Upgrade.\""], "de": ["\ttext \"Mein #mon\"", "\tline \"trug ein Upgrade,\"", "\tcont \"als ich es\"", "\tcont \"getauscht habe.\""]},
+  {"id": "CeladonDeptStoreRoofGameboyKid2Script.Text", "line": 39, "en": ["\ttext \"Yay! I'm finally\"", "\tline \"getting a Porygon!\""], "de": ["\ttext \"Juhu! Endlich\"", "\tline \"kriege ich\"", "\tcont \"ein Porygon!\""]},
+  {"id": "CeladonDeptStoreRoofGameboyKid2Script.Text", "line": 42, "en": ["\tpara \"I'm no good at the\"", "\tline \"slots, so I could\""], "de": ["\tpara \"Ich bin so mies\"", "\tline \"am Automaten,\"", "\tcont \"dass ich nie genug\"", "\tcont \"Münzen hatte…\""]},
+  {"id": "CeladonDeptStoreRoofGameboyKid2Script.Text", "line": 45, "en": ["\tpara \"never get enough\"", "\tline \"coins…\"", "", "\tpara \"I'll raise it with\"", "\tline \"an Upgrade to make\"", "\tcont \"it evolve!\""], "de": ["\tpara \"Jetzt gebe ich\"", "\tline \"ihm ein Upgrade,\"", "\tcont \"damit es sich\"", "\tcont \"beim Training\"", "\tcont \"entwickelt!\""]},
+  {"id": "CeladonDeptStoreRoofSuperNerdText", "line": 54, "en": ["\ttext \"A vending machine\"", "\tline \"with a prize rou-\"", "\tcont \"lette…\""], "de": ["\ttext \"Ein Automat mit\"", "\tline \"Gewinnrad…\""]},
+  {"id": "CeladonDeptStoreRoofSuperNerdText", "line": 58, "en": ["\tpara \"You never see\"", "\tline \"those anymore.\""], "de": ["\tpara \"So was sieht man\"", "\tline \"heute kaum noch.\""]},
+  {"id": "CeladonDeptStoreRoofYoungsterText", "line": 63, "en": ["\ttext \"I can play games\"", "\tline \"on the third\"", "\tcont \"floor, then come\""], "de": ["\ttext \"Im 2. OG kann\"", "\tline \"ich zocken.\""]},
+  {"id": "CeladonDeptStoreRoofYoungsterText", "line": 67, "en": ["\tpara \"here when I get\"", "\tline \"thirsty!\""], "de": ["\tpara \"Wenn ich Durst\"", "\tline \"kriege, komme ich\"", "\tcont \"einfach hier rauf!\""]},
+  {"id": "CeladonDeptStoreRoofYoungsterText", "line": 70, "en": ["\tpara \"This store is\"", "\tline \"great!\""], "de": ["\tpara \"Das Kaufhaus\"", "\tline \"ist spitze!\""]},
+  {"id": "CeladonDeptStoreRoofDirectoryText", "line": 75, "en": ["\ttext \"6F: Rooftop Square\"", "\tline \"Vending Machines\""], "de": ["\ttext \"5. OG Dachterrasse\"", "\tline \"Getränkeautomaten\""]}
+]

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.tilemap -text
+*.attrmap -text
+*.png -text
+*.cmd text eol=crlf
+# Empty final reference columns in the glossaries still require their tab delimiters.
+glossary/*.tsv whitespace=-blank-at-eol

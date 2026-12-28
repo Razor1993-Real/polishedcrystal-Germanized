@@ -1,0 +1,20 @@
+[
+  {"id": "CinnabarLabRoom1SignText", "line": 365, "en": ["\ttext \"Cloning Room\""], "de": ["\ttext \"Klonlabor\""]},
+  {"id": "CinnabarLabRoom2SignText", "line": 369, "en": ["\ttext \"Cybernetics Room\""], "de": ["\ttext \"Kybernetiklabor\""]},
+  {"id": "CinnabarLabRoom3SignText", "line": 373, "en": ["\ttext \"Storage Room\""], "de": ["\ttext \"Lagerraum\""]},
+  {"id": "CinnabarLabRoom4SignText", "line": 377, "en": ["\ttext \"Project Amber\"", "\tline \"Testing Room\""], "de": ["\ttext \"Projekt Amber\""]},
+  {"id": "CinnabarLabRoom4SignText", "line": 380, "en": ["\tpara \"ABSOLUTELY NO\"", "\tline \"ENTRY WITHOUT\"", "\tcont \"LEVEL 5 CLEARANCE\""], "de": ["\tpara \"Versuchsraum\"", "", "\tpara \"KEIN ZUTRITT\"", "\tline \"OHNE FREIGABE\"", "\tcont \"DER STUFE 5!\""]},
+  {"id": "CinnabarLabLockedDoorText", "line": 386, "en": ["\ttext \"It's locked…\""], "de": ["\ttext \"Es ist verriegelt…\""]},
+  {"id": "CinnabarLabContinueTestingText", "line": 390, "en": ["\ttext \"Continue the\"", "\tline \"tests. Your\""], "de": ["\ttext \"Setzen Sie\"", "\tline \"die Tests fort.\""]},
+  {"id": "CinnabarLabContinueTestingText", "line": 393, "en": ["\tpara \"creation has per-\"", "\tline \"formed very well\"", "\tcont \"so far, Dr.Fu--\""], "de": ["\tpara \"Ihre Schöpfung\"", "\tline \"hat sich bisher\"", "\tcont \"sehr gut bewährt,\"", "\tcont \"Dr. Fu…\""]},
+  {"id": "CinnabarLabGiovanniWhoAreYouText", "line": 399, "en": ["\ttext \"Who are you?!\"", "\tline \"You aren't part\"", "\tcont \"of Team Rocket.\""], "de": ["\ttext \"Wer bist du?!\"", "\tline \"Du gehörst nicht\"", "\tcont \"zu Team Rocket!\""]},
+  {"id": "CinnabarLabGiovanniWhoAreYouText", "line": 403, "en": ["\tpara \"Are you a spy for\"", "\tline \"the police?\""], "de": ["\tpara \"Spionierst du\"", "\tline \"für die Polizei?\""]},
+  {"id": "CinnabarLabGiovanniWhoAreYouText", "line": 406, "en": ["\tpara \"…Fine. You want to\"", "\tline \"know about Team\"", "\tcont \"Rocket's business?\"", "\tcont \"I'll show you.\""], "de": ["\tpara \"…Na gut. Willst du\"", "\tline \"wissen, woran Team\"", "\tcont \"Rocket arbeitet?\""]},
+  {"id": "CinnabarLabGiovanniWhoAreYouText", "line": 411, "en": ["\tpara \"The world's most\"", "\tline \"powerful #mon…\""], "de": ["\tpara \"Ich zeige es dir.\"", "", "\tpara \"Das mächtigste\"", "\tline \"#mon der Welt…\""]},
+  {"id": "CinnabarLabGiovanniAttackText", "line": 416, "en": ["\ttext \"Giovanni: Attack!\""], "de": ["\ttext \"Giovanni: Angriff!\""]},
+  {"id": "CinnabarLabGiovanniBeatenText", "line": 420, "en": ["\ttext \"Giovanni: What?!\"", "\tline \"Impossible!\""], "de": ["\ttext \"Giovanni: Was?!\"", "\tline \"Unmöglich!\""]},
+  {"id": "CinnabarLabGiovanniAfterText", "line": 425, "en": ["\ttext \"Giovanni: How was\"", "\tline \"a kid like you\""], "de": ["\ttext \"Giovanni:\"", "\tline \"Wie konnte\"", "\tcont \"ein Kind wie\"", "\tcont \"du das perfekte\"", "\tcont \"#mon besiegen?\""]},
+  {"id": "CinnabarLabGiovanniAfterText", "line": 428, "en": ["\tpara \"able to beat the\"", "\tline \"perfect #mon?\""], "de": ["\tpara \"Es wurde\"", "\tline \"erschaffen, um für\"", "\tcont \"mich zu kämpfen!\""]},
+  {"id": "CinnabarLabGiovanniAfterText", "line": 431, "en": ["\tpara \"It was created to\"", "\tline \"fight for me!\"", "", "\tpara \"It shouldn't be\"", "\tline \"this useless!\""], "de": ["\tpara \"Es kann doch nicht\"", "\tline \"so nutzlos sein!\""]},
+  {"id": "CinnabarLabGiovanniStopText", "line": 443, "en": ["\ttext \"Giovanni: Stop\"", "\tline \"this now!\""], "de": ["\ttext \"Giovanni: Hör\"", "\tline \"sofort auf!\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "_PlaceBattleNickname.EnemyText", "line": 393, "en": ["\tdb \"Foe\" ; fallthrough, no \" @\""], "de": ["\tdb \"Gegner\" ; fallthrough, no \" @\""]},
+  {"id": "GhostNicknameText", "line": 400, "en": ["\tdb \"Ghost@\""], "de": ["\tdb \"Geist@\"", "", "GruntHyphenText:", "\tdb \"-@\""]},
+  {"id": "PlaceEnemysName", "line": 413, "en": ["\tld de, SpaceText"], "de": ["\tld de, ContChar", "\tjr nz, .separator", "\t; Join the class and name in Rocket-Rüpel.", "\tld de, GruntHyphenText", "\tld a, [wOtherTrainerClass]", "\tcp GRUNTM", "\tjr z, .separator", "\tcp GRUNTF", "\tjr z, .separator", "\tld de, SpaceText"]},
+  {"id": "PlaceEnemysName", "line": 414, "en": ["\tjr z, .no_wordwrap", "\tld de, ContChar", ".no_wordwrap"], "de": [".separator"]}
+]

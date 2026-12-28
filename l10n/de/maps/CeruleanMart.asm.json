@@ -1,0 +1,5 @@
+[
+  {"id": "CeruleanMart_CooltrainerMText", "line": 20, "en": ["\ttext \"You'll run into\"", "\tline \"many trainers on\""], "de": ["\ttext \"Auf dem Weg\"", "\tline \"zum Kap von Azuria\"", "\tcont \"triffst du viele\"", "\tcont \"Trainer.\""]},
+  {"id": "CeruleanMart_CooltrainerMText", "line": 23, "en": ["\tpara \"the way to Ceru-\"", "\tline \"lean Cape.\"", "", "\tpara \"They want to see\"", "\tline \"how they stack\"", "", "\tpara \"up against other\"", "\tline \"trainers.\""], "de": ["\tpara \"Sie wollen sich\"", "\tline \"mit anderen\"", "\tcont \"Trainern messen.\""]},
+  {"id": "CeruleanMart_CooltrainerFText", "line": 34, "en": ["\ttext \"Misty is about the\"", "\tline \"only person in\"", "", "\tpara \"town who can beat\"", "\tline \"the trainers at\"", "\tcont \"Cerulean Cape.\""], "de": ["\ttext \"Außer Misty kann\"", "\tline \"hier in der Stadt\"", "\tcont \"kaum jemand die\"", "\tcont \"Trainer am Kap von\"", "\tcont \"Azuria besiegen.\""]}
+]

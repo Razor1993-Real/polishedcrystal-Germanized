@@ -1,0 +1,9 @@
+[
+  {"id": "CeladonMansion2FSign", "line": 24, "en": ["\ttext \"Game Freak\"", "\tline \"Meeting Room\""], "de": ["\ttext \"Konferenzraum von\"", "\tline \"Game Freak\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 29, "en": ["\ttext \"<PLAYER> turned on\"", "\tline \"the PC.\""], "de": ["\ttext \"<PLAYER> schaltet\"", "\tline \"den PC ein.\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 32, "index": 0, "count": 2, "en": ["\tpara \"…\""], "de": ["\tpara \"…Hier hat jemand\"", "\tline \"angefangen,\"", "\tcont \"eine E-Mail\"", "\tcont \"zu schreiben.\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 34, "en": ["\tpara \"Someone was in the\"", "\tline \"middle of compos-\"", "\tcont \"ing an e-mail.\""], "de": ["\tpara \"…Ich hoffe,\"", "\tline \"du kommst uns\"", "\tcont \"in Kanto besuchen.\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 38, "en": ["\tpara \"…I hope you'll\"", "\tline \"come visit Kanto.\""], "de": ["\tpara \"Du wirst staunen,\"", "\tline \"wie viel sich hier\"", "\tcont \"verändert hat.\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 41, "en": ["\tpara \"I think you'll be\"", "\tline \"surprised at how\""], "de": ["\tpara \"Du wirst\"", "\tline \"auch viele\"", "\tcont \"#mon sehen,\"", "\tcont \"die in Johto nicht\"", "\tcont \"heimisch sind.\""]},
+  {"id": "CeladonMansion2FComputerText", "line": 44, "en": ["\tpara \"much things have\"", "\tline \"changed here.\"", "", "\tpara \"You'll also see\"", "\tline \"many #mon that\"", "", "\tpara \"aren't native to\"", "\tline \"Johto.\"", "", "\tpara \"To the Producer\"", "", "\tpara \"…\""], "de": ["\tpara \"An den\"", "\tline \"Produzenten…\""]}
+]

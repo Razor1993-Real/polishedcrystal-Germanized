@@ -1,0 +1,6 @@
+[
+  {"id": "Route19FuchsiaGateOfficerScript", "line": 24, "en": ["\ttext \"Cinnabar's volcano\"", "\tline \"erupted.\""], "de": ["\ttext \"Auf der\"", "\tline \"Zinnoberinsel ist\"", "\tcont \"der Vulkan\"", "\tcont \"ausgebrochen.\""]},
+  {"id": "Route19FuchsiaGateOfficerScript", "line": 27, "en": ["\tpara \"It hurled boulders\"", "\tline \"that cut off Route\"", "\tcont \"19 indefinitely.\""], "de": ["\tpara \"Riesige\"", "\tline \"Felsbrocken\"", "\tcont \"versperren\"", "\tcont \"Route 19 auf\"", "\tcont \"unbestimmte Zeit.\""]},
+  {"id": "Route19FuchsiaGateOfficerScript", "line": 31, "en": ["\tpara \"I wonder if the\"", "\tline \"people of Cinnabar\"", "\tcont \"are safe…\""], "de": ["\tpara \"Ob die Leute auf\"", "\tline \"der Insel in\"", "\tcont \"Sicherheit sind?\""]},
+  {"id": "Route19FuchsiaGateOfficerText_RocksCleared", "line": 37, "en": ["\ttext \"No Cinnabar citi-\"", "\tline \"zens were injured\"", "", "\tpara \"by the eruption.\"", "\tline \"That's great!\""], "de": ["\ttext \"Zum Glück wurde\"", "\tline \"beim Ausbruch auf\"", "\tcont \"der Zinnoberinsel\"", "\tcont \"niemand verletzt!\""]}
+]

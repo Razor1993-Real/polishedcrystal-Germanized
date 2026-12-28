@@ -1,0 +1,8 @@
+[
+  {"id": "StartMenu.MenuDataHeader", "line": 146, "en": ["\tmenu_coords 10, 0, 19, 17"], "de": ["\tmenu_coords 9, 0, 19, 17"]},
+  {"id": "StartMenu.ContestMenuDataHeader", "line": 152, "en": ["\tmenu_coords 10, 2, 19, 17"], "de": ["\tmenu_coords 9, 2, 19, 17"]},
+  {"id": "StartMenu.PartyString", "line": 176, "en": [".PackString:     db \"Bag@\""], "de": [".PackString:     db \"Beutel@\""]},
+  {"id": "StartMenu.StatusString", "line": 178, "en": [".SaveString:     db \"Save@\"", ".OptionString:   db \"Options@\"", ".ExitString:     db \"Exit@\"", ".PokegearString: db \"<PO><KE>gear@\"", ".QuitString:     db \"Quit@\""], "de": [".SaveString:     db \"Sichern@\"", ".OptionString:   db \"Optionen@\"", ".ExitString:     db \"Zurück@\"", ".PokegearString: db \"#Com@\"", ".QuitString:     db \"Ende@\""]},
+  {"id": "ClearSpritesUnderStartMenu.loop", "line": 447, "en": ["\t; Check if XCoord >= 10 * TILE_WIDTH,"], "de": ["\t; Check if XCoord >= 9 * TILE_WIDTH,"]},
+  {"id": "ClearSpritesUnderStartMenu.loop", "line": 450, "en": ["\tcp 10 * TILE_WIDTH"], "de": ["\tcp 9 * TILE_WIDTH"]}
+]

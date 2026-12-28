@@ -1,0 +1,8 @@
+[
+  {"id": "OlivineLighthouse1FSailorScript.Text2", "line": 33, "en": ["\ttext \"The trainers here\"", "\tline \"are all keen to\"", "\tcont \"battle.\""], "de": ["\ttext \"Die Trainer hier\"", "\tline \"brennen alle\"", "\tcont \"auf einen Kampf.\""]},
+  {"id": "OlivineLighthouse1FSailorScript.Text2", "line": 37, "en": ["\tpara \"Be prepared!\""], "de": ["\tpara \"Mach dich\"", "\tline \"auf was gefasst!\""]},
+  {"id": "OlivineLighthouse1FSailorScript.Text1", "line": 41, "en": ["\ttext \"People are train-\"", "\tline \"ing hard at this\"", "\tcont \"Lighthouse.\""], "de": ["\ttext \"Hier im Leuchtturm\"", "\tline \"wird hart\"", "\tcont \"trainiert.\""]},
+  {"id": "OlivineLighthouse1FSailorScript.Text1", "line": 45, "en": ["\tpara \"You should take\"", "\tline \"this.\""], "de": ["\tpara \"Nimm das hier mit.\""]},
+  {"id": "OlivineLighthouse1FPokefanFText", "line": 50, "en": ["\ttext \"In the past, #-\"", "\tline \"mon used to light\""], "de": ["\ttext \"Früher erhellten\"", "\tline \"#mon nachts\"", "\tcont \"das Meer\"", "\tcont \"vor Oliviana City.\""]},
+  {"id": "OlivineLighthouse1FPokefanFText", "line": 53, "en": ["\tpara \"the sea around\"", "\tline \"Olivine at night.\"", "", "\tpara \"The Lighthouse was\"", "\tline \"made in honor of\"", "\tcont \"those #mon.\""], "de": ["\tpara \"Ihnen zu Ehren\"", "\tline \"wurde der\"", "\tcont \"Leuchtturm gebaut.\""]}
+]

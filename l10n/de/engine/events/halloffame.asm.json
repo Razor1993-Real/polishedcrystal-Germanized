@@ -1,0 +1,6 @@
+[
+  {"id": "AnimateHallOfFame.String_NewHallOfFamer", "line": 118, "en": ["\tdb \"New Hall of Famer!@\""], "de": ["\tdb \" Neu aufgenommen!@\""]},
+  {"id": "_HallOfFamePC.HOFMaster", "line": 384, "en": ["\tdb \"    HOF Master!@\""], "de": ["\tdb \"  Liga-Legende!@\""]},
+  {"id": "_HallOfFamePC.TimeFamer", "line": 387, "en": ["\tdb \"    -Time Famer@\""], "de": ["\tdb \"    -mal Champ!@\""]},
+  {"id": "HOF_AnimatePlayerPic.PlayTime", "line": 592, "en": ["\tdb \"Play Time@\""], "de": ["\tdb \"Spielzeit@\""]}
+]

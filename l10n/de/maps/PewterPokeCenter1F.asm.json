@@ -1,0 +1,12 @@
+[
+  {"id": "PokemonJournalBrockScript", "line": 27, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalBrockScript", "line": 29, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Brock!\""], "de": ["\tpara \"Arenaleiter\"", "\tline \"Rocko im Porträt!\""]},
+  {"id": "PokemonJournalBrockScript", "line": 32, "en": ["\tpara \"Brock rarely\"", "\tline \"laughs, but is\""], "de": ["\tpara \"Rocko lacht nur\"", "\tline \"selten. Aber wenn\"", "\tcont \"er einmal loslegt,\""]},
+  {"id": "PokemonJournalBrockScript", "line": 35, "en": ["\tpara \"said to be unable\"", "\tline \"to stop if he\"", "\tcont \"starts.\""], "de": ["\tpara \"soll er gar\"", "\tline \"nicht mehr\"", "\tcont \"aufhören können!\""]},
+  {"id": "PewterJigglypuffText", "line": 41, "en": ["\ttext \"Jigglypuff:\"", "\tline \"♪ Puu pupuu. ♪\""], "de": ["\ttext \"Pummeluff: ♪ Puu\"", "\tline \"pupuu. ♪\""]},
+  {"id": "PewterPokeCenter1FTeacherText", "line": 46, "en": ["\ttext \"…Yeah, and the\"", "\tline \"Gym in Cinnabar's\""], "de": ["\ttext \"…Ja, und die Arena\"", "\tline \"auf der\"", "\tcont \"Zinnoberinsel\"", "\tcont \"ist weg.\""]},
+  {"id": "PewterPokeCenter1FTeacherText", "line": 49, "en": ["\tpara \"gone. I was really\"", "\tline \"amazed.\""], "de": ["\tpara \"Da hab ich\"", "\tline \"vielleicht\"", "\tcont \"gestaunt!\""]},
+  {"id": "PewterPokeCenter1FTeacherText", "line": 52, "en": ["\tpara \"…Yes? I'm on the\"", "\tline \"phone. Go away!\""], "de": ["\tpara \"…Was ist?\"", "\tline \"Ich telefoniere!\"", "", "\tpara \"Geh weg!\""]},
+  {"id": "PewterPokeCenter1FChildText", "line": 57, "en": ["\ttext \"Most #mon get\"", "\tline \"drowsy if they\""], "de": ["\ttext \"Wenn Pummeluff\"", "\tline \"singt, werden\"", "\tcont \"die meisten\"", "\tcont \"#mon schläfrig.\""]},
+  {"id": "PewterPokeCenter1FChildText", "line": 60, "en": ["\tpara \"hear a Jigglypuff\"", "\tline \"singing.\"", "", "\tpara \"There are several\"", "\tline \"moves that can be\"", "", "\tpara \"used only while a\"", "\tline \"#mon is asleep.\""], "de": ["\tpara \"Manche Attacken\"", "\tline \"kann ein #mon\"", "\tcont \"nur im Schlaf\"", "\tcont \"einsetzen.\""]}
+]

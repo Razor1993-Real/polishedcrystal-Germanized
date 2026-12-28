@@ -1,0 +1,18 @@
+[
+  {"id": "ForceDeferredSwitch.do_switch", "line": 911, "en": ["\tld hl, BattleText_EnemyWithdrew"], "de": ["\tjr z, .player_withdrew", "\tcall CheckPluralTrainer", "\tld hl, BattleText_EnemyWithdrew"]},
+  {"id": "ForceDeferredSwitch.do_switch", "line": 912, "en": ["\tjr nz, .got_text"], "de": ["\tjr z, .got_text", "\tld hl, BattleText_EnemiesWithdrew", "\tjr .got_text"]},
+  {"id": "ForceDeferredSwitch.do_switch", "line": 914, "en": ["\tcall WithdrawPkmnText"], "de": [".player_withdrew", "\tcall WithdrawPkmnText"]},
+  {"id": "BattleMenuPKMN_Loop.MenuHeader", "line": 4642, "en": ["\tmenu_coords 10, 11, 19, 17"], "de": ["\tmenu_coords 9, 11, 19, 17"]},
+  {"id": "BattleMenuPKMN_Loop.MenuData", "line": 4649, "en": ["\tdb \"Switch@\"", "\tdb \"Summary@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Wechseln@\"", "\tdb \"Bericht@\"", "\tdb \"Zurück@\""]},
+  {"id": "MoveInfoBox.PowAcc", "line": 5613, "en": ["\tdb \"   <BOLDP>/   %@\""], "de": ["\tdb \"   S/   %@\""]},
+  {"id": "MoveInfoBox.PrintPP", "line": 5619, "en": ["\tld a, '<BOLDP>'"], "de": ["\tld a, 'A'"]},
+  {"id": "MoveInfoBox.PrintPP", "line": 5621, "index": 1, "count": 3, "en": ["\tld [hli], a"], "de": ["\tld [hl], 'P'", "\tinc hl"]},
+  {"id": "Function_BattleTextEnemySentOut", "line": 7555, "en": ["\tld hl, BattleText_EnemySentOut"], "de": ["\tcall CheckPluralTrainer", "\tld hl, BattleText_EnemySentOut"]},
+  {"id": "Function_BattleTextEnemySentOut", "line": 7556, "en": ["\tjmp StdBattleTextbox"], "de": ["\tjmp z, StdBattleTextbox", "\tld hl, BattleText_EnemiesSentOut", "\tjmp StdBattleTextbox"]},
+  {"id": "ShowLinkBattleResult.Win", "line": 8277, "en": ["\tdb \"You Win@\""], "de": ["\tdb \"Gewonnen@\""]},
+  {"id": "ShowLinkBattleResult.Lose", "line": 8279, "en": ["\tdb \"You Lose@\""], "de": ["\tdb \"Verloren@\""]},
+  {"id": "ShowLinkBattleResult.Draw", "line": 8281, "en": ["\tdb \"  Draw@\""], "de": ["\tdb \"  Remis@\""]},
+  {"id": "ReadAndPrintLinkBattleRecord.Record", "line": 8426, "en": ["\ttext \"<PLAYER>'s Record\""], "de": ["\ttext \"Bilanz von <PLAYER>\""]},
+  {"id": "ReadAndPrintLinkBattleRecord.Result", "line": 8429, "en": ["\ttext \"Result Win Lose Draw\""], "de": ["\ttext \"Name  Sieg Ndl. Rem.\""]},
+  {"id": "ReadAndPrintLinkBattleRecord.Total", "line": 8432, "en": ["\ttext \"Total  Win Lose Draw\""], "de": ["\ttext \"Summe Sieg Ndl. Rem.\""]}
+]

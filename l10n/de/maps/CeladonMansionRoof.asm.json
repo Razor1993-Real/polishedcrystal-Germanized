@@ -1,0 +1,6 @@
+[
+  {"id": "MapCeladonMansionRoofSignpost0Script", "line": 22, "en": ["\ttext \"There's graffiti\"", "\tline \"on the wall…\""], "de": ["\ttext \"Ein Graffiti an\"", "\tline \"der Wand…\""]},
+  {"id": "MapCeladonMansionRoofSignpost0Script", "line": 25, "en": ["\tpara \"<PLAYER> added a\"", "\tline \"moustache!\""], "de": ["\tpara \"<PLAYER> malt einen\"", "\tline \"Schnurrbart dazu!\""]},
+  {"id": "CeladonMansionRoofFisherText", "line": 30, "en": ["\ttext \"High places--I do\"", "\tline \"love them so!\""], "de": ["\ttext \"Ach, wie ich\"", "\tline \"die Höhe liebe!\""]},
+  {"id": "CeladonMansionRoofFisherText", "line": 33, "en": ["\tpara \"I'd say the only\"", "\tline \"thing that loves\"", "", "\tpara \"heights as much as\"", "\tline \"me is smoke!\""], "de": ["\tpara \"Das Einzige,\"", "\tline \"was es so sehr\"", "\tcont \"nach oben zieht\"", "\tcont \"wie mich, ist\"", "\tcont \"wohl Rauch!\""]}
+]

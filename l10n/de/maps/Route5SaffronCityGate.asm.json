@@ -1,0 +1,9 @@
+[
+  {"id": "Route5SaffronCityGateOfficerText", "line": 21, "en": ["\ttext \"You're from Johto,\"", "\tline \"aren't you?\""], "de": ["\ttext \"Du kommst aus\"", "\tline \"Johto, nicht wahr?\""]},
+  {"id": "Route5SaffronCityGateOfficerText", "line": 24, "en": ["\tpara \"How do you like\"", "\tline \"Kanto? It's nice,\"", "\tcont \"don't you agree?\""], "de": ["\tpara \"Wie gefällt dir\"", "\tline \"Kanto? Schön hier,\"", "\tcont \"oder nicht?\""]},
+  {"id": "Route5SaffronCityGateBlackBeltScript.Text2", "line": 41, "en": ["\ttext \"Eat lots of Pro-\"", "\tline \"tein and see your\"", "\tcont \"strength grow!\""], "de": ["\ttext \"Mit reichlich\"", "\tline \"Protein wirst du\"", "\tcont \"immer stärker!\""]},
+  {"id": "Route5SaffronCityGateBlackBeltScript.Text1", "line": 47, "en": ["\ttext \"Get a load of\"", "\tline \"these muscles!\""], "de": ["\ttext \"Sieh dir diese\"", "\tline \"Muskeln an!\""]},
+  {"id": "Route5SaffronCityGateBlackBeltScript.Text1", "line": 50, "en": ["\tpara \"Impressive, I\"", "\tline \"know!\""], "de": ["\tpara \"Beeindruckend, ich\"", "\tline \"weiß!\""]},
+  {"id": "Route5SaffronCityGateBlackBeltScript.Text1", "line": 53, "en": ["\tpara \"You're pretty puny,\"", "\tline \"so if you wanna\"", "\tcont \"get big like me\""], "de": ["\tpara \"Du bist ganz schön\"", "\tline \"schmächtig.\""]},
+  {"id": "Route5SaffronCityGateBlackBeltScript.Text1", "line": 57, "en": ["\tpara \"you'll need some\"", "\tline \"of this.\""], "de": ["\tpara \"Wenn du so kräftig\"", "\tline \"werden willst wie\"", "\tcont \"ich, brauchst du\"", "\tcont \"etwas hiervon.\""]}
+]

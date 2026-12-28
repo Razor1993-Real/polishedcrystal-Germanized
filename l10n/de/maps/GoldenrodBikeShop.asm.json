@@ -1,0 +1,13 @@
+[
+  {"id": "GoldenrodBikeShopClerkFirstRateBikesText", "line": 44, "en": ["\ttext \"My Bicycles are\"", "\tline \"first-rate! You\""], "de": ["\ttext \"Meine Fahrräder\"", "\tline \"sind erstklassig!\""]},
+  {"id": "GoldenrodBikeShopClerkFirstRateBikesText", "line": 47, "en": ["\tpara \"can ride them\"", "\tline \"anywhere.\""], "de": ["\tpara \"Damit kommst\"", "\tline \"du überallhin.\""]},
+  {"id": "GoldenrodBikeShopClerkIntroText", "line": 52, "en": ["\ttext \"…sigh… I opened\"", "\tline \"a branch here,\""], "de": ["\ttext \"Seufz… Hier habe\"", "\tline \"ich eine neue\"", "\tcont \"Filiale.\""]},
+  {"id": "GoldenrodBikeShopClerkIntroText", "line": 55, "en": ["\tpara \"but I can't sell\"", "\tline \"my Bicycles.\"", "\tcont \"Why is that?\""], "de": ["\tpara \"Aber niemand kauft\"", "\tline \"meine Fahrräder.\"", "\tcont \"Woran liegt das?\""]},
+  {"id": "GoldenrodBikeShopClerkIntroText", "line": 59, "en": ["\tpara \"Could you ride a\"", "\tline \"Bicycle and adver-\"", "\tcont \"tise for me?\""], "de": ["\tpara \"Würdest du mit\"", "\tline \"einem meiner Räder\"", "\tcont \"herumfahren?\"", "", "\tpara \"Als Werbung für\"", "\tline \"meinen Laden!\""]},
+  {"id": "GoldenrodBikeShopClerkAgreedText", "line": 65, "en": ["\ttext \"Really? Great!\""], "de": ["\ttext \"Wirklich? Prima!\""]},
+  {"id": "GoldenrodBikeShopClerkAgreedText", "line": 67, "en": ["\tpara \"Give me your name\"", "\tline \"and phone number,\""], "de": ["\tpara \"Gib mir deinen\"", "\tline \"Namen und deine\"", "\tcont \"Telefonnummer.\""]},
+  {"id": "GoldenrodBikeShopClerkAgreedText", "line": 70, "en": ["\tpara \"and I'll loan you\"", "\tline \"a Bicycle.\""], "de": ["\tpara \"Dann leihe ich\"", "\tline \"dir ein Fahrrad!\""]},
+  {"id": "GoldenrodBikeShopClerkRefusedText", "line": 75, "en": ["\ttext \"…sigh… Oh, for\"", "\tline \"the kindness of\"", "\tcont \"people…\""], "de": ["\ttext \"Seufz… Gibt es\"", "\tline \"denn keine netten\"", "\tcont \"Menschen mehr?\""]},
+  {"id": "GoldenrodBikeShopBicycleText", "line": 81, "en": ["\ttext \"It's a shiny new\"", "\tline \"Bicycle!\""], "de": ["\ttext \"Ein nagelneues,\"", "\tline \"blitzblankes Rad!\""]},
+  {"id": "GoldenrodBikeShopJustReleasedCompactBikeText", "line": 86, "en": ["\ttext \"Just released!\"", "", "\tpara \"First-rate compact\"", "\tline \"Bicycles!\""], "de": ["\ttext \"Ganz neu! Kompakte\"", "\tline \"Spitzenräder!\""]}
+]

@@ -1,0 +1,20 @@
+[
+  {"id": "GenericTrainerSwimmerfBarbara", "line": 34, "en": ["\ttext \"I'm being dragged\"", "\tline \"by the tides…\""], "de": ["\ttext \"Die Strömung reißt\"", "\tline \"mich mit…\""]},
+  {"id": "GenericTrainerSwimmerfBarbara.SeenText", "line": 39, "en": ["\ttext \"I was resting for\"", "\tline \"a while, but I am\""], "de": ["\ttext \"Ich hab nur kurz\"", "\tline \"verschnauft.\""]},
+  {"id": "GenericTrainerSwimmerfBarbara.SeenText", "line": 42, "en": ["\tpara \"always ready to\"", "\tline \"fight!\""], "de": ["\tpara \"Für einen Kampf\"", "\tline \"bin ich immer\"", "\tcont \"zu haben!\""]},
+  {"id": "GenericTrainerSwimmerfBarbara.BeatenText", "line": 47, "en": ["\ttext \"It was a good\"", "\tline \"battle, even if\"", "\tcont \"I lost.\""], "de": ["\ttext \"Das war ein guter\"", "\tline \"Kampf, auch wenn\"", "\tcont \"ich verloren habe.\""]},
+  {"id": "GenericTrainerBird_keeperJulian", "line": 55, "en": ["\ttext \"It's harder to fly\"", "\tline \"in stormy places\"", "\tcont \"like this.\""], "de": ["\ttext \"Bei so viel Sturm\"", "\tline \"ist das Fliegen\"", "\tcont \"gar nicht leicht.\""]},
+  {"id": "GenericTrainerBird_keeperJulian.SeenText", "line": 61, "en": ["\ttext \"I'm training my\"", "\tline \"Flying-type #-\"", "\tcont \"mon here.\""], "de": ["\ttext \"Ich trainiere\"", "\tline \"hier meine\"", "\tcont \"Flug-#mon.\""]},
+  {"id": "GenericTrainerBird_keeperJulian.SeenText", "line": 65, "en": ["\tpara \"Want to help me?\""], "de": ["\tpara \"Hilfst du mir?\""]},
+  {"id": "GenericTrainerBird_keeperJulian.BeatenText", "line": 69, "en": ["\ttext \"I lost…\"", "\tline \"What a pity!\""], "de": ["\ttext \"Verloren… Wie\"", "\tline \"schade!\""]},
+  {"id": "GenericTrainerCamperFelix", "line": 76, "en": ["\ttext \"We're having a\"", "\tline \"barbecue later!\""], "de": ["\ttext \"Wir grillen\"", "\tline \"nachher!\""]},
+  {"id": "GenericTrainerCamperFelix", "line": 79, "en": ["\tpara \"All I need is some\"", "\tline \"firewood for my\"", "\tcont \"#mon to light.\""], "de": ["\tpara \"Mir fehlt nur\"", "\tline \"noch etwas Holz,\"", "\tcont \"das meine #mon\"", "\tcont \"anzünden können.\""]},
+  {"id": "GenericTrainerCamperFelix.SeenText", "line": 85, "en": ["\ttext \"I'm searching for\"", "\tline \"firewood.\"", "\tcont \"Wanna help?\""], "de": ["\ttext \"Ich suche\"", "\tline \"Feuerholz. Hilfst\"", "\tcont \"du mir?\""]},
+  {"id": "GenericTrainerCamperFelix.BeatenText", "line": 91, "en": ["\ttext \"I'll take that as\"", "\tline \"a no…\""], "de": ["\ttext \"Das deute ich mal\"", "\tline \"als Nein…\""]},
+  {"id": "GenericTrainerPicnickerLily", "line": 98, "en": ["\ttext \"I came here for a\"", "\tline \"picnic, but forgot\"", "\tcont \"the food!\"", "\tcont \"How embarrassing!\""], "de": ["\ttext \"Ich bin zum\"", "\tline \"Picknicken hier\"", "\tcont \"und hab das Essen\"", "\tcont \"vergessen!\"", "", "\tpara \"Wie peinlich!\""]},
+  {"id": "GenericTrainerPicnickerLily.SeenText", "line": 105, "en": ["\ttext \"I'm hungry!\""], "de": ["\ttext \"Ich hab Hunger!\""]},
+  {"id": "GenericTrainerPicnickerLily.BeatenText", "line": 109, "en": ["\ttext \"I was battling on\"", "\tline \"an empty stomach!\""], "de": ["\ttext \"Ich habe mit\"", "\tline \"leerem Magen\"", "\tcont \"gekämpft!\""]},
+  {"id": "StormyBeachSwimmermText", "line": 114, "en": ["\ttext \"We're here on a\"", "\tline \"camping trip,\"", "", "\tpara \"but the weather\"", "\tline \"doesn't look great…\""], "de": ["\ttext \"Wir sind zum\"", "\tline \"Zelten hier, aber\"", "\tcont \"das Wetter sieht\"", "\tcont \"nicht gut aus…\""]},
+  {"id": "StormyBeachGrampsText", "line": 122, "en": ["\ttext \"Can you feel it in\"", "\tline \"the air? A storm\"", "\tcont \"is brewing.\""], "de": ["\ttext \"Spürst du es? Ein\"", "\tline \"Sturm zieht auf.\""]},
+  {"id": "StormyBeachGrampsText", "line": 126, "en": ["\tpara \"A befitting omen\"", "\tline \"for those looking\"", "\tcont \"to explore the\"", "\tcont \"swamp.\""], "de": ["\tpara \"Ein passendes\"", "\tline \"Omen für alle,\"", "\tcont \"die sich in den\"", "\tcont \"Trübsumpf wagen.\""]}
+]

@@ -1,0 +1,18 @@
+[
+  {"id": "ErinAskNumber1Text", "line": 2, "en": ["\ttext \"It really made me\"", "\tline \"angry to lose.\""], "de": ["\ttext \"Ach, wie mich\"", "\tline \"das ärgert, dass\"", "\tcont \"ich verloren habe!\""]},
+  {"id": "ErinAskNumber1Text", "line": 5, "en": ["\tpara \"I'll have to train\"", "\tline \"much harder…\""], "de": ["\tpara \"Ich muss noch viel\"", "\tline \"mehr trainieren…\""]},
+  {"id": "ErinAskNumber1Text", "line": 8, "en": ["\tpara \"Here's my number.\"", "\tline \"I'm Erin--don't\""], "de": ["\tpara \"Hier ist\"", "\tline \"meine Nummer.\""]},
+  {"id": "ErinAskNumber1Text", "line": 11, "en": ["\tpara \"forget! Want to\"", "\tline \"battle me again?\""], "de": ["\tpara \"Ich heiße Lotte,\"", "\tline \"vergiss das nicht!\"", "", "\tpara \"Wollen wir noch\"", "\tline \"mal kämpfen?\""]},
+  {"id": "ErinAskNumber2Text", "line": 16, "en": ["\ttext \"I want to battle\"", "\tline \"with you again.\""], "de": ["\ttext \"Ich möchte\"", "\tline \"wieder gegen\"", "\tcont \"dich kämpfen!\""]},
+  {"id": "ErinAskNumber2Text", "line": 19, "en": ["\tpara \"Do you want to\"", "\tline \"exchange numbers?\""], "de": ["\tpara \"Tauschen\"", "\tline \"wir Nummern?\""]},
+  {"id": "ErinNumberAcceptedText", "line": 24, "en": ["\ttext \"I'll remember to\"", "\tline \"call when I want\"", "\tcont \"to battle again!\""], "de": ["\ttext \"Wenn ich wieder\"", "\tline \"kämpfen will,\"", "\tcont \"rufe ich dich an!\""]},
+  {"id": "ErinNumberDeclinedText", "line": 30, "en": ["\ttext \"Oh… I'm sad…\"", "\tline \"If you do want to\""], "de": ["\ttext \"Oh… Wie schade…\""]},
+  {"id": "ErinNumberDeclinedText", "line": 33, "en": ["\tpara \"battle, come see\"", "\tline \"Erin--that's me!\""], "de": ["\tpara \"Falls du doch noch\"", "\tline \"kämpfen willst,\"", "\tcont \"komm zu Lotte!\"", "", "\tpara \"Das bin ich!\""]},
+  {"id": "ErinPhoneFullText", "line": 38, "en": ["\ttext \"Oh no. Your phone\"", "\tline \"is all filled up.\""], "de": ["\ttext \"Oh, dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll.\""]},
+  {"id": "ErinRematchText", "line": 43, "en": ["\ttext \"Yay! I waited!\"", "\tline \"Let's start now!\""], "de": ["\ttext \"Juhu! Da bist du\"", "\tline \"ja! Los geht's!\""]},
+  {"id": "ErinPackFullText", "line": 48, "en": ["\ttext \"That's too bad!\"", "\tline \"You have no room…\""], "de": ["\ttext \"Wie schade!\"", "\tline \"Du hast keinen\"", "\tcont \"Platz mehr…\""]},
+  {"id": "ErinPackFullText", "line": 51, "en": ["\tpara \"I'll give it to\"", "\tline \"you another time.\""], "de": ["\tpara \"Dann gebe ich es\"", "\tline \"dir eben später.\""]},
+  {"id": "ErinRematchGiftText", "line": 56, "en": ["\ttext \"Aww… I lost again!\""], "de": ["\ttext \"Ach, schon\"", "\tline \"wieder verloren!\""]},
+  {"id": "ErinRematchGiftText", "line": 58, "en": ["\tpara \"I wonder how many\"", "\tline \"times that is…\""], "de": ["\tpara \"Zum wievielten\"", "\tline \"Mal eigentlich?\""]},
+  {"id": "ErinRematchGiftText", "line": 61, "en": ["\tpara \"Thanks for coming!\"", "\tline \"Here's a present!\""], "de": ["\tpara \"Danke, dass du\"", "\tline \"gekommen bist!\"", "", "\tpara \"Hier, ein\"", "\tline \"Geschenk für dich!\""]}
+]

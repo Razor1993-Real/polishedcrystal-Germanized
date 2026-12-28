@@ -1,0 +1,4 @@
+[
+  {"id": "PokegearPhoneContactSubmenu.CallDeleteCancelStrings", "line": 464, "en": ["\ttext \"Call\"", "\tnext \"Delete\"", "\tnext \"Cancel\""], "de": ["\ttext \"Anrufen\"", "\tnext \"Löschen\"", "\tnext \"Zurück\""]},
+  {"id": "PokegearPhoneContactSubmenu.CallCancelStrings", "line": 477, "en": ["\ttext \"Call\"", "\tnext \"Cancel\""], "de": ["\ttext \"Anrufen\"", "\tnext \"Zurück\""]}
+]

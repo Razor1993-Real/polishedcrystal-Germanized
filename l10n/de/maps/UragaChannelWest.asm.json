@@ -1,0 +1,7 @@
+[
+  {"id": "UragaChannelWestEngineerText", "line": 19, "en": ["\ttext \"The currents wash\"", "\tline \"up all kinds of\"", "\tcont \"debris here.\""], "de": ["\ttext \"Die Strömung spült\"", "\tline \"hier allerlei\"", "\tcont \"Treibgut an.\""]},
+  {"id": "UragaChannelWestEngineerText", "line": 23, "en": ["\tpara \"I'm using a metal\"", "\tline \"detector to find\"", "\tcont \"hidden items.\""], "de": ["\tpara \"Ich suche\"", "\tline \"mit einem\"", "\tcont \"Metalldetektor\"", "\tcont \"nach versteckten\"", "\tcont \"Items.\""]},
+  {"id": "UragaChannelWestEngineerText", "line": 27, "en": ["\tpara \"But an Itemfinder\"", "\tline \"would work better…\""], "de": ["\tpara \"Mit einem\"", "\tline \"richtigen Detektor\"", "\tcont \"ginge das viel\"", "\tcont \"besser…\""]},
+  {"id": "ScaryCaveWestSignText", "line": 32, "en": ["\ttext \"Uraga Channel\"", "\tline \"Ahead\""], "de": ["\ttext \"Zum Uraga-Kanal\""]},
+  {"id": "ScaryCaveWestSignText", "line": 35, "en": ["\tpara \"Enter west from\"", "\tline \"Route 18 only!\""], "de": ["\tpara \"Zugang nur von\"", "\tline \"Route 18 aus in\"", "\tcont \"Richtung Westen!\""]}
+]

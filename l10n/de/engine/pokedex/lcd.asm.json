@@ -1,0 +1,10 @@
+[
+  {"id": "StackDexGraphics", "line": 167, "index": 4, "count": 15, "en": [""], "de": ["\tcall Pokedex_LocalizeBackground", ""]},
+  {"id": "StackDexGraphics", "line": 172, "en": ["\tld c, $3d"], "de": ["\tlb bc, BANK(@), $3d"]},
+  {"id": "StackDexGraphics", "line": 227, "en": ["\tld de, vTiles0", "\tlb bc, BANK(PokedexObjLZ), 30", "\tcall DecompressRequest2bpp"], "de": ["\tld de, wDex2bpp", "\tld a, BANK(PokedexObjLZ)", "\tcall FarDecompressToDE", "\tcall Pokedex_LocalizeObjects", "\tld de, wDex2bpp", "\tld hl, vTiles0", "\tlb bc, BANK(@), 30", "\tcall Get2bpp"]},
+  {"id": "Pokedex_RefreshOAM.indicator_done", "line": 461, "en": ["\tlb bc, 76, 100"], "de": ["\tlb bc, 100, 100"]},
+  {"id": "Pokedex_RefreshOAM.indicator_done", "line": 463, "en": ["\tlb hl, 0, '<BOLDH>'"], "de": ["\tlb hl, 0, 'V'"]},
+  {"id": "Pokedex_RefreshOAM.indicator_done", "line": 466, "en": ["\tcp 2 ; 0/1/2 -> 1/2/H"], "de": ["\tcp 2 ; 0/1/2 -> 1/2/V (versteckt)"]},
+  {"id": "Pokedex_RefreshOAM.got_ability", "line": 474, "en": ["\tld b, 92"], "de": ["\tld b, 116"]},
+  {"id": "DexDisplayOAMData", "line": 1178, "en": ["\tdb 122,   0              ; DEXDISP_AREA (last index can be < 6 bytes)"], "de": ["\tdb 122,   0              ; DEXDISP_AREA (last index can be < 6 bytes)", "", "INCLUDE \"gfx/pokedex/de_labels.asm\""]}
+]

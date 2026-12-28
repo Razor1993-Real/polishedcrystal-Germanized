@@ -1,0 +1,17 @@
+[
+  {"id": "VermilionPortAlreadyRodeScript", "line": 84, "en": ["\ttext \"Sorry. You can't\"", "\tline \"board now.\""], "de": ["\ttext \"Tut mir leid. Du\"", "\tline \"kannst jetzt nicht\"", "\tcont \"an Bord.\""]},
+  {"id": "VermilionPortDepartingText", "line": 208, "en": ["\ttext \"We're departing\"", "\tline \"soon. Please get\"", "\tcont \"on board.\""], "de": ["\ttext \"Wir legen bald ab.\"", "\tline \"Komm bitte an\"", "\tcont \"Bord.\""]},
+  {"id": "VermilionPortAskBoardingText", "line": 215, "en": ["\ttext \"Welcome to Fast\"", "\tline \"Ship S.S.Aqua.\""], "de": ["\ttext \"Willkommen auf dem\"", "\tline \"Schnellschiff\"", "\tcont \"M.S. Aqua!\""]},
+  {"id": "VermilionPortAskBoardingText", "line": 218, "en": ["\tpara \"Will you be board-\"", "\tline \"ing today?\""], "de": ["\tpara \"Möchtest du heute\"", "\tline \"mitfahren?\""]},
+  {"id": "VermilionPortAskTicketText", "line": 223, "en": ["\ttext \"May I see your\"", "\tline \"S.S.Ticket?\""], "de": ["\ttext \"Darf ich dein\"", "\tline \"Bootsticket sehen?\""]},
+  {"id": "VermilionPortComeAgainText", "line": 228, "en": ["\ttext \"We hope to see you\"", "\tline \"again!\""], "de": ["\ttext \"Wir hoffen, dich\"", "\tline \"bald\"", "\tcont \"wiederzusehen!\""]},
+  {"id": "VermilionPortSSTicketText", "line": 233, "en": ["\ttext \"<PLAYER> flashed\"", "\tline \"the S.S.Ticket.\""], "de": ["\ttext \"<PLAYER> zeigt das\"", "\tline \"Bootsticket.\""]},
+  {"id": "VermilionPortSSTicketText", "line": 236, "en": ["\tpara \"That's it.\"", "\tline \"Thank you!\""], "de": ["\tpara \"Alles in Ordnung.\"", "\tline \"Vielen Dank!\""]},
+  {"id": "VermilionPortNoTicketText", "line": 241, "en": ["\ttext \"<PLAYER> tried to\"", "\tline \"show the S.S.\"", "\tcont \"Ticket…\""], "de": ["\ttext \"<PLAYER> sucht\"", "\tline \"das Bootsticket…\""]},
+  {"id": "VermilionPortNoTicketText", "line": 245, "en": ["\tpara \"…But no Ticket!\""], "de": ["\tpara \"…Aber da\"", "\tline \"ist keins!\""]},
+  {"id": "VermilionPortNoTicketText", "line": 247, "en": ["\tpara \"Sorry!\"", "\tline \"You may board only\"", "", "\tpara \"if you have an\"", "\tline \"S.S.Ticket.\""], "de": ["\tpara \"Tut mir leid!\"", "\tline \"Du darfst nur\"", "\tcont \"mit Bootsticket\"", "\tcont \"an Bord.\""]},
+  {"id": "VermilionPortSailMondayText", "line": 255, "en": ["\ttext \"The Fast Ship will\"", "\tline \"sail on Wednesday.\""], "de": ["\ttext \"Das Schnellschiff\"", "\tline \"legt am\"", "\tcont \"Mittwoch ab.\""]},
+  {"id": "VermilionPortSailSundayText", "line": 260, "en": ["\ttext \"The Fast Ship will\"", "\tline \"sail next Sunday.\""], "de": ["\ttext \"Das Schnellschiff\"", "\tline \"legt am\"", "\tcont \"Sonntag ab.\""]},
+  {"id": "VermilionPortSuperNerdText", "line": 265, "en": ["\ttext \"You came from\"", "\tline \"Johto?\""], "de": ["\ttext \"Du kommst\"", "\tline \"aus Johto?\""]},
+  {"id": "VermilionPortSuperNerdText", "line": 268, "en": ["\tpara \"I hear many rare\"", "\tline \"#mon live over\"", "\tcont \"there.\""], "de": ["\tpara \"Dort sollen\"", "\tline \"viele seltene\"", "\tcont \"#mon leben.\""]}
+]

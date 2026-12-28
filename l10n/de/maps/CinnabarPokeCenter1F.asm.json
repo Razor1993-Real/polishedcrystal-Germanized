@@ -1,0 +1,7 @@
+[
+  {"id": "PokemonJournalBlaineScript", "line": 25, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalBlaineScript", "line": 27, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Blaine!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Arenaleiter Pyro!\""]},
+  {"id": "PokemonJournalBlaineScript", "line": 30, "en": ["\tpara \"Blaine is said to\"", "\tline \"only remove his\"", "", "\tpara \"shades when he is\"", "\tline \"thinking up new\"", "\tcont \"riddles.\""], "de": ["\tpara \"Pyro soll seine\"", "\tline \"Sonnenbrille nur\"", "\tcont \"dann abnehmen,\"", "\tcont \"wenn er sich neue\"", "\tcont \"Rätsel ausdenkt.\""]},
+  {"id": "CinnabarPokeCenter1FCooltrainerfText", "line": 39, "en": ["\ttext \"Cinnabar Gym's\"", "\tline \"Blaine apparently\"", "", "\tpara \"lives alone in the\"", "\tline \"Seafoam Islands\"", "\tcont \"cave…\""], "de": ["\ttext \"Pyro,\"", "\tline \"der Arenaleiter\"", "\tcont \"der Zinnoberinsel,\"", "\tcont \"soll ganz\"", "\tcont \"allein in einer\"", "\tcont \"Höhle auf den\"", "\tcont \"Seeschauminseln\"", "\tcont \"leben…\""]},
+  {"id": "CinnabarPokeCenter1FFisherText", "line": 48, "en": ["\ttext \"It's been a year\"", "\tline \"since the volcano\"", "\tcont \"erupted.\""], "de": ["\ttext \"Vor einem Jahr\"", "\tline \"ist der Vulkan\"", "\tcont \"ausgebrochen.\""]}
+]

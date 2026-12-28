@@ -1,0 +1,4 @@
+[
+  {"id": "MountMoonB1FPokefanmText", "line": 26, "en": ["\ttext \"I'm excavating for\"", "\tline \"fossils here under\"", "\tcont \"Mt.Moon.\""], "de": ["\ttext \"Ich grabe hier\"", "\tline \"unter dem Mondberg\"", "\tcont \"nach Fossilien.\""]},
+  {"id": "MountMoonB1FPokefanmText", "line": 30, "en": ["\tpara \"Sometimes Brock of\"", "\tline \"Pewter Gym lends\"", "\tcont \"me a hand.\""], "de": ["\tpara \"Manchmal packt\"", "\tline \"auch Rocko mit an,\"", "", "\tpara \"der Arenaleiter\"", "\tline \"von Marmoria City.\""]}
+]

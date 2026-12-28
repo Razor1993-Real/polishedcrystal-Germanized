@@ -1,0 +1,3 @@
+[
+  {"id": "BadEggRLE", "line": 11, "en": ["\tdb \"B\", 1 ; $81", "\tdb \"a\", 1 ; $a0", "\tdb \"d\", 1 ; $a3", "\tdb \" \", 1 ; $7f", "\tdb \"E\", 1 ; $84", "\tdb \"g\", 2 ; $a6", "\tdb \"@\", 4 ; $53"], "de": ["\t; \"Schl. Ei\" and terminators occupy exactly one nickname field.", "\tdb \"S\", 1", "\tdb \"c\", 1", "\tdb \"h\", 1", "\tdb \"l\", 1", "\tdb \".\", 1", "\tdb \" \", 1", "\tdb \"E\", 1", "\tdb \"i\", 1", "\tdb \"@\", MON_NAME_LENGTH - 8"]}
+]

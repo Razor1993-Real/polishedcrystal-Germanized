@@ -1,0 +1,18 @@
+[
+  {"id": "GavenAskNumber1Text", "line": 2, "en": ["\ttext \"Wow, you're tough.\"", "\tline \"I haven't battled\""], "de": ["\ttext \"Wow, bist\"", "\tline \"du stark!\""]},
+  {"id": "GavenAskNumber1Text", "line": 5, "en": ["\tpara \"that seriously in\"", "\tline \"a long time.\""], "de": ["\tpara \"So sehr musste ich\"", "\tline \"mich lange nicht\"", "\tcont \"mehr anstrengen.\""]},
+  {"id": "GavenAskNumber1Text", "line": 8, "en": ["\tpara \"Could I get your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "GavenAskNumber1Text", "line": 11, "en": ["\tpara \"I'd like to battle\"", "\tline \"again when I heal\"", "", "\tpara \"\""], "de": ["\tpara \"Wenn \""]},
+  {"id": "GavenAskNumber1Text", "line": 16, "en": ["\ttext \" and the\"", "\tline \"rest of my team.\""], "de": ["\tline \"und der Rest\"", "\tcont \"des Teams wieder\"", "\tcont \"fit sind, will\"", "\tcont \"ich noch mal gegen\"", "\tcont \"dich kämpfen.\""]},
+  {"id": "GavenAskNumber2Text", "line": 21, "en": ["\ttext \"Could I get your\"", "\tline \"phone number?\""], "de": ["\ttext \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "GavenAskNumber2Text", "line": 24, "en": ["\tpara \"I'd like to battle\"", "\tline \"again when I heal\"", "", "\tpara \"\""], "de": ["\tpara \"Wenn \""]},
+  {"id": "GavenAskNumber2Text", "line": 29, "en": ["\ttext \" and the\"", "\tline \"rest of my team.\""], "de": ["\tline \"und der Rest\"", "\tcont \"des Teams wieder\"", "\tcont \"fit sind, will\"", "\tcont \"ich noch mal gegen\"", "\tcont \"dich kämpfen.\""]},
+  {"id": "GavenNumberAcceptedText", "line": 34, "en": ["\ttext \"How should I beat\"", "\tline \"you? I'm tormented\""], "de": ["\ttext \"Wie kann ich dich\"", "\tline \"bloß besiegen?\""]},
+  {"id": "GavenNumberAcceptedText", "line": 37, "en": ["\tpara \"by those thoughts\"", "\tline \"all the time…\""], "de": ["\tpara \"Die Frage lässt\"", "\tline \"mir keine Ruhe…\""]},
+  {"id": "GavenNumberDeclinedText", "line": 42, "en": ["\ttext \"OK… I understand…\"", "\tline \"But if you change\""], "de": ["\ttext \"Ach so… Verstehe…\""]},
+  {"id": "GavenNumberDeclinedText", "line": 45, "en": ["\tpara \"your mind, give me\"", "\tline \"a shout anytime.\""], "de": ["\tpara \"Falls du es dir\"", "\tline \"anders überlegst,\"", "\tcont \"sag Bescheid!\""]},
+  {"id": "GavenPhoneFullText", "line": 50, "en": ["\ttext \"Your phone's\"", "\tline \"memory is full.\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist voll.\""]},
+  {"id": "GavenPhoneFullText", "line": 53, "en": ["\tpara \"You can't register\"", "\tline \"my number.\""], "de": ["\tpara \"Da passt\"", "\tline \"meine Nummer\"", "\tcont \"nicht mehr rein.\""]},
+  {"id": "GavenRematchText", "line": 58, "en": ["\ttext \"Hi! I've been\"", "\tline \"waiting for you!\""], "de": ["\ttext \"Hallo! Ich habe\"", "\tline \"dich erwartet!\""]},
+  {"id": "GavenRematchText", "line": 61, "en": ["\tpara \"This time, I'm\"", "\tline \"going to win!\""], "de": ["\tpara \"Dieses Mal ist der\"", "\tline \"Sieg mein!\""]}
+]

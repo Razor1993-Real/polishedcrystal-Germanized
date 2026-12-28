@@ -1,0 +1,10 @@
+[
+  {"id": "PokemonJournalProfElmScript", "line": 365, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalProfElmScript", "line": 367, "en": ["\tpara \"Special Feature:\"", "\tline \"#mon Prof.Elm!\""], "de": ["\tpara \"Prof. Lind\"", "\tline \"im Porträt!\""]},
+  {"id": "PokemonJournalProfElmScript", "line": 370, "en": ["\tpara \"Prof.Elm was the\"", "\tline \"top student of\"", "\tcont \"Prof.Oak.\""], "de": ["\tpara \"Prof. Lind war\"", "\tline \"der beste Schüler\"", "\tcont \"von Prof. Eich.\""]},
+  {"id": "PokemonJournalProfElmScript", "line": 374, "en": ["\tpara \"They're said to\"", "\tline \"often argue about\"", "\tcont \"research.\""], "de": ["\tpara \"Über ihre\"", "\tline \"Forschung sollen\"", "\tcont \"die beiden\"", "\tcont \"oft streiten.\""]},
+  {"id": "InitialRadioText1", "line": 388, "en": ["\ttext \"Prof.Oak's #mon\"", "\tline \"Talk! Please tune\"", "\tcont \"in next time!\""], "de": ["\ttext \"Prof. Eichs\"", "\tline \"#mon-Talk!\"", "", "\tpara \"Schaltet auch das\"", "\tline \"nächste Mal ein!\""]},
+  {"id": "InitialRadioText2", "line": 394, "en": ["\ttext \"#mon Channel!\""], "de": ["\ttext \"Der #mon-Kanal!\""]},
+  {"id": "InitialRadioText3", "line": 398, "en": ["\ttext \"This is DJ Mary,\"", "\tline \"your co-host!\""], "de": ["\ttext \"Am Mikro war eure\"", "\tline \"DJ Margit!\""]},
+  {"id": "InitialRadioText4", "line": 404, "en": ["\tline \"#mon Channel…\""], "de": ["\tline \"Der #mon-Kanal…\""]}
+]

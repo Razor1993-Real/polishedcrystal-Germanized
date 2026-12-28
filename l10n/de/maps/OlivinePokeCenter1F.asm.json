@@ -1,0 +1,20 @@
+[
+  {"id": "PokemonJournalJasmineScript", "line": 30, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalJasmineScript", "line": 32, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Jasmine!\""], "de": ["\tpara \"Arenaleiterin\"", "\tline \"Jasmin im Porträt!\""]},
+  {"id": "PokemonJournalJasmineScript", "line": 35, "en": ["\tpara \"Rumor has it that\"", "\tline \"Jasmine and Erika,\""], "de": ["\tpara \"Gerüchten zufolge\"", "\tline \"plaudert Jasmin\"", "\tcont \"gern über Mode.\""]},
+  {"id": "PokemonJournalJasmineScript", "line": 38, "en": ["\tpara \"the Celadon Gym\"", "\tline \"Leader, chat about\"", "\tcont \"fashion together.\""], "de": ["\tpara \"Und zwar\"", "\tline \"mit Erika, der\"", "\tcont \"Arenaleiterin von\"", "\tcont \"Prismania City!\""]},
+  {"id": "BeautyCharlotteScript.AfterText", "line": 63, "en": ["\ttext \"How cool is it\"", "\tline \"to have such a\"", "\tcont \"special #mon?\""], "de": ["\ttext \"Ist es nicht toll,\"", "\tline \"so ein besonderes\"", "\tcont \"#mon zu haben?\""]},
+  {"id": "BeautyCharlotteScript.GreetingText", "line": 69, "en": ["\ttext \"Oh, are you a\"", "\tline \"trainer?\""], "de": ["\ttext \"Oh, du trainierst\"", "\tline \"#mon? Du kommst\"", "\tcont \"genau richtig!\""]},
+  {"id": "BeautyCharlotteScript.GreetingText", "line": 72, "en": ["\tpara \"You came at just\"", "\tline \"the right time!\""], "de": ["\tpara \"Mein wunderschönes\"", "\tline \"#mon ist\"", "\tcont \"wieder kerngesund.\""]},
+  {"id": "BeautyCharlotteScript.GreetingText", "line": 75, "en": ["\tpara \"My unique and\"", "\tline \"beautiful #mon\"", "\tcont \"is all healed.\""], "de": ["\tpara \"Es ist\"", "\tline \"einzigartig.\"", "\tcont \"Du wirst staunen!\""]},
+  {"id": "BeautyCharlotteScript.GreetingText", "line": 79, "en": ["\tpara \"Do you want to\"", "\tline \"battle and be\"", "", "\tpara \"amazed by my\"", "\tline \"#mon?\""], "de": ["\tpara \"Lust auf\"", "\tline \"einen Kampf?\""]},
+  {"id": "BeautyCharlotteScript.NoBattleText", "line": 87, "en": ["\ttext \"Oh, really? Talk\"", "\tline \"to me if you want\""], "de": ["\ttext \"Ach so… Sag\"", "\tline \"einfach Bescheid,\""]},
+  {"id": "BeautyCharlotteScript.NoBattleText", "line": 90, "en": ["\tpara \"to battle some\"", "\tline \"time!\""], "de": ["\tpara \"wenn du mal\"", "\tline \"kämpfen willst!\""]},
+  {"id": "BeautyCharlotteScript.SeenText", "line": 95, "en": ["\ttext \"All right!\"", "\tline \"Here I come!\""], "de": ["\ttext \"Na gut! Los\"", "\tline \"geht's!\""]},
+  {"id": "BeautyCharlotteScript.BeatenText", "line": 100, "en": ["\ttext \"Amazing battle!\""], "de": ["\ttext \"Was für ein Kampf!\""]},
+  {"id": "OlivinePokeCenter1FFisherText", "line": 104, "en": ["\ttext \"There's this guy in\"", "\tline \"Cianwood City who\"", "\tcont \"looks weak, but he\""], "de": ["\ttext \"In Anemonia City\"", "\tline \"gibt es einen\"", "\tcont \"Kerl, der ziemlich\"", "\tcont \"schwach aussieht.\""]},
+  {"id": "OlivinePokeCenter1FFisherText", "line": 108, "en": ["\tpara \"taught my #-\"", "\tline \"mon Strength.\""], "de": ["\tpara \"Aber er hat meinem\"", "\tline \"#mon Stärke\"", "\tcont \"beigebracht!\""]},
+  {"id": "OlivinePokeCenter1FFisherText", "line": 111, "en": ["\tpara \"Now it can move\"", "\tline \"big boulders.\""], "de": ["\tpara \"Jetzt kann\"", "\tline \"es große Felsen\"", "\tcont \"verschieben.\""]},
+  {"id": "OlivinePokeCenter1FTeacherText", "line": 116, "en": ["\ttext \"There's a person\"", "\tline \"in Cianwood City\"", "\tcont \"across the sea.\""], "de": ["\ttext \"Drüben in\"", "\tline \"Anemonia City habe\"", "\tcont \"ich mal gehört,\""]},
+  {"id": "OlivinePokeCenter1FTeacherText", "line": 120, "en": ["\tpara \"I heard him brag-\"", "\tline \"ging about his\"", "\tcont \"rare #mon.\""], "de": ["\tpara \"wie einer\"", "\tline \"mit seinem\"", "\tcont \"seltenen #mon\"", "\tcont \"geprahlt hat.\""]}
+]

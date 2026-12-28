@@ -1,0 +1,16 @@
+[
+  {"id": "DanaAskNumber1Text", "line": 2, "en": ["\ttext \"You're really good\"", "\tline \"at #mon!\""], "de": ["\ttext \"Du kennst dich\"", "\tline \"mit #mon\"", "\tcont \"echt gut aus!\""]},
+  {"id": "DanaAskNumber1Text", "line": 5, "en": ["\tpara \"Boys give me items\"", "\tline \"after battles, but\""], "de": ["\tpara \"Nach den Kämpfen\"", "\tline \"schenken mir\"", "\tcont \"die Jungs manchmal\"", "\tcont \"mehr Items,\"", "\tcont \"als ich brauche.\""]},
+  {"id": "DanaAskNumber1Text", "line": 8, "en": ["\tpara \"sometimes they\"", "\tline \"give me too much.\"", "", "\tpara \"Next time, I can\"", "\tline \"share some if you\"", "", "\tpara \"want. Let me get\"", "\tline \"your phone number.\""], "de": ["\tpara \"Nächstes Mal teile\"", "\tline \"ich mit dir, wenn\"", "\tcont \"du willst. Gib mir\"", "\tcont \"doch deine Nummer!\""]},
+  {"id": "DanaAskNumber2Text", "line": 19, "en": ["\ttext \"I'll share my\"", "\tline \"gifts with you.\""], "de": ["\ttext \"Ich teile meine\"", "\tline \"Geschenke mit dir.\""]},
+  {"id": "DanaAskNumber2Text", "line": 22, "en": ["\tpara \"Let me get your\"", "\tline \"phone number.\""], "de": ["\tpara \"Verrate mir deine\"", "\tline \"Telefonnummer.\""]},
+  {"id": "DanaNumberAcceptedText", "line": 27, "en": ["\ttext \"Next time a boy\"", "\tline \"gives me something\""], "de": ["\ttext \"Wenn mir wieder\"", "\tline \"ein Junge nach dem\"", "\tcont \"Kampf etwas gibt,\"", "\tcont \"teile ich mit dir!\""]},
+  {"id": "DanaNumberAcceptedText", "line": 30, "en": ["\tpara \"after a battle,\"", "\tline \"I'll share some!\"", "", "\tpara \"Does that make me\"", "\tline \"bad?\""], "de": ["\tpara \"Ist das gemein von\"", "\tline \"mir?\""]},
+  {"id": "DanaNumberDeclinedText", "line": 38, "en": ["\ttext \"Aww, you don't\"", "\tline \"want anything?\"", "", "\tpara \"But it's all for\"", "\tline \"free…\""], "de": ["\ttext \"Och, du willst gar\"", "\tline \"nichts? Dabei ist\"", "\tcont \"es doch umsonst…\""]},
+  {"id": "DanaPhoneFullText", "line": 46, "en": ["\ttext \"But your phone's\"", "\tline \"out of memory!\""], "de": ["\ttext \"Du kannst keine\"", "\tline \"Nummer mehr\"", "\tcont \"speichern!\""]},
+  {"id": "DanaRematchText", "line": 51, "en": ["\ttext \"You're really\"", "\tline \"late!\"", "", "\tpara \"I'm eager to get\"", "\tline \"going!\""], "de": ["\ttext \"Endlich bist du\"", "\tline \"da! Ich kann's\"", "\tcont \"kaum erwarten!\""]},
+  {"id": "DanaGiftText", "line": 59, "en": ["\ttext \"Hi! Are you here\"", "\tline \"for your gift?\""], "de": ["\ttext \"Hi! Kommst du\"", "\tline \"wegen des\"", "\tcont \"Geschenks?\""]},
+  {"id": "DanaGiftText", "line": 62, "en": ["\tpara \"This should really\"", "\tline \"make your day!\""], "de": ["\tpara \"Da wirst du dich\"", "\tline \"freuen!\""]},
+  {"id": "DanaPackFullText", "line": 67, "en": ["\ttext \"Where are you\"", "\tline \"going to put this?\""], "de": ["\ttext \"Wo willst du\"", "\tline \"das denn hintun?\""]},
+  {"id": "DanaPackFullText", "line": 70, "en": ["\tpara \"I'll keep it, so\"", "\tline \"come get it later!\""], "de": ["\tpara \"Ich heb's für dich\"", "\tline \"auf. Hol es\"", "\tcont \"dir später ab!\""]}
+]

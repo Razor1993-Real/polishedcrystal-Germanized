@@ -1,0 +1,15 @@
+[
+  {"id": "Special_BattleTower_NextRentalBattle.NewRentalsText", "line": 470, "en": ["\ttext \"We'll hold your\"", "\tline \"#mon safe and\"", "\tcont \"offer you 6 rental\"", "\tcont \"#mon.\""], "de": ["\ttext \"Wir passen auf\"", "\tline \"deine #mon auf.\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.NewRentalsText", "line": 475, "en": ["\tpara \"Choose #mon\"", "\tline \"to enter.\""], "de": ["\tpara \"Wähle aus sechs\"", "\tline \"Leih-#mon drei\"", "\tcont \"für dein Team.\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.TradeBeforeBattle", "line": 480, "en": ["\ttext \"Would you like to\"", "\tline \"trade a #mon\"", "\tcont \"before the battle?\""], "de": ["\ttext \"Willst du vor dem\"", "\tline \"Kampf ein #mon\"", "\tcont \"tauschen?\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExpectThese3", "line": 486, "en": ["\ttext \"You can expect to\"", "\tline \"see \""], "de": ["\ttext \"Auf dich warten\"", "\tline \"\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExpectThese3", "line": 492, "en": ["\ttext \" and\""], "de": ["\ttext \" und\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExpectThese2", "line": 499, "en": ["\ttext \"You can expect to\"", "\tline \"see \""], "de": ["\ttext \"Auf dich warten\"", "\tline \"\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExpectThese2", "line": 502, "en": ["\ttext \" and\""], "de": ["\ttext \" und\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExactMonUsingMove", "line": 509, "en": ["\ttext \"You can expect to\"", "\tline \"see a \""], "de": ["\ttext \"Dich erwartet ein\"", "\tline \"\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.ExactMonUsingMove", "line": 512, "en": ["\tcont \"with \""], "de": ["\tcont \"mit \""]},
+  {"id": "Special_BattleTower_NextRentalBattle.SomeMonUsingMove", "line": 518, "en": ["\ttext \"You can expect to\"", "\tline \"see a #mon\"", "\tcont \"with \""], "de": ["\ttext \"Dich erwartet ein\"", "\tline \"#mon mit\"", "\tcont \"\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.NoTypePreference", "line": 526, "en": ["\ttext \"The opponent\"", "\tline \"doesn't have a\"", "\tcont \"type preference.\""], "de": ["\ttext \"Dein Gegner\"", "\tline \"bevorzugt keinen\"", "\tcont \"bestimmten Typ.\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.PrefersType", "line": 532, "en": ["\ttext \"The opponent\"", "\tline \"favors \""], "de": ["\ttext \"Dein Gegner\"", "\tline \"bevorzugt den Typ\"", "\tcont \"\""]},
+  {"id": "Special_BattleTower_NextRentalBattle.PrefersType", "line": 535, "en": ["\ttext \"-\"", "\tcont \"type #mon.\""], "de": ["\ttext \".\""]}
+]

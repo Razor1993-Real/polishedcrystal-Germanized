@@ -1,0 +1,11 @@
+[
+  {"id": "SaffronHitmontopKidHouseChildScript.Text1", "line": 38, "en": ["\ttext \"Top! Top!\"", "\tline \"Hit-mon-TOP!\""], "de": ["\ttext \"Ra! Ra!\"", "\tline \"Ka-po-e-RA!\""]},
+  {"id": "SaffronHitmontopKidHouseChildScript.Text2", "line": 43, "en": ["\ttext \"Top… Top? TOP!\"", "\tline \"HITMONTOP! ♥\""], "de": ["\ttext \"Ra… Ra? RA!\"", "\tline \"KAPOERA! ♥\""]},
+  {"id": "SaffronHitmontopKidHouseChildScript.Text3", "line": 48, "en": ["\ttext \"That's a\"", "\tline \"Hitmontop!\"", "\tcont \"Oh boy! So cool!\""], "de": ["\ttext \"Ein Kapoera! Wow!\"", "\tline \"Wie cool!\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text3", "line": 84, "en": ["\ttext \"My son finally got\"", "\tline \"to meet his favor-\"", "\tcont \"ite #mon.\""], "de": ["\ttext \"Endlich hat\"", "\tline \"mein Sohn sein\"", "\tcont \"Lieblings-#mon\"", "\tcont \"getroffen.\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text1", "line": 90, "en": ["\ttext \"My son likes to\"", "\tline \"pretend he's a\"", "\tcont \"#mon.\""], "de": ["\ttext \"Mein Sohn tut gern\"", "\tline \"so, als wäre er\"", "\tcont \"ein #mon.\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text1", "line": 94, "en": ["\tpara \"It gets a little\"", "\tline \"embarrassing some-\"", "\tcont \"times.\""], "de": ["\tpara \"Manchmal ist das\"", "\tline \"etwas peinlich.\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text1", "line": 98, "en": ["\tpara \"Maybe if he saw a\"", "\tline \"real Hitmontop he\"", "\tcont \"would calm down…\""], "de": ["\tpara \"Vielleicht würde\"", "\tline \"er ruhiger, wenn\"", "\tcont \"er mal ein echtes\"", "\tcont \"Kapoera sähe…\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text2", "line": 104, "en": ["\ttext \"Oh my! You made my\"", "\tline \"son so happy!\""], "de": ["\ttext \"Ach, du hast\"", "\tline \"meinen Sohn so\"", "\tcont \"glücklich gemacht!\""]},
+  {"id": "SaffronHitmontopKidHouseTeacherScript.Text2", "line": 107, "en": ["\tpara \"It's not much of a\"", "\tline \"thank-you, but I'd\"", "", "\tpara \"like you to have\"", "\tline \"this.\""], "de": ["\tpara \"Es ist nur eine\"", "\tline \"Kleinigkeit, aber\"", "\tcont \"ich möchte sie dir\"", "\tcont \"zum Dank schenken.\""]}
+]

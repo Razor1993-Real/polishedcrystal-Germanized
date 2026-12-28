@@ -1,0 +1,8 @@
+[
+  {"id": "EcruteakLugiaSpeechHouseGrampsText", "line": 20, "en": ["\ttext \"This happened when\"", "\tline \"I was young.\""], "de": ["\ttext \"Als ich jung war,\"", "\tline \"wurde der Himmel\"", "\tcont \"einmal plötzlich\"", "\tcont \"schwarz.\""]},
+  {"id": "EcruteakLugiaSpeechHouseGrampsText", "line": 23, "en": ["\tpara \"The sky suddenly\"", "\tline \"turned black. A\""], "de": ["\tpara \"Ein riesiges\"", "\tline \"#mon verdeckte\"", "\tcont \"die Sonne!\""]},
+  {"id": "EcruteakLugiaSpeechHouseGrampsText", "line": 26, "en": ["\tpara \"giant flying #-\"", "\tline \"mon was blocking\"", "\tcont \"out the sun.\""], "de": ["\tpara \"Was das wohl\"", "\tline \"für eines war?\""]},
+  {"id": "EcruteakLugiaSpeechHouseGrampsText", "line": 30, "en": ["\tpara \"I wonder what that\"", "\tline \"#mon was?\"", "", "\tpara \"It was like a bird\"", "\tline \"and a dragon.\""], "de": ["\tpara \"Es sah aus wie\"", "\tline \"eine Mischung aus\"", "\tcont \"Vogel und Drache.\""]},
+  {"id": "EcruteakLugiaSpeechHouseYoungsterText", "line": 38, "en": ["\ttext \"Is there really a\"", "\tline \"#mon that big?\""], "de": ["\ttext \"Gibt es wirklich\"", "\tline \"so ein riesiges\"", "\tcont \"#mon?\""]},
+  {"id": "EcruteakLugiaSpeechHouseYoungsterText", "line": 41, "en": ["\tpara \"If it exists, it\"", "\tline \"must be powerful.\""], "de": ["\tpara \"Wenn ja, muss\"", "\tline \"es unheimlich\"", "\tcont \"stark sein.\""]}
+]

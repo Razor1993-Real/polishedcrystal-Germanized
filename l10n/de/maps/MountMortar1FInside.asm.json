@@ -1,0 +1,14 @@
+[
+  {"id": "GenericTrainerPokemaniacMiller", "line": 34, "en": ["\ttext \"A while back, this\"", "\tline \"karate dude wanted\""], "de": ["\ttext \"Neulich wollte\"", "\tline \"so ein Karateka\"", "\tcont \"gegen uns kämpfen.\""]},
+  {"id": "GenericTrainerPokemaniacMiller", "line": 37, "en": ["\tpara \"to battle. He was\"", "\tline \"ridiculously good.\""], "de": ["\tpara \"Der war\"", "\tline \"unglaublich gut!\""]},
+  {"id": "GenericTrainerPokemaniacMiller", "line": 40, "en": ["\tpara \"He just thrashed\"", "\tline \"us silly.\""], "de": ["\tpara \"Er hat uns\"", "\tline \"nach Strich und\"", "\tcont \"Faden vermöbelt.\""]},
+  {"id": "GenericTrainerPokemaniacMiller", "line": 43, "en": ["\tpara \"He went in deeper\"", "\tline \"saying it was for\""], "de": ["\tpara \"Dann ist er zum\"", "\tline \"Training tiefer\"", "\tcont \"in die Höhle\"", "\tcont \"gegangen.\""]},
+  {"id": "GenericTrainerPokemaniacMiller", "line": 46, "en": ["\tpara \"his training. I\"", "\tline \"wonder how he is?\""], "de": ["\tpara \"Wie es ihm\"", "\tline \"wohl geht?\""]},
+  {"id": "GenericTrainerSupernerdMarkus", "line": 53, "en": ["\ttext \"I came to explore\"", "\tline \"Mt.Mortar, but I\""], "de": ["\ttext \"Ich wollte\"", "\tline \"mit einem Freund\"", "\tcont \"den Kesselberg\"", "\tcont \"erkunden.\""]},
+  {"id": "GenericTrainerSupernerdMarkus", "line": 56, "en": ["\tpara \"got separated from\"", "\tline \"my partner…\""], "de": ["\tpara \"Aber wir haben\"", "\tline \"uns aus den Augen\"", "\tcont \"verloren…\""]},
+  {"id": "GenericTrainerSupernerdMarkus", "line": 59, "en": ["\tpara \"Did you run into a\"", "\tline \"trainer who uses a\"", "", "\tpara \"Seadra that knows\"", "\tline \"Waterfall?\""], "de": ["\tpara \"Ist dir\"", "\tline \"ein Trainer\"", "\tcont \"begegnet, dessen\"", "\tcont \"Seemon Kaskade\"", "\tcont \"beherrscht?\""]},
+  {"id": "PokemaniacMillerSeenText", "line": 67, "en": ["\ttext \"I'm not losing\"", "\tline \"this time!\""], "de": ["\ttext \"Diesmal verliere\"", "\tline \"ich bestimmt\"", "\tcont \"nicht!\""]},
+  {"id": "PokemaniacMillerBeatenText", "line": 72, "en": ["\ttext \"I lost to some\"", "\tline \"kid…?\""], "de": ["\ttext \"Ich habe gegen ein\"", "\tline \"Kind verloren…?\""]},
+  {"id": "SupernerdMarkusSeenText", "line": 77, "en": ["\ttext \"Hey! Hugh!\""], "de": ["\ttext \"He! Hugh!\""]},
+  {"id": "SupernerdMarkusBeatenText", "line": 81, "en": ["\ttext \"I mistook you for\"", "\tline \"someone else…\""], "de": ["\ttext \"Ich habe dich\"", "\tline \"verwechselt…\""]}
+]

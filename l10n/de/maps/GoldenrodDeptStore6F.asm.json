@@ -1,0 +1,9 @@
+[
+  {"id": "GoldenrodDeptStore6FLassText", "line": 21, "en": ["\ttext \"Do you listen to\"", "\tline \"Lucky Channel?\""], "de": ["\ttext \"Hörst du den\"", "\tline \"Glückskanal?\""]},
+  {"id": "GoldenrodDeptStore6FLassText", "line": 24, "en": ["\tpara \"If you want to\"", "\tline \"win, trade #mon\""], "de": ["\tpara \"Tausche #mon\"", "\tline \"mit möglichst\"", "\tcont \"vielen Leuten, um\"", "\tcont \"zu gewinnen.\""]},
+  {"id": "GoldenrodDeptStore6FLassText", "line": 27, "en": ["\tpara \"with as many peo-\"", "\tline \"ple as possible to\"", "", "\tpara \"get different ID\"", "\tline \"numbers.\""], "de": ["\tpara \"So sammelst du\"", "\tline \"viele verschiedene\"", "\tcont \"ID-Nummern!\""]},
+  {"id": "GoldenrodDeptStore6FSuperNerdText", "line": 35, "en": ["\ttext \"If you're tired,\"", "\tline \"try the vending\"", "\tcont \"machine's drinks.\""], "de": ["\ttext \"Müde? Hol dir ein\"", "\tline \"Getränk aus dem\"", "\tcont \"Automaten!\""]},
+  {"id": "GoldenrodDeptStore6FSuperNerdText", "line": 39, "en": ["\tpara \"Your #mon will\"", "\tline \"love them too.\""], "de": ["\tpara \"Deinen #mon\"", "\tline \"schmeckt es auch.\""]},
+  {"id": "GoldenrodDeptStore6FDirectoryText", "line": 44, "en": ["\ttext \"Take a Break from\"", "\tline \"Shopping!\""], "de": ["\ttext \"Gönn dir eine\"", "\tline \"Einkaufspause!\""]},
+  {"id": "GoldenrodDeptStore6FDirectoryText", "line": 47, "en": ["\tpara \"6F Tranquil Square\""], "de": ["\tpara \"5. OG Ruhezone\""]}
+]

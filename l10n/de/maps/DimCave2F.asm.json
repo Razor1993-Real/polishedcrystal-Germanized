@@ -1,0 +1,11 @@
+[
+  {"id": "GenericTrainerEngineerLang", "line": 43, "en": ["\ttext \"Three years ago\"", "\tline \"the Power Plant\"", "\tcont \"was a wreck.\""], "de": ["\ttext \"Vor drei Jahren\"", "\tline \"war das Kraftwerk\"", "\tcont \"eine Ruine.\""]},
+  {"id": "GenericTrainerEngineerLang", "line": 47, "en": ["\tpara \"We got it up and\"", "\tline \"running to power\"", "", "\tpara \"the Magnet Train\"", "\tline \"to Johto.\""], "de": ["\tpara \"Wir haben\"", "\tline \"es wieder\"", "\tcont \"flottgemacht, um\"", "\tcont \"den Magnetzug nach\"", "\tcont \"Johto mit Strom\"", "\tcont \"zu versorgen.\""]},
+  {"id": "GenericTrainerEngineerLang.SeenText", "line": 55, "en": ["\ttext \"We mined ore from\"", "\tline \"this mountain to\"", "", "\tpara \"refurbish the\"", "\tline \"Power Plant!\""], "de": ["\ttext \"Für die Reparatur\"", "\tline \"des Kraftwerks\"", "\tcont \"haben wir Erz\"", "\tcont \"aus diesem Berg\"", "\tcont \"geholt!\""]},
+  {"id": "GenericTrainerEngineerLang.BeatenText", "line": 63, "en": ["\ttext \"A power failure!\""], "de": ["\ttext \"Ein Stromausfall!\""]},
+  {"id": "GenericTrainerHikerDerrick", "line": 69, "en": ["\ttext \"It goes without\"", "\tline \"saying, but I love\""], "de": ["\ttext \"Du kannst es dir\"", "\tline \"sicher denken.\""]},
+  {"id": "GenericTrainerHikerDerrick", "line": 72, "en": ["\tpara \"hiking with my\"", "\tline \"#mon.\""], "de": ["\tpara \"Am liebsten\"", "\tline \"wandere ich mit\"", "\tcont \"meinen #mon.\""]},
+  {"id": "GenericTrainerHikerDerrick.SeenText", "line": 77, "en": ["\ttext \"♪ A-hiking we\"", "\tline \"will go, a-hiking\"", "\tcont \"we will go… ♪\""], "de": ["\ttext \"♪ Wir wandern\"", "\tline \"frohgemut,\"", "\tcont \"wir wandern\"", "\tcont \"frohgemut… ♪\""]},
+  {"id": "GenericTrainerHikerDerrick.BeatenText", "line": 83, "en": ["\ttext \"♪ Eee-iiii-ah-\"", "\tline \"dee-oh, a-hiking\"", "\tcont \"we will go! ♪\""], "de": ["\ttext \"♪ Jodeldi,\"", "\tline \"jodeldo,\"", "\tcont \"wir wandern\"", "\tcont \"frohgemut! ♪\""]},
+  {"id": "DimCaveFallenBoulderText", "line": 89, "en": ["\ttext \"It's stuck on the\"", "\tline \"button.\""], "de": ["\ttext \"Der Felsen klemmt\"", "\tline \"auf dem Schalter\"", "\tcont \"fest.\""]}
+]

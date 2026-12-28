@@ -1,0 +1,17 @@
+[
+  {"id": "TullyAskNumber1Text", "line": 2, "en": ["\ttext \"Hey, you're trying\"", "\tline \"to be the ultimate\""], "de": ["\ttext \"Hey, du\"", "\tline \"willst auch\"", "\tcont \"an die Spitze?\"", "\tcont \"Dann sitzen wir\"", "\tcont \"ja im selben Boot!\""]},
+  {"id": "TullyAskNumber1Text", "line": 5, "en": ["\tpara \"trainer too? Then\"", "\tline \"we're comrades!\""], "de": ["\tpara \"Wenn ich am Wasser\"", "\tline \"wieder Items\"", "\tcont \"finde, gebe ich\"", "\tcont \"dir welche ab.\""]},
+  {"id": "TullyAskNumber1Text", "line": 8, "en": ["\tpara \"If I find any more\"", "\tline \"items by the\"", "", "\tpara \"water, I'll give\"", "\tline \"you some.\"", "", "\tpara \"Just give me your\"", "\tline \"phone number.\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "TullyAskNumber2Text", "line": 19, "en": ["\ttext \"If I find any more\"", "\tline \"items by the\""], "de": ["\ttext \"Wenn ich am Wasser\"", "\tline \"wieder Items\"", "\tcont \"finde, gebe ich\"", "\tcont \"dir welche ab.\""]},
+  {"id": "TullyAskNumber2Text", "line": 22, "en": ["\tpara \"water, I'll give\"", "\tline \"you some.\"", "", "\tpara \"Just give me your\"", "\tline \"phone number.\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "TullyNumberAcceptedText", "line": 30, "en": ["\ttext \"You'll be hearing\"", "\tline \"from me if I find\"", "\tcont \"something good.\""], "de": ["\ttext \"Ich rufe dich an,\"", "\tline \"wenn ich etwas\"", "\tcont \"Nützliches finde.\""]},
+  {"id": "TullyNumberDeclinedText", "line": 36, "en": ["\ttext \"Is that so? Then\"", "\tline \"I'll just have to\"", "\tcont \"use them myself.\""], "de": ["\ttext \"Ach so? Dann\"", "\tline \"muss ich sie wohl\"", "\tcont \"selbst benutzen.\""]},
+  {"id": "TullyPhoneFullText", "line": 42, "en": ["\ttext \"Your phone list is\"", "\tline \"all filled up.\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist schon voll.\""]},
+  {"id": "TullyPhoneFullText", "line": 45, "en": ["\tpara \"Come back if you\"", "\tline \"make room for me.\""], "de": ["\tpara \"Komm wieder,\"", "\tline \"wenn du Platz für\"", "\tcont \"meine Nummer hast!\""]},
+  {"id": "TullyRematchText", "line": 50, "en": ["\ttext \"I've been doing\"", "\tline \"more than just\""], "de": ["\ttext \"Seit unserem\"", "\tline \"letzten Treffen\"", "\tcont \"habe ich mehr\"", "\tcont \"getan als\"", "\tcont \"nur geangelt.\""]},
+  {"id": "TullyRematchText", "line": 53, "en": ["\tpara \"fishing since we\"", "\tline \"last met.\"", "", "\tpara \"You're in for a\"", "\tline \"big surprise!\""], "de": ["\tpara \"Du wirst staunen!\""]},
+  {"id": "TullyGiftText", "line": 61, "en": ["\ttext \"Hey, there you\"", "\tline \"are!\""], "de": ["\ttext \"Ah, da bist du ja!\""]},
+  {"id": "TullyGiftText", "line": 64, "en": ["\tpara \"Here's a gift, as\"", "\tline \"promised!\""], "de": ["\tpara \"Hier, dein\"", "\tline \"Geschenk,\"", "\tcont \"wie versprochen!\""]},
+  {"id": "TullyPackFullText", "line": 69, "en": ["\ttext \"Your Bag's full?\""], "de": ["\ttext \"Dein Beutel ist\"", "\tline \"voll?\""]},
+  {"id": "TullyPackFullText", "line": 71, "en": ["\tpara \"Come back later--\"", "\tline \"that'll do it.\""], "de": ["\tpara \"Mach Platz und\"", "\tline \"komm später\"", "\tcont \"wieder.\""]}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": "VermilionValenciaMenuDataHeader.MenuData2", "line": 93, "en": ["\tdb \"Vermilion City@\"", "\tdb \"Valencia Island@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Orania City@\"", "\tdb \"Valencia Insel@\"", "\tdb \"Zurück@\""]},
+  {"id": "SeagallopFerryShamoutiWhichIslandText", "line": 122, "en": ["\ttext \"Welcome back!\"", "\tline \"Where to now?\""], "de": ["\ttext \"Willkommen zurück!\"", "\tline \"Wohin geht's\"", "\tcont \"jetzt?\""]},
+  {"id": "SeagallopFerryShamoutiToVermilionQuestionText", "line": 127, "en": ["\ttext \"Ready to head back\"", "\tline \"to Vermilion City?\""], "de": ["\ttext \"Möchtest du zurück\"", "\tline \"nach Orania City\"", "\tcont \"fahren?\""]},
+  {"id": "SeagallopFerryShamoutiDepartureText", "line": 132, "en": ["\ttext \"All right!\"", "", "\tpara \"All aboard the\"", "\tline \"Seagallop Ferry!\""], "de": ["\ttext \"Alles klar! Alle\"", "\tline \"an Bord der\"", "\tcont \"Seesprint-Fähre!\""]},
+  {"id": "SeagallopFerryShamoutiIslandRefusedText", "line": 139, "en": ["\ttext \"I'll be waiting\"", "\tline \"right here.\""], "de": ["\ttext \"Ich warte hier auf\"", "\tline \"dich.\""]},
+  {"id": "SeagallopFerryShamoutiGateTwinText", "line": 144, "en": ["\ttext \"I'm here to greet\"", "\tline \"the tourists.\""], "de": ["\ttext \"Ich begrüße hier\"", "\tline \"die Gäste.\""]},
+  {"id": "SeagallopFerryShamoutiGateTwinText", "line": 147, "en": ["\tpara \"Have a nice stay!\""], "de": ["\tpara \"Einen schönen\"", "\tline \"Aufenthalt!\""]}
+]

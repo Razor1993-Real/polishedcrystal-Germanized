@@ -1,0 +1,13 @@
+[
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text4", "line": 38, "en": ["\ttext \"The red string of\"", "\tline \"fate ties you to\""], "de": ["\ttext \"Der rote Faden des\"", "\tline \"Schicksals\"", "\tcont \"verbindet dich mit\"", "\tcont \"den Legendären\"", "\tcont \"#mon…\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text4", "line": 41, "en": ["\tpara \"the legendary\"", "\tline \"#mon…\"", "", "\tpara \"Are you some kind\"", "\tline \"of Chosen One?\""], "de": ["\tpara \"Bist du etwa\"", "\tline \"auserwählt?\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text1", "line": 49, "en": ["\ttext \"Two mighty bird\"", "\tline \"#mon of Johto,\""], "de": ["\ttext \"Zwei mächtige\"", "\tline \"Vogel-#mon\"", "\tcont \"aus Johto…\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text1", "line": 52, "en": ["\tpara \"each guarding a\"", "\tline \"trio of legendary\""], "de": ["\tpara \"Jedes wacht über\"", "\tline \"drei Legendäre\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text1", "line": 56, "en": ["\tpara \"Legends within\"", "\tline \"legends…\""], "de": ["\tpara \"Eine Legende birgt\"", "\tline \"die nächste…\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text2", "line": 61, "en": ["\ttext \"What if a trainer\"", "\tline \"were to catch all\"", "\tcont \"of them?\""], "de": ["\ttext \"Und wenn jemand\"", "\tline \"sie alle finge?\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text2", "line": 65, "en": ["\tpara \"What an unlikely\"", "\tline \"destiny!\""], "de": ["\tpara \"Was für ein\"", "\tline \"unglaubliches\"", "\tcont \"Schicksal!\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text3", "line": 70, "en": ["\ttext \"What? You've seen\"", "\tline \"them? And you even\"", "\tcont \"caught them?!\""], "de": ["\ttext \"Was? Du hast sie\"", "\tline \"gesehen? Und sogar\"", "\tcont \"gefangen?!\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text3", "line": 74, "en": ["\tpara \"Let me see your\"", "\tline \"#dex… Wow!\""], "de": ["\tpara \"Zeig mal deinen\"", "\tline \"#dex…\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text3", "line": 77, "en": ["\tpara \"It must have been\"", "\tline \"your destiny.\""], "de": ["\tpara \"Wow! Das muss\"", "\tline \"Schicksal sein.\""]},
+  {"id": "EcruteakDestinyKnotHouseCooltrainerFScript.Text3", "line": 80, "en": ["\tpara \"Here, you should\"", "\tline \"have this.\""], "de": ["\tpara \"Hier, das ist\"", "\tline \"für dich.\""]}
+]

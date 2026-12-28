@@ -1,0 +1,19 @@
+[
+  {"id": "TiffanyAnswerPhoneText", "line": 2, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier ist\""]},
+  {"id": "TiffanyAnswerPhoneText", "line": 8, "en": ["\tline \"Good morning.\""], "de": ["\tline \"Guten Morgen.\""]},
+  {"id": "TiffanyAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier ist\""]},
+  {"id": "TiffanyAnswerPhoneDayText", "line": 18, "en": ["\tline \"Hello.\""], "de": ["\tline \"Hallo.\""]},
+  {"id": "TiffanyAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier ist\""]},
+  {"id": "TiffanyAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"Oh, <PLAYER>, good\"", "\tline \"evening.\""], "de": ["\tpara \"Oh, <PLAYER>.\"", "\tline \"Guten Abend.\""]},
+  {"id": "TiffanyGreetText", "line": 32, "en": ["\ttext \"Is this <PLAYER>?\""], "de": ["\ttext \"Spreche ich mit\"", "\tline \"<PLAYER>?\""]},
+  {"id": "TiffanyGreetText", "line": 34, "en": ["\tpara \"Good morning. This\"", "\tline \"is \""], "de": ["\tpara \"Guten Morgen!\"", "\tline \"Hier ist \""]},
+  {"id": "TiffanyGreetDayText", "line": 41, "en": ["\ttext \"Is this <PLAYER>?\""], "de": ["\ttext \"Spreche ich mit\"", "\tline \"<PLAYER>?\""]},
+  {"id": "TiffanyGreetDayText", "line": 43, "en": ["\tpara \"Hi, it's \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "TiffanyGreetNiteText", "line": 49, "en": ["\ttext \"Is this <PLAYER>?\""], "de": ["\ttext \"Spreche ich mit\"", "\tline \"<PLAYER>?\""]},
+  {"id": "TiffanyGreetNiteText", "line": 51, "en": ["\tpara \"Good evening. This\"", "\tline \"is \""], "de": ["\tpara \"Guten Abend!\"", "\tline \"Hier ist \""]},
+  {"id": "TiffanyGenericText", "line": 58, "en": ["\ttext \"Are your #mon\"", "\tline \"doing well?\""], "de": ["\ttext \"Geht es deinen\"", "\tline \"#mon gut?\""]},
+  {"id": "TiffanyGenericText", "line": 61, "en": ["\tpara \"I hope you take\"", "\tline \"them to a #mon\"", "\tcont \"Center every day.\""], "de": ["\tpara \"Du bringst sie\"", "\tline \"doch hoffentlich\"", "\tcont \"jeden Tag ins\"", "\tcont \"#mon-Center?\""]},
+  {"id": "TiffanyGenericText", "line": 65, "en": ["\tpara \"Don't push them\"", "\tline \"too hard.\""], "de": ["\tpara \"Verlang ihnen\"", "\tline \"nicht zu viel ab.\""]},
+  {"id": "TiffanyGenericText", "line": 68, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "TiffanyGenericText", "line": 70, "en": ["\ttext \" is\"", "\tline \"cute and lively\"", "", "\tpara \"precisely because\"", "\tline \"I take it to a\"", "", "\tpara \"#mon Center\"", "\tline \"every day.\""], "de": ["\tline \"ist nur so süß und\"", "\tcont \"munter, weil ich\"", "\tcont \"jeden Tag mit ihm\"", "\tcont \"ins #mon-Center\"", "\tcont \"gehe.\""]}
+]

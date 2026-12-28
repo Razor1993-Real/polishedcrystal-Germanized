@@ -1,0 +1,6 @@
+[
+  {"id": "LyrasHouseLyraText", "line": 24, "en": ["\tpara \"Hmm… My #mon\"", "\tline \"may be putting\"", "", "\tpara \"on some weight\"", "\tline \"lately…\""], "de": ["\tpara \"Hm… Kann es sein,\"", "\tline \"dass mein #mon\"", "\tcont \"zugenommen hat?\""]},
+  {"id": "LyrasHousePidgeotText", "line": 32, "en": ["\ttext \"Pidgeot: Pijiii!\""], "de": ["\ttext \"Tauboss: Taubooo!\""]},
+  {"id": "LyrasHousePCText", "line": 36, "en": ["\ttext \"You shouldn't mess\"", "\tline \"with someone\"", "\tcont \"else's PC!\""], "de": ["\ttext \"Finger weg von\"", "\tline \"fremden PCs!\""]},
+  {"id": "LyrasHouseN64Text", "line": 42, "en": ["\ttext \"It's a limited-\"", "\tline \"edition Pikachu\"", "\tcont \"N64!\""], "de": ["\ttext \"Ein Pikachu-N64!\"", "\tline \"Das ist eine\"", "\tcont \"Sonderedition!\""]}
+]

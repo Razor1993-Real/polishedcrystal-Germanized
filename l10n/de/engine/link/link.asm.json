@@ -1,0 +1,10 @@
+[
+  {"id": "String_PleaseWait", "line": 349, "en": ["\ttext \"Please wait!\""], "de": ["\ttext \"Bitte warten!\""]},
+  {"id": "InitTradeSpeciesList.Cancel", "line": 657, "en": ["\ttext \"Cancel\""], "de": ["\ttext \"Zurück\""]},
+  {"id": "LinkTrade_TradeSummaryMenu.String_Summary_Trade", "line": 1195, "en": ["\ttext \"Summary   Trade\""], "de": ["\ttext \"Bericht   Tausch\""]},
+  {"id": "LinkTrade.TradeCancel", "line": 1688, "en": ["\ttext \"Trade\"", "\tnext \"Cancel\""], "de": ["\ttext \"Tausch\"", "\tnext \"Zurück\""]},
+  {"id": "LinkTrade.TradeCompleted", "line": 1696, "en": ["\ttext \"Trade completed!\""], "de": ["\ttext \"Tausch beendet!\""]},
+  {"id": "String_TooBadTheTradeWasCanceled", "line": 1700, "en": ["\ttext \"Too bad! The trade\"", "\tnext \"was canceled!\""], "de": ["\ttext \"Schade! Tausch\"", "\tnext \"abgebrochen!\""]},
+  {"id": "PlaceWaitingTextAndSyncAndExchangeNybble.Waiting", "line": 1788, "en": ["\ttext \"Waiting…!\""], "de": ["\ttext \"Bitte warten…\""]},
+  {"id": "PlaceWaitingText.Waiting", "line": 2760, "en": ["\tdb \"Waiting…!@\""], "de": ["\tdb \"Warten…@\""]}
+]

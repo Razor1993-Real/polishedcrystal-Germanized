@@ -1,0 +1,5 @@
+[
+  {"id": "Route17Route18GateOfficerText", "line": 70, "en": ["\ttext \"Cycling Road\"", "\tline \"starts going\"", "\tcont \"uphill here.\""], "de": ["\ttext \"Von hier aus geht\"", "\tline \"es auf dem Radweg\"", "\tcont \"bergauf.\""]},
+  {"id": "Route17Route18GateCannotPassText", "line": 76, "en": ["\ttext \"Hang on! Don't you\"", "\tline \"have a Bicycle?\""], "de": ["\ttext \"Halt! Du hast kein\"", "\tline \"Fahrrad?\""]},
+  {"id": "Route17Route18GateCannotPassText", "line": 79, "en": ["\tpara \"The Cycling Road\"", "\tline \"is beyond here.\"", "", "\tpara \"You have to have a\"", "\tline \"Bicycle to go on.\""], "de": ["\tpara \"Da vorn beginnt\"", "\tline \"der Radweg. Ohne\"", "\tcont \"Fahrrad darfst du\"", "\tcont \"nicht weiter.\""]}
+]

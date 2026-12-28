@@ -1,0 +1,4 @@
+[
+  {"id": "CeladonHotelRoom3GrampsText", "line": 19, "en": ["\ttext \"I've been staying\"", "\tline \"at this hotel\"", "\tcont \"every year since\"", "\tcont \"I was a wee lad.\""], "de": ["\ttext \"Seit ich ein\"", "\tline \"kleiner Junge war,\"", "\tcont \"komme ich jedes\"", "\tcont \"Jahr in dieses\"", "\tcont \"Hotel.\""]},
+  {"id": "CeladonHotelRoom3GrampsText", "line": 24, "en": ["\tpara \"It almost feels\"", "\tline \"like a second\"", "\tcont \"home!\""], "de": ["\tpara \"Es ist fast\"", "\tline \"wie ein zweites\"", "\tcont \"Zuhause!\""]}
+]

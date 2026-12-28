@@ -1,0 +1,13 @@
+[
+  {"id": "PokemonJournalMistyScript", "line": 25, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalMistyScript", "line": 27, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Misty!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Arenaleiterin\"", "\tcont \"Misty!\""]},
+  {"id": "PokemonJournalMistyScript", "line": 30, "en": ["\tpara \"Misty is said to\"", "\tline \"worship Lorelei,\"", "", "\tpara \"a former member of\"", "\tline \"the Elite Four.\""], "de": ["\tpara \"Misty soll\"", "\tline \"Lorelei verehren,\"", "\tcont \"die früher zu den\"", "\tcont \"Top Vier gehörte.\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript", "line": 42, "en": ["\ttext \"The Magnet Train\"", "\tline \"travels at over\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"fährt über 340\"", "\tcont \"Meilen pro Stunde!\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript", "line": 45, "en": ["\tpara \"340 mph. It goes\"", "\tline \"between Kanto and\""], "de": ["\tpara \"Von Kanto nach\"", "\tline \"Johto braucht\"", "\tcont \"er nur einen\"", "\tcont \"Augenblick.\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript", "line": 48, "en": ["\tpara \"Johto in almost no\"", "\tline \"time at all.\"", "", "\tpara \"It really makes\"", "\tline \"Johto accessible.\""], "de": ["\tpara \"So nah war Johto\"", "\tline \"noch nie!\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript.MetricText", "line": 56, "en": ["\ttext \"The Magnet Train\"", "\tline \"travels at over\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"fährt über\"", "\tcont \"550 km/h!\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript.MetricText", "line": 59, "en": ["\tpara \"550 kph. It goes\"", "\tline \"between Kanto and\""], "de": ["\tpara \"Von Kanto nach\"", "\tline \"Johto braucht\"", "\tcont \"er nur einen\"", "\tcont \"Augenblick.\""]},
+  {"id": "CeruleanPokeCenter1FGymGuyScript.MetricText", "line": 62, "en": ["\tpara \"Johto in almost no\"", "\tline \"time at all.\"", "", "\tpara \"It really makes\"", "\tline \"Johto accessible.\""], "de": ["\tpara \"So nah war Johto\"", "\tline \"noch nie!\""]},
+  {"id": "CeruleanPokeCenter1FSuperNerdText", "line": 70, "en": ["\ttext \"For battles, I'd\"", "\tline \"much rather use\""], "de": ["\ttext \"Im Kampf setze\"", "\tline \"ich lieber\"", "\tcont \"#mon ein,\"", "\tcont \"die ich selbst\"", "\tcont \"großgezogen habe.\""]},
+  {"id": "CeruleanPokeCenter1FSuperNerdText", "line": 73, "en": ["\tpara \"#mon I've been\"", "\tline \"raising, even if\"", "", "\tpara \"they're weaker\"", "\tline \"than some newly\"", "\tcont \"caught #mon.\""], "de": ["\tpara \"Selbst wenn\"", "\tline \"ein frisch\"", "\tcont \"gefangenes #mon\"", "\tcont \"stärker ist.\""]}
+]

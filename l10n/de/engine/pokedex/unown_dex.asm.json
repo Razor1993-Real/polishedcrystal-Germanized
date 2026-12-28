@@ -1,0 +1,6 @@
+[
+  {"id": "_Pokedex_Unown", "line": 31, "en": ["\t; If not, we want to replace \"UNOWN\" with whitespace."], "de": ["\t; If not, we want to replace \"Icognito\" with whitespace."]},
+  {"id": "_Pokedex_Unown", "line": 52, "en": ["\thlcoord 16, 3"], "de": ["\thlcoord 18, 3"]},
+  {"id": "_Pokedex_Unown.not_caught", "line": 57, "en": ["\t; Remove \"UNOWN\""], "de": ["\t; Remove \"Icognito\""]},
+  {"id": "_Pokedex_Unown.not_caught", "line": 60, "en": ["\tld bc, 5"], "de": ["\tld bc, 8"]}
+]

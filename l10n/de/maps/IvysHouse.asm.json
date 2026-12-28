@@ -1,0 +1,4 @@
+[
+  {"id": "IvysHouseFaithText", "line": 19, "en": ["\ttext \"Faith: TODO\""], "de": ["\ttext \"Faith: Bei Prof.\"", "\tline \"Ivy gibt es immer\"", "\tcont \"etwas zu tun.\""]},
+  {"id": "IvysHouseCharityText", "line": 23, "en": ["\ttext \"Charity: TODO\""], "de": ["\ttext \"Charity: Wir\"", "\tline \"helfen bei\"", "\tcont \"der Forschung.\"", "", "\tpara \"Am liebsten\"", "\tline \"beobachte ich die\"", "\tcont \"#mon am Strand.\""]}
+]

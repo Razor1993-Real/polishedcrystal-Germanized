@@ -1,0 +1,5 @@
+[
+  {"id": "VermilionPollutionSpeechHouseBreederText", "line": 19, "en": ["\ttext \"Vermilion is a\"", "\tline \"wonderful place,\""], "de": ["\ttext \"Orania City ist\"", "\tline \"wunderschön.\""]},
+  {"id": "VermilionPollutionSpeechHouseBreederText", "line": 22, "en": ["\tpara \"but in a port like\"", "\tline \"this we have to be\"", "\tcont \"wary of pollution!\""], "de": ["\tpara \"Aber hier im\"", "\tline \"Hafen müssen wir\"", "\tcont \"darauf achten,\"", "\tcont \"dass das Wasser\"", "\tcont \"sauber bleibt!\""]},
+  {"id": "VermilionPollutionSpeechHouseCooltrainerMText", "line": 28, "en": ["\ttext \"Thanks to all the\"", "\tline \"cruise ships that\"", "\tcont \"come and go,\"", "", "\tpara \"we get visitors\"", "\tline \"from all over!\""], "de": ["\ttext \"Mit den vielen\"", "\tline \"Kreuzfahrtschiffen\"", "\tcont \"kommen Besucher\"", "\tcont \"aus aller Welt\"", "\tcont \"zu uns!\""]}
+]

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polished Crystal · Deutsche Redaktion</title>
+<style>
+:root{color-scheme:light;--text:#12203a;--blue:#1c468f;--faint:#52647c;--rule:#d8e0ec;--paper:#fff;--bg:#f4f6fb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:16px/1.53 "Segoe UI",system-ui,sans-serif}
+header{background:#102348;color:white;padding:2rem max(5%,calc(50% - 620px)) 0}
+.logo{margin:0;color:#9be2dc;font-weight:650;font-size:.81rem;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.1;margin:.55rem 0 1.65rem;letter-spacing:-.03em}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid var(--rule);border-radius:8px;padding:.62rem .85rem}
+button{color:var(--blue);font-weight:600;cursor:pointer}
+button:hover{background:#edf5ff}
+button:disabled{opacity:.42;cursor:default}
+nav button{color:#c8d6ed;background:none;padding:.55rem .1rem;border:none;border-radius:0;border-bottom:4px solid transparent}
+nav button:hover,nav button[aria-pressed=true]{background:none;color:white;border-color:#70ddd2}
+main{width:min(90%,1240px);margin:1.6rem auto 5rem}
+h2{font-size:1.27rem;margin:0 0 .35rem}
+p{margin:.5rem 0 1rem}
+p,small{color:var(--faint)}
+.tools{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;margin-bottom:1rem}
+input{flex:1;min-width:190px}
+select{max-width:100%}
+.pager{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.pager strong{margin-right:auto;font-size:.95rem}
+article,pre{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:1.15rem 1.4rem;margin:1rem 0;overflow-wrap:anywhere}
+article button{font-size:.875rem;padding:.38rem .73rem}
+.meta{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.6rem}
+.meta strong{margin-right:auto;color:var(--blue);font-size:.94rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2rem}
+.pair div{white-space:pre-wrap;min-width:0}
+.pair div:first-child{color:var(--faint)}
+.pair div:last-child{font-weight:500}
+.pair div::before{display:block;letter-spacing:.12em;font-size:.69rem;color:var(--faint);font-weight:700;margin-bottom:.25rem;content:"ENGLISCH"}
+.pair div+div::before{content:"DEUTSCH"}
+code,pre{font: .84rem/1.55 Consolas,monospace;white-space:pre-wrap}
+pre{padding:1.35rem}
+details{margin-top:1.5rem}
+summary{cursor:pointer;color:var(--blue)}
+.screens{max-width:890px;margin:1em auto}
+.screens h2{margin-bottom:1rem}
+img{image-rendering:pixelated;width:100%;max-width:400px;background:#1a2137;display:block;margin-top:.4rem;border-radius:4px}
+a{color:var(--blue)}
+@media(max-width:650px){.pair{grid-template-columns:1fr}nav{gap:.7rem}article{padding:1rem}.tools input{width:100%}main{width:92%}}
+</style></head>
+<body>
+<header><div class="logo">Polished Crystal &nbsp; / &nbsp; DE</div><h1>Deutsche Redaktion</h1>
+<nav aria-label="Ansicht"><button data-page="text" aria-pressed="true">Texte</button><button data-page="up">Upstream</button><button data-page="bilder">Spielvergleich</button></nav>
+</header>
+<main>
+<section id="text">
+<div class="tools"><input type="search" id="query" aria-label="Im Katalog suchen" placeholder="Nach Dialog, Begriff, Skript oder Datei suchen">
+<select id="bereich" aria-label="Bereich"><option value="">Alle Bereiche</option><option value="maps/">Karten</option><option value="data/phone/">Telefon</option><option value="data/text/">System und Kampf</option><option value="data/pokemon/">Pokémon</option><option value="data/items/">Items</option><option value="data/moves/">Attacken</option><option value="engine/">Spielablauf</option><option value="!">Vom Update betroffen</option></select></div>
+<div class="pager"><strong id="anzahl" aria-live="polite"></strong><button id="prev">Zurück</button><button id="next">Weiter</button></div>
+<p>Die Einträge zeigen geänderte Textabschnitte. Zusammengehörige Sätze können auf mehrere Einträge verteilt sein. Im Katalog gibt es auch technische Änderungen. <a href="../README.md">Anleitung</a></p>
+<div id="treffer"></div>
+</section>
+<section id="up" hidden><h2 id="ziel"></h2>
+<p>Die Vorschau zeigt Änderungen am englischen Quelltext. Für die Bearbeitung nach dem Pull im Hauptverzeichnis <code>python l10n/build.py update</code> aufrufen. Bei offenen Fällen findest du dann deine bisherige Übersetzung und die neue Arbeitsfassung unter <code>l10n/pruefung</code>.</p>
+<div id="files"></div><pre id="diff"></pre>
+</section>
+<section id="bilder" hidden>
+<h2>Szenen im Vergleich</h2>
+<p>Die englische und die deutsche ROM zeigen jeweils dieselbe Szene. Bis zum Wildkampf auf Route 29 folgt der Test den normalen Spielwegen. Für spätere Szenen bereitet er die Startposition, das Team oder einzelne Ereignisse vor. Uhrzeit, Animation und Zufallswerte können abweichen.</p>
+<div class="tools"><select id="album" aria-label="Bildgruppe"></select>
+<input type="search" id="szene" aria-label="Bildname" placeholder="Suche nach Feuri, Lyra, Bianka oder Route31"></div>
+<div class="pager"><strong id="zahl" aria-live="polite"></strong><button id="vorher">Zurück</button><button id="nachher">Weiter</button></div>
+<div id="fotos"></div>
+</section>
+</main>
+<script>
+const data=/*DATEN*/;
+const $=id=>document.getElementById(id);
+const add=(el,tag,text='',cls='')=>{const n=document.createElement(tag); n.textContent=text; n.className=cls;el.append(n);return n};
+const buttons=document.querySelectorAll('nav button');
+function show(name){for(const b of buttons){const on=b.dataset.page===name;b.setAttribute('aria-pressed',String(on));$(b.dataset.page).hidden=!on}}
+for (const b of buttons)b.onclick=()=>show(b.dataset.page);
+let pos=0,rows=data.entries;
+const step=24;
+const nice=n=>n.toLocaleString('de-DE');
+function draw(){
+ $('anzahl').textContent=nice(rows.length)+' Treffer'+(rows.length?'  ·  '+nice(pos+1)+' bis '+nice(Math.min(pos+step,rows.length)):'');
+ $('prev').disabled=!pos;$('next').disabled=pos+step>=rows.length;$('treffer').replaceChildren();
+ for(const [path,id,line,en,de] of rows.slice(pos,pos+step)){
+  const art=add($('treffer'),'article');const m=add(art,'div','','meta');
+  add(m,'strong',path+'  ·  Z. '+line);add(m,'small',id||'Tabelle');
+  const btn=add(m,'button','Bearbeitungsbefehl');
+  const pair=add(art,'div','','pair');add(pair,'div',en||'—');add(pair,'div',de||'—');
+  const cmd=add(art,'pre','python l10n/build.py edit --file "' +path+'"');cmd.hidden=true;
+  btn.onclick=()=>{cmd.hidden=!cmd.hidden;if(!cmd.hidden)window.getSelection().selectAllChildren(cmd)};
+ }
+}
+function filter(){
+ const q=$('query').value.toLocaleLowerCase('de').trim().split(/\s+/).filter(Boolean);
+ const f=$('bereich').value;
+ rows=data.entries.filter(row=>{
+  if(f==='!'?!(row[0] in data.issues):!row[0].startsWith(f))return false;
+  const s=row.join(' ').toLocaleLowerCase('de');return q.every(k=>s.includes(k));
+ });pos=0;draw();
+}
+$('query').oninput=filter;$('bereich').onchange=filter;
+$('prev').onclick=()=>{pos-=step;draw()};$('next').onclick=()=>{pos+=step;draw()};
+$('ziel').textContent=data.base+' → '+data.target;
+$('diff').textContent=data.report;
+for(const [path,kind] of Object.entries(data.issues)){
+ const b=add($('files'),'button',kind+' · '+path);b.onclick=()=>{$('bereich').value='';$('query').value=path;filter();show('text')};
+}
+const albums={spielstart:'Spielstart und Einzelszenen',auftraege:'Aufträge, Pokédex und Telefon',arenen:'Arenen, Liga und Rückkämpfe',karten:'Karten',pausen:'Textpausen im Testdialog'};
+const photos=Object.entries(data.pictures).flatMap(([dir,files])=>files.map(f=>[dir,f]));
+add($('album'),'option','Alle Szenen ('+nice(photos.length)+')').value='';
+for(const [dir,files] of Object.entries(data.pictures)){
+ if(files.length)add($('album'),'option',albums[dir]+' ('+nice(files.length)+')').value=dir;
+}
+let start=0;
+const perPage=8;
+function gallery(){
+ const term=$('szene').value.trim().toLowerCase().split(/\s+/);
+ const items=photos.filter(([dir,f])=>(!$('album').value||$('album').value===dir)&&term.every(t=>(f+' '+(data.titles[f]||'')).toLowerCase().includes(t)));
+ $('fotos').replaceChildren();
+ $('zahl').textContent=items.length?nice(items.length)+' Bildpaare · '+nice(start+1)+' bis '+nice(Math.min(start+perPage,items.length)):'Keine passenden Vergleichsbilder';
+ $('vorher').disabled=!start;$('nachher').disabled=start+perPage>=items.length;
+ for(const [dir,f] of items.slice(start,start+perPage)){
+  const card=add($('fotos'),'article','','screens');
+  add(card,'h2',data.titles[f]||f.slice(0,-4).replaceAll('-',' '));
+  if(data.titles[f])add(card,'small',f.slice(0,-4));
+  if(dir==='pausen')add(card,'small','Gezielter Textaufruf mit vorbereiteten Namen. Die Umgebung dient als Testfeld.');
+  const pair=add(card,'div','','pair');
+  for(const lang of ['en','de']){
+   const img=add(add(pair,'div'),'img');img.loading='lazy';img.alt=lang+' '+f;img.src='bilder/'+dir+'/'+lang+'/'+encodeURIComponent(f);
+  }
+ }
+}
+$('szene').oninput=$('album').onchange=()=>{start=0;gallery()};
+$('vorher').onclick=()=>{start-=perPage;gallery()};$('nachher').onclick=()=>{start+=perPage;gallery()};
+gallery();
+draw();
+</script></body></html>

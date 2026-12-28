@@ -1,0 +1,9 @@
+[
+  {"id": "YellowForestGateNurseScript", "line": 33, "en": ["\ttext \"All done!\"", "", "\tpara \"Your #mon\"", "\tline \"are fully healed.\""], "de": ["\ttext \"Fertig! Deine\"", "\tline \"#mon sind\"", "\tcont \"wieder ganz\"", "\tcont \"gesund.\""]},
+  {"id": "YellowForestGateOfficerText", "line": 40, "en": ["\ttext \"There are rare\"", "\tline \"#mon in\"", "\tcont \"Yellow Forest!\""], "de": ["\ttext \"Im Goldgelben\"", "\tline \"Wald gibt es\"", "\tcont \"seltene #mon!\""]},
+  {"id": "YellowForestGateOfficerText", "line": 44, "en": ["\tpara \"Don't forget to\"", "\tline \"bring # Balls!\""], "de": ["\tpara \"Vergiss deine\"", "\tline \"#bälle nicht!\""]},
+  {"id": "YellowForestGateOfficerText", "line": 47, "en": ["\tpara \"That guy is sell-\"", "\tline \"ing some spares.\""], "de": ["\tpara \"Der Mann da drüben\"", "\tline \"verkauft welche.\""]},
+  {"id": "YellowForestGateNurseText", "line": 52, "en": ["\ttext \"Your #mon look\"", "\tline \"worn out.\""], "de": ["\ttext \"Deine #mon\"", "\tline \"wirken erschöpft.\""]},
+  {"id": "YellowForestGateNurseText", "line": 55, "en": ["\tpara \"Let me heal them\"", "\tline \"for you.\""], "de": ["\tpara \"Ich heile sie\"", "\tline \"für dich.\""]},
+  {"id": "YellowForestGateChanseyText", "line": 61, "en": ["\ttext \"Chansey: Sii!\""], "de": ["\ttext \"Chaneira: Sii!\""]}
+]

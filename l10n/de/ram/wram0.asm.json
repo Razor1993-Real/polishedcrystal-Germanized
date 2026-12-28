@@ -1,0 +1,3 @@
+[
+  {"id": "wInverGroup", "line": 799, "en": ["\tds 8 ; length + \"Inver@\" + flags"], "de": ["\tds 1 + STRLEN(\"Estefan@\") + 1 ; length + name + trainer flags"]}
+]

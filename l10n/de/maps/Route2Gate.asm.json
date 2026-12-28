@@ -1,0 +1,5 @@
+[
+  {"id": "Route2GateScientistText", "line": 20, "en": ["\ttext \"Are you <PLAYER>?\""], "de": ["\ttext \"Bist du <PLAYER>?\"", "\tline \"Ich bin Assistent\"", "\tcont \"bei Prof. Eich.\""]},
+  {"id": "Route2GateScientistText", "line": 22, "en": ["\tpara \"I work as Prof.\"", "\tline \"Oak's Aide.\""], "de": ["\tpara \"Ich wusste gar\"", "\tline \"nicht, dass du\"", "\tcont \"hier unterwegs\"", "\tcont \"bist.\""]},
+  {"id": "Route2GateScientistText", "line": 25, "en": ["\tpara \"I had no idea that\"", "\tline \"you were out here.\"", "", "\tpara \"Prof.Oak's Lab is\"", "\tline \"nearby in Pallet\"", "\tcont \"Town.\""], "de": ["\tpara \"Sein Labor ist\"", "\tline \"gleich in der\"", "\tcont \"Nähe, in\"", "\tcont \"Alabastia.\""]}
+]

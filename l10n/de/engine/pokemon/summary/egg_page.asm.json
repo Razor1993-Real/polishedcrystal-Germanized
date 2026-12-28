@@ -1,0 +1,7 @@
+[
+  {"id": "SummaryScreen_Egg.EggString", "line": 84, "en": ["\ttext \"Egg\""], "de": ["\ttext \"Ei\""]},
+  {"id": "SummaryScreen_Egg.SoonString", "line": 96, "en": ["\ttext \"It's making sounds\"", "\tnext \"inside. It's going\"", "\tnext \"to hatch soon!\""], "de": ["\ttext \"Man hört schon\"", "\tnext \"Geräusche! Es\"", "\tnext \"schlüpft bald!\""]},
+  {"id": "SummaryScreen_Egg.CloseString", "line": 102, "en": ["\ttext \"It moves around\"", "\tnext \"sometimes. It's\"", "\tnext \"close to hatching.\""], "de": ["\ttext \"Es bewegt sich\"", "\tnext \"ab und zu. Bald\"", "\tnext \"ist es so weit.\""]},
+  {"id": "SummaryScreen_Egg.MoreTimeString", "line": 108, "en": ["\ttext \"Wonder what's\"", "\tnext \"inside? It needs\"", "\tnext \"more time, though.\""], "de": ["\ttext \"Was da wohl drin\"", "\tnext \"ist? Es braucht\"", "\tnext \"noch etwas Zeit.\""]},
+  {"id": "SummaryScreen_Egg.ALotMoreTimeString", "line": 114, "en": ["\ttext \"This Egg needs a\"", "\tnext \"lot more time to\"", "\tnext \"hatch.\""], "de": ["\ttext \"Es dauert noch\"", "\tnext \"lange, bis es\"", "\tnext \"schlüpft.\""]}
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "GenericTrainerVeteranmRemy", "line": 22, "en": ["\ttext \"I can beat you\"", "\tline \"when it comes to\"", "", "\tpara \"knowledge about\"", "\tline \"#mon!\""], "de": ["\ttext \"Wenn es um\"", "\tline \"#mon-Wissen\"", "\tcont \"geht, schlage ich\"", "\tcont \"dich locker!\""]},
+  {"id": "VeteranmRemySeenText", "line": 30, "en": ["\ttext \"If you can get\"", "\tline \"through here, you\"", "", "\tpara \"can challenge the\"", "\tline \"Elite Four!\""], "de": ["\ttext \"Wenn du hier\"", "\tline \"durchkommst,\"", "\tcont \"kannst du\"", "\tcont \"die Top Vier\"", "\tcont \"herausfordern!\""]},
+  {"id": "VeteranmRemyBeatenText", "line": 38, "en": ["\ttext \"No!\"", "\tline \"Inconceivable!\""], "de": ["\ttext \"Nein! Unfassbar!\""]}
+]

@@ -1,0 +1,13 @@
+[
+  {"id": "Special_HyperTrain.Strings", "line": 737, "en": ["\tdb \"HP@\"", "\tdb \"Speed@\"", "\tdb \"Attack@\"", "\tdb \"Sp.Atk@\"", "\tdb \"Defense@\"", "\tdb \"Sp.Def@\""], "de": ["\tdb \"KP@\"", "\tdb \"Init.@\"", "\tdb \"Angriff@\"", "\tdb \"Sp.-Ang.@\"", "\tdb \"Vert.@\"", "\tdb \"Sp.-Vert.@\""]},
+  {"id": "Special_HyperTrain.TrainWhichStat", "line": 745, "en": ["\ttext \"Train which of\""], "de": ["\ttext \"Welchen Wert von\""]},
+  {"id": "Special_HyperTrain.TrainWhichStat", "line": 748, "en": ["\ttext \"'s stats?\""], "de": ["\tcont \"soll ich steigern?\""]},
+  {"id": "Special_HyperTrain.TextCantTrainEgg", "line": 752, "en": ["\ttext \"An Egg? I get that\"", "\tline \"you're hyped to\"", "\tcont \"have it, but I\"", "\tcont \"can't train it yet!\""], "de": ["\ttext \"Ein Ei? Du bist\"", "\tline \"ja Feuer und\"", "\tcont \"Flamme, aber es\"", "\tcont \"ist noch zu früh!\""]},
+  {"id": "Special_HyperTrain.TextNotEnoughLevels", "line": 759, "en": ["\ttext \"Oh no… No, no, no!\""], "de": ["\ttext \"Oje!\""]},
+  {"id": "Special_HyperTrain.TextNotEnoughLevels", "line": 762, "en": ["\ttext \" hasn't\"", "\tcont \"leveled up enough\"", "\tcont \"to be ready!\""], "de": ["\tcont \"muss erst Level\"", "\tcont \"{d:HYPER_LEVEL_REQ} erreichen!\""]},
+  {"id": "Special_HyperTrain.TextNotMaxEffort", "line": 768, "en": ["\ttext \"Oh no… No, no, no!\""], "de": ["\ttext \"Oh nein!\""]},
+  {"id": "Special_HyperTrain.TextNotMaxEffort", "line": 771, "en": ["\ttext \" hasn't\"", "\tcont \"maxed their effort\"", "\tcont \"in that stat!\""], "de": ["\ttext \" hat\"", "\tcont \"für diesen Wert\"", "\tcont \"noch nicht genug\"", "\tcont \"trainiert!\""]},
+  {"id": "Special_HyperTrain.TextAlreadyHypedUp", "line": 777, "en": ["\ttext \"But \""], "de": ["\ttext \"Bei \""]},
+  {"id": "Special_HyperTrain.TextAlreadyHypedUp", "line": 779, "en": ["\ttext \" is\"", "\tline \"already hyped up\"", "\tcont \"in that stat!\""], "de": ["\tline \"habe ich den Wert\"", "\tcont \"schon gesteigert!\""]},
+  {"id": "String_Egg", "line": 1301, "en": ["\trawchar \"Egg@\""], "de": ["\trawchar \"Ei@\""]}
+]

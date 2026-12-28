@@ -1,0 +1,3 @@
+[
+  {"id": "", "line": 1, "en": ["DEF INVER_PREFIX = 1 + STRLEN(\"Inver@\") + 1 ; length + name + trainer flags"], "de": ["DEF INVER_PREFIX = 1 + STRLEN(\"Estefan@\") + 1 ; length + name + trainer flags"]}
+]

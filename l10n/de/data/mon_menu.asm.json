@@ -1,0 +1,4 @@
+[
+  {"id": "MonMenuOptionStrings", "line": 13, "en": ["\tli \"Summary\"", "\tli \"Switch\""], "de": ["\tli \"Bericht\"", "\tli \"Tauschen\""]},
+  {"id": "MonMenuOptionStrings", "line": 16, "en": ["\tli \"Cancel\"", "\tli \"Mail\"", "\tli \"Error!\""], "de": ["\tli \"Zurück\"", "\tli \"Brief\"", "\tli \"Fehler!\""]}
+]

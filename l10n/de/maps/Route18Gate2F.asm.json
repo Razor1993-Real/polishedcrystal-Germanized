@@ -1,0 +1,6 @@
+[
+  {"id": "Route18Gate2FBinoculars1", "line": 20, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route18Gate2FBinoculars1", "line": 23, "en": ["\tpara \"Pallet Town is in\"", "\tline \"the west!\""], "de": ["\tpara \"Im Westen liegt\"", "\tline \"Alabastia!\""]},
+  {"id": "Route18Gate2FBinoculars2", "line": 30, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route18Gate2FBinoculars2", "line": 33, "en": ["\tpara \"There are people\"", "\tline \"swimming!\""], "de": ["\tpara \"Da schwimmen\"", "\tline \"Leute!\""]}
+]

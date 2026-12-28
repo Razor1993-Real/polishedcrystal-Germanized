@@ -1,0 +1,11 @@
+[
+  {"id": "GenericTrainerSageNico", "line": 25, "en": ["\ttext \"The flexible pil-\"", "\tline \"lar protects the\"", "", "\tpara \"tower, even from\"", "\tline \"earthquakes.\""], "de": ["\ttext \"Die biegsame\"", "\tline \"Säule schützt\"", "\tcont \"den Turm sogar\"", "\tcont \"vor Erdbeben.\""]},
+  {"id": "GenericTrainerSageEdmond", "line": 35, "en": ["\ttext \"I tried to copy\"", "\tline \"Bellsprout's\""], "de": ["\ttext \"Ich wollte\"", "\tline \"Knofensas sanfte\"", "\tcont \"Bewegungen im\"", "\tcont \"Kampf nachahmen…\""]},
+  {"id": "GenericTrainerSageEdmond", "line": 38, "en": ["\tpara \"gentle movements\"", "\tline \"for battle…\"", "", "\tpara \"But I didn't train\"", "\tline \"well enough.\""], "de": ["\tpara \"Aber ich habe zu\"", "\tline \"wenig trainiert.\""]},
+  {"id": "SageNicoSeenText", "line": 46, "en": ["\ttext \"However hard we\"", "\tline \"battle, the tower\"", "\tcont \"will stand strong.\""], "de": ["\ttext \"Wie hart wir auch\"", "\tline \"kämpfen, der Turm\"", "\tcont \"bleibt stehen.\""]},
+  {"id": "SageNicoBeatenText", "line": 52, "en": ["\ttext \"I fought hard but\"", "\tline \"I'm too weak.\""], "de": ["\ttext \"Ich habe hart\"", "\tline \"gekämpft, aber ich\"", "\tcont \"bin zu schwach.\""]},
+  {"id": "SageEdmondSeenText", "line": 57, "en": ["\ttext \"…Sway like leaves\"", "\tline \"in the wind…\""], "de": ["\ttext \"…Wiege dich wie\"", "\tline \"die Blätter im\"", "\tcont \"Wind…\""]},
+  {"id": "SageEdmondBeatenText", "line": 62, "en": ["\ttext \"Oh, I'm weak!\""], "de": ["\ttext \"Ich bin schwach!\""]},
+  {"id": "SproutTower2FStatueText", "line": 66, "en": ["\ttext \"A #mon statue…\""], "de": ["\ttext \"Eine\"", "\tline \"#mon-Statue…\""]},
+  {"id": "SproutTower2FStatueText", "line": 68, "en": ["\tpara \"It looks very\"", "\tline \"distinguished.\""], "de": ["\tpara \"Sie sieht sehr\"", "\tline \"erhaben aus.\""]}
+]

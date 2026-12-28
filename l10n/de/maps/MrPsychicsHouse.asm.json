@@ -1,0 +1,9 @@
+[
+  {"id": "MrPsychicsHouseTutorZenHeadbuttScript.TutorRefused", "line": 41, "en": ["\ttext \"…I was wrong?\""], "de": ["\ttext \"…Ich habe mich\"", "\tline \"geirrt?\""]},
+  {"id": "MrPsychicsHouseTutorZenHeadbuttScript.NoSilverLeaf", "line": 47, "en": ["\ttext \"You don't have a\"", "\tline \"Silver Leaf…\""], "de": ["\ttext \"Du hast kein\"", "\tline \"Silberblatt…\""]},
+  {"id": "MrPsychicsHouseTutorZenHeadbuttScript.TeachMove", "line": 55, "en": ["\ttext \"Your #mon now\"", "\tline \"knows how to use\"", "\tcont \"Zen Headbutt.\""], "de": ["\ttext \"Dein #mon\"", "\tline \"beherrscht jetzt\"", "\tcont \"Zen-Kopfstoß.\""]},
+  {"id": "MrPsychicText", "line": 61, "en": ["\ttext \"…\""], "de": ["\ttext \"………\""]},
+  {"id": "MrPsychicText", "line": 63, "en": ["\tpara \"…\"", "", "\tpara \"…\"", "", "\tpara \"…I got it!\"", "", "\tpara \"You want to learn\"", "\tline \"Zen Headbutt!\""], "de": ["\tpara \"Ich weiß es!\"", "\tline \"Du möchtest\"", "\tcont \"Zen-Kopfstoß\"", "\tcont \"lernen!\""]},
+  {"id": "Text_MrPsychicsHouseTutorZenHeadbutt", "line": 74, "en": ["\ttext \"I will teach your\"", "\tline \"#mon to use Zen\"", "", "\tpara \"Headbutt for a\"", "\tline \"Silver Leaf.\""], "de": ["\ttext \"Für ein\"", "\tline \"Silberblatt bringe\"", "\tcont \"ich deinem #mon\"", "\tcont \"Zen-Kopfstoß bei.\""]},
+  {"id": "Text_MrPsychicsHouseTutorQuestion", "line": 83, "en": ["\ttext \"Should I teach\"", "\tline \"your #mon\"", "\tcont \"Zen Headbutt?\""], "de": ["\ttext \"Soll ich deinem\"", "\tline \"#mon\"", "\tcont \"Zen-Kopfstoß\"", "\tcont \"beibringen?\""]}
+]

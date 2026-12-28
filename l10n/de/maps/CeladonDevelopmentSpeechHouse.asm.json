@@ -1,0 +1,6 @@
+[
+  {"id": "CeladonDevelopmentSpeechHouseCooltrainermText", "line": 19, "en": ["\ttext \"Celadon has become\"", "\tline \"quite the tourist\"", "\tcont \"spot.\""], "de": ["\ttext \"Prismania City\"", "\tline \"ist ein beliebtes\"", "\tcont \"Reiseziel\"", "\tcont \"geworden.\""]},
+  {"id": "CeladonDevelopmentSpeechHouseCooltrainermText", "line": 23, "en": ["\tpara \"The hotel's always\"", "\tline \"fully booked!\""], "de": ["\tpara \"Das Hotel\"", "\tline \"ist ständig\"", "\tcont \"ausgebucht!\""]},
+  {"id": "CeladonDevelopmentSpeechHouseBeautyText", "line": 28, "en": ["\ttext \"This city used to\"", "\tline \"be a haven for\"", "\tcont \"Team Rocket.\""], "de": ["\ttext \"Früher war\"", "\tline \"diese Stadt\"", "\tcont \"ein Schlupfwinkel\"", "\tcont \"von Team Rocket.\""]},
+  {"id": "CeladonDevelopmentSpeechHouseBeautyText", "line": 32, "en": ["\tpara \"I was scared to\"", "\tline \"leave the house\"", "\tcont \"while they were\"", "\tcont \"lurking about!\""], "de": ["\tpara \"Als die hier\"", "\tline \"überall\"", "\tcont \"herumlungerten,\"", "\tcont \"hab ich mich\"", "\tcont \"kaum aus dem Haus\"", "\tcont \"getraut!\""]}
+]

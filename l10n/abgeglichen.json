@@ -1,0 +1,12 @@
+{
+  "data/options/options_descriptions.asm": {
+    "alt": "17d5d540b2d870f136312a3014bfef8313ebbfa59d07589df386145338a020a8",
+    "neu": "03a3b9673155ceae4d2601938502729dae79ba713e877e6ee0428a84d3e73a17",
+    "grund": "Wechsel und Blind erklären bereits, wann das nächste Pokémon bekannt ist."
+  },
+  "data/phone/text/tiffany_caller.asm": {
+    "alt": "0703f7c03d3a5795f124a8c2d428672c0536e18529648b422b1a6d1bfd924931",
+    "neu": "fc3e5f2bd148e8670b20ff01502000cb2e1c8067cab2625f54bd897a7716b128",
+    "grund": "Ilona gibt Feendaunen. Der Dialog folgt bereits Route 43."
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"id": "BluesHouse2FPCText", "line": 20, "en": ["\ttext \"There's a program\"", "\tline \"simulating a bat-\"", "\tcont \"tle between a\"", "", "\tpara \"Blastoise and a\"", "\tline \"Dragonite.\""], "de": ["\ttext \"Auf dem Bildschirm\"", "\tline \"ist ein\"", "\tcont \"simulierter Kampf\"", "\tcont \"zwischen Turtok\"", "\tcont \"und Dragoran\"", "\tcont \"zu sehen.\""]},
+  {"id": "BluesHouse2FSNESText", "line": 29, "en": ["\ttext \"<PLAYER> played the\"", "\tline \"SNES.\""], "de": ["\ttext \"<PLAYER> spielt\"", "\tline \"am SNES.\""]},
+  {"id": "BluesHouse2FSNESText", "line": 32, "en": ["\tpara \"Better get going--\"", "\tline \"no time to lose!\""], "de": ["\tpara \"Jetzt aber los!\"", "\tline \"Keine Zeit\"", "\tcont \"zu verlieren!\""]}
+]

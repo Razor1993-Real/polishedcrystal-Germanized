@@ -1,0 +1,6 @@
+[
+  {"id": "InitialOptions_EVs.AllString", "line": 208, "en": ["\tdb \"All@\""], "de": ["\tdb \"Alle@\""]},
+  {"id": "InitialOptions_EVs.ModernString", "line": 210, "en": ["\tdb \"{-3d:MODERN_EV_LIMIT}@\""], "de": ["\tdb \"{-4d:MODERN_EV_LIMIT}@\""]},
+  {"id": "InitialOptions_ExpScaling.Old", "line": 265, "en": ["\tdb \"Old@\""], "de": ["\tdb \"Alt @\""]},
+  {"id": "InitialOptions_ExpScaling.New", "line": 267, "en": ["\tdb \"New@\""], "de": ["\tdb \"Neu @\""]}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "Route11Gate2FBinoculars1", "line": 20, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust\"", "\tline \"durchs Fernrohr.\""]},
+  {"id": "Route11Gate2FBinoculars1", "line": 23, "en": ["\tpara \"It's a beautiful\"", "\tline \"view!\""], "de": ["\tpara \"Was für eine\"", "\tline \"herrliche\"", "\tcont \"Aussicht!\""]},
+  {"id": "Route11Gate2FBinoculars2", "line": 30, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route11Gate2FBinoculars2", "line": 33, "en": ["\tpara \"The only way to\"", "\tline \"get from Cerulean\"", "\tcont \"City to Lavender\"", "", "\tpara \"is by way of the\"", "\tline \"Rock Tunnel.\""], "de": ["\tpara \"Der direkte Weg\"", "\tline \"von Azuria City\"", "\tcont \"nach Lavandia\"", "\tcont \"führt durch den\"", "\tcont \"Felstunnel.\""]}
+]

@@ -1,0 +1,11 @@
+[
+  {"id": "GoldenrodDeptStore4FCooltrainerMText", "line": 28, "en": ["\ttext \"Hey. I love strong\"", "\tline \"#mon.\""], "de": ["\ttext \"Ich liebe starke\"", "\tline \"#mon!\""]},
+  {"id": "GoldenrodDeptStore4FCooltrainerMText", "line": 31, "en": ["\tpara \"I feed them Pro-\"", "\tline \"tein to crank up\"", "\tcont \"their Attack.\""], "de": ["\tpara \"Ich gebe ihnen\"", "\tline \"Protein. Das\"", "\tcont \"steigert ihren\"", "\tcont \"Angriff!\""]},
+  {"id": "GoldenrodDeptStore4FBugCatcherText", "line": 37, "en": ["\ttext \"There are four\"", "\tline \"#mon that\""], "de": ["\ttext \"Das Linkkabel\"", "\tline \"wirkt wie ein\"", "\tcont \"Entwicklungsstein!\""]},
+  {"id": "GoldenrodDeptStore4FBugCatcherText", "line": 40, "en": ["\tpara \"evolve if exposed\"", "\tline \"to a Linking Cord:\"", "", "\tpara \"Machoke, Graveler,\"", "\tline \"Kadabra, and\"", "\tcont \"Haunter!\""], "de": ["\tpara \"So entwickeln sich\"", "\tline \"Maschock, Georok,\"", "\tcont \"Kadabra und\"", "\tcont \"Alpollo!\""]},
+  {"id": "GoldenrodDeptStore4FGameboyKidText", "line": 49, "en": ["\ttext \"Some #mon\"", "\tline \"evolve only\""], "de": ["\ttext \"Manche #mon\"", "\tline \"entwickeln sich,\"", "\tcont \"wenn sie bestimmte\"", "\tcont \"Items tragen.\""]},
+  {"id": "GoldenrodDeptStore4FGameboyKidText", "line": 52, "en": ["\tpara \"when they hold\"", "\tline \"a certain item.\""], "de": ["\tpara \"Vier kenne ich…\"", "\tline \"Quaputzi, Onix,\"", "\tcont \"Flegmon und, äh,\"", "\tcont \"Sichlor.\""]},
+  {"id": "GoldenrodDeptStore4FGameboyKidText", "line": 55, "en": ["\tpara \"I know of four:\"", "\tline \"Poliwhirl, Onix,\"", "", "\tpara \"Slowpoke and, um,\"", "\tline \"Scyther.\"", "", "\tpara \"I heard there are\"", "\tline \"others too.\""], "de": ["\tpara \"Es soll aber noch\"", "\tline \"mehr geben.\""]},
+  {"id": "GoldenrodDeptStore4FDirectoryText", "line": 66, "en": ["\ttext \"Let Us Pump Up\"", "\tline \"Your #mon!\""], "de": ["\ttext \"Wir machen deine\"", "\tline \"#mon fit!\""]},
+  {"id": "GoldenrodDeptStore4FDirectoryText", "line": 69, "en": ["\tpara \"4F Medicine Box\""], "de": ["\tpara \"3. OG Apotheke\""]}
+]

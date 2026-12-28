@@ -1,0 +1,6 @@
+[
+  {"id": "CeladonHotelRoom1CooltrainerMText", "line": 20, "en": ["\ttext \"Where I come from,\"", "\tline \"there aren't any\"", "\tcont \"# Balls.\""], "de": ["\ttext \"Bei uns zu Hause\"", "\tline \"gibt es keine\"", "\tcont \"#bälle.\""]},
+  {"id": "CeladonHotelRoom1CooltrainerMText", "line": 24, "en": ["\tpara \"People use Capture\"", "\tline \"Stylers to be-\"", "\tcont \"friend #mon.\""], "de": ["\tpara \"Wir nutzen\"", "\tline \"den FangKom,\"", "\tcont \"um uns mit #mon\"", "\tcont \"anzufreunden.\""]},
+  {"id": "CeladonHotelRoom1LassText", "line": 30, "en": ["\ttext \"The staff here\"", "\tline \"fold our towels\"", "\tcont \"into flower shapes\"", "\tcont \"every day.\""], "de": ["\ttext \"Das Personal\"", "\tline \"faltet unsere\"", "\tcont \"Handtücher jeden\"", "\tcont \"Tag zu Blumen.\""]},
+  {"id": "CeladonHotelRoom1LassText", "line": 35, "en": ["\tpara \"I should ask them\"", "\tline \"to teach me how.\""], "de": ["\tpara \"Ich sollte mir\"", "\tline \"mal zeigen lassen,\"", "\tcont \"wie das geht.\""]}
+]

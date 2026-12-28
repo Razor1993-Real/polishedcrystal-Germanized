@@ -1,0 +1,9 @@
+[
+  {"id": "ExpCandyMart.Text_ExpCandyMart_Intro", "line": 66, "en": ["\ttext \"You again? Guess\"", "\tline \"you liked that\"", "\tcont \"candy.\""], "de": ["\ttext \"Schon wieder da?\"", "\tline \"Die Bonbons waren\"", "\tcont \"wohl gut, was?\""]},
+  {"id": "ExpCandyMart.Text_ExpCandyMart_Intro", "line": 70, "en": ["\tpara \"I can hook you up.\"", "\tline \"For a price, of\"", "\tcont \"course.\""], "de": ["\tpara \"Ich hab noch mehr.\"", "\tline \"Kostet natürlich\"", "\tcont \"was.\""]},
+  {"id": "ExpCandyMart.Text_ExpCandyMart_ComeAgain", "line": 76, "en": ["\ttext \"Don't tell anyone\"", "\tline \"where you got\"", "\tcont \"these, okay?\""], "de": ["\ttext \"Sag bloß keinem,\"", "\tline \"woher du die hast,\"", "\tcont \"ja?\""]},
+  {"id": "BlueCardMenuDataHeader_Buy.PointsString", "line": 1240, "en": ["\tdb \" Pts@\""], "de": ["\tdb \" Pkt@\""]},
+  {"id": "BTMenuDataHeader_Buy.PointsString", "line": 1268, "en": ["\tdb \" BP@\""], "de": ["\tdb \" GP@\""]},
+  {"id": "MenuDataHeader_BuySell", "line": 1495, "en": ["\tmenu_coords 0, 0, 7, 8"], "de": ["\tmenu_coords 0, 0, 11, 8"]},
+  {"id": "MenuDataHeader_BuySell.menudata2", "line": 1502, "en": ["\tdb \"Buy@\"", "\tdb \"Sell@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Kaufen@\"", "\tdb \"Verkaufen@\"", "\tdb \"Zurück@\""]}
+]

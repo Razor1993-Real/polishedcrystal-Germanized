@@ -1,0 +1,11 @@
+[
+  {"id": "String_oclock", "line": 238, "en": ["\tdb \"o'clock@\""], "de": ["\tdb \"Uhr@\""]},
+  {"id": "String_min", "line": 244, "en": ["\tdb \"min.@\""], "de": ["\tdb \"Min.@\""]},
+  {"id": "Special_SetDayOfWeek.loop", "line": 309, "en": ["\thlcoord 9, 3", "\tlb bc, 2, 9"], "de": ["\thlcoord 8, 3", "\tlb bc, 2, 10"]},
+  {"id": "Special_SetDayOfWeek.loop", "line": 316, "en": ["\thlcoord 10, 5"], "de": ["\thlcoord 9, 5"]},
+  {"id": "Special_SetDayOfWeek.finish_dpad", "line": 385, "en": ["\thlcoord 10, 4", "\tlb bc, 2, 9"], "de": ["\thlcoord 9, 4", "\tlb bc, 2, 10"]},
+  {"id": "Special_SetDayOfWeek.finish_dpad", "line": 388, "en": ["\thlcoord 10, 5"], "de": ["\thlcoord 9, 5"]},
+  {"id": "Special_SetDayOfWeek.WeekdayStrings", "line": 419, "en": [".Sunday:    db \" Sunday@\"", ".Monday:    db \" Monday@\"", ".Tuesday:   db \" Tuesday@\"", ".Wednesday: db \"Wednesday@\"", ".Thursday:  db \"Thursday@\"", ".Friday:    db \" Friday@\"", ".Saturday:  db \"Saturday@\""], "de": [".Sunday:    db \" Sonntag@\"", ".Monday:    db \" Montag@\"", ".Tuesday:   db \"Dienstag@\"", ".Wednesday: db \"Mittwoch@\"", ".Thursday:  db \"Donnerstag@\"", ".Friday:    db \" Freitag@\"", ".Saturday:  db \" Samstag@\""]},
+  {"id": "PrintHour", "line": 494, "en": ["\tinc hl"], "de": ["\tld [hl], ':'", "\tinc hl", "\tinc hl"]},
+  {"id": "TimeOfDayStrings", "line": 539, "en": ["NITE_String: db \"Night@\"", "MORN_String: db \"Morning@\"", "DAY_String:  db \"Day@\"", "EVE_String:  db \"Evening@\""], "de": ["NITE_String: db \"Nacht@\"", "MORN_String: db \"Morgen@\"", "DAY_String:  db \"Tag@\"", "EVE_String:  db \"Abend@\""]}
+]

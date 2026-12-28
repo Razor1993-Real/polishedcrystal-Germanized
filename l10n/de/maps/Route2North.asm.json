@@ -1,0 +1,8 @@
+[
+  {"id": "GenericTrainerBug_maniacEd", "line": 30, "en": ["\ttext \"They'll really\"", "\tline \"sting when you\"", "\tcont \"take a bath.\""], "de": ["\ttext \"Solche Schrammen\"", "\tline \"brennen beim Baden\"", "\tcont \"ganz schön!\""]},
+  {"id": "Bug_maniacEdSeenText", "line": 36, "en": ["\ttext \"If you walk in\"", "\tline \"tall grass wearing\"", "", "\tpara \"shorts, do you get\"", "\tline \"nicks and cuts?\""], "de": ["\ttext \"Holst du dir auch\"", "\tline \"Schrammen, wenn du\"", "\tcont \"in kurzen Hosen\"", "\tcont \"durchs hohe Gras\"", "\tcont \"läufst?\""]},
+  {"id": "Bug_maniacEdBeatenText", "line": 44, "en": ["\ttext \"Ouch, ouch, ouch!\""], "de": ["\ttext \"Au, au, au!\""]},
+  {"id": "Route2NorthCooltrainermText", "line": 48, "en": ["\ttext \"Diglett's Cave is\"", "\tline \"just a dead end.\""], "de": ["\ttext \"Die Digda-Höhle\"", "\tline \"ist jetzt eine\"", "\tcont \"Sackgasse.\""]},
+  {"id": "Route2NorthCooltrainermText", "line": 51, "en": ["\tpara \"The Vermilion City\"", "\tline \"exit is blocked\"", "", "\tpara \"by a sleeping\"", "\tline \"Snorlax.\""], "de": ["\tpara \"Ein schlafendes\"", "\tline \"Relaxo versperrt\"", "\tcont \"den Ausgang nach\"", "\tcont \"Orania City.\""]},
+  {"id": "Route2DiglettsCaveSignText", "line": 59, "en": ["\ttext \"Diglett's Cave\""], "de": ["\ttext \"Digda-Höhle\""]}
+]

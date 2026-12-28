@@ -1,0 +1,6 @@
+[
+  {"id": "GenericTrainerSupernerdHugh", "line": 27, "en": ["\ttext \"I'm investigating\"", "\tline \"Mt.Mortar, but my\"", "\tcont \"pal's gone AWOL.\""], "de": ["\ttext \"Ich erkunde den\"", "\tline \"Kesselberg, aber\"", "\tcont \"mein Kumpel ist\"", "\tcont \"wie vom Erdboden\"", "\tcont \"verschluckt.\""]},
+  {"id": "GenericTrainerSupernerdHugh", "line": 31, "en": ["\tpara \"Have you seen a\"", "\tline \"trainer who has a\"", "", "\tpara \"Slowpoke that can\"", "\tline \"use Strength?\""], "de": ["\tpara \"Hast du einen\"", "\tline \"Trainer gesehen,\"", "\tcont \"dessen Lahmus\"", "\tcont \"Stärke beherrscht?\""]},
+  {"id": "SupernerdHughSeenText", "line": 39, "en": ["\ttext \"Yo! Markus!\""], "de": ["\ttext \"He, Markus!\""]},
+  {"id": "SupernerdHughBeatenText", "line": 43, "en": ["\ttext \"Sorry, my mistake.\""], "de": ["\ttext \"Oh, entschuldige!\"", "\tline \"Mein Fehler.\""]}
+]

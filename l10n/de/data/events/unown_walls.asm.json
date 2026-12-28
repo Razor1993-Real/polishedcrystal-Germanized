@@ -1,0 +1,8 @@
+[
+  {"id": "UnownWalls", "line": 2, "en": ["\tdb $08, $44, $04, $00, $2e, $08, $ff ; E, S, C, A, P, E", "\tdb $26, $20, $0c, $0e, $46, $ff ; L, I, G, H, T", "\tdb $4c, $00, $46, $08, $42, $ff ; W, A, T, E, R", "\tdb $0a, $00, $20, $42, $60, $ff ; F, A, I, R, Y"], "de": ["\tdb $0a, $26, $48, $04, $0e, $46, $ff ; F, L, U, C, H, T", "\tdb $26, $20, $04, $0e, $46, $ff ; L, I, C, H, T", "\tdb $4c, $00, $44, $44, $08, $42, $ff ; W, A, S, S, E, R", "\tdb $0a, $08, $08, $ff ; F, E, E"]},
+  {"id": "MenuHeaders_UnownWalls", "line": 8, "en": ["; ESCAPE"], "de": ["; FLUCHT"]},
+  {"id": "MenuHeaders_UnownWalls", "line": 11, "en": ["; LIGHT"], "de": ["; LICHT"]},
+  {"id": "MenuHeaders_UnownWalls", "line": 14, "en": ["; WATER"], "de": ["; WASSER"]},
+  {"id": "MenuHeaders_UnownWalls", "line": 16, "en": ["\tmenu_coords 4, 4, 15, 9", "; FAIRY"], "de": ["\tmenu_coords 3, 4, 16, 9", "; FEE"]},
+  {"id": "MenuHeaders_UnownWalls", "line": 19, "index": 2, "count": 3, "en": ["\tmenu_coords 4, 4, 15, 9"], "de": ["\tmenu_coords 6, 4, 13, 9"]}
+]

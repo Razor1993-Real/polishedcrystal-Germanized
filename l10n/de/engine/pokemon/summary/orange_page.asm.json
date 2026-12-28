@@ -1,0 +1,9 @@
+[
+  {"id": "SummaryScreen_OrangePage.NatureString", "line": 47, "en": ["\tdb \"Nature/@\""], "de": ["\tdb \"Wesen/@\""]},
+  {"id": "SummaryScreen_OrangePage.CharacterString", "line": 50, "en": ["\tdb \"Character/@\""], "de": ["\tdb \"Charakter/@\""]},
+  {"id": "SummaryScreen_OrangePage.battle_factory", "line": 76, "en": ["\tdb \"Battle Factory@\""], "de": ["\tdb \"Kampffabrik@\""]},
+  {"id": "SummaryScreen_OrangePage.event", "line": 79, "en": ["\tdb \"Event #mon@\""], "de": ["\tdb \"Event-#mon@\""]},
+  {"id": "SummaryScreen_OrangePage.str_level", "line": 111, "en": ["\tdb \"at <LV>@\""], "de": ["\tdb \"/ <LV>@\""]},
+  {"id": "SummaryScreen_OrangePage.str_hatched", "line": 114, "en": ["\tdb \"from Egg@\""], "de": ["\tdb \"/ aus Ei@\""]},
+  {"id": "SummaryScreen_OrangePage.str_traded", "line": 117, "en": ["\tdb \"by trade@\""], "de": ["\tdb \"/ Tausch@\""]}
+]

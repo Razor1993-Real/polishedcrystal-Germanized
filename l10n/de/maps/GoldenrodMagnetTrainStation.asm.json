@@ -1,0 +1,20 @@
+[
+  {"id": "GoldenrodMagnetTrainStationOfficerScript", "line": 33, "en": ["\ttext \"The train hasn't\"", "\tline \"come in…\""], "de": ["\ttext \"Der Zug ist immer\"", "\tline \"noch nicht da…\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerScript", "line": 36, "en": ["\tpara \"I know! I'll carry\"", "\tline \"the passengers on\"", "\tcont \"my back!\""], "de": ["\tpara \"Ich hab's! Ich\"", "\tline \"trage alle auf\"", "\tcont \"dem Rücken!\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerScript", "line": 40, "en": ["\tpara \"That won't work.\""], "de": ["\tpara \"…Das wird nichts.\""]},
+  {"id": "GoldenrodMagnetTrainStationCooltrainerfScript", "line": 75, "en": ["\ttext \"The Magnet Train\"", "\tline \"is like, zoooom,\"", "\tcont \"byun! Shuuu!\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"macht so… Wuuusch!\""]},
+  {"id": "GoldenrodMagnetTrainStationCooltrainerfScript", "line": 79, "en": ["\tpara \"At least when\"", "\tline \"it's running…\""], "de": ["\tpara \"Zack! Ssssst!\"", "", "\tpara \"Wenn er fährt,\"", "\tline \"jedenfalls…\""]},
+  {"id": "GoldenrodMagnetTrainStationCooltrainerfScript.PowerRestored", "line": 86, "en": ["\ttext \"The Magnet Train\"", "\tline \"is like, zoooom,\"", "\tcont \"byun! Shuuu!\""], "de": ["\ttext \"Der Magnetzug\"", "\tline \"macht so… Wuuusch!\""]},
+  {"id": "GoldenrodMagnetTrainStationCooltrainerfScript.PowerRestored", "line": 90, "en": ["\tpara \"It's so cool!\""], "de": ["\tpara \"Zack! Ssssst!\"", "\tline \"Einfach toll!\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerAreYouComingAboardText", "line": 129, "en": ["\ttext \"We'll soon depart\"", "\tline \"for Saffron.\""], "de": ["\ttext \"Wir fahren gleich\"", "\tline \"nach Saffronia\"", "\tcont \"City.\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerAreYouComingAboardText", "line": 132, "en": ["\tpara \"Are you coming\"", "\tline \"aboard?\""], "de": ["\tpara \"Steigst du ein?\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerRightThisWayText", "line": 137, "en": ["\ttext \"May I see your\"", "\tline \"rail pass, please?\""], "de": ["\ttext \"Den Fahrschein,\"", "\tline \"bitte.\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerRightThisWayText", "line": 140, "en": ["\tpara \"OK. Right this\"", "\tline \"way, please.\""], "de": ["\tpara \"In Ordnung.\"", "\tline \"Hier entlang!\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerYouDontHaveARailPassText", "line": 145, "en": ["\ttext \"Sorry. You don't\"", "\tline \"have a rail pass.\""], "de": ["\ttext \"Tut mir leid, du\"", "\tline \"hast gar keinen\"", "\tcont \"Fahrschein.\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerHopeToSeeYouAgainText", "line": 150, "en": ["\ttext \"We hope to see you\"", "\tline \"again!\""], "de": ["\ttext \"Auf Wiedersehen!\"", "\tline \"Fahr bald wieder\"", "\tcont \"mit uns!\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText", "line": 155, "en": ["\ttext \"We have arrived in\"", "\tline \"Goldenrod.\""], "de": ["\ttext \"Wir sind\"", "\tline \"in Dukatia City\"", "\tcont \"angekommen.\""]},
+  {"id": "GoldenrodMagnetTrainStationOfficerArrivedInGoldenrodText", "line": 158, "en": ["\tpara \"We hope to see you\"", "\tline \"again.\""], "de": ["\tpara \"Bis zum\"", "\tline \"nächsten Mal!\""]},
+  {"id": "GoldenrodMagnetTrainStationGentlemanText", "line": 163, "en": ["\ttext \"I'm the President.\""], "de": ["\ttext \"Ich bin der\"", "\tline \"Direktor.\""]},
+  {"id": "GoldenrodMagnetTrainStationGentlemanText", "line": 165, "en": ["\tpara \"My dream was to\"", "\tline \"build a train that\""], "de": ["\tpara \"Ich träumte immer\"", "\tline \"von einem Zug,\"", "\tcont \"der schneller ist\"", "\tcont \"als jedes #mon.\""]},
+  {"id": "GoldenrodMagnetTrainStationGentlemanText", "line": 168, "en": ["\tpara \"is faster than any\"", "\tline \"#mon.\"", "", "\tpara \"It really brings\"", "\tline \"Johto much closer\"", "\tcont \"to Kanto.\""], "de": ["\tpara \"Jetzt sind Johto\"", "\tline \"und Kanto einander\"", "\tcont \"näher denn je!\""]}
+]

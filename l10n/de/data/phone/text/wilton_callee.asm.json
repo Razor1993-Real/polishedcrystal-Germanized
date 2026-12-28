@@ -1,0 +1,22 @@
+[
+  {"id": "WiltonAnswerPhoneText", "line": 2, "en": ["\ttext \"Hello, you have\"", "\tline \"reached \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "WiltonAnswerPhoneText", "line": 5, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Hello, you have\"", "\tline \"reached \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "WiltonAnswerPhoneDayText", "line": 14, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonAnswerPhoneDayText", "line": 16, "en": ["\tpara \"Ah, <PLAYER>, is\"", "\tline \"it?\""], "de": ["\tpara \"Ah, <PLAYER>,\"", "\tline \"nicht wahr?\""]},
+  {"id": "WiltonAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Hello, you have\"", "\tline \"reached \""], "de": ["\ttext \"Hallo, hier ist\"", "\tline \"\""]},
+  {"id": "WiltonAnswerPhoneNiteText", "line": 24, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonAnswerPhoneNiteText", "line": 26, "en": ["\tpara \"Ah, if it isn't\"", "\tline \"<PLAYER>.\""], "de": ["\tpara \"Ah, wenn das\"", "\tline \"nicht <PLAYER> ist!\""]},
+  {"id": "WiltonGreetText", "line": 31, "en": ["\ttext \"Ah, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "WiltonGreetText", "line": 33, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonGreetText", "line": 35, "en": ["\tpara \"Have you got a\"", "\tline \"moment?\""], "de": ["\tpara \"Hast du einen\"", "\tline \"Moment Zeit?\""]},
+  {"id": "WiltonGreetDayText", "line": 40, "en": ["\ttext \"Ah, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "WiltonGreetDayText", "line": 42, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonGreetDayText", "line": 44, "en": ["\tpara \"Can you talk now?\""], "de": ["\tpara \"Kannst du jetzt\"", "\tline \"reden?\""]},
+  {"id": "WiltonGreetNiteText", "line": 48, "en": ["\ttext \"Ah, it's \""], "de": ["\ttext \"Hier ist \""]},
+  {"id": "WiltonGreetNiteText", "line": 50, "en": ["\ttext \"…\""], "de": ["\ttext \".\""]},
+  {"id": "WiltonGreetNiteText", "line": 52, "en": ["\tpara \"Sorry for calling\"", "\tline \"so late.\""], "de": ["\tpara \"Verzeih die späte\"", "\tline \"Störung.\""]},
+  {"id": "WiltonGenericText", "line": 57, "en": ["\ttext \"Have your #mon\"", "\tline \"grown any?\""], "de": ["\ttext \"Sind deine #mon\"", "\tline \"gewachsen?\""]},
+  {"id": "WiltonGenericText", "line": 60, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "WiltonGenericText", "line": 62, "en": ["\ttext \" has\"", "\tline \"grown quite a bit.\""], "de": ["\tline \"ist ein ganzes\"", "\tcont \"Stück gewachsen.\""]}
+]

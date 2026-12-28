@@ -1,0 +1,6 @@
+[
+  {"id": "VermilionMartSuperNerdText", "line": 20, "en": ["\ttext \"Team Rocket is no\"", "\tline \"longer in Kanto.\""], "de": ["\ttext \"Team Rocket\"", "\tline \"ist nicht mehr\"", "\tcont \"in Kanto.\""]},
+  {"id": "VermilionMartSuperNerdText", "line": 23, "en": ["\tpara \"That alone makes\"", "\tline \"me happy.\""], "de": ["\tpara \"Das allein ist\"", "\tline \"schon ein Grund\"", "\tcont \"zum Feiern.\""]},
+  {"id": "VermilionMartBeautyText", "line": 28, "en": ["\ttext \"I'm thinking about\"", "\tline \"going shopping in\"", "\tcont \"Saffron.\""], "de": ["\ttext \"Ich überlege,\"", "\tline \"in Saffronia City\"", "\tcont \"einkaufen\"", "\tcont \"zu gehen.\""]},
+  {"id": "VermilionMartBeautyText", "line": 32, "en": ["\tpara \"They sell Luxury\"", "\tline \"Balls there.\""], "de": ["\tpara \"Dort gibt es\"", "\tline \"Luxusbälle.\""]}
+]

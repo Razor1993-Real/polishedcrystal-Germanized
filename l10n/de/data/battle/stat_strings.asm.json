@@ -1,0 +1,3 @@
+[
+  {"id": "StatStrings", "line": 12, "en": [".health:  db \"Health@\"", ".attack:  db \"Attack@\"", ".defense: db \"Defense@\"", ".speed:   db \"Speed@\"", ".sp_atk:  db \"Sp.Atk@\"", ".sp_def:  db \"Sp.Def@\""], "de": [".health:  db \"KP@\"", ".attack:  db \"Angriff@\"", ".defense: db \"Vert.@\"", ".speed:   db \"Init.@\"", ".sp_atk:  db \"Sp.-Ang.@\"", ".sp_def:  db \"Sp.-Vert.@\""]}
+]

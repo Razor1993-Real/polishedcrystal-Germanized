@@ -1,0 +1,6 @@
+[
+  {"id": "BillsBrotherText", "line": 19, "en": ["\ttext \"My grandpa is at\"", "\tline \"my brother Bill's\"", "\tcont \"in Goldenrod City.\""], "de": ["\ttext \"Mein Opa ist bei\"", "\tline \"meinem Bruder Bill\"", "\tcont \"in Dukatia City.\""]},
+  {"id": "BillsBrothersHouseYoungsterText", "line": 25, "en": ["\ttext \"I saw these weird,\"", "\tline \"slow #mon on\"", "\tcont \"Cycling Road.\""], "de": ["\ttext \"Auf dem Radweg\"", "\tline \"sah ich seltsame,\"", "\tcont \"langsame #mon.\""]},
+  {"id": "BillsBrothersHouseYoungsterText", "line": 29, "en": ["\tpara \"They look like\"", "\tline \"living lava.\""], "de": ["\tpara \"Sie sehen aus wie\"", "\tline \"lebende Lava.\""]},
+  {"id": "BillsBrothersHouseYoungsterText", "line": 32, "en": ["\tpara \"They must have\"", "\tline \"come from the\"", "", "\tpara \"volcano eruption\"", "\tline \"on Cinnabar.\""], "de": ["\tpara \"Die kamen\"", "\tline \"bestimmt von der\"", "\tcont \"Zinnoberinsel, als\"", "\tcont \"dort der Vulkan\"", "\tcont \"ausbrach.\""]}
+]

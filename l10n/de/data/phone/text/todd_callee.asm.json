@@ -1,0 +1,20 @@
+[
+  {"id": "ToddAnswerPhoneText", "line": 2, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier spricht\""]},
+  {"id": "ToddAnswerPhoneText", "line": 5, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "ToddAnswerPhoneText", "line": 7, "en": ["\tpara \"Hey, <PLAYER>!\""], "de": ["\tpara \"He, <PLAYER>!\""]},
+  {"id": "ToddAnswerPhoneDayText", "line": 11, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier spricht\""]},
+  {"id": "ToddAnswerPhoneDayText", "line": 14, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "ToddAnswerPhoneDayText", "line": 16, "en": ["\tpara \"This must be\"", "\tline \"<PLAYER>.\""], "de": ["\tpara \"Wenn das nicht\"", "\tline \"<PLAYER> ist!\""]},
+  {"id": "ToddAnswerPhoneNiteText", "line": 21, "en": ["\ttext \"Yes? This is\""], "de": ["\ttext \"Ja? Hier spricht\""]},
+  {"id": "ToddAnswerPhoneNiteText", "line": 24, "en": ["\ttext \" speaking.\""], "de": ["\ttext \".\""]},
+  {"id": "ToddGreetText", "line": 30, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ToddGreetText", "line": 35, "en": ["\tpara \"<PLAYER>, right?\""], "de": ["\tpara \"<PLAYER>, richtig?\""]},
+  {"id": "ToddGreetDayText", "line": 39, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ToddGreetDayText", "line": 44, "en": ["\tpara \"<PLAYER>, what are\"", "\tline \"you doing?\""], "de": ["\tpara \"<PLAYER>, was\"", "\tline \"machst du gerade?\""]},
+  {"id": "ToddGreetNiteText", "line": 49, "en": ["\ttext \"Hello, this is\""], "de": ["\ttext \"Hallo, hier ist\""]},
+  {"id": "ToddGreetNiteText", "line": 54, "en": ["\tpara \"<PLAYER>, sorry to\"", "\tline \"call you so late.\""], "de": ["\tpara \"<PLAYER>, verzeih\"", "\tline \"die späte Störung.\""]},
+  {"id": "ToddGenericText", "line": 59, "en": ["\ttext \"How do you raise\"", "\tline \"your #mon?\""], "de": ["\ttext \"Wie ziehst du\"", "\tline \"deine #mon auf?\""]},
+  {"id": "ToddGenericText", "line": 62, "en": ["\tpara \"I do all sorts\"", "\tline \"of things, like\""], "de": ["\tpara \"Ich probiere alles\"", "\tline \"Mögliche aus.\""]},
+  {"id": "ToddGenericText", "line": 65, "en": ["\tpara \"leaving them in\"", "\tline \"Day-Care and\""], "de": ["\tpara \"Mal lasse ich sie\"", "\tline \"in der Pension,\""]},
+  {"id": "ToddGenericText", "line": 68, "en": ["\tpara \"toughening them up\"", "\tline \"with items.\""], "de": ["\tpara \"mal stärke ich\"", "\tline \"sie mit Items.\""]}
+]

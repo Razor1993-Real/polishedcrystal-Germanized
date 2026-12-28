@@ -1,0 +1,12 @@
+[
+  {"id": "MoveReminderIntroText", "line": 44, "en": ["\ttext \"Me? I'm the\"", "\tline \"Move Maniac.\""], "de": ["\ttext \"Ich? Ich bin der\"", "\tline \"Attacken-Erinnerer\"", "\tcont \"höchstpersönlich!\""]},
+  {"id": "MoveReminderIntroText", "line": 47, "en": ["\tpara \"I'll make your\"", "\tline \"#mon remember\"", "", "\tpara \"a move if you'll\"", "\tline \"trade me a\"", "\tcont \"Gold Leaf!\""], "de": ["\tpara \"Für ein Goldblatt\"", "\tline \"erinnere ich dein\"", "\tcont \"#mon an eine\"", "\tcont \"Attacke, die es\"", "\tcont \"vergessen hat!\""]},
+  {"id": "MoveReminderPromptText", "line": 56, "en": ["\ttext \"Do you want me to\"", "\tline \"teach one of your\"", "\tcont \"#mon a move?\""], "de": ["\ttext \"Soll ich einem\"", "\tline \"deiner #mon\"", "\tcont \"eine Attacke\"", "\tcont \"beibringen?\""]},
+  {"id": "MoveReminderWhichMonText", "line": 62, "en": ["\ttext \"Yay! Which #mon\"", "\tline \"needs tutoring?\""], "de": ["\ttext \"Prima! Welches\"", "\tline \"#mon soll es\"", "\tcont \"sein?\""]},
+  {"id": "MoveReminderNoGoldLeafText", "line": 67, "en": ["\ttext \"Huh? You don't\"", "\tline \"have any Gold\"", "\tcont \"Leaves.\""], "de": ["\ttext \"Wie? Du hast kein\"", "\tline \"Goldblatt?\""]},
+  {"id": "MoveReminderNoGoldLeafText", "line": 71, "en": ["\tpara \"Sometimes you can\"", "\tline \"find them on wild\"", "\tcont \"Bellsprout.\""], "de": ["\tpara \"Wilde Knofensa\"", "\tline \"tragen manchmal\"", "\tcont \"eins bei sich.\""]},
+  {"id": "MoveReminderNoMovesText", "line": 77, "en": ["\ttext \"Sorry… There isn't\"", "\tline \"any move I can\""], "de": ["\ttext \"Tut mir leid…\""]},
+  {"id": "MoveReminderNoMovesText", "line": 80, "en": ["\tpara \"make that #mon\"", "\tline \"remember.\""], "de": ["\tpara \"Es gibt keine\"", "\tline \"Attacke, an die\"", "\tcont \"ich dieses #mon\"", "\tcont \"erinnern kann.\""]},
+  {"id": "MoveReminderCancelText", "line": 85, "en": ["\ttext \"If your #mon\"", "\tline \"needs to learn a\""], "de": ["\ttext \"Soll sich dein\"", "\tline \"#mon wieder\"", "\tcont \"an eine Attacke\"", "\tcont \"erinnern?\""]},
+  {"id": "MoveReminderCancelText", "line": 88, "en": ["\tpara \"move, come back\"", "\tline \"with a Gold Leaf!\""], "de": ["\tpara \"Dann bring\"", "\tline \"mir ein Goldblatt!\""]}
+]

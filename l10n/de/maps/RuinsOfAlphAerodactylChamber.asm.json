@@ -1,0 +1,6 @@
+[
+  {"id": "RuinsOfAlphAerodactylChamberWallPatternLeftText", "line": 115, "en": ["\ttext \"Patterns appeared\"", "\tline \"on the walls…\""], "de": ["\ttext \"An den Wänden sind\"", "\tline \"Muster erschienen…\""]},
+  {"id": "RuinsOfAlphChambersItsUnownText", "line": 120, "en": ["\ttext \"It's Unown text!\""], "de": ["\ttext \"Das ist\"", "\tline \"Icognito-Schrift!\""]},
+  {"id": "RuinsOfAlphAerodactylChamberWallHoleText", "line": 124, "en": ["\ttext \"There's a big hole\"", "\tline \"in the wall!\""], "de": ["\ttext \"Da ist ein großes\"", "\tline \"Loch in der Wand!\""]},
+  {"id": "RuinsOfAlphAerodactylChamberDescriptionText", "line": 129, "en": ["\ttext \"This flying #-\"", "\tline \"mon attacked its\"", "", "\tpara \"prey with saw-like\"", "\tline \"fangs.\""], "de": ["\ttext \"Dieses fliegende\"", "\tline \"#mon griff\"", "\tcont \"seine Beute\"", "\tcont \"mit sägeartigen\"", "\tcont \"Reißzähnen an.\""]}
+]

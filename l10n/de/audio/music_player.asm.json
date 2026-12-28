@@ -1,0 +1,9 @@
+[
+  {"id": "GetSongArtist.Composer", "line": 1455, "en": ["\tdb \"Composer:@\""], "de": ["\tdb \"Komposition@\""]},
+  {"id": "GetSongArtist2.Arranger", "line": 1473, "en": ["\tdb \"Arranger:@\""], "de": ["\tdb \"Arrangement@\""]},
+  {"id": "MPLPlaceString", "line": 1632, "index": 0, "count": 2, "en": ["\tpush hl"], "de": ["; Reserve 3 ID digits, 1 space, up to 19 title glyphs and the terminator", "; before truncating to the list width. Buffer 1 has 5 extra bytes.", "\tassert STRING_BUFFER_LENGTH + 5 >= 4 + 19 + 1", "\tpush hl"]},
+  {"id": "MPLPlaceString", "line": 1634, "index": 0, "count": 2, "en": ["\tld hl, wStringBuffer2"], "de": ["\tld hl, wStringBuffer1"]},
+  {"id": "MPLPlaceString", "line": 1637, "index": 1, "count": 2, "en": ["\tld hl, wStringBuffer2"], "de": ["\tld hl, wStringBuffer1"]},
+  {"id": "MPLPlaceString.overflow", "line": 1681, "en": ["\tld hl, wStringBuffer2"], "de": ["\tld hl, wStringBuffer1"]},
+  {"id": "MPLPlaceString.ok", "line": 1689, "en": ["\tld de, wStringBuffer2"], "de": ["\tld de, wStringBuffer1"]}
+]

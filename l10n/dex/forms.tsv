@@ -1,0 +1,107 @@
+en	de	species	form
+Unown A	Icognito A	UNOWN	UNOWN_A_FORM
+Unown B	Icognito B	UNOWN	UNOWN_B_FORM
+Unown C	Icognito C	UNOWN	UNOWN_C_FORM
+Unown D	Icognito D	UNOWN	UNOWN_D_FORM
+Unown E	Icognito E	UNOWN	UNOWN_E_FORM
+Unown F	Icognito F	UNOWN	UNOWN_F_FORM
+Unown G	Icognito G	UNOWN	UNOWN_G_FORM
+Unown H	Icognito H	UNOWN	UNOWN_H_FORM
+Unown I	Icognito I	UNOWN	UNOWN_I_FORM
+Unown J	Icognito J	UNOWN	UNOWN_J_FORM
+Unown K	Icognito K	UNOWN	UNOWN_K_FORM
+Unown L	Icognito L	UNOWN	UNOWN_L_FORM
+Unown M	Icognito M	UNOWN	UNOWN_M_FORM
+Unown N	Icognito N	UNOWN	UNOWN_N_FORM
+Unown O	Icognito O	UNOWN	UNOWN_O_FORM
+Unown P	Icognito P	UNOWN	UNOWN_P_FORM
+Unown Q	Icognito Q	UNOWN	UNOWN_Q_FORM
+Unown R	Icognito R	UNOWN	UNOWN_R_FORM
+Unown S	Icognito S	UNOWN	UNOWN_S_FORM
+Unown T	Icognito T	UNOWN	UNOWN_T_FORM
+Unown U	Icognito U	UNOWN	UNOWN_U_FORM
+Unown V	Icognito V	UNOWN	UNOWN_V_FORM
+Unown W	Icognito W	UNOWN	UNOWN_W_FORM
+Unown X	Icognito X	UNOWN	UNOWN_X_FORM
+Unown Y	Icognito Y	UNOWN	UNOWN_Y_FORM
+Unown Z	Icognito Z	UNOWN	UNOWN_Z_FORM
+Unown !	Icognito !	UNOWN	UNOWN_EXCLAMATION_FORM
+Unown ?	Icognito ?	UNOWN	UNOWN_QUESTION_FORM
+Arbok (Johto)	Arbok (Johto)	ARBOK	ARBOK_JOHTO_FORM
+Arbok (Kanto)	Arbok (Kanto)	ARBOK	ARBOK_KANTO_FORM
+Arbok (Orange)	Arbok (Orange)	ARBOK	ARBOK_ORANGE_FORM
+Arbok (Koga)	Arbok (Koga)	ARBOK	ARBOK_KOGA_FORM
+Arbok (Agatha)	Arbok (Agathe)	ARBOK	ARBOK_AGATHA_FORM
+Arbok (Ariana)	Arbok (Athena)	ARBOK	ARBOK_ARIANA_FORM
+Flying Pikachu	Fliegendes Pikachu	PIKACHU	PIKACHU_FLY_FORM
+Surfing Pikachu	Surfendes Pikachu	PIKACHU	PIKACHU_SURF_FORM
+Red’s Pikachu	Rots Pikachu	PIKACHU	PIKACHU_RED_FORM
+Yellow’s Pikachu	Gelbs Pikachu	PIKACHU	PIKACHU_YELLOW_FORM
+Spark’s Pikachu	Sparks Pikachu	PIKACHU	PIKACHU_SPARK_FORM
+Spiky-eared Pichu	Strubbelohr-Pichu	PICHU	PICHU_SPIKY_EARED_FORM
+Magikarp (Skelly)	Karpador (Gräten)	MAGIKARP	MAGIKARP_SKELLY_FORM
+Magikarp (Calico 1)	Karpador (Koi 1)	MAGIKARP	MAGIKARP_CALICO1_FORM
+Magikarp (Calico 2)	Karpador (Koi 2)	MAGIKARP	MAGIKARP_CALICO2_FORM
+Magikarp (Calico 3)	Karpador (Koi 3)	MAGIKARP	MAGIKARP_CALICO3_FORM
+Magikarp (Two Tone)	Karpador (Zweifarbig)	MAGIKARP	MAGIKARP_TWO_TONE_FORM
+Magikarp (Orca)	Karpador (Orca)	MAGIKARP	MAGIKARP_ORCA_FORM
+Magikarp (Dapples)	Karpador (Welle)	MAGIKARP	MAGIKARP_DAPPLES_FORM
+Magikarp (Tiger)	Karpador (Tiger)	MAGIKARP	MAGIKARP_TIGER_FORM
+Magikarp (Zebra)	Karpador (Zebra)	MAGIKARP	MAGIKARP_ZEBRA_FORM
+Magikarp (Stripe)	Karpador (Streifen)	MAGIKARP	MAGIKARP_STRIPE_FORM
+Magikarp (Bubbles)	Karpador (Blasen)	MAGIKARP	MAGIKARP_BUBBLES_FORM
+Magikarp (Diamonds)	Karpador (Raute)	MAGIKARP	MAGIKARP_DIAMONDS_FORM
+Magikarp (Patches)	Karpador (Giraffe)	MAGIKARP	MAGIKARP_PATCHES_FORM
+Magikarp (Forehead 1)	Karpador (Stirn 1)	MAGIKARP	MAGIKARP_FOREHEAD1_FORM
+Magikarp (Mask 1)	Karpador (Maske 1)	MAGIKARP	MAGIKARP_MASK1_FORM
+Magikarp (Forehead 2)	Karpador (Stirn 2)	MAGIKARP	MAGIKARP_FOREHEAD2_FORM
+Magikarp (Mask 2)	Karpador (Maske 2)	MAGIKARP	MAGIKARP_MASK2_FORM
+Magikarp (Saucy)	Karpador (Beträufelt)	MAGIKARP	MAGIKARP_SAUCY_FORM
+Magikarp (Raindrop)	Karpador (Regen)	MAGIKARP	MAGIKARP_RAINDROP_FORM
+Red Gyarados	Rotes Garados	GYARADOS	GYARADOS_RED_FORM
+Armored Mewtwo	Mewtu in Rüstung	MEWTWO	MEWTWO_ARMORED_FORM
+Dudunsparce (Two-Segment Form)	Dummimisel (Zweisegmentform)	DUDUNSPARCE	DUDUNSPARCE_TWO_SEGMENT_FORM
+Dudunsparce (Three-Segment Form)	Dummimisel (Dreisegmentform)	DUDUNSPARCE	DUDUNSPARCE_THREE_SEGMENT_FORM
+Alolan Rattata	Alola-Rattfratz	RATTATA	ALOLAN_FORM
+Alolan Raticate	Alola-Rattikarl	RATICATE	ALOLAN_FORM
+Alolan Raichu	Alola-Raichu	RAICHU	ALOLAN_FORM
+Alolan Sandshrew	Alola-Sandan	SANDSHREW	ALOLAN_FORM
+Alolan Sandslash	Alola-Sandamer	SANDSLASH	ALOLAN_FORM
+Alolan Vulpix	Alola-Vulpix	VULPIX	ALOLAN_FORM
+Alolan Ninetales	Alola-Vulnona	NINETALES	ALOLAN_FORM
+Alolan Diglett	Alola-Digda	DIGLETT	ALOLAN_FORM
+Alolan Dugtrio	Alola-Digdri	DUGTRIO	ALOLAN_FORM
+Alolan Meowth	Alola-Mauzi	MEOWTH	ALOLAN_FORM
+Alolan Persian	Alola-Snobilikat	PERSIAN	ALOLAN_FORM
+Alolan Geodude	Alola-Kleinstein	GEODUDE	ALOLAN_FORM
+Alolan Graveler	Alola-Georok	GRAVELER	ALOLAN_FORM
+Alolan Golem	Alola-Geowaz	GOLEM	ALOLAN_FORM
+Alolan Grimer	Alola-Sleima	GRIMER	ALOLAN_FORM
+Alolan Muk	Alola-Sleimok	MUK	ALOLAN_FORM
+Alolan Exeggutor	Alola-Kokowei	EXEGGUTOR	ALOLAN_FORM
+Alolan Marowak	Alola-Knogga	MAROWAK	ALOLAN_FORM
+Galarian Meowth	Galar-Mauzi	MEOWTH	GALARIAN_FORM
+Galarian Ponyta	Galar-Ponita	PONYTA	GALARIAN_FORM
+Galarian Rapidash	Galar-Gallopa	RAPIDASH	GALARIAN_FORM
+Galarian Slowpoke	Galar-Flegmon	SLOWPOKE	GALARIAN_FORM
+Galarian Slowbro	Galar-Lahmus	SLOWBRO	GALARIAN_FORM
+Galarian Farfetch’d	Galar-Porenta	FARFETCH_D	GALARIAN_FORM
+Galarian Weezing	Galar-Smogmog	WEEZING	GALARIAN_FORM
+Galarian Mr. Mime	Galar-Pantimos	MR__MIME	GALARIAN_FORM
+Galarian Articuno	Galar-Arktos	ARTICUNO	GALARIAN_FORM
+Galarian Zapdos	Galar-Zapdos	ZAPDOS	GALARIAN_FORM
+Galarian Moltres	Galar-Lavados	MOLTRES	GALARIAN_FORM
+Galarian Slowking	Galar-Laschoking	SLOWKING	GALARIAN_FORM
+Galarian Corsola	Galar-Corasonn	CORSOLA	GALARIAN_FORM
+Hisuian Growlithe	Hisui-Fukano	GROWLITHE	HISUIAN_FORM
+Hisuian Arcanine	Hisui-Arkani	ARCANINE	HISUIAN_FORM
+Hisuian Voltorb	Hisui-Voltobal	VOLTORB	HISUIAN_FORM
+Hisuian Electrode	Hisui-Lektrobal	ELECTRODE	HISUIAN_FORM
+Hisuian Typhlosion	Hisui-Tornupto	TYPHLOSION	HISUIAN_FORM
+Hisuian Qwilfish	Hisui-Baldorfish	QWILFISH	HISUIAN_FORM
+Hisuian Sneasel	Hisui-Sniebel	SNEASEL	HISUIAN_FORM
+Paldean Wooper	Paldea-Felino	WOOPER	PALDEAN_FORM
+Paldean Tauros (Combat Breed)	Paldea-Tauros (Gefechtvariante)	TAUROS	PALDEAN_FORM
+Paldean Tauros (Blaze Breed)	Paldea-Tauros (Flammenvariante)	TAUROS	TAUROS_PALDEAN_FIRE_FORM
+Paldean Tauros (Aqua Breed)	Paldea-Tauros (Flutenvariante)	TAUROS	TAUROS_PALDEAN_WATER_FORM
+Bloodmoon Ursaluna	Blutmond-Ursaluna	URSALUNA	URSALUNA_BLOODMOON_FORM

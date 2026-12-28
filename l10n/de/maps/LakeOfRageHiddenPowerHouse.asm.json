@@ -1,0 +1,17 @@
+[
+  {"id": "HiddenPowerGuy.CheckHiddenPower", "line": 46, "en": ["\ttext \"I can sense it…\""], "de": ["\ttext \"Ich spüre es…\""]},
+  {"id": "HiddenPowerGuy.CheckHiddenPower", "line": 48, "en": ["\tpara \"Your \""], "de": ["\tpara \"Die Kraftreserve\"", "\tline \"von \""]},
+  {"id": "HiddenPowerGuy.CheckHiddenPower", "line": 50, "en": ["\tline \"has a Hidden Power\"", "\tcont \"of \""], "de": ["\tcont \"ist vom Typ\"", "\tcont \"\""]},
+  {"id": "HiddenPowerGuy.Egg", "line": 59, "en": ["\ttext \"An Egg has not yet\"", "\tline \"developed a Hidden\"", "\tcont \"Power…\""], "de": ["\ttext \"Ein Ei hat noch\"", "\tline \"keine Kraftreserve\"", "\tcont \"entwickelt…\""]},
+  {"id": "HiddenPowerGuy.Text1", "line": 65, "en": ["\ttext \"…You have strayed\"", "\tline \"far…\""], "de": ["\ttext \"…Weit hat\"", "\tline \"es dich hierher\"", "\tcont \"verschlagen…\""]},
+  {"id": "HiddenPowerGuy.Text1", "line": 68, "en": ["\tpara \"Here I have medi-\"", "\tline \"tated. Inside me,\""], "de": ["\tpara \"In der Stille\"", "\tline \"der Meditation ist\"", "\tcont \"eine neue Kraft\"", "\tcont \"in mir erwacht.\""]},
+  {"id": "HiddenPowerGuy.Text1", "line": 71, "en": ["\tpara \"a new power has\"", "\tline \"been awakened.\""], "de": ["\tpara \"Ich will\"", "\tline \"sie mit deinen\"", "\tcont \"#mon teilen.\""]},
+  {"id": "HiddenPowerGuy.Text1", "line": 74, "en": ["\tpara \"Let me share my\"", "\tline \"power with your\"", "\tcont \"#mon.\"", "", "\tpara \"Take this, child.\""], "de": ["\tpara \"Nimm das,\"", "\tline \"mein Kind.\""]},
+  {"id": "HiddenPowerGuy.Text2", "line": 82, "en": ["\ttext \"Do you see it? It\"", "\tline \"is Hidden Power!\""], "de": ["\ttext \"Das ist\"", "\tline \"Kraftreserve!\""]},
+  {"id": "HiddenPowerGuy.Text2", "line": 85, "en": ["\tpara \"It draws out the\"", "\tline \"power of #mon\"", "\tcont \"for attacking.\""], "de": ["\tpara \"Diese Attacke\"", "\tline \"weckt die Kraft\"", "\tcont \"im Inneren eines\"", "\tcont \"#mon und nutzt\"", "\tcont \"sie zum Angriff.\""]},
+  {"id": "HiddenPowerGuy.Text2", "line": 89, "en": ["\tpara \"Remember this: its\"", "\tline \"type depends on\"", "\tcont \"the #mon\"", "\tcont \"using it.\""], "de": ["\tpara \"Vergiss nie,\"", "\tline \"dass ihr\"", "\tcont \"Typ davon abhängt,\"", "\tcont \"welches #mon\"", "\tcont \"sie einsetzt.\""]},
+  {"id": "HiddenPowerGuy.Text3", "line": 96, "en": ["\ttext \"Shall I divine\"", "\tline \"the Hidden Power\"", "\tcont \"of your #mon?\""], "de": ["\ttext \"Soll ich den Typ\"", "\tline \"der Kraftreserve\"", "\tcont \"deines #mon\"", "\tcont \"erspüren?\""]},
+  {"id": "HiddenPowerGuy.Text4", "line": 102, "en": ["\ttext \"I am meditating…\""], "de": ["\ttext \"Ich meditiere…\""]},
+  {"id": "HiddenPowerGuy.Text5", "line": 106, "en": ["\ttext \"Which #mon's\"", "\tline \"Hidden Power\"", "\tcont \"should I find?\""], "de": ["\ttext \"Bei welchem\"", "\tline \"#mon soll ich\"", "\tcont \"die Kraftreserve\"", "\tcont \"bestimmen?\""]},
+  {"id": "HiddenPowerGuy.Text7", "line": 112, "en": ["\ttext \"…Very well…\""], "de": ["\ttext \"…Nun gut…\""]}
+]

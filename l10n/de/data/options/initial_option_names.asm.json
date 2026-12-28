@@ -1,0 +1,13 @@
+[
+  {"id": "InitialOptionNames.Natures", "line": 17, "en": ["\tdb \"Natures@\""], "de": ["\tdb \"Wesen@\""]},
+  {"id": "InitialOptionNames.Abilities", "line": 19, "en": ["\tdb \"Abilities@\""], "de": ["\tdb \"Fähigkeiten@\""]},
+  {"id": "InitialOptionNames.PSS", "line": 21, "en": ["\tdb \"Phys/Spcl split@\""], "de": ["\tdb \"Phys./Spezial@\""]},
+  {"id": "InitialOptionNames.EVs", "line": 23, "en": ["\tdb \"EV gain@\""], "de": ["\tdb \"EV-Gewinn@\""]},
+  {"id": "InitialOptionNames.Experience", "line": 25, "en": ["\tdb \"Experience gain@\""], "de": ["\tdb \"EP-Gewinn@\""]},
+  {"id": "InitialOptionNames.Affection", "line": 27, "en": ["\tdb \"Affection bonus@\""], "de": ["\tdb \"Freundschaft@\""]},
+  {"id": "InitialOptionNames.RTC", "line": 29, "en": ["\tdb \"Real-time clock@\""], "de": ["\tdb \"Echtzeituhr@\""]},
+  {"id": "InitialOptionNames.PerfectStats", "line": 31, "en": ["\tdb \"Perfect stats@\""], "de": ["\tdb \"Perfekte Werte@\""]},
+  {"id": "InitialOptionNames.TradedMon", "line": 33, "en": ["\tdb \"Traded <PK><MN> obey@\""], "de": ["\tdb \"Tauschgehorsam@\""]},
+  {"id": "InitialOptionNames.EvolveInBattle", "line": 35, "en": ["\tdb \"Evolve in battle@\""], "de": ["\tdb \"Kampfentwicklung@\""]},
+  {"id": "InitialOptionNames.ColorVariation", "line": 37, "en": ["\tdb \"Color variation@\""], "de": ["\tdb \"Farbvarianten@\""]}
+]

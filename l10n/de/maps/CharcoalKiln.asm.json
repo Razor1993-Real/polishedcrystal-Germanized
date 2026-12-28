@@ -1,0 +1,19 @@
+[
+  {"id": "CharcoalKilnBoss", "line": 27, "en": ["\ttext \"All the Slowpoke\"", "\tline \"have disappeared\"", "\tcont \"from the town.\""], "de": ["\ttext \"Alle Flegmon sind\"", "\tline \"aus der Stadt\"", "\tcont \"verschwunden.\""]},
+  {"id": "CharcoalKilnBoss", "line": 31, "en": ["\tpara \"The forest's pro-\"", "\tline \"tector may be\"", "\tcont \"angry with us…\""], "de": ["\tpara \"Ist der Waldpatron\"", "\tline \"etwa zornig\"", "\tcont \"auf uns?\""]},
+  {"id": "CharcoalKilnBoss", "line": 35, "en": ["\tpara \"It may be a bad\"", "\tline \"omen. We should\"", "\tcont \"stay in.\""], "de": ["\tpara \"Das könnte ein\"", "\tline \"böses Omen sein.\"", "", "\tpara \"Bleiben wir lieber\"", "\tline \"zu Hause.\""]},
+  {"id": "CharcoalKilnBoss.Text2", "line": 41, "en": ["\ttext \"The Slowpoke have\"", "\tline \"returned…\""], "de": ["\ttext \"Die Flegmon sind\"", "\tline \"wieder da…\""]},
+  {"id": "CharcoalKilnBoss.Text2", "line": 44, "en": ["\tpara \"But my Apprentice\"", "\tline \"hasn't come back\"", "\tcont \"from Ilex Forest.\""], "de": ["\tpara \"Aber mein Lehrling\"", "\tline \"ist immer noch\"", "\tcont \"nicht aus dem\"", "\tcont \"Steineichenwald\"", "\tcont \"zurück.\""]},
+  {"id": "CharcoalKilnBoss.Text2", "line": 48, "en": ["\tpara \"Where in the world\"", "\tline \"is that lazy guy?\""], "de": ["\tpara \"Wo steckt der\"", "\tline \"Faulpelz bloß?\""]},
+  {"id": "CharcoalKilnBoss.Text3", "line": 53, "en": ["\ttext \"You chased off\"", "\tline \"Team Rocket and\""], "de": ["\ttext \"Du hast\"", "\tline \"Team Rocket\"", "\tcont \"vertrieben und\"", "\tcont \"bist allein in den\"", "\tcont \"Steineichenwald\"", "\tcont \"gegangen?\""]},
+  {"id": "CharcoalKilnBoss.Text3", "line": 56, "en": ["\tpara \"went to Ilex\"", "\tline \"Forest alone?\"", "", "\tpara \"That takes guts!\"", "\tline \"I like that. Come\"", "\tcont \"train with us.\""], "de": ["\tpara \"Du hast Mut! Das\"", "\tline \"gefällt mir. Komm,\"", "\tcont \"trainiere mit uns!\""]},
+  {"id": "CharcoalKilnApprentice.Text1", "line": 78, "en": ["\ttext \"Where have all the\"", "\tline \"Slowpoke gone?\""], "de": ["\ttext \"Wo sind nur all\"", "\tline \"die Flegmon hin?\""]},
+  {"id": "CharcoalKilnApprentice.Text1", "line": 81, "en": ["\tpara \"Are they out play-\"", "\tline \"ing somewhere?\""], "de": ["\tpara \"Spielen sie\"", "\tline \"irgendwo draußen?\""]},
+  {"id": "CharcoalKilnApprentice.Text2", "line": 86, "en": ["\ttext \"I'm sorry--I for-\"", "\tline \"got to thank you.\""], "de": ["\ttext \"Tut mir leid,\"", "\tline \"ich hab ganz\"", "\tcont \"vergessen,\"", "\tcont \"dir zu danken!\""]},
+  {"id": "CharcoalKilnApprentice.Text2", "line": 89, "en": ["\tpara \"This is Charcoal\"", "\tline \"that I made.\""], "de": ["\tpara \"Hier, die\"", "\tline \"Holzkohle hab ich\"", "\tcont \"selbst gemacht.\""]},
+  {"id": "CharcoalKilnApprentice.Text2", "line": 92, "en": ["\tpara \"Fire-type #mon\"", "\tline \"would be happy to\"", "\tcont \"hold that.\""], "de": ["\tpara \"Ein Feuer-#mon\"", "\tline \"trägt sie\"", "\tcont \"bestimmt gern.\""]},
+  {"id": "CharcoalKilnApprentice.Text3", "line": 98, "en": ["\ttext \"The Slowpoke came\"", "\tline \"back, and you even\"", "\tcont \"found Farfetch'd.\""], "de": ["\ttext \"Die Flegmon sind\"", "\tline \"wieder da und du\"", "\tcont \"hast sogar Porenta\"", "\tcont \"gefunden.\""]},
+  {"id": "CharcoalKilnApprentice.Text3", "line": 102, "en": ["\tpara \"You're the cool-\"", "\tline \"est, man!\""], "de": ["\tpara \"Du bist echt\"", "\tline \"spitze!\""]},
+  {"id": "CharcoalKilnFarfetchdScript.Text", "line": 112, "en": ["\ttext \"Farfetch'd: Kwaa!\""], "de": ["\ttext \"Porenta: Kwaa!\""]},
+  {"id": "CharcoalKilnBucketText", "line": 116, "en": ["\ttext \"It's a bucket.\""], "de": ["\ttext \"Das ist ein Eimer.\""]}
+]

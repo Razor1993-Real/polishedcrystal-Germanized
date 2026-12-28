@@ -1,0 +1,17 @@
+[
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 87, "en": ["\tpara \"You found my\"", "\tline \"friend…\""], "de": ["\tpara \"Du hast meinen\"", "\tline \"Freund gefunden…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 90, "en": ["\tpara \"It would guide\"", "\tline \"departed spirits\"", "\tcont \"to the next life…\""], "de": ["\tpara \"Er geleitete\"", "\tline \"die Seelen der\"", "\tcont \"Verstorbenen\"", "\tcont \"ins Jenseits…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 94, "en": ["\tpara \"As I tended to\"", "\tline \"their graves…\""], "de": ["\tpara \"Und ich pflegte\"", "\tline \"ihre Gräber…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 99, "en": ["\tpara \"That was so\"", "\tline \"long ago…\""], "de": ["\tpara \"Das ist so\"", "\tline \"lange her…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 102, "en": ["\tpara \"No one visits\"", "\tline \"any more…\""], "de": ["\tpara \"Niemand kommt mehr\"", "\tline \"zu Besuch… Niemand\"", "\tcont \"kümmert sich um\"", "\tcont \"die Gräber…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 105, "en": ["\tpara \"The graves are\"", "\tline \"left untended…\"", "", "\tpara \"But you… still\"", "\tline \"came here…\""], "de": ["\tpara \"Aber du… Du bist\"", "\tline \"trotzdem gekommen…\""]},
+  {"id": "VioletOutskirtsHouseCaretakerScript", "line": 113, "en": ["\tpara \"Thank you…\"", "", "\tpara \"Please take care\"", "\tline \"of my… friend…\""], "de": ["\tpara \"Danke… Bitte pass\"", "\tline \"gut auf ihn auf…\"", "\tcont \"auf meinen Freund…\""]},
+  {"id": "VioletOutskirtsHouseOldShrineText", "line": 120, "en": ["\ttext \"It's a very old\"", "\tline \"shrine.\""], "de": ["\ttext \"Ein sehr alter\"", "\tline \"Schrein.\""]},
+  {"id": "VioletOutskirtsHouseCaretakerThankYouText", "line": 133, "en": ["\ttext \"…… ……\"", "", "\tpara \"Thank you…\"", "\tline \"dear…\""], "de": ["\ttext \"…… …… Danke…\"", "\tline \"mein Kind…\""]},
+  {"id": "VioletOutskirtsHouseStillAPresenceText", "line": 140, "en": ["\ttext \"The spirit is\"", "\tline \"gone, but there's\"", "\tcont \"still a presence…\""], "de": ["\ttext \"Der Geist\"", "\tline \"ist fort.\"", "", "\tpara \"Aber du spürst,\"", "\tline \"dass noch etwas\"", "\tcont \"hier ist…\""]},
+  {"id": "VioletOutskirtsHouseNotSafeHereText", "line": 146, "en": ["\ttext \"There's still a\"", "\tline \"strong presence.\""], "de": ["\ttext \"Du spürst immer\"", "\tline \"noch eine mächtige\"", "\tcont \"Präsenz.\""]},
+  {"id": "VioletOutskirtsHouseNotSafeHereText", "line": 149, "en": ["\tpara \"It's not safe here!\""], "de": ["\tpara \"Hier ist es\"", "\tline \"nicht sicher!\""]},
+  {"id": "VioletOutskirtsHouseRadioText", "line": 153, "en": ["\ttext \"It doesn't seem\"", "\tline \"to work.\""], "de": ["\ttext \"Das Radio scheint\"", "\tline \"kaputt zu sein.\""]},
+  {"id": "VioletOutskirtsHouseDustText", "line": 158, "en": ["\ttext \"It's covered in a\"", "\tline \"thick layer of\"", "\tcont \"dust.\""], "de": ["\ttext \"Alles ist von\"", "\tline \"einer dicken\"", "\tcont \"Staubschicht\"", "\tcont \"bedeckt.\""]},
+  {"id": "VioletOutskirtsHouseNotAloneText", "line": 164, "en": ["\ttext \"You have a sense\"", "\tline \"that something\"", "\tcont \"is watching you…\""], "de": ["\ttext \"Du hast das\"", "\tline \"Gefühl, dass dich\"", "\tcont \"etwas beobachtet…\""]}
+]

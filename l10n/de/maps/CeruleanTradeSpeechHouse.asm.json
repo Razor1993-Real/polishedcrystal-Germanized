@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanTradeSpeechHouseGrannyText", "line": 21, "en": ["\ttext \"My husband lives\"", "\tline \"happily with #-\"", "\tcont \"mon he got through\"", "\tcont \"trades.\""], "de": ["\ttext \"Mein Mann\"", "\tline \"ist glücklich\"", "\tcont \"mit den #mon,\"", "\tcont \"die er im Tausch\"", "\tcont \"erhalten hat.\""]},
+  {"id": "CeruleanTradeSpeechHouseGrampsText", "line": 28, "en": ["\ttext \"Ah… I'm so happy…\""], "de": ["\ttext \"Ach… Ich bin so\"", "\tline \"glücklich…\""]},
+  {"id": "CeruleanTradeSpeechHouseRhydonText", "line": 32, "en": ["\ttext \"Poliwrath: Ribbit!\""], "de": ["\ttext \"Quappo: Quaak!\""]},
+  {"id": "CeruleanTradeSpeechHouseZubatText", "line": 36, "en": ["\ttext \"Ivysaur: Sauur!\""], "de": ["\ttext \"Bisaknosp:\"", "\tline \"Knooosp!\""]}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerFirebreatherCyd", "line": 29, "en": ["\ttext \"A #mon that\"", "\tline \"knows Flash is\"", "", "\tpara \"helpful in dark\"", "\tline \"caves like this.\""], "de": ["\ttext \"In dunklen Höhlen\"", "\tline \"wie dieser ist\"", "\tcont \"ein #mon, das\"", "\tcont \"Blitz beherrscht,\"", "\tcont \"eine große Hilfe.\""]},
+  {"id": "GenericTrainerHexManiacVivian", "line": 39, "en": ["\ttext \"This spooky hex\"", "\tline \"maniac persona\""], "de": ["\ttext \"Weißt du, wie viel\"", "\tline \"Mühe es kostet,\""]},
+  {"id": "GenericTrainerHexManiacVivian", "line": 42, "en": ["\tpara \"actually takes\"", "\tline \"effort.\""], "de": ["\tpara \"als Hexe\"", "\tline \"so schön gruselig\"", "\tcont \"zu wirken?\""]},
+  {"id": "FirebreatherCydSeenText", "line": 47, "en": ["\ttext \"I'm using fire to\"", "\tline \"to see my way out!\""], "de": ["\ttext \"Ich leuchte mir\"", "\tline \"mit Feuer den Weg\"", "\tcont \"nach draußen!\""]},
+  {"id": "FirebreatherCydBeatenText", "line": 52, "en": ["\ttext \"Help! The fire\"", "\tline \"went out!\""], "de": ["\ttext \"Hilfe! Das Feuer\"", "\tline \"ist aus!\""]},
+  {"id": "HexManiacVivianSeenText", "line": 57, "en": ["\ttext \"Do you hear the\"", "\tline \"voices calling?\""], "de": ["\ttext \"Hörst du die\"", "\tline \"Stimmen rufen?\""]},
+  {"id": "HexManiacVivianBeatenText", "line": 62, "en": ["\ttext \"It was only an\"", "\tline \"echo?!\""], "de": ["\ttext \"Das war bloß ein\"", "\tline \"Echo?!\""]}
+]

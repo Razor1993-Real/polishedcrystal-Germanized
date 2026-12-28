@@ -1,0 +1,5 @@
+[
+  {"id": "SeagallopFerryNavelToVermilionQuestionText", "line": 91, "en": ["\ttext \"Ready to head back\"", "\tline \"to Vermilion City?\""], "de": ["\ttext \"Möchtest du zurück\"", "\tline \"nach Orania City\"", "\tcont \"fahren?\""]},
+  {"id": "SeagallopFerryNavelToVermilionText", "line": 96, "en": ["\ttext \"All right!\"", "", "\tpara \"All aboard the\"", "\tline \"Seagallop Ferry!\""], "de": ["\ttext \"Alles klar! Alle\"", "\tline \"an Bord der\"", "\tcont \"Seesprint-Fähre!\""]},
+  {"id": "SeagallopFerryNavelRockRefusedText", "line": 103, "en": ["\ttext \"I'll be waiting\"", "\tline \"right here.\""], "de": ["\ttext \"Ich warte hier auf\"", "\tline \"dich.\""]}
+]

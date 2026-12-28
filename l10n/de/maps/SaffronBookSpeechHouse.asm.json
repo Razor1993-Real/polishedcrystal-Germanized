@@ -1,0 +1,7 @@
+[
+  {"id": "SaffronBookSpeechHouseLassText", "line": 21, "en": ["\ttext \"I absolutely love\"", "\tline \"to read!\""], "de": ["\ttext \"Ich lese für mein\"", "\tline \"Leben gern!\""]},
+  {"id": "SaffronBookSpeechHouseLassText", "line": 24, "en": ["\tpara \"I borrowed a bunch\"", "\tline \"of books from the\"", "", "\tpara \"university library\"", "\tline \"in Celadon.\""], "de": ["\tpara \"In der Bibliothek\"", "\tline \"der Uni Prismania\"", "\tcont \"habe ich gleich\"", "\tcont \"einen ganzen\"", "\tcont \"Stapel Bücher\"", "\tcont \"ausgeliehen.\""]},
+  {"id": "SaffronBookSpeechHouseBookText", "line": 32, "en": ["\ttext \"It's a stack of\"", "\tline \"story books.\""], "de": ["\ttext \"Ein Stapel Bücher.\""]},
+  {"id": "SaffronBookSpeechHouseBookText", "line": 35, "en": ["\tpara \"The Princess and\"", "\tline \"the #mon,\""], "de": ["\tpara \"“Die Prinzessin\"", "\tline \"und das #mon”,\""]},
+  {"id": "SaffronBookSpeechHouseBookText", "line": 38, "en": ["\tpara \"Edward Scizor-\"", "\tline \"hands, Dr.Jekyll\"", "\tcont \"& Mr.Mime…\""], "de": ["\tpara \"“Edward mit den\"", "\tline \"Scheroxhänden”,\"", "", "\tpara \"“Dr. Jekyll und\"", "\tline \"Mr. Pantimos”…\""]}
+]

@@ -1,0 +1,23 @@
+[
+  {"id": "JoeyAskNumber1Text", "line": 2, "en": ["\ttext \"Listen, can I get\"", "\tline \"your phone number?\""], "de": ["\ttext \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "JoeyAskNumber1Text", "line": 5, "en": ["\tpara \"I'll ring you for\"", "\tline \"some battles.\""], "de": ["\tpara \"Ich rufe dich an,\"", "\tline \"wenn ich kämpfen\"", "\tcont \"will.\""]},
+  {"id": "JoeyAskNumber1Text", "line": 8, "en": ["\tpara \"I'm a rookie too,\"", "\tline \"so I think it'd be\"", "\tcont \"a good motivator.\""], "de": ["\tpara \"Ich fange auch\"", "\tline \"gerade erst an.\"", "\tcont \"Wir können uns\"", "\tcont \"gegenseitig\"", "\tcont \"anspornen!\""]},
+  {"id": "JoeyAskNumber2Text", "line": 14, "en": ["\ttext \"Can I get your\"", "\tline \"phone number?\""], "de": ["\ttext \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "JoeyAskNumber2Text", "line": 17, "en": ["\tpara \"I don't want to\"", "\tline \"lose against you!\""], "de": ["\tpara \"Ich will nicht\"", "\tline \"gegen dich\"", "\tcont \"verlieren!\""]},
+  {"id": "JoeyAskNumber2Text", "line": 20, "en": ["\tpara \"We have to battle\"", "\tline \"again, OK?\""], "de": ["\tpara \"Wir müssen noch\"", "\tline \"mal kämpfen, okay?\""]},
+  {"id": "JoeyNumberAcceptedText", "line": 25, "en": ["\ttext \"I'll ring you\"", "\tline \"whenever I get the\"", "\tcont \"urge to battle!\""], "de": ["\ttext \"Ich rufe dich an,\"", "\tline \"wenn ich Lust auf\"", "\tcont \"einen Kampf habe!\""]},
+  {"id": "JoeyNumberDeclinedText", "line": 31, "en": ["\ttext \"Oh, all right…\"", "", "\tpara \"But I won't lose\"", "\tline \"to you again!\""], "de": ["\ttext \"Oh, in Ordnung… Du\"", "\tline \"besiegst mich\"", "\tcont \"nicht noch einmal!\""]},
+  {"id": "JoeyPhoneFullText", "line": 38, "en": ["\ttext \"Huh, what? Your\"", "\tline \"phone's full.\""], "de": ["\ttext \"Wie? Dein\"", "\tline \"Nummernspeicher\"", "\tcont \"ist voll!\""]},
+  {"id": "JoeyTopPercentageText", "line": 43, "en": ["\ttext \"Hey, do you remem-\"", "\tline \"ber my super cool\""], "de": ["\ttext \"Hey, erinnerst\"", "\tline \"du dich an mein\"", "\tcont \"supercooles\""]},
+  {"id": "JoeyTopPercentageText", "line": 49, "en": ["\tpara \"My \""], "de": ["\tpara \"Mein \""]},
+  {"id": "JoeyTopPercentageText", "line": 51, "en": ["\ttext \" is\"", "\tline \"different from\"", "\tcont \"regular \"", "\ttext_ram wStringBuffer4", "\ttext \".\"", "", "\tpara \"It's in the top\"", "\tline \"percentage of\""], "de": ["\tline \"ist ganz anders\"", "\tcont \"als gewöhnliche\""]},
+  {"id": "JoeyTopPercentageText", "line": 63, "en": ["\tpara \"Do you know what\"", "\tline \"I'm saying?\""], "de": ["\tpara \"Es gehört zum\"", "\tline \"besten Prozent\"", "\tcont \"aller \"", "\ttext_ram wStringBuffer4", "\ttext \"!\"", "", "\tpara \"Weißt du,\"", "\tline \"was ich meine?\""]},
+  {"id": "JoeyRematchText", "line": 68, "en": ["\ttext \"I've been waiting!\"", "\tline \"Let's battle now!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Auf in den Kampf!\""]},
+  {"id": "JoeyPackFullText", "line": 73, "en": ["\ttext \"Hey, wait! Your\"", "\tline \"Bag is stuffed!\""], "de": ["\ttext \"Hey, dein Beutel\"", "\tline \"ist voll!\""]},
+  {"id": "JoeyPackFullText", "line": 76, "en": ["\tpara \"Well, we'll leave\"", "\tline \"it till next time.\""], "de": ["\tpara \"Dann eben beim\"", "\tline \"nächsten Mal.\""]},
+  {"id": "JoeyRematchGiftText", "line": 81, "en": ["\ttext \"And yet another\"", "\tline \"loss…\""], "de": ["\ttext \"Und schon\"", "\tline \"wieder verloren…\""]},
+  {"id": "JoeyRematchGiftText", "line": 84, "en": ["\tpara \"No doubt about\"", "\tline \"it--you're tough.\""], "de": ["\tpara \"Du bist\"", "\tline \"echt stark,\"", "\tcont \"das steht fest!\""]},
+  {"id": "JoeyRematchGiftText", "line": 87, "en": ["\tpara \"Being beaten this\"", "\tline \"often actually\"", "\tcont \"feels good now!\""], "de": ["\tpara \"Inzwischen fühlt\"", "\tline \"es sich sogar\"", "\tcont \"gut an, so oft\"", "\tcont \"zu verlieren!\""]},
+  {"id": "JoeyRematchGiftText", "line": 91, "en": ["\tpara \"Here, take this.\"", "\tline \"Use it to get even\""], "de": ["\tpara \"Hier, nimm das!\"", "\tline \"Damit wirst du\"", "\tcont \"noch stärker.\""]},
+  {"id": "JoeyRematchGiftText", "line": 94, "en": ["\tpara \"tougher. That will\"", "\tline \"toughen me up too!\""], "de": ["\tpara \"Und ich dann auch!\""]}
+]

@@ -1,0 +1,7 @@
+[
+  {"id": "DarachMornDayText", "line": 22, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Perenus:\"", "\tline \"Willkommen!\"", "", "\tpara \"Darf ich dir\"", "\tline \"einen kühlen\"", "\tcont \"Tee bringen?\""]},
+  {"id": "DarachNiteText", "line": 26, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Perenus: Psst…\"", "\tline \"Kattlea schläft.\"", "", "\tpara \"Lass sie bitte\"", "\tline \"noch ein wenig\"", "\tcont \"träumen.\""]},
+  {"id": "CaitlinMornDayText", "line": 30, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Kattlea: Gibt es\"", "\tline \"etwas Schöneres,\"", "\tcont \"als beim Rauschen\"", "\tcont \"der Wellen\"", "\tcont \"einzuschlafen?\""]},
+  {"id": "CaitlinNiteScript", "line": 36, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Kattlea: Zzz… Nur\"", "\tline \"noch fünf Minuten…\""]},
+  {"id": "DarachsBookText", "line": 40, "en": ["\ttext \"TODO\""], "de": ["\ttext \"Ein Buch über\"", "\tline \"die Kunst, Tee\"", "\tcont \"zu servieren.\"", "", "\tpara \"Die Seite\"", "\tline \"mit dem Eistee\"", "\tcont \"ist markiert.\""]}
+]

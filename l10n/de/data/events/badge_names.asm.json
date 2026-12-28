@@ -1,0 +1,6 @@
+[
+  {"id": "BadgeNames", "line": 3, "en": ["    li \"Zephyr\"", "    li \"Hive\"", "    li \"Plain\"", "    li \"Fog\"", "    li \"Mineral\"", "    li \"Storm\"", "    li \"Glacier\"", "    li \"Rising\"", "    li \"Boulder\"", "    li \"Cascade\"", "    li \"Thunder\"", "    li \"Rainbow\""], "de": ["    li \"Flügelorden\"", "    li \"Insektorden\"", "    li \"Basisorden\"", "    li \"Phantomorden\"", "    li \"Stahlorden\"", "    li \"Faustorden\"", "    li \"Eisorden\"", "    li \"Drachenorden\"", "    li \"Felsorden\"", "    li \"Quellorden\"", "    li \"Donnerorden\"", "    li \"Farborden\""]},
+  {"id": "BadgeNames", "line": 16, "en": ["    li \"Soul\"", "    li \"Marsh\""], "de": ["    li \"Seelenorden\"", "    li \"Sumpforden\""]},
+  {"id": "BadgeNames", "line": 19, "en": ["    li \"Marsh\"", "    li \"Soul\""], "de": ["    li \"Sumpforden\"", "    li \"Seelenorden\""]},
+  {"id": "BadgeNames", "line": 22, "en": ["    li \"Volcano\"", "    li \"Earth\""], "de": ["    li \"Vulkanorden\"", "    li \"Erdorden\""]}
+]

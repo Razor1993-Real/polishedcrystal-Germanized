@@ -1,0 +1,17 @@
+[
+  {"id": "DerekAnswerPhoneText", "line": 2, "en": ["\ttext \"Hi, <PLAYER>?\"", "", "\tpara \"Good morning pika.\"", "\tline \"What's up pika?\""], "de": ["\ttext \"Hi, <PLAYER>? Guten\"", "\tline \"Morgen, pika!\"", "\tcont \"Was gibt's, pika?\""]},
+  {"id": "DerekAnswerPhoneDayText", "line": 10, "en": ["", "\tpara \"Good day pika,\"", "\tline \"what's up pika?\""], "de": ["\tline \"Guten Tag, pika!\"", "\tcont \"Was gibt's, pika?\""]},
+  {"id": "DerekAnswerPhoneNiteText", "line": 17, "en": ["", "\tpara \"Good evening pika,\"", "\tline \"what's up pika?\""], "de": ["\tline \"Guten Abend, pika!\"", "\tcont \"Was gibt's, pika?\""]},
+  {"id": "DerekGreetText", "line": 23, "en": ["\ttext \"<PLAYER> pika, good\"", "\tline \"morning!\""], "de": ["\ttext \"Guten Morgen,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "DerekGreetText", "line": 26, "en": ["\tpara \"It's \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "DerekGreetText", "line": 28, "en": ["\ttext \", how\"", "\tline \"pika are you?\""], "de": ["\ttext \",\"", "\tline \"pika!\"", "", "\tpara \"Wie geht's dir,\"", "\tline \"pika?\""]},
+  {"id": "DerekGreetDayText", "line": 33, "en": ["\ttext \"<PLAYER> pika, good\"", "\tline \"pika day!\""], "de": ["\ttext \"Guten Tag,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "DerekGreetDayText", "line": 36, "en": ["\tpara \"It's \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "DerekGreetDayText", "line": 38, "en": ["\ttext \", how\"", "\tline \"pika are you?\""], "de": ["\ttext \",\"", "\tline \"pika!\"", "", "\tpara \"Wie geht's dir,\"", "\tline \"pika?\""]},
+  {"id": "DerekGreetNiteText", "line": 43, "en": ["\ttext \"<PLAYER> pika, good\"", "\tline \"evening!\""], "de": ["\ttext \"Guten Abend,\"", "\tline \"<PLAYER>!\""]},
+  {"id": "DerekGreetNiteText", "line": 46, "en": ["\tpara \"It's \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "DerekGreetNiteText", "line": 48, "en": ["\ttext \". Were\"", "\tline \"you pika awake?\""], "de": ["\ttext \".\"", "\tline \"Bist du noch\"", "\tcont \"wach, pika?\""]},
+  {"id": "DerekGenericText", "line": 53, "en": ["\ttext \"You have to hear\"", "\tline \"this! My lovable\""], "de": ["\ttext \"Das musst du\"", "\tline \"hören! Mein süßes\""]},
+  {"id": "DerekGenericText", "line": 58, "en": ["\ttext \" looked\"", "\tline \"at me and grinned!\""], "de": ["\ttext \" hat\"", "\tline \"mich angesehen\"", "\tcont \"und gegrinst!\""]},
+  {"id": "DerekGenericText", "line": 61, "en": ["\tpara \"It must be because\"", "\tline \"our hearts beat\"", "\tcont \"together as one!\""], "de": ["\tpara \"Bestimmt, weil\"", "\tline \"unsere Herzen\"", "\tcont \"im gleichen\"", "\tcont \"Takt schlagen!\""]}
+]

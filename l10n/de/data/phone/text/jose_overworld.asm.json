@@ -1,0 +1,20 @@
+[
+  {"id": "JoseAskNumber1Text", "line": 2, "en": ["\ttext \"If my \""], "de": ["\ttext \"Wenn mein\"", "\tline \"\""]},
+  {"id": "JoseAskNumber1Text", "line": 4, "en": ["\tline \"sees anything\""], "de": ["\ttext \" etwas\"", "\tcont \"Schönes entdeckt,\"", "\tcont \"holt es sich\"", "\tcont \"das sofort.\""]},
+  {"id": "JoseAskNumber1Text", "line": 6, "en": ["\tpara \"pretty, it goes\"", "\tline \"and gets it.\""], "de": ["\tpara \"Magst du\"", "\tline \"schöne Dinge?\""]},
+  {"id": "JoseAskNumber1Text", "line": 9, "en": ["\tpara \"Do you like pretty\"", "\tline \"things?\""], "de": ["\tpara \"Beim nächsten Mal\"", "\tline \"teile ich mit dir!\""]},
+  {"id": "JoseAskNumber1Text", "line": 12, "en": ["\tpara \"I could share if\"", "\tline \"it gets some more.\""], "de": ["\tpara \"Wie ist\"", "\tline \"deine Nummer?\"", "\tcont \"Ich rufe dich an.\""]},
+  {"id": "JoseAskNumber1Text", "line": 15, "en": ["\tpara \"What's your phone\"", "\tline \"number? I'll call.\"", "", "\tpara \"Don't expect a\"", "\tline \"whole lot, OK?\""], "de": ["\tpara \"Aber erwarte\"", "\tline \"nicht zu viel, ja?\""]},
+  {"id": "JoseAskNumber2Text", "line": 23, "en": ["\ttext \"Do you like pretty\"", "\tline \"things?\""], "de": ["\ttext \"Magst du\"", "\tline \"schöne Dinge?\""]},
+  {"id": "JoseAskNumber2Text", "line": 26, "en": ["\tpara \"I could share if\"", "\tline \"Farfetch'd goes\"", "\tcont \"and gets more.\""], "de": ["\tpara \"Wenn Porenta\"", "\tline \"noch mehr bringt,\"", "\tcont \"teile ich mit dir.\""]},
+  {"id": "JoseAskNumber2Text", "line": 30, "en": ["\tpara \"What's your phone\"", "\tline \"number? I'll call.\""], "de": ["\tpara \"Wie ist\"", "\tline \"deine Nummer?\"", "\tcont \"Ich rufe dich an.\""]},
+  {"id": "JoseNumberAcceptedText", "line": 35, "en": ["\ttext \"I'll call you as\"", "\tline \"soon as I get\"", "\tcont \"something pretty.\""], "de": ["\ttext \"Ich melde mich,\"", "\tline \"sobald ich etwas\"", "\tcont \"für dich habe.\""]},
+  {"id": "JoseNumberDeclinedText", "line": 41, "en": ["\ttext \"You sure? Well,\"", "\tline \"tell me if you\"", "\tcont \"change your mind.\""], "de": ["\ttext \"Oh? Gib Bescheid,\"", "\tline \"wenn du deine\"", "\tcont \"Meinung änderst.\""]},
+  {"id": "JosePhoneFullText", "line": 47, "en": ["\ttext \"Huh? Your phone\"", "\tline \"list is full.\""], "de": ["\ttext \"Huch! Deine\"", "\tline \"Telefonliste\"", "\tcont \"ist voll.\""]},
+  {"id": "JoseRematchText", "line": 52, "en": ["\ttext \"Tweet! Tweeeet!\""], "de": ["\ttext \"Piep! Piiiep!\"", "\tline \"Da bist du\"", "\tcont \"ja endlich!\""]},
+  {"id": "JoseRematchText", "line": 54, "en": ["\tpara \"Kept me waiting!\"", "\tline \"Go, Farfetch'd!\""], "de": ["\tpara \"Los, Porenta!\""]},
+  {"id": "JoseGiftText", "line": 59, "en": ["\ttext \"Kept me waiting!\"", "\tline \"Look, this is it!\""], "de": ["\ttext \"Na endlich!\"", "\tline \"Hier, schau mal!\""]},
+  {"id": "JoseGiftText", "line": 62, "en": ["\tpara \"See? Isn't it some\"", "\tline \"kind of pretty?\""], "de": ["\tpara \"Ist das nicht\"", "\tline \"hübsch?\""]},
+  {"id": "JosePackFullText", "line": 67, "en": ["\ttext \"Huh? You don't\"", "\tline \"have anywhere to\""], "de": ["\ttext \"Huch, du hast\"", "\tline \"ja gar keinen\"", "\tcont \"Platz mehr.\""]},
+  {"id": "JosePackFullText", "line": 70, "en": ["\tpara \"put this. Better\"", "\tline \"come back for it.\""], "de": ["\tpara \"Hol es dir\"", "\tline \"lieber später ab.\""]}
+]

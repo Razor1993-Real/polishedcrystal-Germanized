@@ -1,0 +1,15 @@
+[
+  {"id": "BrentAskNumber1Text", "line": 2, "en": ["\ttext \"By the way, you're\"", "\tline \"a #Maniac\""], "de": ["\ttext \"Du bist ein\"", "\tline \"#maniac.\"", "\tcont \"Das spüre ich!\""]},
+  {"id": "BrentAskNumber1Text", "line": 5, "en": ["\tpara \"I can tell.\"", "\tline \"Yes, you are.\""], "de": ["\tpara \"Ja, ganz bestimmt.\"", "\tline \"Aber du hast noch\"", "\tcont \"viel zu lernen!\""]},
+  {"id": "BrentAskNumber1Text", "line": 8, "en": ["\tpara \"But your knowledge\"", "\tline \"is shallow still!\""], "de": ["\tpara \"Kennst du Bill?\"", "\tline \"Er ist ein\"", "\tcont \"unglaublicher\"", "\tcont \"#maniac.\"", "\tcont \"Ich verehre ihn!\""]},
+  {"id": "BrentAskNumber1Text", "line": 11, "en": ["\tpara \"Do you know Bill?\"", "\tline \"He's an incredible\""], "de": ["\tpara \"Gib mir\"", "\tline \"deine Nummer.\""]},
+  {"id": "BrentAskNumber1Text", "line": 14, "en": ["\tpara \"#Maniac.\"", "\tline \"I revere him.\"", "", "\tpara \"I'll teach you all\"", "\tline \"I know about Bill,\"", "", "\tpara \"so leave me your\"", "\tline \"phone number.\""], "de": ["\tpara \"Dann erzähle ich\"", "\tline \"dir alles, was ich\"", "\tcont \"über Bill weiß!\""]},
+  {"id": "BrentAskNumber2Text", "line": 25, "en": ["\ttext \"I'll teach you all\"", "\tline \"I know about Bill,\""], "de": ["\ttext \"Gib mir\"", "\tline \"deine Nummer.\""]},
+  {"id": "BrentAskNumber2Text", "line": 28, "en": ["\tpara \"so leave me your\"", "\tline \"phone number.\""], "de": ["\tpara \"Dann erzähle ich\"", "\tline \"dir alles, was ich\"", "\tcont \"über Bill weiß!\""]},
+  {"id": "BrentNumberAcceptedText", "line": 33, "en": ["\ttext \"Bill--he's more\"", "\tline \"than amazing!\""], "de": ["\ttext \"Bill ist einfach\"", "\tline \"unglaublich!\""]},
+  {"id": "BrentNumberAcceptedText", "line": 36, "en": ["\tpara \"To be a #Maniac\"", "\tline \"like him someday…\"", "", "\tpara \"That's my dream.\""], "de": ["\tpara \"Ich träume davon,\"", "\tline \"ein #maniac wie\"", "\tcont \"er zu werden.\""]},
+  {"id": "BrentNumberDeclinedText", "line": 43, "en": ["\ttext \"You're going to\"", "\tline \"regret it…\"", "", "\tpara \"And I won't care…\""], "de": ["\ttext \"Das wirst du noch\"", "\tline \"bereuen… Aber\"", "\tcont \"mir ist das egal…\""]},
+  {"id": "BrentPhoneFullText", "line": 50, "en": ["\ttext \"Huh? Your phone\"", "\tline \"list's full.\""], "de": ["\ttext \"Wie? Deine Liste\"", "\tline \"ist voll?\""]},
+  {"id": "BrentPhoneFullText", "line": 53, "en": ["\tpara \"A #Maniac has\"", "\tline \"to be more tidy!\""], "de": ["\tpara \"Ein #maniac\"", "\tline \"muss doch\"", "\tcont \"Ordnung halten!\""]},
+  {"id": "BrentRematchText", "line": 58, "en": ["\ttext \"I've been waiting.\"", "", "\tpara \"Look, check out my\"", "\tline \"#mon!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Schau dir\"", "\tcont \"meine #mon an!\""]}
+]

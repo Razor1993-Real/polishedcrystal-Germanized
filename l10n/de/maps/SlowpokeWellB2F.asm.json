@@ -1,0 +1,8 @@
+[
+  {"id": "SlowpokeWellB2FGymGuideText", "line": 29, "en": ["\ttext \"I'm waiting to see\"", "\tline \"Slowpoke's moment\"", "\tcont \"of evolution.\""], "de": ["\ttext \"Ich möchte\"", "\tline \"miterleben, wie\"", "\tcont \"sich ein Flegmon\"", "\tcont \"entwickelt.\""]},
+  {"id": "SlowpokeWellB2FGymGuideText", "line": 33, "en": ["\tpara \"Through observa-\"", "\tline \"tion, I made a new\"", "\tcont \"discovery.\""], "de": ["\tpara \"Beim Beobachten\"", "\tline \"habe ich etwas\"", "\tcont \"entdeckt.\""]},
+  {"id": "SlowpokeWellB2FGymGuideText", "line": 37, "en": ["\tpara \"A Slowpoke with a\"", "\tline \"King's Rock often\""], "de": ["\tpara \"Trägt ein Flegmon\"", "\tline \"einen King-Stein,\"", "\tcont \"wird es oft von\"", "\tcont \"einem Muschas\"", "\tcont \"gebissen.\""]},
+  {"id": "SlowpokeWellB2FGymGuideText", "line": 40, "en": ["\tpara \"gets bitten by a\"", "\tline \"Shellder.\"", "", "\tpara \"Here, I'll share a\"", "\tline \"King's Rock with\"", "\tcont \"you.\""], "de": ["\tpara \"Hier, einen meiner\"", "\tline \"King-Steine\"", "\tcont \"gebe ich dir.\""]},
+  {"id": "SlowpokeWellB2FGymGuideText_GotKingsRock", "line": 49, "en": ["\ttext \"I'm going to be\"", "\tline \"like Slowpoke.\""], "de": ["\ttext \"Ich mache es wie\"", "\tline \"die Flegmon.\""]},
+  {"id": "SlowpokeWellB2FGymGuideText_GotKingsRock", "line": 52, "en": ["\tpara \"I'll wait patient-\"", "\tline \"ly, so I can see\"", "\tcont \"one evolve.\""], "de": ["\tpara \"Ich warte\"", "\tline \"geduldig, bis ich\"", "\tcont \"sehe, wie sich\"", "\tcont \"eins entwickelt.\""]}
+]

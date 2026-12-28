@@ -1,0 +1,12 @@
+[
+  {"id": "PokemonJournalBlueScript", "line": 26, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalBlueScript", "line": 28, "en": ["\tpara \"Special Feature:\"", "\tline \"Leader Blue!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"Arenaleiter Blau!\""]},
+  {"id": "PokemonJournalBlueScript", "line": 31, "en": ["\tpara \"Blue supposedly\"", "\tline \"visits his cher-\"", "\tcont \"ished #mon\"", "", "\tpara \"every year in the\"", "\tline \"House of Souls.\""], "de": ["\tpara \"Jedes Jahr\"", "\tline \"soll Blau\"", "\tcont \"seine geliebten\"", "\tcont \"#mon im Haus\"", "\tcont \"der Erinnerungen\"", "\tcont \"besuchen.\""]},
+  {"id": "ViridianPokeCenter1FCooltrainermScript", "line": 44, "en": ["\ttext \"Where in the world\"", "\tline \"is Viridian's Gym\""], "de": ["\ttext \"Wo steckt nur\"", "\tline \"der Arenaleiter\"", "\tcont \"von Vertania City?\""]},
+  {"id": "ViridianPokeCenter1FCooltrainermScript", "line": 47, "en": ["\tpara \"Leader? I wanted\"", "\tline \"to challenge him.\""], "de": ["\tpara \"Ich wollte ihn\"", "\tline \"herausfordern.\""]},
+  {"id": "ViridianPokeCenter1FCooltrainermScript.BlueText", "line": 52, "en": ["\ttext \"There are strong\"", "\tline \"Gym Trainers at\"", "\tcont \"the Viridian Gym.\""], "de": ["\ttext \"In der Arena\"", "\tline \"von Vertania City\"", "\tcont \"kämpfen richtig\"", "\tcont \"starke Trainer.\""]},
+  {"id": "ViridianPokeCenter1FCooltrainermScript.BlueText", "line": 56, "en": ["\tpara \"Someday I'm going\"", "\tline \"to join them!\""], "de": ["\tpara \"Eines Tages gehöre\"", "\tline \"ich auch dazu!\""]},
+  {"id": "ViridianPokeCenter1FCooltrainerfText", "line": 61, "en": ["\ttext \"I heard that the\"", "\tline \"Gym in Cinnabar is\"", "\tcont \"gone.\""], "de": ["\ttext \"Die Arena auf\"", "\tline \"der Zinnoberinsel\"", "\tcont \"soll es nicht\"", "\tcont \"mehr geben.\""]},
+  {"id": "ViridianPokeCenter1FCooltrainerfText", "line": 65, "en": ["\tpara \"I wonder what be-\"", "\tline \"came of Blaine,\"", "\tcont \"the Gym Leader.\""], "de": ["\tpara \"Was wohl aus dem\"", "\tline \"Arenaleiter Pyro\"", "\tcont \"geworden ist?\""]},
+  {"id": "ViridianPokeCenter1FBugCatcherText", "line": 71, "en": ["\ttext \"My dream is to be-\"", "\tline \"come a Gym Leader.\""], "de": ["\ttext \"Mein großer\"", "\tline \"Traum ist es,\"", "\tcont \"Arenaleiter\"", "\tcont \"zu werden.\""]}
+]

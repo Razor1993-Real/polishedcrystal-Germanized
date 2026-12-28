@@ -1,0 +1,4 @@
+[
+  {"id": "PewterNidoranSpeechHouseSuperNerdText", "line": 19, "en": ["\ttext \"Nidoran, shake!\""], "de": ["\ttext \"Nidoran, gib\"", "\tline \"Pfötchen!\""]},
+  {"id": "PewterNidoranText", "line": 23, "en": ["\ttext \"Nidoran: Gau gau!\""], "de": ["\ttext \"Nidoran: Nido,\"", "\tline \"nido!\""]}
+]

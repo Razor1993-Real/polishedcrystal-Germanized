@@ -1,0 +1,15 @@
+[
+  {"id": "GenericTrainerHexManiacAshley", "line": 31, "en": ["\ttext \"I see things that\"", "\tline \"others can't see…\""], "de": ["\ttext \"Ich sehe Dinge,\"", "\tline \"die andere nicht\"", "\tcont \"sehen können…\""]},
+  {"id": "GenericTrainerCooltrainermHenri", "line": 38, "en": ["\ttext \"Having a diverse\"", "\tline \"team to support\""], "de": ["\ttext \"Auf die Mischung\"", "\tline \"kommt es an!\""]},
+  {"id": "GenericTrainerCooltrainermHenri", "line": 41, "en": ["\tpara \"each others' weak-\"", "\tline \"nesses is key.\""], "de": ["\tpara \"In einem guten\"", "\tline \"Team gleichen\"", "\tcont \"die #mon\"", "\tcont \"ihre Schwächen\"", "\tcont \"gegenseitig aus.\""]},
+  {"id": "GenericTrainerHikerGrady", "line": 48, "en": ["\ttext \"You could hear a\"", "\tline \"pin drop in this\"", "\tcont \"place!\""], "de": ["\ttext \"Hier könnte man\"", "\tline \"eine Stecknadel\"", "\tcont \"fallen hören!\""]},
+  {"id": "GenericTrainerScientistCarl", "line": 56, "en": ["\ttext \"It's interesting\"", "\tline \"that such a quiet\"", "\tcont \"environment can\""], "de": ["\ttext \"Gleich nebenan\"", "\tline \"rauscht\"", "\tcont \"das Wasser.\""]},
+  {"id": "GenericTrainerScientistCarl", "line": 60, "en": ["\tpara \"exist right near\"", "\tline \"rushing water.\""], "de": ["\tpara \"Erstaunlich,\"", "\tline \"dass es hier so\"", "\tcont \"still sein kann!\""]},
+  {"id": "HexManiacAshleySeenText", "line": 65, "en": ["\ttext \"The spirits have\"", "\tline \"shown me your\"", "\tcont \"defeat!\""], "de": ["\ttext \"Die Geister\"", "\tline \"haben mir deine\"", "\tcont \"Niederlage\"", "\tcont \"gezeigt!\""]},
+  {"id": "HexManiacAshleyBeatenText", "line": 71, "en": ["\ttext \"No! The spirits\"", "\tline \"can't be wrong!\""], "de": ["\ttext \"Nein! Die Geister\"", "\tline \"können sich nicht\"", "\tcont \"irren!\""]},
+  {"id": "CooltrainermHenriSeenText", "line": 76, "en": ["\ttext \"Can you handle my\"", "\tline \"balanced team of\"", "\tcont \"#mon?\""], "de": ["\ttext \"Bist du meinem\"", "\tline \"ausgewogenen Team\"", "\tcont \"gewachsen?\""]},
+  {"id": "CooltrainermHenriBeatenText", "line": 82, "en": ["\ttext \"I guess you can!\""], "de": ["\ttext \"Sieht ganz so aus!\""]},
+  {"id": "HikerGradySeenText", "line": 86, "en": ["\ttext \"I heard you long\"", "\tline \"before I saw you!\""], "de": ["\ttext \"Ich hab dich schon\"", "\tline \"lange gehört,\"", "", "\tpara \"bevor ich dich\"", "\tline \"gesehen hab!\""]},
+  {"id": "ScientistCarlSeenText", "line": 95, "en": ["\ttext \"I'm studying the\"", "\tline \"acoustics of this\"", "\tcont \"cave system.\""], "de": ["\ttext \"Ich erforsche die\"", "\tline \"Akustik dieses\"", "\tcont \"Höhlensystems.\""]},
+  {"id": "ScientistCarlBeatenText", "line": 101, "en": ["\ttext \"My studies don't\"", "\tline \"apply to battles!\""], "de": ["\ttext \"Im Kampf nützt mir\"", "\tline \"meine Forschung\"", "\tcont \"nichts!\""]}
+]

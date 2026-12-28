@@ -1,0 +1,17 @@
+[
+  {"id": "DerekAskNumber1Text", "line": 3, "en": ["\tline \"It's so soft and\"", "\tcont \"furry! How cute!\""], "de": ["\tline \"Wie weich und\"", "\tcont \"flauschig es ist!\""]},
+  {"id": "DerekAskNumber1Text", "line": 6, "en": ["\tpara \"Let's be friends!\"", "\tline \"Pikachu-lovers are\"", "\tcont \"never bad people!\""], "de": ["\tpara \"Ist das süß! Lass\"", "\tline \"uns Freunde sein!\""]},
+  {"id": "DerekAskNumber1Text", "line": 10, "en": ["\tpara \"Let's chat about\"", "\tline \"Pikachu!\""], "de": ["\tpara \"Pikachu-Fans sind\"", "\tline \"gute Menschen!\""]},
+  {"id": "DerekAskNumber1Text", "line": 13, "en": ["\tpara \"Can I get your\"", "\tline \"phone number?\""], "de": ["\tpara \"Lass uns über\"", "\tline \"Pikachu plaudern!\"", "", "\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "DerekAskNumber2Text", "line": 18, "en": ["\ttext \"Let's chat about\"", "\tline \"Pikachu!\""], "de": ["\ttext \"Lass uns über\"", "\tline \"Pikachu plaudern!\""]},
+  {"id": "DerekAskNumber2Text", "line": 21, "en": ["\tpara \"Can I get your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "DerekNumberAcceptedText", "line": 26, "en": ["\ttext \"Pikachu is the\"", "\tline \"one! If anything\""], "de": ["\ttext \"Pikachu ist mein\"", "\tline \"Ein und Alles!\""]},
+  {"id": "DerekNumberAcceptedText", "line": 29, "en": ["\tpara \"comes up, I'll\"", "\tline \"give you a jingle.\""], "de": ["\tpara \"Ich rufe dich an,\"", "\tline \"wenn es was\"", "\tcont \"Neues gibt.\""]},
+  {"id": "DerekNumberDeclinedText", "line": 34, "en": ["\ttext \"You…\""], "de": ["\ttext \"Du… Ich könnte\"", "\tline \"wetten, du magst\""]},
+  {"id": "DerekNumberDeclinedText", "line": 36, "en": ["\tpara \"I bet you don't\"", "\tline \"even like Pikachu…\""], "de": ["\tpara \"Pikachu nicht\"", "\tline \"einmal…\""]},
+  {"id": "DerekPhoneFullText", "line": 41, "en": ["\ttext \"Wait a sec! Your\"", "\tline \"phone list's full!\""], "de": ["\ttext \"Moment mal!\"", "\tline \"Deine Telefonliste\"", "\tcont \"ist voll!\""]},
+  {"id": "DerekGiftText", "line": 46, "en": ["\ttext \"I've been looking\"", "\tline \"for you! Here, see\"", "\tcont \"this? This is it!\""], "de": ["\ttext \"Da bist du ja!\"", "\tline \"Schau mal,\"", "\tcont \"das ist für dich!\""]},
+  {"id": "DerekGiftText", "line": 50, "en": ["\tpara \"I'm certain your\"", "\tline \"Pikachu will love\"", "\tcont \"my gift too!\""], "de": ["\tpara \"Dein Pikachu wird\"", "\tline \"sich bestimmt auch\"", "\tcont \"darüber freuen!\""]},
+  {"id": "DerekPackFullText", "line": 56, "en": ["\ttext \"Uh-oh, too bad.\"", "\tline \"You don't have any\""], "de": ["\ttext \"Schade! Du hast\"", "\tline \"keinen Platz mehr.\""]},
+  {"id": "DerekPackFullText", "line": 59, "en": ["\tpara \"room. Be sure to\"", "\tline \"get it later.\""], "de": ["\tpara \"Hol es dir später\"", "\tline \"unbedingt ab!\""]}
+]

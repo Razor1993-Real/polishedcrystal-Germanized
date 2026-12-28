@@ -1,0 +1,8 @@
+[
+  {"id": "ItemPocketNames.Item", "line": 12, "en": ["\tdb \"Item Pocket@\""], "de": ["\tdb \"Itemfach@\""]},
+  {"id": "ItemPocketNames.Medicine", "line": 14, "en": ["\tdb \"Med.Pocket@\""], "de": ["\tdb \"Medizinfach@\""]},
+  {"id": "ItemPocketNames.Ball", "line": 16, "en": ["\tdb \"Ball Pocket@\""], "de": ["\tdb \"Ballfach@\""]},
+  {"id": "ItemPocketNames.TM", "line": 18, "en": ["\tdb \"TM Pocket@\""], "de": ["\tdb \"TM-Fach@\""]},
+  {"id": "ItemPocketNames.Berry", "line": 20, "en": ["\tdb \"Berry Pocket@\""], "de": ["\tdb \"Beerenfach@\""]},
+  {"id": "ItemPocketNames.Key", "line": 22, "en": ["\tdb \"Key Pocket@\""], "de": ["\tdb \"Basisfach@\""]}
+]

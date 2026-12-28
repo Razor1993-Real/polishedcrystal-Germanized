@@ -1,0 +1,4 @@
+[
+  {"id": "ViridianForestPewterGateOfficerText", "line": 20, "en": ["\ttext \"Are you headed\"", "\tline \"to Pewter City?\""], "de": ["\ttext \"Willst du nach\"", "\tline \"Marmoria City?\""]},
+  {"id": "ViridianForestPewterGateOfficerText", "line": 23, "en": ["\tpara \"Be sure to check\"", "\tline \"out the Museum!\""], "de": ["\tpara \"Schau dir\"", "\tline \"unbedingt das\"", "\tcont \"Museum an!\""]}
+]

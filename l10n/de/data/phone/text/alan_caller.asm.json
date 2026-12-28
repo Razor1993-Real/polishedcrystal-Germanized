@@ -1,0 +1,21 @@
+[
+  {"id": "AlanGettingStrongerText", "line": 2, "en": ["\ttext \"My \""], "de": ["\ttext \"Mein \""]},
+  {"id": "AlanGettingStrongerText", "line": 4, "en": ["\ttext \"'s\"", "\tline \"getting stronger,\""], "de": ["\tline \"wird immer\"", "\tcont \"stärker.\""]},
+  {"id": "AlanGettingStrongerText", "line": 7, "en": ["\tpara \"exactly as I\"", "\tline \"calculated!\""], "de": ["\tpara \"Genau wie ich es\"", "\tline \"berechnet habe!\""]},
+  {"id": "AlanDefeatedMonText", "line": 12, "en": ["\ttext \"By the way, we\"", "\tline \"knocked out a wild\""], "de": ["\ttext \"Übrigens haben\"", "\tline \"wir neulich ein\"", "\tcont \"wildes \"", "\ttext_ram wStringBuffer4", "\tcont \"besiegt.\"", "", "\tpara \"Das Lernen hat\"", "\tline \"sich gelohnt!\"", "\tdone", "", "AlanLostAMonText:", "\ttext \"Gestern ist\"", "\tline \"mir ein wildes\""]},
+  {"id": "AlanDefeatedMonText", "line": 17, "en": ["\ttext \" just\"", "\tline \"the other day.\""], "de": ["\tline \"entwischt.\""]},
+  {"id": "AlanDefeatedMonText", "line": 20, "en": ["\tpara \"Studying up in\"", "\tline \"advance worked!\"", "\tdone", "", "AlanLostAMonText:", "\ttext \"By the way, a wild\"", "\tline \"\"", "\ttext_ram wStringBuffer4", "\ttext \" escaped\"", "\tcont \"on me yesterday.\"", "", "\tpara \"A computational\"", "\tline \"error on my part…\""], "de": ["\tpara \"Da hab ich mich\"", "\tline \"wohl verrechnet…\""]},
+  {"id": "AlanBattleRematchText", "line": 36, "en": ["\ttext \"I've studied quite\"", "\tline \"a bit since then,\""], "de": ["\ttext \"Ich habe viel\"", "\tline \"gelernt und\"", "\tcont \"bin richtig\"", "\tcont \"gut geworden!\""]},
+  {"id": "AlanBattleRematchText", "line": 39, "en": ["\tpara \"and I've gotten a\"", "\tline \"lot better!\"", "", "\tpara \"I'm hanging out on\"", "\tline \"\""], "de": ["\tpara \"Ich bin\"", "\tline \"auf \""]},
+  {"id": "AlanBattleRematchText", "line": 47, "en": ["\tpara \"Can you come down\"", "\tline \"for a battle?\""], "de": ["\tpara \"Kommst du auf\"", "\tline \"einen Kampf\"", "\tcont \"vorbei?\""]},
+  {"id": "AlanHangUpText", "line": 52, "en": ["\ttext \"See you later!\""], "de": ["\ttext \"Bis später!\""]},
+  {"id": "AlanFoundItemText", "line": 56, "en": ["\ttext \"Hehehe, I picked\"", "\tline \"up something nice!\""], "de": ["\ttext \"Hehehe,\"", "\tline \"ich hab was\"", "\tcont \"Schönes gefunden!\""]},
+  {"id": "AlanFoundItemText", "line": 59, "en": ["\tpara \"You can have it!\"", "\tline \"Why don't you come\"", "", "\tpara \"to \""], "de": ["\tpara \"Du kannst es\"", "\tline \"haben! Hol es dir\"", "\tcont \"auf \""]},
+  {"id": "AlanFoundItemText", "line": 64, "en": ["\tline \"and pick it up?\""], "de": ["\ttext \" ab!\""]},
+  {"id": "AlanHaventPickedUpAnythingText", "line": 68, "en": ["\ttext \"I haven't picked\"", "\tline \"up anything yet.\""], "de": ["\ttext \"Ich habe noch\"", "\tline \"nichts gefunden.\""]},
+  {"id": "AlanHaventPickedUpAnythingText", "line": 71, "en": ["\tpara \"I'll call you if I\"", "\tline \"find something.\""], "de": ["\tpara \"Ich rufe an, wenn\"", "\tline \"ich etwas finde.\""]},
+  {"id": "AlanReminderText", "line": 76, "en": ["\ttext \"If we don't battle\"", "\tline \"soon, I'll forget\"", "\tcont \"my strategy!\""], "de": ["\ttext \"Wenn wir nicht\"", "\tline \"bald kämpfen,\""]},
+  {"id": "AlanReminderText", "line": 80, "en": ["\tpara \"I'm waiting on\"", "\tline \"\""], "de": ["\tpara \"vergesse ich noch\"", "\tline \"meine Strategie!\"", "", "\tpara \"Ich warte\"", "\tline \"auf \""]},
+  {"id": "AlanComePickUpGiftText", "line": 87, "en": ["\ttext \"I have to do my\"", "\tline \"homework, so can\""], "de": ["\ttext \"Ich muss noch\"", "\tline \"Hausaufgaben\"", "\tcont \"machen. Kannst\"", "\tcont \"du dein Geschenk\"", "\tcont \"gleich abholen?\""]},
+  {"id": "AlanComePickUpGiftText", "line": 90, "en": ["\tpara \"you come get your\"", "\tline \"gift right away?\"", "", "\tpara \"I'm waiting on\"", "\tline \"\""], "de": ["\tpara \"Ich warte\"", "\tline \"auf \""]}
+]

@@ -1,0 +1,11 @@
+[
+  {"id": "TrainerSchoolgirlImogen.Script", "line": 136, "en": ["\ttext \"I'm trying hard so\"", "\tline \"I can be the star\"", "\tcont \"in my class.\""], "de": ["\ttext \"Ich strenge mich\"", "\tline \"so an, weil ich\"", "\tcont \"der Star meiner\"", "\tcont \"Klasse sein will.\""]},
+  {"id": "HikerAnthony1SeenText", "line": 142, "en": ["\ttext \"I came through the\"", "\tline \"tunnel, but I\"", "", "\tpara \"still have plenty\"", "\tline \"of energy left.\""], "de": ["\ttext \"Ich bin durch den\"", "\tline \"ganzen Tunnel\"", "\tcont \"gelaufen und\"", "\tcont \"stecke noch voller\"", "\tcont \"Energie!\""]},
+  {"id": "HikerAnthony1BeatenText", "line": 150, "en": ["\ttext \"Whoa! You've got\"", "\tline \"more zip than me!\""], "de": ["\ttext \"Wow! Du hast ja\"", "\tline \"noch mehr Energie\"", "\tcont \"als ich!\""]},
+  {"id": "HikerAnthony1AfterText", "line": 155, "en": ["\ttext \"We Hikers are at\"", "\tline \"our best in the\"", "\tcont \"mountains.\""], "de": ["\ttext \"In den Bergen sind\"", "\tline \"wir Wanderer in\"", "\tcont \"unserem Element.\""]},
+  {"id": "HikerAnthonyDunsparceText", "line": 161, "en": ["\ttext \"Hey, did you get a\"", "\tline \"Dunsparce?\""], "de": ["\ttext \"He, hast du ein\"", "\tline \"Dummisel gefangen?\""]},
+  {"id": "HikerAnthonyDunsparceText", "line": 164, "en": ["\tpara \"I caught one too.\""], "de": ["\tpara \"Ich auch! Sieh dir\"", "\tline \"sein Gesicht mal\"", "\tcont \"bei Licht an.\""]},
+  {"id": "HikerAnthonyDunsparceText", "line": 166, "en": ["\tpara \"Take a look at it\"", "\tline \"in the light. It's\"", "\tcont \"got a funny face!\""], "de": ["\tpara \"Ist das nicht\"", "\tline \"lustig?\""]},
+  {"id": "SchoolgirlImogenSeenText", "line": 172, "en": ["\ttext \"I'm the best in my\"", "\tline \"class at #mon.\""], "de": ["\ttext \"Wenn es um #mon\"", "\tline \"geht, bin ich die\"", "\tcont \"Beste in meiner\"", "\tcont \"Klasse.\""]},
+  {"id": "SchoolgirlImogenBeatenText", "line": 177, "en": ["\ttext \"So there are bet-\"", "\tline \"ter trainers…\""], "de": ["\ttext \"Es gibt also doch\"", "\tline \"noch bessere\"", "\tcont \"Trainer…\""]}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": "GourmetManiacScript", "line": 40, "en": ["\ttext \"Merci! Thank you!\""], "de": ["\ttext \"Merci! Vielen\"", "\tline \"Dank!\""]},
+  {"id": "GourmetManiacScript", "line": 42, "en": ["\tpara \"With this, I can\"", "\tline \"create something\"", "\tcont \"superb.\""], "de": ["\tpara \"Daraus kann ich\"", "\tline \"etwas Köstliches\"", "\tcont \"zaubern!\""]},
+  {"id": "GourmetManiacScript.GreetingText", "line": 48, "en": ["\ttext \"Hi there! I am\"", "\tline \"a gourmet Baker!\""], "de": ["\ttext \"Bonjour! Ich bin\"", "\tline \"Gourmet-Bäckerin!\""]},
+  {"id": "GourmetManiacScript.GreetingText", "line": 51, "en": ["\tpara \"I cook wonderful\"", "\tline \"dishes with only\"", "\tcont \"the finest of\"", "\tcont \"ingredients!\""], "de": ["\tpara \"Für meine\"", "\tline \"Köstlichkeiten\"", "\tcont \"verwende ich nur\"", "\tcont \"die feinsten\"", "\tcont \"Zutaten.\""]},
+  {"id": "GourmetManiacScript.GreetingText", "line": 56, "en": ["\tpara \"Do you have any\"", "\tline \"ingredients to\"", "\tcont \"sell me?\""], "de": ["\tpara \"Hast du Zutaten,\"", "\tline \"die du mir\"", "\tcont \"verkaufen\"", "\tcont \"möchtest?\""]},
+  {"id": "GourmetManiacScript.OfferText", "line": 62, "en": ["\ttext \"Oh, it smells so\"", "\tline \"good!\""], "de": ["\ttext \"Oh, wie das\"", "\tline \"duftet!\""]},
+  {"id": "GourmetManiacScript.OfferText", "line": 65, "en": ["\tpara \"Would you accept\""], "de": ["\tpara \"Nimmst du\""]},
+  {"id": "GourmetManiacScript.OfferText", "line": 68, "en": ["\ttext \" for it?\""], "de": ["\ttext \" dafür?\""]},
+  {"id": "GourmetManiacScript.WrongItemText", "line": 72, "en": ["\ttext \"Hmmm… This is not\"", "\tline \"quite what I'm\"", "\tcont \"looking for.\""], "de": ["\ttext \"Hm… Das ist nicht\"", "\tline \"ganz das, was ich\"", "\tcont \"suche.\""]},
+  {"id": "GourmetManiacScript.NoItemText", "line": 78, "en": ["\ttext \"Aww… Well,\"", "\tline \"that's OK.\""], "de": ["\ttext \"Ach, schade… Na\"", "\tline \"gut.\""]}
+]

@@ -1,0 +1,11 @@
+[
+  {"id": "GetYesNoBoxPosition", "line": 283, "en": ["\tlb bc, SCREEN_WIDTH - 6, 7"], "de": ["\tlb bc, SCREEN_WIDTH - 7, 7"]},
+  {"id": "ClearSpritesUnderYesNoBox.loop", "line": 323, "en": ["\t; Check if XCoord >= 14 * TILE_WIDTH + 1"], "de": ["\t; Check if XCoord >= 13 * TILE_WIDTH + 1"]},
+  {"id": "ClearSpritesUnderYesNoBox.loop", "line": 325, "en": ["\tcp 14 * TILE_WIDTH + 1"], "de": ["\tcp 13 * TILE_WIDTH + 1"]},
+  {"id": "HandleYesNoMenu", "line": 356, "en": ["\tadd 5"], "de": ["\tadd 6"]},
+  {"id": "YesNoMenuDataHeader", "line": 377, "en": ["\tmenu_coords 10, 5, 15, 9"], "de": ["\tmenu_coords 10, 5, 16, 9"]},
+  {"id": "YesString", "line": 385, "en": ["\tdb \"Yes@\""], "de": ["\tdb \"Ja  @\""]},
+  {"id": "NoString", "line": 387, "en": ["\tdb \"No @\""], "de": ["\tdb \"Nein@\""]},
+  {"id": "NoYesMenuDataHeader", "line": 391, "en": ["\tmenu_coords 14, 7, 19, 11"], "de": ["\tmenu_coords 13, 7, 19, 11"]},
+  {"id": "NoYesMenuDataHeader.MenuData2", "line": 398, "en": ["\tdb \"No@\"", "\tdb \"Yes@\""], "de": ["\tdb \"Nein@\"", "\tdb \"Ja  @\""]}
+]

@@ -1,0 +1,9 @@
+[
+  {"id": "GoldenrodNetBallHouseYoungsterScript.Text2", "line": 30, "en": ["\ttext \"Sometimes you get\"", "\tline \"really lucky and\"", "\tcont \"catch a #mon at\""], "de": ["\ttext \"Mit etwas Glück\"", "\tline \"fängst du sogar\"", "\tcont \"ein #mon\"", "\tcont \"mit vollen KP.\""]},
+  {"id": "GoldenrodNetBallHouseYoungsterScript.Text2", "line": 34, "en": ["\tpara \"full HP. I love\"", "\tline \"that feeling.\""], "de": ["\tpara \"Was für ein\"", "\tline \"Gefühl!\""]},
+  {"id": "GoldenrodNetBallHouseYoungsterScript.Text1", "line": 39, "en": ["\ttext \"I stocked up on\"", "\tline \"Net Balls to catch\"", "\tcont \"a Pineco, but got\""], "de": ["\ttext \"Für Tannza\"", "\tline \"habe ich viele\"", "\tcont \"Netzbälle gekauft.\""]},
+  {"id": "GoldenrodNetBallHouseYoungsterScript.Text1", "line": 43, "en": ["\tpara \"it with my very\"", "\tline \"first one!\""], "de": ["\tpara \"Der erste hat\"", "\tline \"schon gereicht!\""]},
+  {"id": "GoldenrodNetBallHouseYoungsterScript.Text1", "line": 46, "en": ["\tpara \"I won't be needing\"", "\tline \"this anymore.\""], "de": ["\tpara \"Den hier brauche\"", "\tline \"ich nicht mehr.\""]},
+  {"id": "GoldenrodNetBallHouseBugCatcherText", "line": 51, "en": ["\ttext \"They hold Bug-\"", "\tline \"Catching Contests\""], "de": ["\ttext \"Im Nationalpark\"", "\tline \"an Route 35 finden\"", "\tcont \"Käferturniere\"", "\tcont \"statt.\""]},
+  {"id": "GoldenrodNetBallHouseBugCatcherText", "line": 54, "en": ["\tpara \"in National Park\"", "\tline \"on Route 35.\"", "", "\tpara \"Sometimes even\"", "\tline \"Bugsy competes.\""], "de": ["\tpara \"Manchmal macht\"", "\tline \"sogar Kai mit!\""]}
+]

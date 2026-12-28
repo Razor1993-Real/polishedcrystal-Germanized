@@ -1,0 +1,5 @@
+[
+  {"id": "SnowtopMountainOutsideOutlookText", "line": 206, "en": ["\ttext \"I can see Olivine\"", "\tline \"City from here!\""], "de": ["\ttext \"Von hier aus sehe\"", "\tline \"ich Oliviana City!\""]},
+  {"id": "SnowtopMountainOutsideOutlookText", "line": 209, "en": ["\tpara \"Want to look\"", "\tline \"around?\""], "de": ["\tpara \"Willst du dich mal\"", "\tline \"umsehen?\""]},
+  {"id": "SnowtopMountainOutsideWhatAViewText", "line": 214, "en": ["\ttext \"What a view!\""], "de": ["\ttext \"Was für eine\"", "\tline \"Aussicht!\""]}
+]

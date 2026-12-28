@@ -1,0 +1,8 @@
+[
+  {"id": "Route5CleanseTagHouseGrannyText1", "line": 36, "en": ["\ttext \"Eeyaaaah!\""], "de": ["\ttext \"Aaaah! Ich spüre\"", "\tline \"einen finsteren\"", "\tcont \"Schatten über dir.\""]},
+  {"id": "Route5CleanseTagHouseGrannyText1", "line": 38, "en": ["\tpara \"I sense a sinister\"", "\tline \"shadow hovering\"", "\tcont \"over you.\"", "", "\tpara \"Take this to ward\"", "\tline \"it off!\""], "de": ["\tpara \"Nimm dieses\"", "\tline \"Schutzband, um ihn\"", "\tcont \"abzuwehren!\""]},
+  {"id": "Route5CleanseTagHouseGrannyText2", "line": 47, "en": ["\ttext \"You were in mortal\"", "\tline \"danger, but you\"", "\tcont \"are protected now.\""], "de": ["\ttext \"Du schwebtest in\"", "\tline \"Lebensgefahr!\"", "", "\tpara \"Jetzt bist du in\"", "\tline \"Sicherheit.\""]},
+  {"id": "Route5CleanseTagHouseTeacherText", "line": 53, "en": ["\ttext \"My grandma is into\"", "\tline \"warding off what\""], "de": ["\ttext \"Meine Oma glaubt\"", "\tline \"ständig, sie müsse\"", "\tcont \"böse Geister\"", "\tcont \"vertreiben.\""]},
+  {"id": "Route5CleanseTagHouseTeacherText", "line": 56, "en": ["\tpara \"she believes to be\"", "\tline \"evil spirits.\"", "", "\tpara \"I'm sorry that she\"", "\tline \"startled you.\""], "de": ["\tpara \"Tut mir leid, dass\"", "\tline \"sie dich\"", "\tcont \"erschreckt hat.\""]},
+  {"id": "Route5CleanseTagSpeechHouseRadioText", "line": 64, "en": ["\ttext \"The radio is only\"", "\tline \"playing static.\""], "de": ["\ttext \"Aus dem Radio\"", "\tline \"kommt nur\"", "\tcont \"Rauschen.\""]}
+]

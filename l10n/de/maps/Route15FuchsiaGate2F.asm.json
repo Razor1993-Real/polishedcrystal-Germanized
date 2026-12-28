@@ -1,0 +1,6 @@
+[
+  {"id": "Route15FuchsiaGate2FBinoculars1", "line": 20, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route15FuchsiaGate2FBinoculars1", "line": 23, "en": ["\tpara \"The Safari Zone\"", "\tline \"looks verdant!\""], "de": ["\tpara \"Wie grün die\"", "\tline \"Safari-Zone ist!\""]},
+  {"id": "Route15FuchsiaGate2FBinoculars2", "line": 30, "en": ["\ttext \"Looked into the\"", "\tline \"binoculars.\""], "de": ["\ttext \"Du schaust durchs\"", "\tline \"Fernrohr.\""]},
+  {"id": "Route15FuchsiaGate2FBinoculars2", "line": 33, "en": ["\tpara \"It looks like a\"", "\tline \"small island!\""], "de": ["\tpara \"Das sieht aus wie\"", "\tline \"eine kleine Insel!\""]}
+]

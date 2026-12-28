@@ -1,0 +1,21 @@
+[
+  {"id": "QuietCaveB1FNurseKeikoScript.Beaten", "line": 56, "en": ["\ttext \"See how energetic\"", "\tline \"your #mon are!\""], "de": ["\ttext \"Sieh nur, wie\"", "\tline \"munter deine\"", "\tcont \"#mon sind!\""]},
+  {"id": "QuietCaveB1FNurseKeikoScript.SeenText", "line": 61, "en": ["\ttext \"You need a Nurse's\"", "\tline \"help?\""], "de": ["\ttext \"Du brauchst eine\"", "\tline \"Krankenschwester?\""]},
+  {"id": "QuietCaveB1FNurseKeikoScript.SeenText", "line": 64, "en": ["\tpara \"Sure, if you can\"", "\tline \"win against me,\"", "\tcont \"I'll heal you!\""], "de": ["\tpara \"Klar, wenn du mich\"", "\tline \"besiegst, heile\"", "\tcont \"ich deine #mon!\""]},
+  {"id": "QuietCaveB1FNurseKeikoScript.BeatenText", "line": 70, "en": ["\ttext \"Do you really\"", "\tline \"need healing?\""], "de": ["\ttext \"Brauchen deine\"", "\tline \"#mon wirklich\"", "\tcont \"meine Hilfe?\""]},
+  {"id": "QuietCaveB1FNurseKeikoScript.AfterText", "line": 75, "en": ["\ttext \"OK then… Time to\"", "\tline \"give your #mon\"", "\tcont \"some energy!\""], "de": ["\ttext \"Na gut… Zeit,\"", "\tline \"deinen #mon\"", "\tcont \"neue Energie\"", "\tcont \"zu geben!\""]},
+  {"id": "GenericTrainerBattleGirlKagami", "line": 83, "en": ["\ttext \"I come here to\"", "\tline \"train in peace\"", "\tcont \"and solitude.\""], "de": ["\ttext \"Ich komme her,\"", "\tline \"um ganz allein\"", "\tcont \"und in Ruhe\"", "\tcont \"zu trainieren.\""]},
+  {"id": "GenericTrainerPokemaniacAidan", "line": 91, "en": ["\ttext \"Sometimes a\"", "\tline \"#mon in a\""], "de": ["\ttext \"Manchmal trifft\"", "\tline \"man in bestimmten\"", "\tcont \"Gegenden\"", "\tcont \"auf #mon,\""]},
+  {"id": "GenericTrainerPokemaniacAidan", "line": 94, "en": ["\tpara \"certain area will\"", "\tline \"know a rare move.\""], "de": ["\tpara \"die eine seltene\"", "\tline \"Attacke\"", "\tcont \"beherrschen.\""]},
+  {"id": "GenericTrainerHikerSteve", "line": 101, "en": ["\ttext \"Spelunking is also\"", "\tline \"called caving.\""], "de": ["\ttext \"Speläologie ist\"", "\tline \"ein anderes Wort\"", "\tcont \"für Höhlenkunde.\""]},
+  {"id": "GenericTrainerHikerSteve", "line": 104, "en": ["\tpara \"It means exploring\"", "\tline \"caves!\""], "de": ["\tpara \"Dabei erforscht\"", "\tline \"man Höhlen!\""]},
+  {"id": "GenericTrainerPsychicVirgil", "line": 111, "en": ["\ttext \"The silence helps\"", "\tline \"focus my ESP.\""], "de": ["\ttext \"In der Stille\"", "\tline \"kann ich meine\"", "\tcont \"Psi-Kräfte\"", "\tcont \"besser bündeln.\""]},
+  {"id": "BattleGirlKagamiSeenText", "line": 116, "en": ["\ttext \"Don't disturb my\"", "\tline \"training!\""], "de": ["\ttext \"Stör mich nicht\"", "\tline \"beim Training!\""]},
+  {"id": "BattleGirlKagamiBeatenText", "line": 121, "en": ["\ttext \"Not good enough…\""], "de": ["\ttext \"Nicht gut genug…\""]},
+  {"id": "PokemaniacAidanSeenText", "line": 125, "en": ["\ttext \"My #mon!\"", "", "\tpara \"Let me show\"", "\tline \"you them!\""], "de": ["\ttext \"Darf ich\"", "\tline \"vorstellen? Meine\"", "\tcont \"#mon!\""]},
+  {"id": "PokemaniacAidanBeatenText", "line": 132, "en": ["\ttext \"My #mon…\""], "de": ["\ttext \"Meine #mon…\""]},
+  {"id": "HikerSteveSeenText", "line": 136, "en": ["\ttext \"They call me a\"", "\tline \"Hiker, but now\"", "\tcont \"I'm a spelunker!\""], "de": ["\ttext \"Eigentlich bin\"", "\tline \"ich Wanderer,\"", "", "\tpara \"aber jetzt bin ich\"", "\tline \"Höhlenforscher!\""]},
+  {"id": "HikerSteveBeatenText", "line": 142, "en": ["\ttext \"And now I'm a\"", "\tline \"loser…\""], "de": ["\ttext \"Und jetzt bin ich\"", "\tline \"ein Verlierer…\""]},
+  {"id": "PsychicVirgilSeenText", "line": 147, "en": ["\ttext \"Shh! Be quiet!\""], "de": ["\ttext \"Psst! Sei leise!\""]},
+  {"id": "PsychicVirgilBeatenText", "line": 151, "en": ["\ttext \"Why must battling\"", "\tline \"be so loud?\""], "de": ["\ttext \"Warum müssen\"", "\tline \"Kämpfe nur so laut\"", "\tcont \"sein?\""]}
+]

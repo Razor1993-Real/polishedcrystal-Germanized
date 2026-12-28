@@ -1,0 +1,6 @@
+[
+  {"id": "FuchsiaMartFisherText", "line": 20, "en": ["\ttext \"I was hoping to\"", "\tline \"buy some Safari\""], "de": ["\ttext \"Ich wollte ein\"", "\tline \"paar Andenken aus\"", "\tcont \"der Safari-Zone\"", "\tcont \"kaufen.\""]},
+  {"id": "FuchsiaMartFisherText", "line": 23, "en": ["\tpara \"Zone souvenirs,\"", "\tline \"but they're not\"", "", "\tpara \"being sold any\"", "\tline \"more…\""], "de": ["\tpara \"Die gibt es aber\"", "\tline \"nicht mehr…\""]},
+  {"id": "FuchsiaMartCooltrainerFText", "line": 31, "en": ["\ttext \"The Safari Zone\"", "\tline \"Warden's grand-\"", "\tcont \"daughter lives in\"", "\tcont \"his old house.\""], "de": ["\ttext \"Im alten Haus\"", "\tline \"des Wärters wohnt\"", "\tcont \"jetzt seine\"", "\tcont \"Enkelin.\""]},
+  {"id": "FuchsiaMartCooltrainerFText", "line": 36, "en": ["\tpara \"Maybe she knows\"", "\tline \"what happened\"", "\tcont \"to make him leave.\"", "", "\tpara \"All I've heard are\"", "\tline \"vague rumors.\""], "de": ["\tpara \"Vielleicht weiß\"", "\tline \"sie, warum er weg\"", "\tcont \"ist. Ich kenne nur\"", "\tcont \"vage Gerüchte.\""]}
+]

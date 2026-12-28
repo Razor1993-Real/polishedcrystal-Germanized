@@ -1,0 +1,15 @@
+[
+  {"id": "OptionNames.TextSpeed", "line": 19, "en": ["\tdb \"Text Speed@\""], "de": ["\tdb \"Texttempo@\""]},
+  {"id": "OptionNames.TextAutoscroll", "line": 21, "en": ["\tdb \"Text Autoscroll@\""], "de": ["\tdb \"Textautomatik@\""]},
+  {"id": "OptionNames.Frame", "line": 23, "en": ["\tdb \"Frame@\""], "de": ["\tdb \"Rahmen@\""]},
+  {"id": "OptionNames.Typeface", "line": 25, "en": ["\tdb \"Typeface@\""], "de": ["\tdb \"Schrift@\""]},
+  {"id": "OptionNames.Keyboard", "line": 27, "en": ["\tdb \"Keyboard@\""], "de": ["\tdb \"Tastatur@\""]},
+  {"id": "OptionNames.Sound", "line": 29, "en": ["\tdb \"Sound@\""], "de": ["\tdb \"Ton@\""]},
+  {"id": "OptionNames.BattleEffects", "line": 31, "en": ["\tdb \"Battle Effects@\""], "de": ["\tdb \"Kampfeffekte@\""]},
+  {"id": "OptionNames.BattleStyle", "line": 33, "en": ["\tdb \"Battle Style@\""], "de": ["\tdb \"Kampfstil@\""]},
+  {"id": "OptionNames.Nicknames", "line": 35, "en": ["\tdb \"Nicknames@\""], "de": ["\tdb \"Spitznamen@\""]},
+  {"id": "OptionNames.RunningShoes", "line": 37, "en": ["\tdb \"Running Shoes@\""], "de": ["\tdb \"Turbotreter@\""]},
+  {"id": "OptionNames.TurningSpeed", "line": 39, "en": ["\tdb \"Turning Speed@\""], "de": ["\tdb \"Richtungswechsel@\""]},
+  {"id": "OptionNames.ClockFormat", "line": 41, "en": ["\tdb \"Clock Format@\""], "de": ["\tdb \"Zeitformat@\""]},
+  {"id": "OptionNames.PokedexUnits", "line": 43, "en": ["\tdb \"#dex Units@\""], "de": ["\tdb \"#dex-Maße@\""]}
+]

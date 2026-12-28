@@ -1,0 +1,16 @@
+[
+  {"id": "ShamoutiIslandAlolanExeggutorScript", "line": 49, "en": ["\ttext \"The weird tree is…\"", "\tline \"fast asleep?\""], "de": ["\ttext \"Der seltsame Baum…\"", "\tline \"schläft tief und\"", "\tcont \"fest?\""]},
+  {"id": "ShamoutiIslandAlolanExeggutorScript", "line": 52, "en": ["\tpara \"Is it a #mon?\""], "de": ["\tpara \"Ist das etwa ein\"", "\tline \"#mon?\""]},
+  {"id": "ShamoutiIslandAlolanExeggutorScript.PokeFluteText", "line": 72, "en": ["\ttext \"The #gear was\"", "\tline \"placed near the\"", "\tcont \"weird tree…\""], "de": ["\ttext \"Du legst den\"", "\tline \"#Com neben den\"", "\tcont \"seltsamen Baum…\""]},
+  {"id": "ShamoutiIslandAlolanExeggutorScript.WokeUpText", "line": 78, "en": ["\ttext \"The #mon\"", "\tline \"woke up!\""], "de": ["\ttext \"Das #mon ist\"", "\tline \"aufgewacht!\""]},
+  {"id": "ShamoutiIslandWilhomenaScript.Text2", "line": 102, "en": ["\ttext \"A shiny Pikachu\"", "\tline \"would be a real\"", "\tcont \"“Pikablu”.\""], "de": ["\ttext \"Ein Schillerndes\"", "\tline \"Pikachu wäre ein\"", "\tcont \"echtes “Pikablu”.\""]},
+  {"id": "ShamoutiIslandWilhomenaScript.Text2", "line": 106, "en": ["\tpara \"I've never found\"", "\tline \"one, but I'm very\""], "de": ["\tpara \"Ich hab noch nie\"", "\tline \"eins gefunden.\""]},
+  {"id": "ShamoutiIslandWilhomenaScript.Text2", "line": 109, "en": ["\tpara \"happy with my\"", "\tline \"little Marill.\""], "de": ["\tpara \"Aber mit meinem\"", "\tline \"kleinen Marill\"", "\tcont \"bin ich sehr\"", "\tcont \"glücklich.\""]},
+  {"id": "ShamoutiIslandWilhomenaScript.Text1", "line": 114, "en": ["\ttext \"Hello again! Let\"", "\tline \"me give you that\"", "\tcont \"souvenir.\""], "de": ["\ttext \"Schön, dich\"", "\tline \"wiederzusehen!\"", "", "\tpara \"Hier ist dein\"", "\tline \"Andenken.\""]},
+  {"id": "ShamoutiIslandFisherText", "line": 124, "en": ["\ttext \"Today we're dancing\"", "\tline \"for no reason. ♪\""], "de": ["\ttext \"Heute tanzen wir\"", "\tline \"einfach so. ♪\""]},
+  {"id": "ShamoutiIslandFisherText", "line": 127, "en": ["\tpara \"Someday we'll\"", "\tline \"disappear for no\"", "\tcont \"reason.\""], "de": ["\tpara \"Und eines Tages\"", "\tline \"verschwinden\"", "\tcont \"wir wieder.\"", "\tcont \"Einfach so.\""]},
+  {"id": "ShamoutiIslandFisherText", "line": 131, "en": ["\tpara \"…You thought we'd\"", "\tline \"block the road?\"", "", "\tpara \"That would be\"", "\tline \"rude!\""], "de": ["\tpara \"…Du dachtest, wir\"", "\tline \"versperren dir\"", "\tcont \"den Weg? Das wäre\"", "\tcont \"doch unhöflich!\""]},
+  {"id": "ShamoutiIslandSignText", "line": 139, "en": ["\ttext \"Shamouti Island\""], "de": ["\ttext \"Shamouti\""]},
+  {"id": "ShamoutiHotelSignText", "line": 143, "en": ["\ttext \"Shamouti Hotel\""], "de": ["\ttext \"Shamouti-Hotel\""]},
+  {"id": "ShamoutiTouristCenterSignText", "line": 147, "en": ["\ttext \"Shamouti Tourist\"", "\tline \"Center\""], "de": ["\ttext \"Touristeninfo\"", "\tline \"Shamouti\""]}
+]

@@ -1,0 +1,20 @@
+[
+  {"id": "HueyAnswerPhoneText", "line": 2, "en": ["\ttext \"Yeah, this is\""], "de": ["\ttext \"Ahoi, hier ist\""]},
+  {"id": "HueyAnswerPhoneText", "line": 5, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "HueyAnswerPhoneText", "line": 7, "en": ["\tpara \"Huh? What's up,\""], "de": ["\tpara \"Was gibt's,\""]},
+  {"id": "HueyAnswerPhoneDayText", "line": 12, "en": ["\ttext \"Yeah, this is\""], "de": ["\ttext \"Ahoi, hier ist\""]},
+  {"id": "HueyAnswerPhoneDayText", "line": 15, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "HueyAnswerPhoneDayText", "line": 17, "en": ["\tpara \"Huh? What's up\""], "de": ["\tpara \"Was gibt's,\""]},
+  {"id": "HueyAnswerPhoneNiteText", "line": 22, "en": ["\ttext \"Yeah, this is\""], "de": ["\ttext \"Ahoi, hier ist\""]},
+  {"id": "HueyAnswerPhoneNiteText", "line": 25, "en": ["\ttext \".\""], "de": ["\ttext \"!\""]},
+  {"id": "HueyAnswerPhoneNiteText", "line": 27, "en": ["\tpara \"Huh? What's up\""], "de": ["\tpara \"Was gibt's,\""]},
+  {"id": "HueyGreetText", "line": 32, "en": ["\ttext \"Yo, <PLAYER>!\"", "\tline \"You awake?\""], "de": ["\ttext \"Ahoi, <PLAYER>!\"", "\tline \"Schon wach?\""]},
+  {"id": "HueyGreetText", "line": 35, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "HueyGreetText", "line": 38, "en": ["\tline \"How's it going?\""], "de": ["\tline \"Wie geht's dir?\""]},
+  {"id": "HueyGreetDayText", "line": 42, "en": ["\ttext \"Yo, <PLAYER>! You\"", "\tline \"free right now?\""], "de": ["\ttext \"Ahoi, <PLAYER>!\"", "\tline \"Hast du Zeit?\""]},
+  {"id": "HueyGreetDayText", "line": 45, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "HueyGreetDayText", "line": 48, "en": ["\tline \"How's it going?\""], "de": ["\tline \"Alles klar?\""]},
+  {"id": "HueyGreetNiteText", "line": 52, "en": ["\ttext \"Yo, <PLAYER>!\"", "\tline \"Were you asleep?\""], "de": ["\ttext \"Ahoi, <PLAYER>!\"", "\tline \"Noch wach?\""]},
+  {"id": "HueyGreetNiteText", "line": 55, "en": ["\tpara \"It's me, \""], "de": ["\tpara \"Hier ist \""]},
+  {"id": "HueyGreetNiteText", "line": 58, "en": ["\tline \"How's it going?\""], "de": ["\tline \"Alles im Lot?\""]}
+]

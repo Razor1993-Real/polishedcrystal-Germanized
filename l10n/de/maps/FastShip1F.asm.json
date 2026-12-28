@@ -1,0 +1,19 @@
+[
+  {"id": "FastShip1FSailor1Script", "line": 70, "en": ["\ttext \"Fast Ship S.S.Aqua\"", "\tline \"is en route to\"", "\tcont \"Vermilion City.\""], "de": ["\ttext \"Die M.S. Aqua ist\"", "\tline \"auf dem Weg nach\"", "\tcont \"Orania City.\""]},
+  {"id": "FastShip1FSailor1Script", "line": 74, "en": ["\tpara \"We will make an\"", "\tline \"announcement when\"", "\tcont \"we arrive.\""], "de": ["\tpara \"Wir melden uns\"", "\tline \"bei der Ankunft.\""]},
+  {"id": "FastShip1FSailor2Script", "line": 124, "en": ["\ttext \"Here's your cabin.\""], "de": ["\ttext \"Hier ist deine\"", "\tline \"Kabine.\""]},
+  {"id": "FastShip1FSailor2Script", "line": 126, "en": ["\tpara \"If your #mon\"", "\tline \"are hurt, take a\"", "\tcont \"nap in the bed.\""], "de": ["\tpara \"Sind deine #mon\"", "\tline \"verletzt? Dann\"", "\tcont \"leg dich kurz\"", "\tcont \"ins Bett.\""]},
+  {"id": "FastShip1FSailor2Script", "line": 130, "en": ["\tpara \"That will heal\"", "\tline \"them.\""], "de": ["\tpara \"Das heilt sie!\""]},
+  {"id": "FastShip1FSailor1Text_ToOlivine", "line": 207, "en": ["\ttext \"Fast Ship S.S.Aqua\"", "\tline \"is en route to\"", "\tcont \"Olivine City.\""], "de": ["\ttext \"Die M.S. Aqua ist\"", "\tline \"auf dem Weg nach\"", "\tcont \"Oliviana City.\""]},
+  {"id": "FastShip1FSailor1Text_ToOlivine", "line": 211, "en": ["\tpara \"We will make an\"", "\tline \"announcement when\"", "\tcont \"we arrive.\""], "de": ["\tpara \"Wir melden uns\"", "\tline \"bei der Ankunft.\""]},
+  {"id": "FastShip1FSailor2Text", "line": 218, "en": ["\ttext \"Here's your cabin.\""], "de": ["\ttext \"Hier ist deine\"", "\tline \"Kabine.\""]},
+  {"id": "FastShip1FSailor2Text", "line": 220, "en": ["\tpara \"You can heal your\"", "\tline \"#mon by taking\"", "\tcont \"a nap in the bed.\""], "de": ["\tpara \"Ein Nickerchen\"", "\tline \"im Bett heilt\"", "\tcont \"deine #mon.\""]},
+  {"id": "FastShip1FSailor2Text", "line": 224, "en": ["\tpara \"The ship will\"", "\tline \"arrive while\"", "\tcont \"you're sleeping.\""], "de": ["\tpara \"Wenn du aufwachst,\"", "\tline \"sind wir da.\""]},
+  {"id": "FastShip1FSailor3Text", "line": 230, "en": ["\ttext \"The passengers are\"", "\tline \"all trainers.\""], "de": ["\ttext \"Alle Gäste sind\"", "\tline \"Trainer.\""]},
+  {"id": "FastShip1FSailor3Text", "line": 233, "en": ["\tpara \"They're all itch-\"", "\tline \"ing to battle in\"", "\tcont \"their cabins.\""], "de": ["\tpara \"Sie warten\"", "\tline \"in ihren Kabinen\"", "\tcont \"schon ganz\"", "\tcont \"gespannt auf\"", "\tcont \"einen Kampf!\""]},
+  {"id": "FastShip1FGrandpaText", "line": 239, "en": ["\ttext \"Whoa! Excuse me.\"", "\tline \"I was in a hurry!\""], "de": ["\ttext \"Hoppla! Verzeih\"", "\tline \"bitte die Eile!\""]},
+  {"id": "FastShip1FGrandpaText", "line": 242, "en": ["\tpara \"My granddaughter\"", "\tline \"is missing!\""], "de": ["\tpara \"Meine Enkelin ist\"", "\tline \"verschwunden! Sie\"", "\tcont \"ist noch so klein…\""]},
+  {"id": "FastShip1FGrandpaText", "line": 245, "en": ["\tpara \"She's just a wee\"", "\tline \"girl. If you see\"", "", "\tpara \"her, please let me\"", "\tline \"know!\""], "de": ["\tpara \"Sag mir bitte\"", "\tline \"Bescheid, wenn du\"", "\tcont \"sie siehst!\""]},
+  {"id": "FastShip1FSailor1Text_InOlivine", "line": 253, "en": ["\ttext \"Fast Ship S.S.Aqua\"", "\tline \"has arrived in\"", "\tcont \"Olivine City.\""], "de": ["\ttext \"Die M.S. Aqua legt\"", "\tline \"in Oliviana City\"", "\tcont \"an.\""]},
+  {"id": "FastShip1FSailor1Text_InVermilion", "line": 259, "en": ["\ttext \"Fast Ship S.S.Aqua\"", "\tline \"has arrived in\"", "\tcont \"Vermilion City.\""], "de": ["\ttext \"Die M.S. Aqua legt\"", "\tline \"in Orania City an.\""]}
+]

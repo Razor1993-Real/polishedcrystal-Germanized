@@ -1,0 +1,6 @@
+[
+  {"id": "CeruleanBerryPowderHouseGrampsScript.Text2", "line": 30, "en": ["\ttext \"Concocting med-\"", "\tline \"icines was a\"", "\tcont \"rewarding job,\""], "de": ["\ttext \"Es hat mir Freude\"", "\tline \"gemacht, Medizin\"", "\tcont \"herzustellen.\""]},
+  {"id": "CeruleanBerryPowderHouseGrampsScript.Text2", "line": 34, "en": ["\tpara \"but I deserve a\"", "\tline \"break.\""], "de": ["\tpara \"Aber jetzt habe\"", "\tline \"ich mir eine Pause\"", "\tcont \"verdient.\""]},
+  {"id": "CeruleanBerryPowderHouseGrampsScript.Text1", "line": 39, "en": ["\ttext \"Berry Powder?\"", "\tline \"Sorry, kid, I'm\"", "\tcont \"retired now.\""], "de": ["\ttext \"Beerenpulver?\"", "\tline \"Tut mir leid,\"", "\tcont \"ich bin jetzt\"", "\tcont \"im Ruhestand.\""]},
+  {"id": "CeruleanBerryPowderHouseGrampsScript.Text1", "line": 43, "en": ["\tpara \"I do have this\"", "\tline \"left over…\""], "de": ["\tpara \"Das hier hab ich\"", "\tline \"aber noch übrig…\""]}
+]

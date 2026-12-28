@@ -1,0 +1,6 @@
+[
+  {"id": "RocketHideoutB2FHexManiacCoryn", "line": 27, "en": ["\ttext \"Team Mystic could\"", "\tline \"use more talents\"", "\tcont \"like yours.\""], "de": ["\ttext \"Team Weisheit\"", "\tline \"könnte mehr\"", "\tcont \"Talente wie dich\"", "\tcont \"gebrauchen.\""]},
+  {"id": "RocketHideoutB2FHexManiacCoryn.SeenText", "line": 33, "en": ["\ttext \"You might have\"", "\tline \"potential for\"", "\tcont \"Team Mystic.\""], "de": ["\ttext \"Vielleicht hast\"", "\tline \"du das Zeug\"", "\tcont \"für Team Weisheit.\""]},
+  {"id": "RocketHideoutB2FHexManiacCoryn.SeenText", "line": 37, "en": ["\tpara \"Let me test your\"", "\tline \"limits.\""], "de": ["\tpara \"Mal sehen,\"", "\tline \"wo deine\"", "\tcont \"Grenzen liegen.\""]},
+  {"id": "RocketHideoutB2FHexManiacCoryn.BeatenText", "line": 42, "en": ["\ttext \"Squared away…\""], "de": ["\ttext \"Eiskalt\"", "\tline \"abserviert…\""]}
+]

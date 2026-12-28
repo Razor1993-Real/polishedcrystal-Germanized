@@ -1,0 +1,6 @@
+[
+  {"id": "Pokedex_AreaTypeLists", "line": 4, "en": ["\tli \"Morning\"", "\tli \"Day\"", "\tli \"Night\"", "\tli \"Surfing\"", "\tli \"Old Rod\"", "\tli \"Good Rod\"", "\tli \"Super Rod\"", "\tli \"Headbutt\""], "de": ["\tli \"Morgens\"", "\tli \"Tagsüber\"", "\tli \"Nachts\"", "\tli \"Surfer\"", "\tli \"Angel\"", "\tli \"Profiangel\"", "\tli \"Superangel\"", "\tli \"Kopfnuss\""]},
+  {"id": "Pokedex_AreaTypeLists", "line": 13, "en": ["\tli \"Rock Smash\""], "de": ["\tli \"Zertrümm.\""]},
+  {"id": "Pokedex_AreaTypeLists", "line": 15, "en": ["\tli \"Brick Break\""], "de": ["\tli \"Durchbruch\""]},
+  {"id": "Pokedex_AreaTypeLists", "line": 17, "en": ["\tli \"Bug Contest\"", "\tli \"Roaming\""], "de": ["\tli \"Käferturnier\"", "\tli \"Wanderer\""]}
+]

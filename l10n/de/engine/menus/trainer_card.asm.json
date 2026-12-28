@@ -1,0 +1,4 @@
+[
+  {"id": "TrainerCard_PrintTopHalfOfCard.Top_Headings", "line": 347, "en": ["\tdb     \" Money@\""], "de": ["\tdb     \" Geld@\""]},
+  {"id": "TrainerCard_Page1_PrintDexCaught_GameTime.Dex_PlayTime_BP", "line": 414, "en": ["\tnext \"Play Time\"", "\tnext \"Battle Pts\"", "\tnext \"          Badges\""], "de": ["\tnext \"Spielzeit\"", "\tnext \"Gewinnpkt.\"", "\tnext \"          Orden\""]}
+]

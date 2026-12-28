@@ -1,0 +1,14 @@
+[
+  {"id": "TrainerHouseB1FIntroText", "line": 162, "en": ["\ttext \"Hi. Welcome to our\"", "\tline \"Training Hall.\""], "de": ["\ttext \"Hallo! Willkommen\"", "\tline \"in unserer\"", "\tcont \"Übungshalle.\""]},
+  {"id": "TrainerHouseB1FIntroText", "line": 165, "en": ["\tpara \"You may battle a\"", "\tline \"trainer once per\"", "\tcont \"day.\""], "de": ["\tpara \"Einmal am Tag\"", "\tline \"kannst du hier\"", "\tcont \"gegen einen\"", "\tcont \"Trainer antreten.\""]},
+  {"id": "TrainerHouseB1FYourOpponentIsText", "line": 171, "en": ["\ttext_ram wStringBuffer3"], "de": ["\ttext \"Heute kämpfst du\"", "\tline \"gegen \"", "\ttext_ram wStringBuffer3"]},
+  {"id": "TrainerHouseB1FYourOpponentIsText", "line": 172, "en": ["\ttext \" is your\"", "\tline \"opponent today.\""], "de": ["\ttext \".\""]},
+  {"id": "TrainerHouseB1FAskWantToBattleText", "line": 177, "en": ["\ttext \"Would you like to\"", "\tline \"battle?\""], "de": ["\ttext \"Möchtest du\"", "\tline \"kämpfen?\""]},
+  {"id": "TrainerHouseB1FGoRightInText", "line": 182, "en": ["\ttext \"Please go right\"", "\tline \"through.\"", "", "\tpara \"You may begin\"", "\tline \"right away.\""], "de": ["\ttext \"Geh nur durch. Du\"", "\tline \"kannst sofort\"", "\tcont \"anfangen.\""]},
+  {"id": "TrainerHouseB1FPleaseComeAgainText", "line": 190, "en": ["\ttext \"Sorry. Only those\"", "\tline \"trainers who will\"", "", "\tpara \"be battling are\"", "\tline \"allowed to go in.\""], "de": ["\ttext \"Tut mir leid. Nur\"", "\tline \"wer auch kämpft,\"", "\tcont \"darf hinein.\""]},
+  {"id": "TrainerHouseB1FSecondChallengeDeniedText", "line": 198, "en": ["\ttext \"I'm sorry.\"", "\tline \"This would be your\""], "de": ["\ttext \"Tut mir leid,\"", "\tline \"du hast heute\"", "\tcont \"schon gekämpft.\""]},
+  {"id": "TrainerHouseB1FSecondChallengeDeniedText", "line": 201, "en": ["\tpara \"second time today.\"", "\tline \"You're permitted\"", "", "\tpara \"to enter just once\"", "\tline \"a day.\""], "de": ["\tpara \"Du darfst nur\"", "\tline \"einmal am Tag\"", "\tcont \"antreten.\""]},
+  {"id": "TrainerHouseB1FOpponentBeatenText", "line": 209, "en": ["\ttext \"I lost…\"", "\tline \"Darn…\""], "de": ["\ttext \"Ich habe verloren…\"", "\tline \"Mist…\""]},
+  {"id": "TrainerHouseB1FOpponentBeforeText", "line": 214, "en": ["\ttext \"I traveled out\"", "\tline \"here just so I\"", "\tcont \"could battle you.\""], "de": ["\ttext \"Ich bin extra\"", "\tline \"hergereist,\"", "\tcont \"um gegen dich\"", "\tcont \"zu kämpfen.\""]},
+  {"id": "TrainerHouseB1FEarnedBattlePointText", "line": 220, "en": ["\ttext \"<PLAYER> earned\"", "\tline \"1 BP!\""], "de": ["\ttext \"<PLAYER> erhält\"", "\tline \"1 GP!\""]}
+]

@@ -1,0 +1,15 @@
+[
+  {"id": "RalphAskNumber1Text", "line": 2, "en": ["\ttext \"Don't young people\"", "\tline \"fish anymore?\""], "de": ["\ttext \"Geht ihr jungen\"", "\tline \"Leute heute gar\"", "\tcont \"nicht mehr angeln?\""]},
+  {"id": "RalphAskNumber1Text", "line": 5, "en": ["\tpara \"I've seen rare\"", "\tline \"#mon while I've\"", "\tcont \"been fishing…\""], "de": ["\tpara \"Dabei habe ich\"", "\tline \"beim Angeln\"", "\tcont \"schon seltene\"", "\tcont \"#mon gesehen…\""]},
+  {"id": "RalphAskNumber1Text", "line": 9, "en": ["\tpara \"You young people\"", "\tline \"like that, right?\""], "de": ["\tpara \"Auf so was steht\"", "\tline \"ihr Jungspunde\"", "\tcont \"doch, oder?\""]},
+  {"id": "RalphAskNumber1Text", "line": 12, "en": ["\tpara \"Want to trade\"", "\tline \"phone numbers?\"", "", "\tpara \"I'll let you know\"", "\tline \"if I see anything.\""], "de": ["\tpara \"Tauschen wir\"", "\tline \"Nummern? Ich rufe\"", "\tcont \"dich an, wenn ich\"", "\tcont \"etwas entdecke.\""]},
+  {"id": "RalphAskNumber2Text", "line": 20, "en": ["\ttext \"Hm? So you do want\"", "\tline \"me to phone if I\"", "\tcont \"see rare #mon?\""], "de": ["\ttext \"Ich soll dich also\"", "\tline \"anrufen, wenn ich\"", "\tcont \"seltene #mon\"", "\tcont \"sehe?\""]},
+  {"id": "RalphNumberAcceptedText", "line": 26, "en": ["\ttext \"Yep, phone if I\"", "\tline \"see rare #mon.\""], "de": ["\ttext \"Alles klar,\"", "\tline \"ich rufe an,\""]},
+  {"id": "RalphNumberAcceptedText", "line": 29, "en": ["\tpara \"Don't worry, I\"", "\tline \"won't forget!\""], "de": ["\tpara \"wenn ich seltene\"", "\tline \"#mon sehe.\"", "", "\tpara \"Keine Sorge, ich\"", "\tline \"vergesse es nicht!\""]},
+  {"id": "RalphNumberDeclinedText", "line": 34, "en": ["\ttext \"Oh…\"", "\tline \"My own kids won't\""], "de": ["\ttext \"Ach… Selbst\"", "\tline \"meine eigenen\""]},
+  {"id": "RalphNumberDeclinedText", "line": 37, "en": ["\tpara \"even give me their\"", "\tline \"phone numbers…\""], "de": ["\tpara \"Kinder geben mir\"", "\tline \"ihre Nummer nicht…\""]},
+  {"id": "RalphNumberDeclinedText", "line": 40, "en": ["\tpara \"Is that how young\"", "\tline \"people are today?\""], "de": ["\tpara \"Sind junge Leute\"", "\tline \"heute alle so?\""]},
+  {"id": "RalphPhoneFullText", "line": 45, "en": ["\ttext \"Your phone's\"", "\tline \"memory is full.\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist schon voll!\""]},
+  {"id": "RalphPhoneFullText", "line": 48, "en": ["\tpara \"It seems that\"", "\tline \"young people all\"", "\tcont \"have #gear.\""], "de": ["\tpara \"Ihr jungen Leute\"", "\tline \"habt wohl alle\"", "\tcont \"einen #Com.\""]},
+  {"id": "RalphRematchText", "line": 54, "en": ["\ttext \"Hey, kid!\"", "", "\tpara \"No losing for me\"", "\tline \"this day!\""], "de": ["\ttext \"Na, du Jungspund!\"", "\tline \"Heute verliere\"", "\tcont \"ich nicht!\""]}
+]

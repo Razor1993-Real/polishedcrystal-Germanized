@@ -1,0 +1,5 @@
+[
+  {"id": "Route36RuinsOfAlphGateOfficerText", "line": 21, "en": ["\ttext \"Don't you wonder\"", "\tline \"who'd make some-\"", "\tcont \"thing like this?\"", "\tcont \"And why?\""], "de": ["\ttext \"Fragst du dich\"", "\tline \"auch, wer so etwas\"", "\tcont \"gebaut hat? Und\"", "\tcont \"warum?\""]},
+  {"id": "Route36RuinsOfAlphGateGrampsText", "line": 28, "en": ["\ttext \"Did you see that\"", "\tline \"strange tree in\"", "\tcont \"the road?\""], "de": ["\ttext \"Hast du diesen\"", "\tline \"merkwürdigen Baum\"", "\tcont \"auf der Straße\"", "\tcont \"gesehen?\""]},
+  {"id": "Route36RuinsOfAlphGateGrampsText", "line": 32, "en": ["\tpara \"That may explain\"", "\tline \"why fewer people\"", "", "\tpara \"are visiting the\"", "\tline \"Ruins of Alph.\""], "de": ["\tpara \"Vielleicht\"", "\tline \"besuchen deshalb\"", "\tcont \"immer weniger\"", "\tcont \"Leute die\"", "\tcont \"Alph-Ruinen.\""]}
+]

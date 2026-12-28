@@ -1,0 +1,12 @@
+[
+  {"id": "GoldenrodDeptStore1FReceptionistText", "line": 24, "en": ["\ttext \"Welcome to Golden-\"", "\tline \"rod Dept.Store.\""], "de": ["\ttext \"Willkommen im\"", "\tline \"Kaufhaus von\"", "\tcont \"Dukatia City!\""]},
+  {"id": "GoldenrodDeptStore1FGentlemanText", "line": 29, "en": ["\ttext \"The Dept.Store\"", "\tline \"has a decent se-\"", "\tcont \"lection.\""], "de": ["\ttext \"Die Auswahl hier\"", "\tline \"ist ganz gut.\""]},
+  {"id": "GoldenrodDeptStore1FGentlemanText", "line": 33, "en": ["\tpara \"But some items\"", "\tline \"are only available\"", "", "\tpara \"as Game Corner\"", "\tline \"prizes.\""], "de": ["\tpara \"Aber manche Items\"", "\tline \"gibt es nur als\"", "\tcont \"Preise in der\"", "\tcont \"Spielhalle.\""]},
+  {"id": "GoldenrodDeptStore1FPokefanFText", "line": 41, "en": ["\ttext \"I'm raring to shop\"", "\tline \"again today!\""], "de": ["\ttext \"Heute kaufe ich\"", "\tline \"wieder kräftig\"", "\tcont \"ein!\""]},
+  {"id": "GoldenrodDeptStore1FBugCatcherText", "line": 46, "en": ["\ttext \"Mom's good at\"", "\tline \"bargain hunting.\""], "de": ["\ttext \"Mama findet immer\"", "\tline \"die besten\"", "\tcont \"Schnäppchen.\""]},
+  {"id": "GoldenrodDeptStore1FBugCatcherText", "line": 49, "en": ["\tpara \"She always buys\"", "\tline \"stuff at lower\"", "\tcont \"prices.\""], "de": ["\tpara \"Sie kriegt alles\"", "\tline \"billiger!\""]},
+  {"id": "GoldenrodDeptStore1FDirectoryText", "line": 55, "en": ["\ttext \"1F Service Counter\""], "de": ["\ttext \"EG    Information\"", "\tline \"1. OG Trainermarkt\""]},
+  {"id": "GoldenrodDeptStore1FDirectoryText", "line": 57, "en": ["\tpara \"2F Trainer's\"", "\tline \"   Market\""], "de": ["\tpara \"2. OG Kampfbedarf\"", "\tline \"3. OG Apotheke\""]},
+  {"id": "GoldenrodDeptStore1FDirectoryText", "line": 60, "en": ["\tpara \"3F Battle\"", "\tline \"   Collection\""], "de": ["\tpara \"4. OG TM-Ecke\"", "\tline \"5. OG Ruhezone\""]},
+  {"id": "GoldenrodDeptStore1FDirectoryText", "line": 63, "en": ["\tpara \"4F Medicine Box\"", "", "\tpara \"5F TM Corner\"", "", "\tpara \"6F Tranquil Square\"", "", "\tpara \"Rooftop Lookout\""], "de": ["\tpara \"Dach  Fernrohre\""]}
+]

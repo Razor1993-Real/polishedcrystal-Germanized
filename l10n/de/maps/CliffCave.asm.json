@@ -1,0 +1,6 @@
+[
+  {"id": "GenericTrainerGruntM22", "line": 27, "en": ["\ttext \"No wonder you\"", "\tline \"were able to\"", "\tcont \"reach here.\""], "de": ["\ttext \"Kein Wunder, dass\"", "\tline \"du es bis hierher\"", "\tcont \"geschafft hast.\""]},
+  {"id": "GruntM22SeenText", "line": 33, "en": ["\ttext \"Hey! You got past\"", "\tline \"the guards!\""], "de": ["\ttext \"He! Du bist an den\"", "\tline \"Wachen\"", "\tcont \"vorbeigekommen!\""]},
+  {"id": "GruntM22BeatenText", "line": 38, "en": ["\ttext \"Aieee!\""], "de": ["\ttext \"Aaaah!\""]},
+  {"id": "CliffCaveRocketText", "line": 42, "en": ["\ttext \"Don't just wander\"", "\tline \"around during a\"", "\tcont \"Team Rocket\"", "\tcont \"operation!\""], "de": ["\ttext \"Wenn Team Rocket\"", "\tline \"im Einsatz ist,\"", "\tcont \"hast du hier\"", "\tcont \"nichts zu suchen!\""]}
+]

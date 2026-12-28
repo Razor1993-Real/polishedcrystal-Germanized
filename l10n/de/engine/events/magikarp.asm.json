@@ -1,0 +1,4 @@
+[
+  {"id": "PrintMagikarpLength", "line": 92, "en": ["\tld [hl], '.' ; no-optimize *hl++|*hl-- = N"], "de": ["\tld [hl], ',' ; no-optimize *hl++|*hl-- = N"]},
+  {"id": "PrintMagikarpLength", "line": 94, "index": 0, "count": 3, "en": ["\tld [hli], a"], "de": ["\tld [hli], a", "\tld a, ' '", "\tld [hli], a"]}
+]

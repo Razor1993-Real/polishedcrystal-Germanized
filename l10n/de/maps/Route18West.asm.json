@@ -1,0 +1,6 @@
+[
+  {"id": "GenericTrainerBikerCharles", "line": 36, "en": ["\ttext \"Reckless driving\"", "\tline \"causes accidents!\"", "\tcont \"Take it easy!\""], "de": ["\ttext \"Wer rast, baut\"", "\tline \"leicht einen\"", "\tcont \"Unfall!\"", "", "\tpara \"Lass es ruhig\"", "\tline \"angehen!\""]},
+  {"id": "BikerCharlesSeenText", "line": 42, "en": ["\ttext \"We're fearless\"", "\tline \"highway stars!\""], "de": ["\ttext \"Wir sind die\"", "\tline \"furchtlosen Helden\"", "\tcont \"des Radwegs!\""]},
+  {"id": "BikerCharlesBeatenText", "line": 47, "en": ["\ttext \"Arrrgh! Crash and\"", "\tline \"burn!\""], "de": ["\ttext \"Aaargh! Voll auf\"", "\tline \"die Nase!\""]},
+  {"id": "Route18WestBikeWarningText", "line": 52, "en": ["\ttext \"You have to be on\"", "\tline \"a Bicycle to go\"", "\tcont \"on Cycling Road!\""], "de": ["\ttext \"Steig erst aufs\"", "\tline \"Fahrrad! Sonst\"", "\tcont \"darfst du nicht\"", "\tcont \"auf den Radweg!\""]}
+]

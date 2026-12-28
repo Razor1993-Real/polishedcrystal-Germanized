@@ -1,0 +1,22 @@
+[
+  {"id": "GenericTrainerRocketScientistJed", "line": 550, "en": ["\ttext \"All right. I'll\"", "\tline \"divulge a secret\"", "\tcont \"about our hideout.\""], "de": ["\ttext \"Na gut. Ich\"", "\tline \"verrate dir ein\"", "\tcont \"Geheimnis über\"", "\tcont \"unser Versteck.\""]},
+  {"id": "GenericTrainerRocketScientistJed", "line": 554, "en": ["\tpara \"That thing on the\"", "\tline \"floor up ahead is\"", "\tcont \"a warp panel.\""], "de": ["\tpara \"Das Feld da vorn\"", "\tline \"auf dem Boden ist\"", "\tcont \"ein Teleporter.\""]},
+  {"id": "GenericTrainerRocketScientistJed", "line": 558, "en": ["\tpara \"If you step on it,\"", "\tline \"you'll be warped\"", "", "\tpara \"back to the en-\"", "\tline \"trance.\""], "de": ["\tpara \"Trittst du drauf,\"", "\tline \"landest du wieder\"", "\tcont \"am Eingang.\""]},
+  {"id": "GenericTrainerGruntM16", "line": 568, "en": ["\ttext \"I don't even know\"", "\tline \"where the traps\"", "\tcont \"are planted.\""], "de": ["\ttext \"Nicht mal ich\"", "\tline \"weiß, wo die\"", "\tcont \"Fallen sind.\""]},
+  {"id": "GenericTrainerGruntM16", "line": 572, "en": ["\tpara \"You'll just have\"", "\tline \"to collect your\"", "\tcont \"courage and walk.\""], "de": ["\tpara \"Nimm all deinen\"", "\tline \"Mut zusammen und\"", "\tcont \"geh einfach los.\""]},
+  {"id": "TeamRocketBaseB1FSecurityCamera", "line": 580, "en": ["\ttext \"It's a Persian\"", "\tline \"statue…\""], "de": ["\ttext \"Eine Statue von\"", "\tline \"Snobilikat…\""]},
+  {"id": "TeamRocketBaseB1FSecurityCamera", "line": 583, "en": ["\tpara \"Its eyes are oddly\"", "\tline \"shiny.\""], "de": ["\tpara \"Ihre Augen glänzen\"", "\tline \"seltsam.\""]},
+  {"id": "TeamRocketBaseB1FSecretSwitch.SecretSwitchOff", "line": 606, "en": ["\ttext \"The switch is\"", "\tline \"turned off.\""], "de": ["\ttext \"Der Schalter\"", "\tline \"steht auf “Aus”.\""]},
+  {"id": "CameraGrunt1SeenText", "line": 699, "en": ["\ttext \"Hey!\"", "\tline \"Intruder alert!\""], "de": ["\ttext \"Hey! Eindringling!\"", "\tline \"Alarm!\""]},
+  {"id": "CameraGrunt1BeatenText", "line": 704, "en": ["\ttext \"Dang… I failed…\""], "de": ["\ttext \"Mist… Ich habe\"", "\tline \"versagt…\""]},
+  {"id": "CameraGrunt2SeenText", "line": 708, "en": ["\ttext \"It's my turn!\"", "\tline \"There's no escape!\""], "de": ["\ttext \"Ich bin dran! Es\"", "\tline \"gibt kein\"", "\tcont \"Entkommen!\""]},
+  {"id": "CameraGrunt2BeatenText", "line": 713, "en": ["\ttext \"Surveillance cams\"", "\tline \"are in the #mon\"", "\tcont \"statues.\""], "de": ["\ttext \"In den\"", "\tline \"#mon-Statuen\"", "\tcont \"stecken Kameras.\""]},
+  {"id": "CameraGrunt2BeatenText", "line": 717, "en": ["\tpara \"We'll keep appear-\"", "\tline \"ing until you trip\"", "\tcont \"a secret switch.\""], "de": ["\tpara \"Wir kommen immer\"", "\tline \"wieder, bis du\"", "\tcont \"einen geheimen\"", "\tcont \"Schalter\"", "\tcont \"betätigst.\""]},
+  {"id": "RocketScientistJedSeenText", "line": 723, "en": ["\ttext \"This was once a\"", "\tline \"ninja hideout.\""], "de": ["\ttext \"Das hier\"", "\tline \"war mal ein\"", "\tcont \"Ninja-Versteck.\""]},
+  {"id": "RocketScientistJedSeenText", "line": 726, "en": ["\tpara \"There are traps to\"", "\tline \"confound intruders\"", "\tcont \"like you.\""], "de": ["\tpara \"Überall lauern\"", "\tline \"Fallen, die\"", "\tcont \"Eindringlinge\"", "\tcont \"wie dich in die\"", "\tcont \"Irre führen.\""]},
+  {"id": "RocketScientistJedBeatenText", "line": 732, "en": ["\ttext \"I get it…\""], "de": ["\ttext \"Ich hab's…\""]},
+  {"id": "GruntM16SeenText", "line": 736, "en": ["\ttext \"Heheh. Feeling\"", "\tline \"lucky, punk?\""], "de": ["\ttext \"Hehe. Na, willst\"", "\tline \"du dein Glück\"", "\tcont \"versuchen?\""]},
+  {"id": "GruntM16SeenText", "line": 739, "en": ["\tpara \"Go ahead, take\"", "\tline \"another step.\"", "", "\tpara \"We've got traps\"", "\tline \"set in the floor!\""], "de": ["\tpara \"Nur zu, noch einen\"", "\tline \"Schritt! Im Boden\"", "\tcont \"stecken Fallen!\""]},
+  {"id": "GruntM16BeatenText", "line": 747, "en": ["\ttext \"Kaboom!\""], "de": ["\ttext \"Kawumm!\""]},
+  {"id": "TeamRocketBaseB1FSecretSwitchText", "line": 752, "en": ["\ttext \"A secret switch!\"", "\tline \"Better press it.\""], "de": ["\ttext \"Ein\"", "\tline \"Geheimschalter! Du\"", "\tcont \"drückst ihn.\""]}
+]

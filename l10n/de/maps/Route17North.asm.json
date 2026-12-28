@@ -1,0 +1,9 @@
+[
+  {"id": "OfficerfJamieSeenText", "line": 43, "en": ["\ttext \"Hey you! Are you\"", "\tline \"causing trouble?\""], "de": ["\ttext \"He, du! Machst du\"", "\tline \"hier Ärger?\""]},
+  {"id": "OfficerfJamieBeatenText", "line": 48, "en": ["\ttext \"Hmph!\""], "de": ["\ttext \"Hmpf!\""]},
+  {"id": "OfficerfJamieAfterText", "line": 52, "en": ["\ttext \"Riding around late\"", "\tline \"at night just\"", "\tcont \"looks suspicious.\""], "de": ["\ttext \"Wer so spät noch\"", "\tline \"mit dem Rad\"", "\tcont \"herumfährt, macht\"", "\tcont \"sich verdächtig.\""]},
+  {"id": "OfficerfJamieDaytimeText", "line": 58, "en": ["\ttext \"Bikers and\"", "\tline \"Roughnecks like\""], "de": ["\ttext \"Auf dem Radweg\"", "\tline \"machen Biker und\"", "\tcont \"Raufbolde gern\"", "\tcont \"Ärger.\""]},
+  {"id": "OfficerfJamieDaytimeText", "line": 61, "en": ["\tpara \"to make trouble\"", "\tline \"on this road.\"", "", "\tpara \"Don't you get\"", "\tline \"involved, got it?\""], "de": ["\tpara \"Lass dich bloß\"", "\tline \"nicht mit ihnen\"", "\tcont \"ein, verstanden?\""]},
+  {"id": "CyclingRoadSignText", "line": 69, "en": ["\ttext \"Cycling Road\""], "de": ["\ttext \"Radweg\""]},
+  {"id": "CyclingRoadSignText", "line": 71, "en": ["\tpara \"Downhill coasting\"", "\tline \"all the way!\""], "de": ["\tpara \"Einfach rollen\"", "\tline \"lassen! Es geht\"", "\tcont \"nur bergab!\""]}
+]

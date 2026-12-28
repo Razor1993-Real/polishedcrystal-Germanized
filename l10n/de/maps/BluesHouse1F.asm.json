@@ -1,0 +1,20 @@
+[
+  {"id": "DaisyScript", "line": 23, "en": ["\tiftruefwd .After"], "de": ["\tiftrue .After"]},
+  {"id": "DaisyScript", "line": 26, "en": ["\ttext \"Daisy: Hi! My kid\"", "\tline \"brother is the Gym\""], "de": ["\ttext \"Sarah: Hi! Mein\"", "\tline \"kleiner Bruder\"", "\tcont \"ist Arenaleiter\"", "\tcont \"in Vertania City.\""]},
+  {"id": "DaisyScript", "line": 29, "en": ["\tpara \"Leader in Viridian\"", "\tline \"City.\"", "", "\tpara \"But he goes out\"", "\tline \"of town so often,\"", "", "\tpara \"it causes problems\"", "\tline \"for the trainers.\""], "de": ["\tpara \"Er ist aber so oft\"", "\tline \"verreist, dass die\"", "\tcont \"Trainer ihn kaum\"", "\tcont \"mal antreffen.\""]},
+  {"id": "DaisyScript.Massage", "line": 49, "en": ["\tifequalfwd 1, .EggMassage"], "de": ["\tifequal 1, .EggMassage"]},
+  {"id": "DaisyScript.Massage", "line": 67, "en": ["\ttext \"Daisy: There you\"", "\tline \"go! All done.\""], "de": ["\ttext \"Sarah: So, fertig!\""]},
+  {"id": "DaisyScript.Massage", "line": 70, "en": ["\tpara \"See? Doesn't it\"", "\tline \"look nice?\"", "", "\tpara \"It's such a cute\"", "\tline \"#mon.\""], "de": ["\tpara \"Sieht es nicht\"", "\tline \"hübsch aus?\"", "\tcont \"Was für ein süßes\"", "\tcont \"#mon!\""]},
+  {"id": "DaisyScript.IntroText", "line": 78, "en": ["\ttext \"Daisy: Hi! Good\"", "\tline \"timing. I'm about\"", "\tcont \"to have some tea.\""], "de": ["\ttext \"Sarah: Hi!\"", "\tline \"Du kommst genau\"", "\tcont \"richtig zum Tee.\""]},
+  {"id": "DaisyScript.IntroText", "line": 82, "en": ["\tpara \"Would you like to\"", "\tline \"join me?\""], "de": ["\tpara \"Trinkst du eine\"", "\tline \"Tasse mit mir?\""]},
+  {"id": "DaisyScript.IntroText", "line": 85, "en": ["\tpara \"Oh, your #mon\"", "\tline \"are a bit dirty.\""], "de": ["\tpara \"Oh, deine #mon\"", "\tline \"sind ja etwas\"", "\tcont \"schmutzig.\""]},
+  {"id": "DaisyScript.IntroText", "line": 88, "en": ["\tpara \"Would you like me\"", "\tline \"to groom one?\""], "de": ["\tpara \"Soll ich\"", "\tline \"eins davon\"", "\tcont \"herausputzen?\""]},
+  {"id": "DaisyScript.After", "line": 95, "en": ["\ttext \"Daisy: I always\"", "\tline \"have tea around\""], "de": ["\ttext \"Sarah: Um 15 Uhr\"", "\tline \"ist bei mir immer\"", "\tcont \"Teezeit.\""]},
+  {"id": "DaisyScript.After", "line": 98, "en": ["\tpara \"this time. Come\"", "\tline \"join me.\""], "de": ["\tpara \"Setz dich doch\"", "\tline \"zu mir!\""]},
+  {"id": "DaisyScript.NoMassage", "line": 105, "en": ["\ttext \"Daisy: You don't\"", "\tline \"want to have one\""], "de": ["\ttext \"Sarah: Du möchtest\"", "\tline \"keins herausputzen\"", "\tcont \"lassen?\""]},
+  {"id": "DaisyScript.NoMassage", "line": 108, "en": ["\tpara \"groomed? OK, we'll\"", "\tline \"just have tea.\""], "de": ["\tpara \"Na gut, dann\"", "\tline \"trinken wir\"", "\tcont \"einfach Tee.\""]},
+  {"id": "DaisyScript.QuestionText", "line": 113, "en": ["\ttext \"Daisy: Which one\"", "\tline \"should I groom?\""], "de": ["\ttext \"Sarah: Welches\"", "\tline \"soll ich\"", "\tcont \"herausputzen?\""]},
+  {"id": "DaisyScript.OkayText", "line": 118, "en": ["\ttext \"Daisy: OK, I'll\"", "\tline \"get it looking\"", "\tcont \"nice in no time.\""], "de": ["\ttext \"Sarah: Gut, gleich\"", "\tline \"sieht es wieder\"", "\tcont \"hübsch aus!\""]},
+  {"id": "DaisyScript.LooksContentText", "line": 125, "en": ["\ttext \" looks\"", "\tline \"content.\""], "de": ["\ttext \" sieht\"", "\tline \"zufrieden aus.\""]},
+  {"id": "DaisyScript.EggMassage", "line": 132, "en": ["\ttext \"Daisy: Oh, sorry.\"", "\tline \"I honestly can't\"", "\tcont \"groom an Egg.\""], "de": ["\ttext \"Sarah: Oh,\"", "\tline \"tut mir leid.\"", "", "\tpara \"Ein Ei kann ich\"", "\tline \"nun wirklich nicht\"", "\tcont \"herausputzen.\""]}
+]

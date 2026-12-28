@@ -1,0 +1,15 @@
+[
+  {"id": "DayOfWeekSiblingsHousePokedexText1", "line": 31, "en": ["\ttext \"There's something\"", "\tline \"written here.\"", "", "\tpara \"Read it?\""], "de": ["\ttext \"Hier steht etwas\"", "\tline \"geschrieben.\"", "\tcont \"Lesen?\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText2", "line": 38, "en": ["\ttext \"To my brothers and\"", "\tline \"sisters:\""], "de": ["\ttext \"Liebe Geschwister!\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText2", "line": 41, "en": ["\tpara \"We take pride in\"", "\tline \"serving #mon\"", "\tcont \"trainers.\""], "de": ["\tpara \"Wir sind stolz\"", "\tline \"darauf,\"", "\tcont \"#mon-Trainern\"", "\tcont \"zu helfen.\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText2", "line": 45, "en": ["\tpara \"When trainers talk\"", "\tline \"to you, give them\"", "\tcont \"something useful.\""], "de": ["\tpara \"Wenn ein Trainer\"", "\tline \"euch anspricht,\"", "\tcont \"gebt ihm etwas\"", "\tcont \"Nützliches.\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText2", "line": 49, "en": ["\tpara \"Love,\"", "\tline \"Monica\""], "de": ["\tpara \"Eure Monja\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText2", "line": 52, "en": ["\tpara \"Keep reading?\""], "de": ["\tpara \"Weiterlesen?\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 56, "en": ["\ttext \"Monday, Monica\""], "de": ["\ttext \"Mo. Monja\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 59, "en": ["\tpara \"Tuesday, Tuscany\""], "de": ["\tpara \"Di. Dietlinde\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 62, "en": ["\tpara \"Wednesday, Wesley\"", "\tline \"Lake of Rage\""], "de": ["\tpara \"Mi. Mitko\"", "\tline \"See des Zorns\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 65, "en": ["\tpara \"Thursday, Arthur\""], "de": ["\tpara \"Do. Donatus\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 68, "en": ["\tpara \"Friday, Frieda\""], "de": ["\tpara \"Fr. Frieda\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 71, "en": ["\tpara \"Saturday, Santos\"", "\tline \"Blackthorn City\""], "de": ["\tpara \"Sa. Samson\"", "\tline \"Ebenholz City\""]},
+  {"id": "DayOfWeekSiblingsHousePokedexText3", "line": 74, "en": ["\tpara \"Sunday, Sunny\""], "de": ["\tpara \"So. Sonnfried\""]}
+]

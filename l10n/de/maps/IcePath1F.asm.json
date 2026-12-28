@@ -1,0 +1,9 @@
+[
+  {"id": "GenericTrainerSkierMaria", "line": 26, "en": ["\ttext \"It took me a while\"", "\tline \"to get comfortable\"", "\tcont \"on skis.\""], "de": ["\ttext \"Es dauerte,\"", "\tline \"bis ich mich\"", "\tcont \"auf Skiern sicher\"", "\tcont \"fühlte.\""]},
+  {"id": "GenericTrainerBoarderStefan", "line": 34, "en": ["\ttext \"I'll keep warm by\"", "\tline \"snowboarding!\""], "de": ["\ttext \"Beim Snowboarden\"", "\tline \"wird mir warm!\""]},
+  {"id": "SkierMariaSeenText", "line": 39, "en": ["\ttext \"Were you admiring\"", "\tline \"my ski technique?\""], "de": ["\ttext \"Hast du meine\"", "\tline \"Skitechnik\"", "\tcont \"bewundert?\""]},
+  {"id": "SkierMariaBeatenText", "line": 44, "en": ["\ttext \"Your battling\"", "\tline \"technique is\"", "\tcont \"admirable!\""], "de": ["\ttext \"Deine Kampftechnik\"", "\tline \"kann sich sehen\"", "\tcont \"lassen!\""]},
+  {"id": "BoarderStefanSeenText", "line": 50, "en": ["\ttext \"Brrr… It's so\"", "\tline \"cold!\""], "de": ["\ttext \"Brrr… Ist\"", "\tline \"das kalt!\""]},
+  {"id": "BoarderStefanSeenText", "line": 53, "en": ["\tpara \"Let's warm up with\"", "\tline \"a #mon battle!\""], "de": ["\tpara \"Wärmen wir\"", "\tline \"uns bei einem\"", "\tcont \"#mon-Kampf auf!\""]},
+  {"id": "BoarderStefanBeatenText", "line": 58, "en": ["\ttext \"This cold is the\"", "\tline \"shame of defeat…\""], "de": ["\ttext \"Diese Kälte… Das\"", "\tline \"ist die Schmach\"", "\tcont \"der Niederlage…\""]}
+]

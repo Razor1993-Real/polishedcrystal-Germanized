@@ -1,0 +1,20 @@
+[
+  {"id": "LarryScript.Done", "line": 61, "en": ["\ttext \"Now, I'd better\"", "\tline \"get back to work.\"", "", "\tpara \"If you'll excuse\"", "\tline \"me.\""], "de": ["\ttext \"Entschuldige mich.\"", "\tline \"Ich sollte jetzt\"", "\tcont \"wieder an die\"", "\tcont \"Arbeit gehen.\""]},
+  {"id": "LarryScript.RewardText", "line": 69, "en": ["\ttext \"For me, the best\"", "\tline \"part of traveling\""], "de": ["\ttext \"Am liebsten\"", "\tline \"probiere ich\"", "\tcont \"auf Reisen\"", "\tcont \"die örtlichen\"", "\tcont \"Spezialitäten.\""]},
+  {"id": "LarryScript.RewardText", "line": 72, "en": ["\tpara \"is trying out the\"", "\tline \"local dishes.\""], "de": ["\tpara \"Das Restaurant\"", "\tline \"nebenan serviert\""]},
+  {"id": "LarryScript.RewardText", "line": 75, "en": ["\tpara \"The restaurant\"", "\tline \"nearby makes a\"", "", "\tpara \"decadent dessert\""], "de": ["\tpara \"ein feines Dessert\""]},
+  {"id": "LarryScript.RewardText", "line": 80, "en": ["\tline \"with Honey.\""], "de": ["\tline \"mit Honig.\""]},
+  {"id": "LarryScript.RewardText", "line": 82, "en": ["\tline \"with Sweet Honey.\""], "de": ["\tline \"mit Süßem Honig.\""]},
+  {"id": "LarryScript.RewardText", "line": 85, "en": ["\tpara \"Let me share some\"", "\tline \"with you.\""], "de": ["\tpara \"Hier, ich gebe dir\"", "\tline \"etwas davon ab.\""]},
+  {"id": "LarryScript.IntroText", "line": 90, "en": ["\ttext \"Hello.\"", "\tline \"I'm Larry.\""], "de": ["\ttext \"Hallo. Ich\"", "\tline \"bin Aoki.\""]},
+  {"id": "LarryScript.IntroText", "line": 93, "en": ["\tpara \"My boss sent me\"", "\tline \"out here on\""], "de": ["\tpara \"Mein Chef hat\"", "\tline \"mich geschäftlich\"", "\tcont \"hierhergeschickt.\""]},
+  {"id": "LarryScript.IntroText", "line": 96, "en": ["\tpara \"business, but I\"", "\tline \"may as well enjoy\""], "de": ["\tpara \"Aber wenn ich\"", "\tline \"schon mal hier\"", "\tcont \"bin, kann ich mir\"", "\tcont \"auch etwas gönnen.\""]},
+  {"id": "LarryScript.IntroText", "line": 99, "en": ["\tpara \"myself while I'm\"", "\tline \"at it.\""], "de": ["\tpara \"Ich habe gerade\"", "\tline \"im Restaurant Oase\"", "\tcont \"im Hotel gegessen.\""]},
+  {"id": "LarryScript.IntroText", "line": 102, "en": ["\tpara \"I just ate at the\"", "\tline \"Oasis Restaurant\"", "\tcont \"in the hotel.\"", "", "\tpara \"It whet my appe-\"", "\tline \"tite for an even\"", "\tcont \"stronger battle.\"", "", "\tpara \"Care to join me?\""], "de": ["\tpara \"Jetzt habe ich\"", "\tline \"Appetit auf einen\"", "\tcont \"kräftigen Kampf.\"", "\tcont \"Wie wär's?\""]},
+  {"id": "LarryScript.RematchText", "line": 114, "en": ["\ttext \"Hello again,\""], "de": ["\ttext \"Guten Tag,\""]},
+  {"id": "LarryScript.RematchText", "line": 117, "en": ["\tpara \"You already faced\"", "\tline \"me, so I doubt\""], "de": ["\tpara \"Wir sind uns ja\"", "\tline \"schon im Kampf\"", "\tcont \"begegnet. Da werde\"", "\tcont \"ich wohl kaum\"", "\tcont \"noch Eindruck\"", "\tcont \"auf dich machen.\""]},
+  {"id": "LarryScript.RematchText", "line": 120, "en": ["\tpara \"this will leave\"", "\tline \"much of an impres-\"", "\tcont \"sion on you.\"", "", "\tpara \"In any case, shall\"", "\tline \"we get started?\""], "de": ["\tpara \"Wie auch immer.\"", "\tline \"Fangen wir an?\""]},
+  {"id": "LarryScript.SeenText", "line": 129, "en": ["\ttext \"I, Larry, will be\"", "\tline \"at your service.\""], "de": ["\ttext \"Aoki, zu deinen\"", "\tline \"Diensten.\""]},
+  {"id": "LarryScript.BeatenText", "line": 134, "en": ["\ttext \"Well, I've had\"", "\tline \"my fill…\""], "de": ["\ttext \"Nun, ich bin\"", "\tline \"bedient…\""]},
+  {"id": "LarryScript.RefusedText", "line": 139, "en": ["\ttext \"Maybe another time\"", "\tline \"when our schedules\"", "\tcont \"align.\""], "de": ["\ttext \"Vielleicht ein\"", "\tline \"andermal, wenn es\"", "\tcont \"uns beiden passt.\""]}
+]

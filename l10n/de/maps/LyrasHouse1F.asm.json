@@ -1,0 +1,15 @@
+[
+  {"id": "LyrasDadScript", "line": 31, "en": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Lyra isn't here.\""], "de": ["\ttext \"Hallo, <PLAYER>!\"", "\tline \"Lyra ist nicht da.\""]},
+  {"id": "LyrasDadScript", "line": 34, "en": ["\tpara \"She's been busy\"", "\tline \"helping the prof-\"", "\tcont \"essor.\""], "de": ["\tpara \"Sie hilft zurzeit\"", "\tline \"viel im Labor aus.\""]},
+  {"id": "LyrasDadScript.LyraInside", "line": 42, "en": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Lyra is upstairs.\""], "de": ["\ttext \"Hallo, <PLAYER>!\"", "\tline \"Lyra ist oben.\""]},
+  {"id": "LyrasDadScript.LyraInside", "line": 45, "en": ["\tpara \"She's playing\"", "\tline \"with her #mon\"", "\tcont \"as usual.\""], "de": ["\tpara \"Wie immer spielt\"", "\tline \"sie mit ihren\"", "\tcont \"#mon.\""]},
+  {"id": "LyrasDadScript.LyraTraining", "line": 53, "en": ["\ttext \"Hi, <PLAYER>!\"", "\tline \"Lyra isn't here.\""], "de": ["\ttext \"Hallo, <PLAYER>!\"", "\tline \"Lyra ist nicht da.\""]},
+  {"id": "LyrasDadScript.LyraTraining", "line": 56, "en": ["\tpara \"She's collecting\"", "\tline \"Badges all over\"", "\tcont \"Johto!\""], "de": ["\tpara \"Sie sammelt Orden\"", "\tline \"in ganz Johto!\""]},
+  {"id": "LyrasFridgeScript", "line": 67, "en": ["\ttext \"Let's see what's\"", "\tline \"in the fridge…\""], "de": ["\ttext \"Was ist denn im\"", "\tline \"Kühlschrank?\""]},
+  {"id": "LyrasFridgeScript", "line": 70, "en": ["\tpara \"Fresh Water and\"", "\tline \"rice balls!\""], "de": ["\tpara \"Tafelwasser und\"", "\tline \"Reisbällchen!\""]},
+  {"id": "LyrasSinkText", "line": 75, "en": ["\ttext \"The sink is spot-\"", "\tline \"less.\""], "de": ["\ttext \"Die Spüle ist\"", "\tline \"blitzsauber.\""]},
+  {"id": "LyrasStoveText", "line": 80, "en": ["\ttext \"Curry is simmering\"", "\tline \"on the stove.\""], "de": ["\ttext \"Auf dem Herd\"", "\tline \"köchelt ein Curry.\""]},
+  {"id": "LyrasTVScript", "line": 87, "en": ["\ttext \"There's a movie on\"", "\tline \"TV: A girl with\""], "de": ["\ttext \"Im Fernsehen läuft\"", "\tline \"ein Film.\""]},
+  {"id": "LyrasTVScript", "line": 90, "en": ["\tpara \"her hair in pig-\"", "\tline \"tails is walking\"", "\tcont \"up a brick road.\""], "de": ["\tpara \"Ein Mädchen mit\"", "\tline \"Zöpfen geht einen\"", "\tcont \"Ziegelweg entlang.\""]},
+  {"id": "LyrasTVScript", "line": 94, "en": ["\tpara \"I'd better get\"", "\tline \"going too!\""], "de": ["\tpara \"Ich muss auch\"", "\tline \"langsam los!\""]}
+]

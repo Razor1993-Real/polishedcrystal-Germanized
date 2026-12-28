@@ -1,0 +1,10 @@
+[
+  {"id": "UnknownGenericText", "line": 2, "en": ["\ttext \"How are your\"", "\tline \"#mon doing?\""], "de": ["\ttext \"Wie geht es deinen\"", "\tline \"#mon?\""]},
+  {"id": "UnknownGenericText", "line": 5, "en": ["\tpara \"My #mon are a\"", "\tline \"bit too energetic.\""], "de": ["\tpara \"Meine strotzen vor\"", "\tline \"Energie.\""]},
+  {"id": "UnknownGenericText", "line": 8, "en": ["\tpara \"\""], "de": ["\tpara \"Vor allem\"", "\tline \"\""]},
+  {"id": "UnknownGenericText", "line": 10, "en": ["\ttext \",\"", "\tline \"especially.\""], "de": ["\ttext \"! Sobald\"", "\tcont \"es einen Trainer\"", "\tcont \"sieht, will es\"", "\tcont \"kämpfen.\""]},
+  {"id": "UnknownGenericText", "line": 13, "en": ["\tpara \"Every time it\"", "\tline \"spots a trainer,\"", "\tcont \"it has to battle.\"", "", "\tpara \"It gets to be a\"", "\tline \"bit much for me!\""], "de": ["\tpara \"Das wird mir\"", "\tline \"langsam zu viel!\""]},
+  {"id": "UnknownTougherThanEverText", "line": 22, "en": ["\ttext \"My \""], "de": ["\ttext \"Mein \""]},
+  {"id": "UnknownTougherThanEverText", "line": 24, "en": ["\ttext \"'s\"", "\tline \"looking tougher\"", "\tcont \"than ever.\""], "de": ["\tline \"ist so stark wie\"", "\tcont \"nie zuvor.\""]},
+  {"id": "UnknownTougherThanEverText", "line": 28, "en": ["\tpara \"It looks even\"", "\tline \"tougher than me!\""], "de": ["\tpara \"Es ist sogar\"", "\tline \"stärker als ich!\""]}
+]

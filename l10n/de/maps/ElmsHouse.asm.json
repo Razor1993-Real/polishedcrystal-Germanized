@@ -1,0 +1,14 @@
+[
+  {"id": "ElmsWifeText", "line": 22, "en": ["\ttext \"Hi, <PLAYER>! My\"", "\tline \"husband's always\""], "de": ["\ttext \"Hallo, <PLAYER>!\""]},
+  {"id": "ElmsWifeText", "line": 25, "en": ["\tpara \"so busy--I hope\"", "\tline \"he's OK.\""], "de": ["\tpara \"Mein Mann hat so\"", "\tline \"viel zu tun… Ob es\"", "\tcont \"ihm wohl gut geht?\""]},
+  {"id": "ElmsWifeText", "line": 28, "en": ["\tpara \"When he's caught\"", "\tline \"up in his #mon\"", "", "\tpara \"research, he even\"", "\tline \"forgets to eat.\""], "de": ["\tpara \"Wenn ihn die\"", "\tline \"#mon-Forschung\"", "\tcont \"packt, vergisst er\"", "\tcont \"sogar das Essen.\""]},
+  {"id": "ElmsSonText", "line": 36, "en": ["\ttext \"When I grow up,\"", "\tline \"I'm going to help\"", "\tcont \"my dad!\""], "de": ["\ttext \"Wenn ich groß bin,\"", "\tline \"helfe ich Papa!\""]},
+  {"id": "ElmsSonText", "line": 40, "en": ["\tpara \"I'm going to be a\"", "\tline \"great #mon\"", "\tcont \"professor!\""], "de": ["\tpara \"Ich werde mal ein\"", "\tline \"toller #mon-\"", "\tcont \"Professor!\""]},
+  {"id": "ElmsHouseFridgeText", "line": 46, "en": ["\ttext \"There's some food\"", "\tline \"here. This must be\"", "\tcont \"for #mon.\""], "de": ["\ttext \"Hier ist Futter.\"", "\tline \"Das ist bestimmt\"", "\tcont \"für #mon.\""]},
+  {"id": "ElmsHousePCText", "line": 52, "en": ["\ttext \"#mon. Where do\"", "\tline \"they come from?\""], "de": ["\ttext \"#mon… Woher\"", "\tline \"kommen sie?\""]},
+  {"id": "ElmsHousePCText", "line": 55, "en": ["\tpara \"Where are they\"", "\tline \"going?\""], "de": ["\tpara \"Wohin gehen sie?\""]},
+  {"id": "ElmsHousePCText", "line": 58, "en": ["\tpara \"Why has no one\"", "\tline \"ever witnessed a\"", "\tcont \"#mon's birth?\""], "de": ["\tpara \"Warum hat noch nie\"", "\tline \"jemand die Geburt\"", "\tcont \"eines #mon\"", "\tcont \"beobachtet?\""]},
+  {"id": "ElmsHousePCText", "line": 62, "en": ["\tpara \"I want to know! I\"", "\tline \"will dedicate my\""], "de": ["\tpara \"Ich will es\"", "\tline \"herausfinden!\""]},
+  {"id": "ElmsHousePCText", "line": 65, "en": ["\tpara \"life to the study\"", "\tline \"of #mon!\""], "de": ["\tpara \"Ich widme\"", "\tline \"mein Leben der\"", "\tcont \"#mon-Forschung!\""]},
+  {"id": "ElmsHousePCText", "line": 70, "en": ["\tpara \"It's a part of\"", "\tline \"Prof.Elm's re-\"", "\tcont \"search papers.\""], "de": ["\tpara \"Ein Auszug aus\"", "\tline \"den Aufzeichnungen\"", "\tcont \"von Prof. Lind.\""]}
+]

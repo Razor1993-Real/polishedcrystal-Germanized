@@ -1,0 +1,5 @@
+[
+  {"id": "BikeShopPhoneCallerText", "line": 3, "en": ["\tline \"Our Bicycle sales\""], "de": ["\tline \"Wir verkaufen so\"", "\tcont \"viele Fahrräder\"", "\tcont \"wie noch nie!\""]},
+  {"id": "BikeShopPhoneCallerText", "line": 5, "en": ["\tpara \"have gone through\"", "\tline \"the roof!\""], "de": ["\tpara \"Seit du mit\"", "\tline \"unserem Fahrrad\"", "\tcont \"herumfährst,\"", "\tcont \"wollen alle\"", "\tcont \"eins haben.\""]},
+  {"id": "BikeShopPhoneCallerText", "line": 8, "en": ["\tpara \"We owe it all to\"", "\tline \"your advertising\"", "", "\tpara \"by riding around\"", "\tline \"on our Bicycle.\"", "", "\tpara \"As our way of say-\"", "\tline \"ing thanks, please\"", "", "\tpara \"keep that Bicycle.\"", "\tline \"Thanks again!\""], "de": ["\tpara \"Zum Dank für die\"", "\tline \"tolle Werbung\"", "\tcont \"darfst du das\"", "\tcont \"Fahrrad behalten.\"", "\tcont \"Vielen Dank!\""]}
+]

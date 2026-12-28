@@ -1,0 +1,843 @@
+Quelle	Bereich	Zeilen mit Textliteralen	Vergleich mit RC1
+audio/music_player.asm	root	3	unverändert
+constants/charmap.asm	root	0	unverändert
+constants/item_constants.asm	root	0	unverändert
+data/abilities/descriptions.asm	dex	311	Text
+data/abilities/names.asm	dex	160	unverändert
+data/battle/stat_names.asm	dex	8	unverändert
+data/battle/stat_strings.asm	dex	6	unverändert
+data/battle_tower/classes.asm	dex	134	unverändert
+data/battle_tower/trainer_text.asm	dex	308	Text
+data/characteristics.asm	dex	71	Text
+data/credits_strings.asm	root	106	unverändert
+data/decorations/names.asm	dex	27	unverändert
+data/events/badge_names.asm	root	18	unverändert
+data/events/elevator_floors.asm	root	16	unverändert
+data/events/npc_trades.asm	root	18	unverändert
+data/events/unown_walls.asm	auftakt	0	Inschriften
+data/events/wonder_trade/ot_names.asm	root	512	Text
+data/items/apricorn_names.asm	dex	7	unverändert
+data/items/descriptions.asm	dex	563	Text
+data/items/exp_candy_names.asm	dex	5	unverändert
+data/items/key_names.asm	dex	39	unverändert
+data/items/name_order.asm	dex	0	unverändert
+data/items/names.asm	dex	257	unverändert
+data/items/pocket_names.asm	dex	6	unverändert
+data/items/special_names.asm	dex	5	unverändert
+data/items/wing_names.asm	dex	6	unverändert
+data/maps/landmarks.asm	root	145	unverändert
+data/mon_menu.asm	root	6	unverändert
+data/moves/descriptions.asm	dex	369	Text
+data/moves/names.asm	dex	256	unverändert
+data/moves/tmhm_order.asm	dex	0	unverändert
+data/music_player/song_info.asm	root	193	unverändert
+data/music_player/song_origins.asm	root	18	unverändert
+data/natures.asm	dex	47	unverändert
+data/options/default_options.asm	attacken	0	unverändert
+data/options/initial_option_names.asm	attacken	11	unverändert
+data/options/initial_options_descriptions.asm	attacken	94	Text
+data/options/option_names.asm	attacken	13	unverändert
+data/options/options_descriptions.asm	attacken	55	Text
+data/pc/bad_egg.asm	root	11	unverändert
+data/pc/theme_names.asm	root	33	unverändert
+data/phone/non_trainer_names.asm	attacken	10	unverändert
+data/phone/text/alan_callee.asm	attacken	27	Text
+data/phone/text/alan_caller.asm	attacken	54	Text
+data/phone/text/alan_overworld.asm	attacken	39	Text
+data/phone/text/anthony_callee.asm	attacken	36	Text
+data/phone/text/anthony_caller.asm	attacken	79	Text
+data/phone/text/anthony_overworld.asm	attacken	32	Text
+data/phone/text/arnie_callee.asm	attacken	30	unverändert
+data/phone/text/arnie_caller.asm	attacken	57	Text
+data/phone/text/arnie_overworld.asm	attacken	40	Text
+data/phone/text/beth_callee.asm	attacken	39	Text
+data/phone/text/beth_caller.asm	attacken	58	Text
+data/phone/text/beth_overworld.asm	attacken	32	Text
+data/phone/text/beverly_callee.asm	attacken	36	Text
+data/phone/text/beverly_caller.asm	attacken	47	Text
+data/phone/text/beverly_overworld.asm	attacken	37	Text
+data/phone/text/bike_shop.asm	attacken	14	Text
+data/phone/text/bill.asm	attacken	85	unverändert
+data/phone/text/brent_callee.asm	attacken	44	Text
+data/phone/text/brent_caller.asm	attacken	96	Text
+data/phone/text/brent_overworld.asm	attacken	37	Text
+data/phone/text/buena.asm	attacken	332	Text
+data/phone/text/chad_callee.asm	attacken	41	Text
+data/phone/text/chad_caller.asm	attacken	138	Text
+data/phone/text/chad_overworld.asm	attacken	35	Text
+data/phone/text/dana_callee.asm	attacken	31	Text
+data/phone/text/dana_caller.asm	attacken	64	Text
+data/phone/text/dana_overworld.asm	attacken	41	Text
+data/phone/text/derek_callee.asm	attacken	39	Text
+data/phone/text/derek_caller.asm	attacken	61	Text
+data/phone/text/derek_overworld.asm	attacken	37	Text
+data/phone/text/elm.asm	attacken	344	Text
+data/phone/text/erin_callee.asm	attacken	33	unverändert
+data/phone/text/erin_caller.asm	attacken	39	Text
+data/phone/text/erin_overworld.asm	attacken	42	Text
+data/phone/text/gaven_callee.asm	attacken	38	Text
+data/phone/text/gaven_caller.asm	attacken	52	Text
+data/phone/text/gaven_overworld.asm	attacken	38	Text
+data/phone/text/gina_callee.asm	attacken	34	Text
+data/phone/text/gina_caller.asm	attacken	66	Text
+data/phone/text/gina_overworld.asm	attacken	41	Text
+data/phone/text/huey_callee.asm	attacken	30	unverändert
+data/phone/text/huey_caller.asm	attacken	26	Text
+data/phone/text/huey_overworld.asm	attacken	52	Text
+data/phone/text/irwin_callee.asm	attacken	27	unverändert
+data/phone/text/irwin_caller.asm	attacken	194	Text
+data/phone/text/irwin_overworld.asm	attacken	34	Text
+data/phone/text/jack_callee.asm	attacken	38	Text
+data/phone/text/jack_caller.asm	attacken	105	Text
+data/phone/text/jack_overworld.asm	attacken	33	Text
+data/phone/text/joey_callee.asm	attacken	41	Text
+data/phone/text/joey_caller.asm	attacken	51	Text
+data/phone/text/joey_overworld.asm	attacken	61	Text
+data/phone/text/jose_callee.asm	attacken	36	Text
+data/phone/text/jose_caller.asm	attacken	70	Text
+data/phone/text/jose_overworld.asm	attacken	45	Text
+data/phone/text/kenji_callee.asm	attacken	24	unverändert
+data/phone/text/kenji_caller.asm	attacken	37	Text
+data/phone/text/kenji_overworld.asm	attacken	38	Text
+data/phone/text/liz_callee.asm	attacken	45	Text
+data/phone/text/liz_caller.asm	attacken	198	Text
+data/phone/text/liz_overworld.asm	attacken	24	Text
+data/phone/text/lyra.asm	attacken	107	Text
+data/phone/text/mom.asm	attacken	100	Layout oder Technik
+data/phone/text/parry_callee.asm	attacken	35	Layout oder Technik
+data/phone/text/parry_caller.asm	attacken	39	Text
+data/phone/text/parry_overworld.asm	attacken	46	Text
+data/phone/text/ralph_callee.asm	attacken	30	Text
+data/phone/text/ralph_caller.asm	attacken	77	Text
+data/phone/text/ralph_overworld.asm	attacken	38	Text
+data/phone/text/reena_callee.asm	attacken	39	Text
+data/phone/text/reena_caller.asm	attacken	48	Text
+data/phone/text/reena_overworld.asm	attacken	28	Text
+data/phone/text/tiffany_callee.asm	attacken	43	Text
+data/phone/text/tiffany_caller.asm	attacken	88	Text
+data/phone/text/tiffany_overworld.asm	attacken	33	Text
+data/phone/text/todd_callee.asm	attacken	35	Text
+data/phone/text/todd_caller.asm	attacken	70	Text
+data/phone/text/todd_overworld.asm	attacken	41	Text
+data/phone/text/tully_callee.asm	attacken	34	Text
+data/phone/text/tully_caller.asm	attacken	63	Text
+data/phone/text/tully_overworld.asm	attacken	43	Text
+data/phone/text/unknown_callee.asm	attacken	17	unverändert
+data/phone/text/vance_callee.asm	attacken	47	Text
+data/phone/text/vance_caller.asm	attacken	37	Text
+data/phone/text/vance_overworld.asm	attacken	52	Text
+data/phone/text/wade_callee.asm	attacken	41	Text
+data/phone/text/wade_caller.asm	attacken	76	Text
+data/phone/text/wade_overworld.asm	attacken	44	Text
+data/phone/text/wilton_callee.asm	attacken	31	Text
+data/phone/text/wilton_caller.asm	attacken	61	Text
+data/phone/text/wilton_overworld.asm	attacken	40	Text
+data/pokedex_bio.asm	root	19	unverändert
+data/pokemon/dex_entries.asm	dex	2287	Text
+data/pokemon/dex_order_alpha.asm	dex	0	unverändert
+data/pokemon/names.asm	dex	292	unverändert
+data/pokemon/unown_words.asm	dex	28	unverändert
+data/radio/buenas_passwords.asm	root	3	unverändert
+data/text/battle.asm	dex	948	Text
+data/text/common.asm	attacken	1691	Text
+data/text/input_chars.asm	root	40	unverändert
+data/text/plural_table.asm	root	3	unverändert
+data/text/std_text.asm	attacken	247	Text
+data/trainers/class_names.asm	root	149	unverändert
+data/trainers/parties.asm	root	1025	Text
+data/trainers/psychic_inver.asm	root	1	unverändert
+data/types/names.asm	dex	32	unverändert
+engine/battle/ability_gfx.asm	root	0	unverändert
+engine/battle/core.asm	root	15	unverändert
+engine/battle/endturn.asm	root	2	unverändert
+engine/battle/menu.asm	root	12	unverändert
+engine/battle/pick_psychic_inver_party.asm	root	0	unverändert
+engine/battle/used_move_text.asm	root	0	unverändert
+engine/events/battle_tower/battle_tower.asm	root	35	unverändert
+engine/events/buena_menu.asm	root	0	unverändert
+engine/events/bug_contest/display_stats.asm	root	3	unverändert
+engine/events/daycare.asm	root	1	unverändert
+engine/events/diploma.asm	root	8	unverändert
+engine/events/elevator.asm	root	1	unverändert
+engine/events/fossils.asm	root	33	unverändert
+engine/events/halloffame.asm	root	4	unverändert
+engine/events/itemfinder.asm	root	8	unverändert
+engine/events/judge_machine.asm	root	18	unverändert
+engine/events/magikarp.asm	root	0	unverändert
+engine/events/mom.asm	root	8	Text
+engine/events/odd_egg.asm	root	1	unverändert
+engine/events/pokecenter_pc.asm	root	12	unverändert
+engine/events/specials.asm	root	3	unverändert
+engine/events/std_scripts.asm	root	14	unverändert
+engine/events/treemons.asm	root	0	unverändert
+engine/events/wonder_trade.asm	root	1	unverändert
+engine/games/card_flip.asm	root	7	unverändert
+engine/games/slot_machine.asm	root	9	unverändert
+engine/gfx/load_font.asm	root	0	unverändert
+engine/gfx/vwf.asm	root	0	unverändert
+engine/items/buy_sell_toss.asm	root	1	unverändert
+engine/items/item_effects.asm	root	33	Text
+engine/items/mart.asm	root	14	unverändert
+engine/items/pack.asm	root	25	unverändert
+engine/items/tmhm2.asm	root	5	unverändert
+engine/items/update_item_description.asm	root	3	unverändert
+engine/link/link.asm	root	10	Text
+engine/math/print_num.asm	root	0	unverändert
+engine/menus/initial_options_menu.asm	root	4	unverändert
+engine/menus/intro_menu.asm	root	28	Text
+engine/menus/lure_menu.asm	root	4	unverändert
+engine/menus/main_menu.asm	root	6	unverändert
+engine/menus/menu_2.asm	root	8	unverändert
+engine/menus/naming_screen.asm	root	6	Text
+engine/menus/options_menu.asm	root	34	Text
+engine/menus/options_menu_shared.asm	root	1	unverändert
+engine/menus/save.asm	root	14	unverändert
+engine/menus/scrolling_menu.asm	root	1	unverändert
+engine/menus/start_menu.asm	root	9	unverändert
+engine/menus/trainer_card.asm	root	9	unverändert
+engine/movie/bsod.asm	root	35	unverändert
+engine/movie/trade_animation.asm	root	7	unverändert
+engine/overworld/decorations.asm	root	11	unverändert
+engine/pc/bills_pc_ui.asm	root	64	Text
+engine/phone/scripts/generic_callee.asm	attacken	6	unverändert
+engine/phone/scripts/lyra.asm	attacken	5	Text
+engine/pokedex/area.asm	root	12	unverändert
+engine/pokedex/lcd.asm	root	0	unverändert
+engine/pokedex/pokedex.asm	root	14	Text
+engine/pokedex/unown_dex.asm	root	0	unverändert
+engine/pokegear/phone.asm	root	5	Text
+engine/pokegear/pokegear.asm	root	42	unverändert
+engine/pokegear/radio.asm	root	3	unverändert
+engine/pokemon/mail.asm	root	4	unverändert
+engine/pokemon/mon_menu.asm	root	14	unverändert
+engine/pokemon/mon_stats.asm	root	7	unverändert
+engine/pokemon/mon_submenu.asm	root	0	unverändert
+engine/pokemon/move_mon.asm	root	27	unverändert
+engine/pokemon/party_menu.asm	root	43	unverändert
+engine/pokemon/summary/blue_page.asm	root	1	unverändert
+engine/pokemon/summary/egg_page.asm	root	16	unverändert
+engine/pokemon/summary/green_page.asm	root	3	unverändert
+engine/pokemon/summary/orange_page.asm	root	7	Text
+engine/pokemon/summary/pink_page.asm	root	7	unverändert
+engine/printer/printer.asm	root	25	unverändert
+engine/rtc/timeset.asm	root	15	unverändert
+engine/text/weekday.asm	root	8	unverändert
+gfx/font.asm	root	0	unverändert
+gfx/pokedex/de_labels.asm	root	0	unverändert
+home/menu.asm	root	4	unverändert
+home/text.asm	root	7	unverändert
+maps/AzaleaGym.asm	kampf	122	Text
+maps/AzaleaMart.asm	kampf	39	Text
+maps/AzaleaPokeCenter1F.asm	kampf	51	Text
+maps/AzaleaTown.asm	kampf	157	Text
+maps/BattleFactory1F.asm	kampf	86	Text
+maps/BattleFactoryBattleRoom.asm	kampf	0	unverändert
+maps/BattleFactoryHallway.asm	kampf	27	unverändert
+maps/BattleTower1F.asm	kampf	132	Text
+maps/BattleTower2F.asm	kampf	177	Text
+maps/BattleTowerBattleRoom.asm	kampf	19	unverändert
+maps/BattleTowerElevator.asm	kampf	0	unverändert
+maps/BattleTowerHallway.asm	kampf	2	unverändert
+maps/BattleTowerOutside.asm	kampf	61	Text
+maps/BeautifulBeach.asm	kampf	76	Text
+maps/BeautifulBeachVilla.asm	kampf	23	Layout oder Technik
+maps/BellchimeTrail.asm	kampf	101	Text
+maps/BillsHouse.asm	kampf	51	Text
+maps/BlackthornCity.asm	kampf	118	Text
+maps/BlackthornDragonSpeechHouse.asm	kampf	12	Layout oder Technik
+maps/BlackthornEmysHouse.asm	kampf	0	unverändert
+maps/BlackthornGym1F.asm	kampf	137	Text
+maps/BlackthornGym2F.asm	kampf	27	Text
+maps/BlackthornMart.asm	kampf	24	Text
+maps/BlackthornPokeCenter1F.asm	kampf	67	Layout oder Technik
+maps/BluesHouse1F.asm	kampf	47	Text
+maps/BluesHouse2F.asm	kampf	11	Text
+maps/BrunosRoom.asm	kampf	41	unverändert
+maps/BurnedTower1F.asm	kampf	108	Text
+maps/BurnedTowerB1F.asm	kampf	31	Text
+maps/CeladonCafe.asm	kampf	83	Text
+maps/CeladonChiefHouse.asm	kampf	5	Layout oder Technik
+maps/CeladonCity.asm	kampf	169	Text
+maps/CeladonDeptStore1F.asm	kampf	24	Layout oder Technik
+maps/CeladonDeptStore2F.asm	kampf	17	Layout oder Technik
+maps/CeladonDeptStore3F.asm	kampf	100	Text
+maps/CeladonDeptStore4F.asm	kampf	35	Text
+maps/CeladonDeptStore5F.asm	kampf	22	Text
+maps/CeladonDeptStoreElevator.asm	kampf	0	unverändert
+maps/CeladonDeptStoreRoof.asm	kampf	29	Layout oder Technik
+maps/CeladonDevelopmentSpeechHouse.asm	kampf	17	Layout oder Technik
+maps/CeladonGameCorner.asm	kampf	98	Text
+maps/CeladonGameCornerPrizeRoom.asm	kampf	46	Layout oder Technik
+maps/CeladonGym.asm	kampf	110	Text
+maps/CeladonHomeDecorStore1F.asm	kampf	47	Text
+maps/CeladonHomeDecorStore2F.asm	kampf	32	Text
+maps/CeladonHomeDecorStore3F.asm	kampf	53	Text
+maps/CeladonHomeDecorStore4F.asm	kampf	49	Text
+maps/CeladonHotel1F.asm	kampf	43	Layout oder Technik
+maps/CeladonHotel2F.asm	kampf	10	Layout oder Technik
+maps/CeladonHotelPool.asm	kampf	18	Text
+maps/CeladonHotelRoom1.asm	kampf	14	Layout oder Technik
+maps/CeladonHotelRoom2.asm	kampf	45	Text
+maps/CeladonHotelRoom3.asm	kampf	8	Text
+maps/CeladonMansion1F.asm	kampf	69	Text
+maps/CeladonMansion2F.asm	kampf	21	Layout oder Technik
+maps/CeladonMansion3F.asm	kampf	80	Text
+maps/CeladonMansionRoof.asm	kampf	11	Layout oder Technik
+maps/CeladonMansionRoofHouse.asm	kampf	54	Text
+maps/CeladonOldManSpeechHouse.asm	kampf	7	Layout oder Technik
+maps/CeladonPokeCenter1F.asm	kampf	31	Text
+maps/CeladonUniversity1F.asm	kampf	80	Layout oder Technik
+maps/CeladonUniversity2F.asm	kampf	74	Text
+maps/CeladonUniversityCafeteria.asm	kampf	105	Text
+maps/CeladonUniversityClassroom1.asm	kampf	101	Layout oder Technik
+maps/CeladonUniversityClassroom2.asm	kampf	72	Text
+maps/CeladonUniversityClassroom3.asm	kampf	73	Text
+maps/CeladonUniversityClassroom4.asm	kampf	139	Text
+maps/CeladonUniversityHyperTestRoom.asm	kampf	137	Text
+maps/CeladonUniversityLibrary1F.asm	kampf	145	Text
+maps/CeladonUniversityLibrary2F.asm	kampf	180	Text
+maps/CeladonUniversityLounge.asm	kampf	89	Text
+maps/CeladonUniversityNursesOffice.asm	kampf	17	Layout oder Technik
+maps/CeladonUniversityPool.asm	kampf	65	Text
+maps/CeladonUniversityPrincipalsOffice.asm	kampf	34	Text
+maps/CeladonUniversityWestwoodsOffice.asm	kampf	37	Layout oder Technik
+maps/CeladonUniversityWillowsOffice.asm	kampf	48	Text
+maps/CeruleanBerryPowderHouse.asm	kampf	12	Text
+maps/CeruleanBikeShop.asm	kampf	22	Layout oder Technik
+maps/CeruleanCape.asm	kampf	155	Text
+maps/CeruleanCave1F.asm	kampf	0	unverändert
+maps/CeruleanCave2F.asm	kampf	0	unverändert
+maps/CeruleanCaveB1F.asm	kampf	1	unverändert
+maps/CeruleanCity.asm	kampf	100	Text
+maps/CeruleanCoupleHouse.asm	kampf	12	Layout oder Technik
+maps/CeruleanGym.asm	kampf	149	Text
+maps/CeruleanGymBadgeSpeechHouse.asm	kampf	12	Layout oder Technik
+maps/CeruleanMart.asm	kampf	12	Layout oder Technik
+maps/CeruleanPokeCenter1F.asm	kampf	35	Text
+maps/CeruleanPoliceStation.asm	kampf	10	Text
+maps/CeruleanTradeSpeechHouse.asm	kampf	10	Layout oder Technik
+maps/CeruleanWaterShowSpeechHouse.asm	kampf	15	Layout oder Technik
+maps/CharcoalKiln.asm	kampf	50	Text
+maps/CherrygroveBay.asm	kampf	97	Text
+maps/CherrygroveCity.asm	kampf	132	Text
+maps/CherrygroveEvolutionSpeechHouse.asm	kampf	8	Layout oder Technik
+maps/CherrygroveGymSpeechHouse.asm	kampf	17	Layout oder Technik
+maps/CherrygroveMart.asm	kampf	20	Layout oder Technik
+maps/CherrygrovePokeCenter1F.asm	kampf	39	Text
+maps/CherrygroveTrainTrack.asm	kampf	0	unverändert
+maps/CianwoodCity.asm	kampf	145	Text
+maps/CianwoodCityPhotoStudio.asm	kampf	35	Text
+maps/CianwoodGym.asm	kampf	118	Text
+maps/CianwoodLugiaSpeechHouse.asm	kampf	40	Layout oder Technik
+maps/CianwoodPharmacy.asm	kampf	14	Layout oder Technik
+maps/CianwoodPokeCenter1F.asm	kampf	76	Text
+maps/CinnabarIsland.asm	kampf	75	Layout oder Technik
+maps/CinnabarLab.asm	kampf	43	Layout oder Technik
+maps/CinnabarPokeCenter1F.asm	kampf	19	Text
+maps/CinnabarVolcano1F.asm	kampf	75	Text
+maps/CinnabarVolcanoB1F.asm	kampf	3	Text
+maps/CinnabarVolcanoB2F.asm	kampf	36	Text
+maps/CliffCave.asm	kampf	11	Layout oder Technik
+maps/CliffEdgeGate.asm	kampf	54	Text
+maps/Colosseum.asm	kampf	2	unverändert
+maps/CopycatsHouse1F.asm	kampf	20	Layout oder Technik
+maps/CopycatsHouse2F.asm	kampf	114	Layout oder Technik
+maps/DanceTheatre.asm	kampf	133	Text
+maps/DarkCaveBlackthornEntrance.asm	kampf	20	Layout oder Technik
+maps/DarkCaveVioletEntrance.asm	kampf	47	Text
+maps/DayCare.asm	kampf	98	Text
+maps/DiglettsCave.asm	kampf	93	Text
+maps/DimCave1F.asm	kampf	34	Text
+maps/DimCave2F.asm	kampf	31	Layout oder Technik
+maps/DimCave3F.asm	schrift	45	Text
+maps/DimCave4F.asm	schrift	41	Text
+maps/DimCave5F.asm	schrift	92	Text
+maps/DragonShrine.asm	schrift	193	Text
+maps/DragonsDen1F.asm	schrift	0	unverändert
+maps/DragonsDenB1F.asm	schrift	117	Text
+maps/EarlsPokemonAcademy.asm	schrift	168	Text
+maps/EcruteakCherishBallHouse.asm	schrift	19	Text
+maps/EcruteakCity.asm	schrift	119	Text
+maps/EcruteakDestinyKnotHouse.asm	schrift	29	Text
+maps/EcruteakGym.asm	schrift	122	Text
+maps/EcruteakHouse.asm	schrift	77	Text
+maps/EcruteakItemfinderHouse.asm	schrift	60	Text
+maps/EcruteakLugiaSpeechHouse.asm	schrift	18	Text
+maps/EcruteakMart.asm	schrift	16	Text
+maps/EcruteakPokeCenter1F.asm	schrift	104	Text
+maps/EcruteakShrineInside.asm	schrift	59	Text
+maps/EcruteakShrineOutside.asm	schrift	14	Text
+maps/ElmsHouse.asm	schrift	32	Text
+maps/ElmsLab.asm	schrift	530	Text
+maps/EmbeddedTower.asm	schrift	81	Text
+maps/EusinesHouse.asm	schrift	74	Text
+maps/FarawayIslandNorth.asm	schrift	0	unverändert
+maps/FarawayIslandSouth.asm	schrift	51	Text
+maps/FarawayJungle.asm	schrift	1	unverändert
+maps/FastShip1F.asm	schrift	44	Text
+maps/FastShipB1F.asm	schrift	135	Text
+maps/FastShipCabins_NNW_NNE_NE.asm	schrift	87	Text
+maps/FastShipCabins_SE_SSE_CaptainsCabin.asm	schrift	120	Text
+maps/FastShipCabins_SW_SSW_NW.asm	schrift	67	Text
+maps/FightingDojo.asm	schrift	237	Text
+maps/FireIsland.asm	schrift	0	unverändert
+maps/FireIslandRoof.asm	schrift	0	unverändert
+maps/FuchsiaAquarium1F.asm	schrift	105	Text
+maps/FuchsiaAquarium2F.asm	schrift	110	Text
+maps/FuchsiaBillSpeechHouse.asm	schrift	13	Text
+maps/FuchsiaCity.asm	schrift	96	Text
+maps/FuchsiaFishingSpeechHouse.asm	schrift	9	Text
+maps/FuchsiaGym.asm	schrift	83	Text
+maps/FuchsiaMart.asm	schrift	14	Text
+maps/FuchsiaPokeCenter1F.asm	schrift	24	Text
+maps/FuchsiaSafariBallHouse.asm	schrift	20	Text
+maps/GiovannisCave.asm	schrift	114	Text
+maps/GoldenrodBandHouse.asm	schrift	13	Text
+maps/GoldenrodBikeShop.asm	schrift	28	Text
+maps/GoldenrodBillsHouse.asm	schrift	141	Text
+maps/GoldenrodCity.asm	schrift	166	Text
+maps/GoldenrodDeptStore1F.asm	schrift	24	Layout oder Technik
+maps/GoldenrodDeptStore2F.asm	schrift	21	Text
+maps/GoldenrodDeptStore3F.asm	schrift	16	unverändert
+maps/GoldenrodDeptStore4F.asm	schrift	25	Text
+maps/GoldenrodDeptStore5F.asm	schrift	45	Text
+maps/GoldenrodDeptStore6F.asm	schrift	17	Text
+maps/GoldenrodDeptStoreB1F.asm	schrift	19	Layout oder Technik
+maps/GoldenrodDeptStoreElevator.asm	schrift	0	unverändert
+maps/GoldenrodDeptStoreRoof.asm	schrift	101	Text
+maps/GoldenrodFlowerShop.asm	schrift	90	Text
+maps/GoldenrodGameCorner.asm	schrift	97	Text
+maps/GoldenrodGym.asm	schrift	136	Text
+maps/GoldenrodHappinessRater.asm	schrift	61	Text
+maps/GoldenrodHarbor.asm	schrift	117	Text
+maps/GoldenrodHarborGate.asm	schrift	4	Text
+maps/GoldenrodHoneyHouse.asm	schrift	35	Layout oder Technik
+maps/GoldenrodMagnetTrainStation.asm	schrift	43	Text
+maps/GoldenrodMuseum1F.asm	schrift	42	Text
+maps/GoldenrodMuseum2F.asm	schrift	84	Text
+maps/GoldenrodNameRater.asm	schrift	0	unverändert
+maps/GoldenrodNetBallHouse.asm	schrift	19	Text
+maps/GoldenrodPPSpeechHouse.asm	schrift	16	Text
+maps/GoldenrodPokecomCenter1F.asm	schrift	192	Text
+maps/GoldenrodPokecomCenterOffice.asm	schrift	101	Text
+maps/GoldenrodUnderground.asm	schrift	204	Text
+maps/GoldenrodUndergroundEntrances.asm	schrift	33	Text
+maps/GoldenrodUndergroundSwitchRoom.asm	schrift	128	Text
+maps/GoldenrodUndergroundWarehouse.asm	schrift	65	Text
+maps/GuideGentsHouse.asm	schrift	8	Text
+maps/HallOfFame.asm	schrift	42	Text
+maps/HauntedRadioTower2F.asm	schrift	0	unverändert
+maps/HauntedRadioTower3F.asm	schrift	0	unverändert
+maps/HauntedRadioTower4F.asm	schrift	0	unverändert
+maps/HauntedRadioTower5F.asm	schrift	0	unverändert
+maps/HauntedRadioTower6F.asm	schrift	0	unverändert
+maps/HiddenCaveGrotto.asm	schrift	0	unverändert
+maps/HiddenTreeGrotto.asm	schrift	3	unverändert
+maps/IceIsland.asm	schrift	0	unverändert
+maps/IceIslandRoof.asm	schrift	0	unverändert
+maps/IcePath1F.asm	schrift	20	Text
+maps/IcePathB1F.asm	schrift	14	Text
+maps/IcePathB2FBlackthornSide.asm	schrift	0	unverändert
+maps/IcePathB2FMahoganySide.asm	schrift	2	unverändert
+maps/IcePathB3F.asm	schrift	83	Text
+maps/IlexForest.asm	schrift	248	Text
+maps/IlexForestAzaleaGate.asm	schrift	45	Text
+maps/IndigoPlateau.asm	schrift	5	unverändert
+maps/IndigoPlateauPokecenter1F.asm	schrift	154	Text
+maps/IvysHouse.asm	schrift	9	Layout oder Technik
+maps/IvysLab.asm	schrift	69	Text
+maps/KarensRoom.asm	schrift	52	Text
+maps/KogasRoom.asm	schrift	49	unverändert
+maps/KurtsHouse.asm	items	149	Text
+maps/LakeOfRage.asm	items	160	Text
+maps/LakeOfRageHiddenPowerHouse.asm	items	43	Text
+maps/LakeOfRageMagikarpHouse.asm	items	64	Text
+maps/LancesRoom.asm	items	116	Text
+maps/LavRadioTower1F.asm	items	81	Text
+maps/LavRadioTower2F.asm	items	0	unverändert
+maps/LavRadioTower3F.asm	items	0	unverändert
+maps/LavRadioTower4F.asm	items	0	unverändert
+maps/LavRadioTower5F.asm	items	0	unverändert
+maps/LavenderMart.asm	items	19	Text
+maps/LavenderNameRater.asm	items	0	unverändert
+maps/LavenderPokeCenter1F.asm	items	46	Text
+maps/LavenderTown.asm	items	57	Layout oder Technik
+maps/LavenderTownSpeechHouse.asm	items	8	Layout oder Technik
+maps/LightningIsland.asm	items	0	unverändert
+maps/LightningIslandRoof.asm	items	0	unverändert
+maps/LuckyIsland.asm	items	72	Text
+maps/LyrasHouse1F.asm	items	28	unverändert
+maps/LyrasHouse2F.asm	items	10	unverändert
+maps/MagnetTunnelEast.asm	items	0	unverändert
+maps/MagnetTunnelInside.asm	items	113	Text
+maps/MagnetTunnelWest.asm	items	0	unverändert
+maps/MahoganyGym.asm	items	147	Text
+maps/MahoganyMart1F.asm	items	76	Text
+maps/MahoganyPokeCenter1F.asm	items	34	Text
+maps/MahoganyRedGyaradosSpeechHouse.asm	items	16	Text
+maps/MahoganyTown.asm	items	63	Text
+maps/ManiasHouse.asm	items	71	Text
+maps/MountMoon1F.asm	items	116	Text
+maps/MountMoonB1F.asm	items	7	unverändert
+maps/MountMoonB2F.asm	items	63	Text
+maps/MountMoonGiftShop.asm	items	4	Layout oder Technik
+maps/MountMoonSquare.asm	items	3	unverändert
+maps/MountMoonSquareCableCarGate.asm	items	36	Text
+maps/MountMortar1FInside.asm	items	34	Text
+maps/MountMortar1FOutside.asm	items	11	Layout oder Technik
+maps/MountMortar2FInside.asm	items	12	Layout oder Technik
+maps/MountMortarB1F.asm	items	62	Text
+maps/MoveDeletersHouse.asm	items	0	unverändert
+maps/MoveManiacsHouse.asm	items	32	Text
+maps/MrFujisHouse.asm	items	19	Text
+maps/MrPokemonsHouse.asm	items	167	Text
+maps/MrPsychicsHouse.asm	items	20	Text
+maps/MurkySwamp.asm	items	132	Text
+maps/MystriStage.asm	items	124	Text
+maps/NationalPark.asm	items	158	Text
+maps/NationalParkBugContest.asm	items	42	Text
+maps/NavelRockInside.asm	items	0	unverändert
+maps/NavelRockOutside.asm	items	0	unverändert
+maps/NavelRockRoof.asm	items	3	unverändert
+maps/NewBarkTown.asm	items	113	Text
+maps/NoisyForest.asm	items	88	Text
+maps/OaksLab.asm	items	245	Text
+maps/OlivineCafe.asm	items	83	Text
+maps/OlivineCity.asm	items	171	Text
+maps/OlivineCityRoute35CoastDual.asm	items	0	unverändert
+maps/OlivineGoodRodHouse.asm	items	24	Layout oder Technik
+maps/OlivineGym.asm	items	95	Layout oder Technik
+maps/OlivineLighthouse1F.asm	items	16	Layout oder Technik
+maps/OlivineLighthouse2F.asm	items	34	Text
+maps/OlivineLighthouse3F.asm	items	104	Text
+maps/OlivineLighthouse4F.asm	items	38	Text
+maps/OlivineLighthouse5F.asm	items	28	Text
+maps/OlivineLighthouse6F.asm	items	52	Text
+maps/OlivineMart.asm	items	17	Text
+maps/OlivinePokeCenter1F.asm	items	48	Text
+maps/OlivinePort.asm	items	57	Text
+maps/OlivinePunishmentSpeechHouse.asm	items	11	Layout oder Technik
+maps/OlivineTimsHouse.asm	items	0	unverändert
+maps/PalletTown.asm	items	27	Layout oder Technik
+maps/PewterCity.asm	items	107	Text
+maps/PewterGym.asm	items	97	Text
+maps/PewterMart.asm	items	18	Layout oder Technik
+maps/PewterMuseumOfScience1F.asm	items	69	Text
+maps/PewterMuseumOfScience2F.asm	items	80	Text
+maps/PewterNidoranSpeechHouse.asm	items	4	unverändert
+maps/PewterPokeCenter1F.asm	items	29	Text
+maps/PewterSnoozeSpeechHouse.asm	items	10	Layout oder Technik
+maps/PlayersHouse1F.asm	items	102	Text
+maps/PlayersHouse2F.asm	items	19	Text
+maps/PlayersNeighborsHouse.asm	items	24	Text
+maps/PokeCenter2F.asm	items	83	Text
+maps/PokemonFanClub.asm	items	133	Text
+maps/PokemonLeagueGate.asm	items	23	Layout oder Technik
+maps/PokemonMansion1F.asm	items	22	Text
+maps/PokemonMansionB1F.asm	items	30	Layout oder Technik
+maps/PokemonTrainerFanClub.asm	items	11	Text
+maps/PowerPlant.asm	items	125	Text
+maps/PsychicInversHouse.asm	items	79	Text
+maps/QuietCave1F.asm	items	41	Layout oder Technik
+maps/QuietCaveB1F.asm	items	52	Text
+maps/QuietCaveB2F.asm	items	0	unverändert
+maps/QuietCaveB3F.asm	items	30	Layout oder Technik
+maps/RadioTower1F.asm	items	168	Text
+maps/RadioTower2F.asm	items	209	Text
+maps/RadioTower3F.asm	items	95	Text
+maps/RadioTower4F.asm	items	71	unverändert
+maps/RadioTower5F.asm	items	141	Text
+maps/RedsHouse1F.asm	items	28	Layout oder Technik
+maps/RedsHouse2F.asm	items	23	Text
+maps/RockTunnel1F.asm	items	8	Layout oder Technik
+maps/RockTunnel2F.asm	items	0	unverändert
+maps/RockTunnelB1F.asm	items	19	Layout oder Technik
+maps/RocketHideoutB1F.asm	items	65	Text
+maps/RocketHideoutB2F.asm	items	12	Layout oder Technik
+maps/RocketHideoutB3F.asm	items	26	Text
+maps/RocketHideoutB4F.asm	items	201	Text
+maps/RocketHideoutElevator.asm	items	4	Layout oder Technik
+maps/RockyBeach.asm	items	86	Text
+maps/RockyBeachHouse.asm	items	0	unverändert
+maps/Route1.asm	items	41	Layout oder Technik
+maps/Route10North.asm	items	68	Text
+maps/Route10PokeCenter1F.asm	items	37	Text
+maps/Route10South.asm	items	27	Layout oder Technik
+maps/Route11.asm	items	95	Text
+maps/Route11Gate.asm	items	12	Text
+maps/Route11Gate2F.asm	items	12	Layout oder Technik
+maps/Route12Gate.asm	items	5	Layout oder Technik
+maps/Route12Gate2F.asm	items	8	Layout oder Technik
+maps/Route12North.asm	items	6	unverändert
+maps/Route12South.asm	items	81	Text
+maps/Route12SuperRodHouse.asm	items	22	Layout oder Technik
+maps/Route13.asm	items	142	Text
+maps/Route14.asm	items	97	Text
+maps/Route14LuckyIslandDual.asm	welt	0	unverändert
+maps/Route15.asm	welt	97	Text
+maps/Route15FuchsiaGate.asm	welt	4	Text
+maps/Route15FuchsiaGate2F.asm	welt	8	Layout oder Technik
+maps/Route1617Gate.asm	welt	13	Text
+maps/Route1617Gate2F.asm	welt	40	Text
+maps/Route16East.asm	welt	1	unverändert
+maps/Route16FuchsiaSpeechHouse.asm	welt	14	Text
+maps/Route16Gate.asm	welt	5	Text
+maps/Route16North.asm	welt	0	unverändert
+maps/Route16West.asm	welt	55	Text
+maps/Route17North.asm	welt	18	Text
+maps/Route17South.asm	welt	122	Text
+maps/Route18East.asm	welt	19	Text
+maps/Route18Gate.asm	welt	9	Text
+maps/Route18Gate2F.asm	welt	8	Layout oder Technik
+maps/Route18West.asm	welt	13	Text
+maps/Route19.asm	welt	85	Text
+maps/Route19BeachHouse.asm	welt	44	Text
+maps/Route19FuchsiaGate.asm	welt	16	Text
+maps/Route1ViridianGate.asm	welt	9	Layout oder Technik
+maps/Route20.asm	welt	114	Text
+maps/Route21.asm	welt	113	Text
+maps/Route22.asm	welt	75	Text
+maps/Route22Past.asm	welt	125	Text
+maps/Route23North.asm	welt	28	Text
+maps/Route23South.asm	welt	5	unverändert
+maps/Route24.asm	welt	67	Text
+maps/Route25.asm	welt	108	Text
+maps/Route26.asm	welt	103	Text
+maps/Route26DayofWeekSiblingsHouse.asm	welt	28	Text
+maps/Route26HealSpeechHouse.asm	welt	7	unverändert
+maps/Route27.asm	welt	123	Text
+maps/Route27RestHouse.asm	welt	42	Text
+maps/Route28.asm	welt	1	unverändert
+maps/Route28FamousSpeechHouse.asm	welt	18	Text
+maps/Route29.asm	welt	96	Text
+maps/Route2946Gate.asm	welt	11	Text
+maps/Route2Gate.asm	welt	11	Text
+maps/Route2North.asm	welt	16	Text
+maps/Route2NuggetSpeechHouse.asm	welt	15	Text
+maps/Route2South.asm	welt	23	Text
+maps/Route3.asm	welt	117	Text
+maps/Route30.asm	welt	107	Text
+maps/Route30BerrySpeechHouse.asm	welt	14	unverändert
+maps/Route31.asm	welt	140	Text
+maps/Route31VioletGate.asm	welt	7	Text
+maps/Route32.asm	welt	293	Text
+maps/Route32Coast.asm	welt	143	Text
+maps/Route32CoastHouse.asm	welt	26	Text
+maps/Route32PokeCenter1F.asm	welt	63	Text
+maps/Route32RuinsOfAlphGate.asm	welt	18	Layout oder Technik
+maps/Route33.asm	welt	30	Text
+maps/Route34.asm	welt	231	Text
+maps/Route34Coast.asm	welt	77	Text
+maps/Route34IlexForestGate.asm	welt	32	Text
+maps/Route35.asm	welt	113	Text
+maps/Route35CoastNorth.asm	welt	21	Text
+maps/Route35CoastSouth.asm	welt	92	Text
+maps/Route35GoldenrodGate.asm	welt	69	Text
+maps/Route35NationalParkGate.asm	welt	162	Text
+maps/Route36.asm	welt	245	Text
+maps/Route36NationalParkGate.asm	welt	100	Text
+maps/Route36RuinsOfAlphGate.asm	welt	13	Text
+maps/Route36VioletGate.asm	welt	17	Layout oder Technik
+maps/Route37.asm	welt	80	Text
+maps/Route38.asm	welt	107	Text
+maps/Route38EcruteakGate.asm	welt	47	Text
+maps/Route39.asm	welt	188	Text
+maps/Route39Barn.asm	welt	34	Layout oder Technik
+maps/Route39Farmhouse.asm	welt	62	Text
+maps/Route39RuggedRoadGate.asm	welt	47	Layout oder Technik
+maps/Route3CableCarGate.asm	welt	56	Text
+maps/Route4.asm	welt	95	Layout oder Technik
+maps/Route40.asm	welt	147	Text
+maps/Route40BattleTowerGate.asm	welt	36	Text
+maps/Route41.asm	welt	178	Text
+maps/Route42.asm	welt	102	Layout oder Technik
+maps/Route42EcruteakGate.asm	welt	6	Text
+maps/Route43.asm	welt	208	Text
+maps/Route43Gate.asm	welt	27	Text
+maps/Route43MahoganyGate.asm	welt	8	Layout oder Technik
+maps/Route44.asm	welt	157	Text
+maps/Route45.asm	welt	177	Text
+maps/Route46.asm	welt	74	Text
+maps/Route47.asm	welt	126	Text
+maps/Route48.asm	welt	62	Text
+maps/Route49.asm	welt	63	Text
+maps/Route5.asm	welt	19	Layout oder Technik
+maps/Route5CleanseTagSpeechHouse.asm	welt	19	Layout oder Technik
+maps/Route5SaffronCityGate.asm	welt	19	Layout oder Technik
+maps/Route5UndergroundPathEntrance.asm	welt	5	Text
+maps/Route6.asm	welt	68	Text
+maps/Route6SaffronGate.asm	welt	17	Text
+maps/Route6UndergroundPathEntrance.asm	welt	0	unverändert
+maps/Route7.asm	welt	40	Text
+maps/Route7SaffronGate.asm	welt	22	Layout oder Technik
+maps/Route8.asm	welt	101	Text
+maps/Route8SaffronGate.asm	auftakt	4	Layout oder Technik
+maps/Route9.asm	auftakt	80	Text
+maps/RuggedRoadNorth.asm	auftakt	49	Text
+maps/RuggedRoadSouth.asm	auftakt	101	Text
+maps/RuinsOfAlphAerodactylChamber.asm	auftakt	11	Layout oder Technik
+maps/RuinsOfAlphAerodactylItemRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphAerodactylWordRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphEntranceChamber.asm	auftakt	4	Layout oder Technik
+maps/RuinsOfAlphHoOhChamber.asm	auftakt	6	Text
+maps/RuinsOfAlphHoOhItemRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphHoOhWordRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphInnerChamber.asm	auftakt	33	Text
+maps/RuinsOfAlphKabutoChamber.asm	auftakt	45	Text
+maps/RuinsOfAlphKabutoItemRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphKabutoWordRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphOmanyteChamber.asm	auftakt	6	Text
+maps/RuinsOfAlphOmanyteItemRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphOmanyteWordRoom.asm	auftakt	0	unverändert
+maps/RuinsOfAlphOutside.asm	auftakt	117	Text
+maps/RuinsOfAlphResearchCenter.asm	auftakt	187	Text
+maps/RuinsOfAlphSinjohChamber.asm	auftakt	4	unverändert
+maps/SafariZoneEast.asm	auftakt	17	Layout oder Technik
+maps/SafariZoneEastRestHouse.asm	auftakt	4	unverändert
+maps/SafariZoneFuchsiaGate.asm	auftakt	10	Layout oder Technik
+maps/SafariZoneHub.asm	auftakt	19	Layout oder Technik
+maps/SafariZoneHubRestHouse.asm	auftakt	18	Text
+maps/SafariZoneNorth.asm	auftakt	87	Text
+maps/SafariZoneNorthRestHouse.asm	auftakt	29	Layout oder Technik
+maps/SafariZoneWardensHome.asm	auftakt	61	Text
+maps/SafariZoneWest.asm	auftakt	56	Text
+maps/SafariZoneWestRestHouse.asm	auftakt	9	Text
+maps/SafariZoneWestSecretHouse.asm	auftakt	45	Layout oder Technik
+maps/SaffronBookSpeechHouse.asm	auftakt	15	Text
+maps/SaffronCity.asm	auftakt	153	Text
+maps/SaffronGym.asm	auftakt	140	Text
+maps/SaffronHitmontopKidHouse.asm	auftakt	26	Layout oder Technik
+maps/SaffronMart.asm	auftakt	10	Layout oder Technik
+maps/SaffronOrreSpeechHouse.asm	auftakt	22	Text
+maps/SaffronPokeCenter1F.asm	auftakt	43	Text
+maps/SaffronRichSpeechHouse.asm	auftakt	6	Layout oder Technik
+maps/SaffronTrainStation.asm	auftakt	52	Layout oder Technik
+maps/ScaryCave1F.asm	auftakt	126	Text
+maps/ScaryCaveB1F.asm	auftakt	0	unverändert
+maps/ScaryCaveShipwreck.asm	auftakt	3	unverändert
+maps/SeafoamGym.asm	auftakt	125	Text
+maps/SeafoamIslands1F.asm	auftakt	0	unverändert
+maps/SeafoamIslandsB1F.asm	auftakt	0	unverändert
+maps/SeafoamIslandsB2F.asm	auftakt	24	Text
+maps/SeafoamIslandsB3F.asm	auftakt	0	unverändert
+maps/SeafoamIslandsB4F.asm	auftakt	37	Text
+maps/SeagallopFerryNavelGate.asm	auftakt	8	unverändert
+maps/SeagallopFerryShamoutiGate.asm	auftakt	18	Text
+maps/SeagallopFerryVermilionGate.asm	auftakt	53	Layout oder Technik
+maps/ShamoutiCoast.asm	auftakt	80	Layout oder Technik
+maps/ShamoutiHotel1F.asm	auftakt	52	Text
+maps/ShamoutiHotel2F.asm	auftakt	0	unverändert
+maps/ShamoutiHotel3F.asm	auftakt	0	unverändert
+maps/ShamoutiHotelRestaurant.asm	auftakt	33	Text
+maps/ShamoutiHotelRoom2A.asm	auftakt	0	unverändert
+maps/ShamoutiHotelRoom2B.asm	auftakt	0	unverändert
+maps/ShamoutiHotelRoom3B.asm	auftakt	0	unverändert
+maps/ShamoutiHotelRoom3C.asm	auftakt	0	unverändert
+maps/ShamoutiHouse.asm	auftakt	0	unverändert
+maps/ShamoutiIsland.asm	auftakt	38	Layout oder Technik
+maps/ShamoutiMerchant.asm	auftakt	0	unverändert
+maps/ShamoutiPokeCenter1F.asm	auftakt	79	Text
+maps/ShamoutiShrineRuins.asm	auftakt	80	Text
+maps/ShamoutiTouristCenter.asm	auftakt	49	Text
+maps/ShamoutiTunnel.asm	auftakt	86	Text
+maps/SilphCo1F.asm	auftakt	35	Text
+maps/SilphCo2F.asm	auftakt	31	unverändert
+maps/SilphCo3F.asm	auftakt	58	Text
+maps/SilverCaveItemRooms.asm	auftakt	0	unverändert
+maps/SilverCaveOutside.asm	auftakt	1	unverändert
+maps/SilverCavePokeCenter1F.asm	auftakt	60	Text
+maps/SilverCaveRoom1.asm	auftakt	0	unverändert
+maps/SilverCaveRoom2.asm	auftakt	0	unverändert
+maps/SilverCaveRoom3.asm	auftakt	2	unverändert
+maps/SinjohRuins.asm	auftakt	1	unverändert
+maps/SinjohRuinsHouse.asm	auftakt	72	Text
+maps/SlowpokeWellB1F.asm	auftakt	102	Text
+maps/SlowpokeWellB2F.asm	auftakt	21	Text
+maps/SlowpokeWellEntrance.asm	auftakt	24	Layout oder Technik
+maps/SnowtopMountainInside.asm	auftakt	55	Text
+maps/SnowtopMountainOutside.asm	auftakt	6	unverändert
+maps/SnowtopPokeCenter1F.asm	auftakt	14	Text
+maps/SoulHouse.asm	auftakt	90	Text
+maps/SoulHouseB1F.asm	auftakt	0	unverändert
+maps/SoulHouseB2F.asm	auftakt	0	unverändert
+maps/SoulHouseB3F.asm	auftakt	15	Layout oder Technik
+maps/SproutTower1F.asm	auftakt	75	Text
+maps/SproutTower2F.asm	auftakt	24	Layout oder Technik
+maps/SproutTower3F.asm	auftakt	121	Text
+maps/StormyBeach.asm	auftakt	49	Text
+maps/TeamRocketBaseB1F.asm	auftakt	56	Text
+maps/TeamRocketBaseB2F.asm	auftakt	218	Text
+maps/TeamRocketBaseB3F.asm	auftakt	168	Text
+maps/TinTower10F.asm	auftakt	0	unverändert
+maps/TinTower1F.asm	auftakt	158	Text
+maps/TinTower2F.asm	auftakt	0	unverändert
+maps/TinTower3F.asm	auftakt	0	unverändert
+maps/TinTower4F.asm	auftakt	0	unverändert
+maps/TinTower5F.asm	auftakt	0	unverändert
+maps/TinTower6F.asm	auftakt	0	unverändert
+maps/TinTower7F.asm	auftakt	0	unverändert
+maps/TinTower8F.asm	auftakt	0	unverändert
+maps/TinTower9F.asm	auftakt	0	unverändert
+maps/TinTowerRoof.asm	auftakt	1	unverändert
+maps/TohjoFalls.asm	auftakt	0	unverändert
+maps/TradeCenter.asm	auftakt	0	unverändert
+maps/TrainerHouse1F.asm	auftakt	76	Text
+maps/TrainerHouseB1F.asm	auftakt	32	Text
+maps/UndergroundPath.asm	auftakt	0	unverändert
+maps/UnionCave1F.asm	auftakt	67	Layout oder Technik
+maps/UnionCaveB1FNorth.asm	auftakt	26	Text
+maps/UnionCaveB1FSouth.asm	auftakt	90	Text
+maps/UnionCaveB2F.asm	auftakt	38	Layout oder Technik
+maps/UragaChannelEast.asm	auftakt	34	Layout oder Technik
+maps/UragaChannelWest.asm	auftakt	15	Layout oder Technik
+maps/ValenciaHouse.asm	auftakt	6	Layout oder Technik
+maps/ValenciaIsland.asm	auftakt	25	Layout oder Technik
+maps/ValenciaPort.asm	auftakt	13	Layout oder Technik
+maps/ValeriesHouse.asm	auftakt	53	Layout oder Technik
+maps/VermilionCity.asm	auftakt	164	Text
+maps/VermilionGym.asm	auftakt	133	Text
+maps/VermilionHouseDiglettsCaveSpeechHouse.asm	auftakt	7	Layout oder Technik
+maps/VermilionHouseFishingSpeechHouse.asm	auftakt	27	Layout oder Technik
+maps/VermilionMagnetTrainSpeechHouse.asm	auftakt	9	Layout oder Technik
+maps/VermilionMart.asm	auftakt	12	Layout oder Technik
+maps/VermilionPokeCenter1F.asm	auftakt	38	Text
+maps/VermilionPollutionSpeechHouse.asm	auftakt	12	Text
+maps/VermilionPort.asm	auftakt	39	Text
+maps/VermilionSSAnneSpeechHouse.asm	auftakt	19	Layout oder Technik
+maps/VictoryRoad1F.asm	auftakt	8	unverändert
+maps/VictoryRoad2F.asm	auftakt	71	Text
+maps/VictoryRoad3F.asm	auftakt	10	Layout oder Technik
+maps/VioletCity.asm	auftakt	90	Text
+maps/VioletGym.asm	auftakt	110	Text
+maps/VioletMart.asm	auftakt	17	Text
+maps/VioletNicknameSpeechHouse.asm	auftakt	15	Text
+maps/VioletOnixTradeHouse.asm	auftakt	8	Layout oder Technik
+maps/VioletOutskirts.asm	auftakt	7	Layout oder Technik
+maps/VioletOutskirtsHouse.asm	auftakt	48	Text
+maps/VioletPokeCenter1F.asm	auftakt	87	Text
+maps/ViridianCity.asm	auftakt	115	Text
+maps/ViridianForest.asm	auftakt	91	Text
+maps/ViridianForestPewterGate.asm	auftakt	5	unverändert
+maps/ViridianForestViridianGate.asm	auftakt	4	Layout oder Technik
+maps/ViridianGym.asm	auftakt	158	Text
+maps/ViridianMart.asm	auftakt	13	Layout oder Technik
+maps/ViridianNicknameSpeechHouse.asm	auftakt	14	Layout oder Technik
+maps/ViridianPokeCenter1F.asm	auftakt	31	Text
+maps/ViridianSchoolHouse.asm	auftakt	58	Text
+maps/WarmBeach.asm	auftakt	73	Text
+maps/WarmBeachHouse.asm	auftakt	58	Text
+maps/WarmBeachShack.asm	auftakt	35	Layout oder Technik
+maps/WhirlIslandB1F.asm	auftakt	0	unverändert
+maps/WhirlIslandB2F.asm	auftakt	0	unverändert
+maps/WhirlIslandCave.asm	auftakt	0	unverändert
+maps/WhirlIslandLugiaChamber.asm	auftakt	1	unverändert
+maps/WhirlIslandNE.asm	auftakt	0	unverändert
+maps/WhirlIslandNW.asm	auftakt	0	unverändert
+maps/WhirlIslandSE.asm	auftakt	0	unverändert
+maps/WhirlIslandSW.asm	auftakt	0	unverändert
+maps/WillsRoom.asm	auftakt	47	Text
+maps/WiseTriosRoom.asm	auftakt	134	Text
+maps/YellowForest.asm	auftakt	173	Text
+maps/YellowForestGate.asm	auftakt	16	Text
+ram/wram0.asm	root	0	unverändert
+ram/wramx.asm	root	0	unverändert

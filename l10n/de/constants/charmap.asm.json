@@ -1,0 +1,4 @@
+[
+  {"id": "", "line": 142, "en": ["\tcharmap \"“\",        $ba"], "de": ["\t; Source text retains the original “…” convention. The German font", "\t; shows low opening and high closing quotes. Also accept a low opener.", "\tcharmap \"„\",        $ba", "\tcharmap \"“\",        $ba"]},
+  {"id": "", "line": 150, "en": ["\tcharmap \"'d\",       $c1", "\tcharmap \"'l\",       $c2", "\tcharmap \"'m\",       $c3", "\tcharmap \"'r\",       $c4", "\tcharmap \"'s\",       $c5", "\tcharmap \"'t\",       $c6", "\tcharmap \"'v\",       $c7"], "de": ["\t; German letters replace the seven English apostrophe ligatures.", "\tcharmap \"Ä\",        $c1", "\tcharmap \"Ö\",        $c2", "\tcharmap \"Ü\",        $c3", "\tcharmap \"ä\",        $c4", "\tcharmap \"ö\",        $c5", "\tcharmap \"ü\",        $c6", "\tcharmap \"ß\",        $c7"]}
+]

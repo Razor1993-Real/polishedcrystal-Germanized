@@ -1,0 +1,23 @@
+[
+  {"id": "ProfOaksAide3Script.Explain", "line": 41, "en": ["\ttext \"That Macho Brace\"", "\tline \"helps a #mon\""], "de": ["\ttext \"Mit der\"", "\tline \"Machoschiene\"", "\tcont \"macht ein #mon\"", "\tcont \"im Kampf größere\"", "\tcont \"Fortschritte.\""]},
+  {"id": "ProfOaksAide3Script.Explain", "line": 44, "en": ["\tpara \"grow more from\"", "\tline \"battling, but\"", "\tcont \"slows it down.\""], "de": ["\tpara \"Allerdings wird es\"", "\tline \"dadurch langsamer.\""]},
+  {"id": "ProfOaksAide3Script.NoRoom", "line": 52, "en": ["\ttext \"Oh! I see you\"", "\tline \"don't have any\"", "\tcont \"room for this.\""], "de": ["\ttext \"Oh! Dafür hast\"", "\tline \"du wohl keinen\"", "\tcont \"Platz mehr.\""]},
+  {"id": "GenericTrainerGruntM12", "line": 60, "en": ["\ttext \"Yellow Forest is\"", "\tline \"full of rare\"", "\tcont \"#mon.\""], "de": ["\ttext \"Im Goldgelben Wald\"", "\tline \"wimmelt es von\"", "\tcont \"seltenen #mon.\""]},
+  {"id": "GenericTrainerGruntM12", "line": 64, "en": ["\tpara \"We're nabbing them\"", "\tline \"all for ourselves!\""], "de": ["\tpara \"Die schnappen\"", "\tline \"wir uns alle!\""]},
+  {"id": "CliffEdgeGateReceptionistText", "line": 69, "en": ["\ttext \"Yellow Forest is\"", "\tline \"this way!\""], "de": ["\ttext \"Hier geht's zum\"", "\tline \"Goldgelben Wald!\""]},
+  {"id": "CliffEdgeGateReceptionistText", "line": 72, "en": ["\tpara \"It's a popular\"", "\tline \"tourist sight!\""], "de": ["\tpara \"Er ist ein\"", "\tline \"beliebtes\"", "\tcont \"Ausflugsziel.\""]},
+  {"id": "ProfOaksAide3HiText", "line": 77, "en": ["\ttext \"Hello there! I'm\"", "\tline \"Prof.Oak's aide.\""], "de": ["\ttext \"Hallo! Ich bin\"", "\tline \"ein Assistent\"", "\tcont \"von Prof. Eich.\""]},
+  {"id": "ProfOaksAide3HiText", "line": 80, "en": ["\tpara \"If you caught 45\"", "\tline \"kinds of #mon,\""], "de": ["\tpara \"Wenn du 45 Arten\"", "\tline \"von #mon\"", "\tcont \"gefangen hast,\"", "\tcont \"soll ich dir\"", "\tcont \"ein Item geben.\""]},
+  {"id": "ProfOaksAide3HiText", "line": 83, "en": ["\tpara \"I'm supposed to\"", "\tline \"give you an item.\"", "", "\tpara \"So, <PLAYER>,\"", "\tline \"have you caught\"", "", "\tpara \"at least 45 kinds\"", "\tline \"of #mon?\""], "de": ["\tpara \"Na, <PLAYER>?\"", "\tline \"Hast du schon\"", "\tcont \"mindestens\"", "\tcont \"45 Arten gefangen?\""]},
+  {"id": "ProfOaksAide3UhOhText", "line": 94, "en": ["\ttext \"Let's see…\"", "\tline \"Uh-oh! You've only\""], "de": ["\ttext \"Mal sehen… Oh!\""]},
+  {"id": "ProfOaksAide3UhOhText", "line": 97, "en": ["\tpara \"caught \""], "de": ["\tpara \"Bisher hast du\"", "\tline \"erst \""]},
+  {"id": "ProfOaksAide3UhOhText", "line": 99, "en": ["\ttext \" kinds\"", "\tline \"of #mon.\""], "de": ["\ttext \" von den\"", "\tcont \"nötigen 45 Arten\"", "\tcont \"gefangen.\""]},
+  {"id": "ProfOaksAide3UhOhText", "line": 102, "en": ["\tpara \"Come back and see\"", "\tline \"me when you catch\"", "\tcont \"45 kinds.\""], "de": ["\tpara \"Komm wieder,\"", "\tline \"wenn du genug\"", "\tcont \"gefangen hast.\""]},
+  {"id": "ProfOaksAide3HereYouGoText", "line": 108, "en": ["\ttext \"Let's see…\"", "\tline \"Great job! You've\""], "de": ["\ttext \"Mal sehen… Prima!\""]},
+  {"id": "ProfOaksAide3HereYouGoText", "line": 111, "en": ["\tpara \"caught \""], "de": ["\tpara \"Du hast schon\"", "\tline \"ganze \""]},
+  {"id": "ProfOaksAide3HereYouGoText", "line": 113, "en": ["\ttext \" kinds\"", "\tline \"of #mon.\""], "de": ["\ttext \" Arten\"", "\tcont \"gefangen!\""]},
+  {"id": "ProfOaksAide3HereYouGoText", "line": 116, "en": ["\tpara \"Congratulations!\"", "\tline \"Here you go!\""], "de": ["\tpara \"Herzlichen\"", "\tline \"Glückwunsch!\"", "\tcont \"Hier, bitte!\""]},
+  {"id": "GruntM12SeenText", "line": 123, "en": ["\ttext \"You're curious\"", "\tline \"about our plans?\""], "de": ["\ttext \"Du willst wissen,\"", "\tline \"was wir vorhaben?\""]},
+  {"id": "GruntM12SeenText", "line": 126, "en": ["\tpara \"Beat me and I'll\"", "\tline \"tell you!\""], "de": ["\tpara \"Besieg mich, dann\"", "\tline \"verrate ich's dir!\""]},
+  {"id": "GruntM12BeatenText", "line": 131, "en": ["\ttext \"You were supposed\"", "\tline \"to lose!\""], "de": ["\ttext \"Du solltest doch\"", "\tline \"verlieren!\""]}
+]

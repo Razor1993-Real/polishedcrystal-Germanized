@@ -1,0 +1,14 @@
+[
+  {"id": "KenjiAnswerPhoneText", "line": 2, "en": ["\ttext_ram wStringBuffer3"], "de": ["\ttext \"Hier ist \"", "\ttext_ram wStringBuffer3"]},
+  {"id": "KenjiAnswerPhoneText", "line": 3, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "KenjiAnswerPhoneText", "line": 5, "en": ["\tpara \"<PLAYER>! Beautiful\"", "\tline \"morning, hey?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Schöner Morgen,\"", "\tcont \"oder?\""]},
+  {"id": "KenjiAnswerPhoneDayText", "line": 10, "en": ["\ttext_ram wStringBuffer3"], "de": ["\ttext \"Hier ist \"", "\ttext_ram wStringBuffer3"]},
+  {"id": "KenjiAnswerPhoneDayText", "line": 11, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "KenjiAnswerPhoneDayText", "line": 13, "en": ["\tpara \"<PLAYER>! Beautiful\"", "\tline \"weather, hey?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Schönes Wetter,\"", "\tcont \"oder?\""]},
+  {"id": "KenjiAnswerPhoneNiteText", "line": 18, "en": ["\ttext_ram wStringBuffer3"], "de": ["\ttext \"Hier ist \"", "\ttext_ram wStringBuffer3"]},
+  {"id": "KenjiAnswerPhoneNiteText", "line": 19, "en": ["\ttext \" here…\""], "de": ["\ttext \".\""]},
+  {"id": "KenjiAnswerPhoneNiteText", "line": 21, "en": ["\tpara \"<PLAYER>! Beautiful\"", "\tline \"moonlight, hey?\""], "de": ["\tpara \"Ah, <PLAYER>!\"", "\tline \"Schöner\"", "\tcont \"Mondschein, oder?\""]},
+  {"id": "KenjiGreetText", "line": 26, "en": ["\ttext \"Hey, <PLAYER>!\"", "\tline \"This is \""], "de": ["\ttext \"He, <PLAYER>!\"", "\tline \"Hier ist \""]},
+  {"id": "KenjiGreetDayText", "line": 33, "en": ["\ttext \"Hey, <PLAYER>!\"", "\tline \"This is \""], "de": ["\ttext \"He, <PLAYER>!\"", "\tline \"Hier ist \""]},
+  {"id": "KenjiGreetNiteText", "line": 40, "en": ["\ttext \"Hey, <PLAYER>!\"", "\tline \"This is \""], "de": ["\ttext \"He, <PLAYER>!\"", "\tline \"Hier ist \""]}
+]

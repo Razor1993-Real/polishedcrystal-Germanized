@@ -1,0 +1,18 @@
+[
+  {"id": "WadeAskNumber1Text", "line": 2, "en": ["\ttext \"You're awesome!\"", "\tline \"I like you!\""], "de": ["\ttext \"Hey, du\"", "\tline \"bist spitze!\"", "\tcont \"Ich mag dich!\""]},
+  {"id": "WadeAskNumber1Text", "line": 5, "en": ["\tpara \"I look for #mon\"", "\tline \"here every day.\""], "de": ["\tpara \"Ich suche\"", "\tline \"hier jeden Tag\"", "\tcont \"nach #mon.\""]},
+  {"id": "WadeAskNumber1Text", "line": 8, "en": ["\tpara \"When I'm in the\"", "\tline \"grass, I find all\"", "\tcont \"kinds of Berries.\""], "de": ["\tpara \"Im Gras finde ich\"", "\tline \"alle möglichen\""]},
+  {"id": "WadeAskNumber1Text", "line": 12, "en": ["\tpara \"If you'd like,\"", "\tline \"I'll share some.\""], "de": ["\tpara \"Beeren.\"", "\tline \"Wenn du magst,\"", "\tcont \"teile ich mit dir.\""]},
+  {"id": "WadeAskNumber1Text", "line": 15, "en": ["\tpara \"Could I get your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "WadeAskNumber2Text", "line": 20, "en": ["\ttext \"When I'm in the\"", "\tline \"grass, I find all\"", "\tcont \"kinds of Berries.\""], "de": ["\ttext \"Im Gras finde ich\"", "\tline \"alle möglichen\""]},
+  {"id": "WadeAskNumber2Text", "line": 24, "en": ["\tpara \"If you'd like,\"", "\tline \"I'll share some.\""], "de": ["\tpara \"Beeren.\"", "\tline \"Wenn du magst,\"", "\tcont \"teile ich mit dir.\""]},
+  {"id": "WadeAskNumber2Text", "line": 27, "en": ["\tpara \"Could I get your\"", "\tline \"phone number?\""], "de": ["\tpara \"Gibst du mir deine\"", "\tline \"Telefonnummer?\""]},
+  {"id": "WadeNumberAcceptedText", "line": 32, "en": ["\ttext \"You'll hear from\"", "\tline \"me as soon as I\"", "", "\tpara \"find anything that\"", "\tline \"you might like.\""], "de": ["\ttext \"Ich melde mich,\"", "\tline \"sobald ich etwas\"", "\tcont \"finde, das dir\"", "\tcont \"gefallen könnte.\""]},
+  {"id": "WadeNumberDeclinedText", "line": 40, "en": ["\ttext \"Oh well. Don't be\"", "\tline \"shy if you want to\"", "\tcont \"get my number.\""], "de": ["\ttext \"Na gut.\"", "\tline \"Wenn du meine\"", "\tcont \"Nummer willst,\"", "\tcont \"frag mich ruhig!\""]},
+  {"id": "WadePhoneFullText", "line": 46, "en": ["\ttext \"Your phone list\"", "\tline \"has no room for my\"", "\tcont \"number.\""], "de": ["\ttext \"Deine Telefonliste\"", "\tline \"ist voll. Da\"", "\tcont \"passt meine Nummer\"", "\tcont \"nicht mehr rein.\""]},
+  {"id": "WadeRematchText", "line": 52, "en": ["\ttext \"I was waiting for\"", "\tline \"you. Let's battle!\""], "de": ["\ttext \"Ich habe schon\"", "\tline \"auf dich gewartet!\"", "", "\tpara \"Los geht's!\""]},
+  {"id": "WadeGiftText", "line": 57, "en": ["\ttext \"Good to see you!\"", "\tline \"See? This is what\""], "de": ["\ttext \"Schön,\"", "\tline \"dich zu sehen!\""]},
+  {"id": "WadeGiftText", "line": 60, "en": ["\tpara \"I found.\"", "\tline \"It's for you!\""], "de": ["\tpara \"Schau mal, das\"", "\tline \"habe ich gefunden.\"", "\tcont \"Es ist für dich!\""]},
+  {"id": "WadePackFullText", "line": 65, "en": ["\ttext \"Oops, your Bag's\"", "\tline \"full. Too bad.\""], "de": ["\ttext \"Hoppla, dein\"", "\tline \"Beutel ist voll!\""]},
+  {"id": "WadePackFullText", "line": 68, "en": ["\tpara \"You should come\"", "\tline \"back for it later.\""], "de": ["\tpara \"Schade! Komm doch\"", "\tline \"später noch mal.\""]}
+]

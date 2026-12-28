@@ -1,0 +1,8 @@
+[
+  {"id": "Mom_SavedString", "line": 609, "en": ["\tdb \"Saved@\""], "de": ["\tdb \"Konto@\""]},
+  {"id": "Mom_WithdrawString", "line": 612, "en": ["\tdb \"Withdraw@\""], "de": ["\tdb \"Abheben@\""]},
+  {"id": "Mom_DepositString", "line": 615, "en": ["\tdb \"Deposit@\""], "de": ["\tdb \"Einzahlen@\""]},
+  {"id": "Mom_HeldString", "line": 618, "en": ["\tdb \"Held@\""], "de": ["\tdb \"Bar@\""]},
+  {"id": "BankOfMom_MenuHeader", "line": 622, "en": ["\tmenu_coords 0, 0, 10, 10"], "de": ["\tmenu_coords 0, 0, 11, 10"]},
+  {"id": "BankOfMom_MenuHeader.MenuData", "line": 629, "en": ["\tdb \"Get@\"", "\tdb \"Save@\"", "\tdb \"Change@\"", "\tdb \"Cancel@\""], "de": ["\tdb \"Abheben@\"", "\tdb \"Einzahlen@\"", "\tdb \"Sparplan@\"", "\tdb \"Zurück@\""]}
+]

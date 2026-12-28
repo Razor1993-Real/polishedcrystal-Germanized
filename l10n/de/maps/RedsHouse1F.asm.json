@@ -1,0 +1,11 @@
+[
+  {"id": "RedsMom", "line": 25, "en": ["\ttext \"Hi!\""], "de": ["\ttext \"Hallo! Rot ist\"", "\tline \"schon lange fort.\""]},
+  {"id": "RedsMom", "line": 27, "en": ["\tpara \"Red's been away\"", "\tline \"for a long time.\""], "de": ["\tpara \"Angerufen hat\"", "\tline \"er auch nicht.\""]},
+  {"id": "RedsMom", "line": 30, "en": ["\tpara \"He hasn't called\"", "\tline \"either, so I have\""], "de": ["\tpara \"Ich weiß gar\"", "\tline \"nicht, wo er ist\"", "\tcont \"und was er macht.\""]},
+  {"id": "RedsMom", "line": 33, "en": ["\tpara \"no idea where he\"", "\tline \"is or what he's\"", "\tcont \"been doing.\""], "de": ["\tpara \"Keine Nachricht\"", "\tline \"ist eine gute\"", "\tcont \"Nachricht,\"", "\tcont \"sagt man.\""]},
+  {"id": "RedsMom", "line": 37, "en": ["\tpara \"They say that no\"", "\tline \"word is proof that\"", "", "\tpara \"he's doing fine,\"", "\tline \"but I do worry\"", "\tcont \"about him.\""], "de": ["\tpara \"Aber ich mache\"", "\tline \"mir trotzdem\"", "\tcont \"Sorgen um ihn.\""]},
+  {"id": "RedsMom.Text2", "line": 46, "en": ["\ttext \"I worry about Red\"", "\tline \"getting hurt or\""], "de": ["\ttext \"Ich habe Angst,\"", "\tline \"dass Rot\"", "\tcont \"sich verletzt\"", "\tcont \"oder krank wird.\""]},
+  {"id": "RedsMom.Text2", "line": 49, "en": ["\tpara \"sick, but he's a\"", "\tline \"boy. I'm proud\""], "de": ["\tpara \"Aber so ist mein\"", "\tline \"Junge nun mal.\""]},
+  {"id": "RedsMom.Text2", "line": 52, "en": ["\tpara \"that he is doing\"", "\tline \"what he wants to\"", "\tcont \"do.\""], "de": ["\tpara \"Ich bin\"", "\tline \"stolz darauf,\"", "", "\tpara \"dass er seinen\"", "\tline \"eigenen Weg geht.\""]},
+  {"id": "RedsHouse1FTVScript", "line": 60, "en": ["\ttext \"They have programs\"", "\tline \"that aren't shown\"", "\tcont \"in Johto…\""], "de": ["\ttext \"Hier laufen\"", "\tline \"Sendungen,\"", "", "\tpara \"die es in Johto\"", "\tline \"gar nicht gibt…\""]}
+]

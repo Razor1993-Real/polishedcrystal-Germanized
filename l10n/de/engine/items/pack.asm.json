@@ -1,0 +1,19 @@
+[
+  {"id": "MenuDataHeader_SortTMs", "line": 230, "en": ["\tmenu_coords 8, 5, 19, 11"], "de": ["\tmenu_coords 6, 5, 19, 11"]},
+  {"id": "MenuDataHeader_SortTMs.MenuData2", "line": 237, "en": ["\tdb \"By Number@\"", "\tdb \"By Name@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Nach Nummer@\"", "\tdb \"Nach Namen@\"", "\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_SortItems", "line": 243, "en": ["\tmenu_coords 10, 5, 19, 11"], "de": ["\tmenu_coords 7, 5, 19, 11"]},
+  {"id": "MenuDataHeader_SortItems.MenuData2", "line": 250, "en": ["\tdb \"By Type@\"", "\tdb \"By Name@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Nach Art@\"", "\tdb \"Nach Namen@\"", "\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_UseGiveToss", "line": 285, "en": ["\tmenu_coords 13, 3, 19, 11"], "de": ["\tmenu_coords 8, 3, 19, 11"]},
+  {"id": "MenuDataHeader_UseGiveToss.MenuData2", "line": 292, "en": ["\tdb \"Use@\"", "\tdb \"Give@\"", "\tdb \"Toss@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Einsetzen@\"", "\tdb \"Geben@\"", "\tdb \"Wegwerfen@\"", "\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_Use", "line": 305, "en": ["\tmenu_coords 13, 7, 19, 11"], "de": ["\tmenu_coords 8, 7, 19, 11"]},
+  {"id": "MenuDataHeader_Use.MenuData2", "line": 312, "en": ["\tdb \"Use@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Einsetzen@\"", "\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_Quit", "line": 317, "en": ["\tmenu_coords 13, 9, 19, 11"], "de": ["\tmenu_coords 11, 9, 19, 11"]},
+  {"id": "MenuDataHeader_Quit.MenuData2", "line": 324, "en": ["\tdb \"Quit@\""], "de": ["\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_UseSel", "line": 336, "en": ["\tmenu_coords 13, 5, 19, 11"], "de": ["\tmenu_coords 8, 5, 19, 11"]},
+  {"id": "MenuDataHeader_UseSel.MenuData2", "line": 343, "en": ["\tdb \"Use@\"", "\tdb \"Sel@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Einsetzen@\"", "\tdb \"Kurzwahl@\"", "\tdb \"Zurück@\""]},
+  {"id": "MenuDataHeader_GiveToss", "line": 354, "en": ["\tmenu_coords 13, 5, 19, 11"], "de": ["\tmenu_coords 8, 5, 19, 11"]},
+  {"id": "MenuDataHeader_GiveToss.MenuData2", "line": 361, "en": ["\tdb \"Give@\"", "\tdb \"Toss@\"", "\tdb \"Quit@\""], "de": ["\tdb \"Geben@\"", "\tdb \"Wegwerfen@\"", "\tdb \"Zurück@\""]},
+  {"id": "Text_SortItemsHow", "line": 1381, "en": ["\ttext \"How do you want\"", "\tline \"to sort items?\""], "de": ["\ttext \"Wie willst du die\"", "\tline \"Items sortieren?\""]},
+  {"id": "Text_NoEmptySlot", "line": 1386, "en": ["\ttext \"There are no free\"", "\tline \"register slots.\""], "de": ["\ttext \"Die Kurzwahl ist\"", "\tline \"voll.\""]},
+  {"id": "Text_NoEmptySlot", "line": 1389, "en": ["\tpara \"Unregister another\"", "\tline \"item first.\""], "de": ["\tpara \"Entferne zuerst\"", "\tline \"ein anderes Item.\""]}
+]

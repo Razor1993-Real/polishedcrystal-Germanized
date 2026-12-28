@@ -1,0 +1,15 @@
+[
+  {"id": "PokemonJournalRedScript", "line": 27, "en": ["\ttext \"#mon Journal\""], "de": ["\ttext \"#mon-Journal\""]},
+  {"id": "PokemonJournalRedScript", "line": 29, "en": ["\tpara \"Special Feature:\"", "\tline \"<PK><MN> Trainer Red!\""], "de": ["\tpara \"Heute im Porträt:\"", "\tline \"<PK><MN>-Trainer Rot!\""]},
+  {"id": "PokemonJournalRedScript", "line": 32, "en": ["\tpara \"Red is said to\"", "\tline \"have defeated his\"", "", "\tpara \"rival Blue for the\"", "\tline \"title of #mon\"", "", "\tpara \"League Champion in\"", "\tline \"record time.\""], "de": ["\tpara \"Rot soll seinen\"", "\tline \"Rivalen Blau in\"", "\tcont \"Rekordzeit besiegt\"", "\tcont \"haben und so Champ\"", "\tcont \"der #mon-Liga\"", "\tcont \"geworden sein.\""]},
+  {"id": "CherrygrovePokeCenter1FTeacherScript", "line": 47, "en": ["\ttext \"The Communication\"", "\tline \"Center upstairs\"", "\tcont \"was just built.\""], "de": ["\ttext \"Oben ist das neue\"", "\tline \"Kommunikations-\"", "\tcont \"zentrum.\""]},
+  {"id": "CherrygrovePokeCenter1FTeacherScript", "line": 51, "en": ["\tpara \"But they're still\"", "\tline \"finishing it up.\""], "de": ["\tpara \"Sie sind noch\"", "\tline \"mit den letzten\"", "\tcont \"Arbeiten\"", "\tcont \"beschäftigt.\""]},
+  {"id": "CherrygrovePokeCenter1FTeacherScript.Text2", "line": 56, "en": ["\ttext \"The Communication\"", "\tline \"Center upstairs\"", "\tcont \"was just built.\""], "de": ["\ttext \"Oben ist das neue\"", "\tline \"Kommunikations-\"", "\tcont \"zentrum.\""]},
+  {"id": "CherrygrovePokeCenter1FTeacherScript.Text2", "line": 60, "en": ["\tpara \"I traded #mon\"", "\tline \"there already!\""], "de": ["\tpara \"Ich habe dort\"", "\tline \"schon #mon\"", "\tcont \"getauscht!\""]},
+  {"id": "CherrygrovePokeCenter1FFisherText", "line": 65, "en": ["\ttext \"It's great. I can\"", "\tline \"store any number\""], "de": ["\ttext \"Klasse! Ich kann\"", "\tline \"hier jede Menge\"", "\tcont \"#mon lagern.\""]},
+  {"id": "CherrygrovePokeCenter1FFisherText", "line": 68, "en": ["\tpara \"of #mon, and\"", "\tline \"it's all free.\""], "de": ["\tpara \"Und alles gratis!\""]},
+  {"id": "CherrygrovePokeCenter1FGentlemanText", "line": 73, "en": ["\ttext \"That PC is free\"", "\tline \"for any trainer\"", "\tcont \"to use.\""], "de": ["\ttext \"Jeder Trainer kann\"", "\tline \"den PC dort gratis\"", "\tcont \"benutzen.\""]},
+  {"id": "CherrygrovePokeCenter1FLadyText", "line": 79, "en": ["\ttext \"#mon Journal\"", "\tline \"has such fascin-\"", "\tcont \"ating stories!\""], "de": ["\ttext \"Die Geschichten\"", "\tline \"im #mon-Journal\"", "\tcont \"sind so spannend!\""]},
+  {"id": "CherrygrovePokeCenter1FLadyText", "line": 83, "en": ["\tpara \"I come to #mon\"", "\tline \"Centers for the\""], "de": ["\tpara \"Die neuen Ausgaben\"", "\tline \"lese ich immer\"", "\tcont \"im #mon-Center.\""]},
+  {"id": "CherrygrovePokeCenter1FLadyText", "line": 86, "en": ["\tpara \"latest issues, but\"", "\tline \"they're not the\"", "", "\tpara \"only place with\"", "\tline \"a subscription.\""], "de": ["\tpara \"Aber auch anderswo\"", "\tline \"hat man das\"", "\tcont \"Journal abonniert.\""]}
+]

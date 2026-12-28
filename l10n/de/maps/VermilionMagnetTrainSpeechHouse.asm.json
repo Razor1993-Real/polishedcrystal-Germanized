@@ -1,0 +1,5 @@
+[
+  {"id": "VermilionMagnetTrainSpeechHousePokefanFText", "line": 19, "en": ["\ttext \"Do you know about\"", "\tline \"the Magnet Train?\""], "de": ["\ttext \"Kennst du den\"", "\tline \"Magnetzug?\""]},
+  {"id": "VermilionMagnetTrainSpeechHousePokefanFText", "line": 22, "en": ["\tpara \"It's a railway\"", "\tline \"that goes to Gol-\"", "\tcont \"denrod in Johto.\""], "de": ["\tpara \"Er fährt nach\"", "\tline \"Dukatia City\"", "\tcont \"in Johto.\""]},
+  {"id": "VermilionMagnetTrainSpeechHouseYoungsterText", "line": 28, "en": ["\ttext \"I want to go to\"", "\tline \"Saffron to see\"", "\tcont \"the Magnet Train.\""], "de": ["\ttext \"Ich möchte nach\"", "\tline \"Saffronia City,\"", "\tcont \"um den Magnetzug\"", "\tcont \"zu sehen.\""]}
+]

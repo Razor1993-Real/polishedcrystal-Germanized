@@ -1,0 +1,4 @@
+[
+  {"id": "SafariZoneWestRestHouseTamerText", "line": 22, "en": ["\ttext \"Nobody's maintain-\"", "\tline \"ing these rest\"", "\tcont \"houses any more,\""], "de": ["\ttext \"Niemand kümmert\"", "\tline \"sich mehr um\"", "\tcont \"die Rasthäuser.\""]},
+  {"id": "SafariZoneWestRestHouseTamerText", "line": 26, "en": ["\tpara \"so I'm catching up\"", "\tline \"on the old #mon\"", "\tcont \"Journal issues.\""], "de": ["\tpara \"Da lese ich\"", "\tline \"all die alten\"", "\tcont \"Ausgaben des\"", "\tcont \"#mon-Journals\"", "\tcont \"nach, die ich\"", "\tcont \"verpasst habe.\""]}
+]

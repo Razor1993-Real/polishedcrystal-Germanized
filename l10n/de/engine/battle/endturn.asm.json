@@ -1,0 +1,4 @@
+[
+  {"id": "GetTurnAndPlacePrefix.Your", "line": 1006, "en": ["\tdb \"Your@\""], "de": ["\tdb \"Dein Team@\""]},
+  {"id": "GetTurnAndPlacePrefix.Foe", "line": 1008, "en": ["\tdb \"Foe@\""], "de": ["\tdb \"Gegnerteam@\""]}
+]
